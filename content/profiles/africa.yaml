@@ -51,7 +51,9 @@ AGO:
     Angola's history, with the opposition UNITA taking the capital. Fuel subsidy cuts in July 2025
     set off deadly protests and riots in Luanda. With Lourenço barred from running again in 2027,
     2026 has been dominated by the MPLA's succession question: the president has dropped hints
-    without naming an heir, and critics accuse the courts of sidelining would-be rivals. The US-
+    without naming an heir, and critics accuse the courts of sidelining would-be rivals. He is the
+    only candidate to stay MPLA leader at the party congress on 9 and 10 December, which leaves the
+    choice of its 2027 presidential candidate open. The US-
     backed Lobito rail corridor to the Congo and Zambia copper belt is his flagship project.
   leaders: {state: "President João Lourenço, since 2017", gov: "The president heads the government"}
   power: >-
@@ -60,6 +62,7 @@ AGO:
     The MPLA has ruled since independence in 1975.
   story: steady
   sources:
+    - {label: "Africa Monitoring: Angola's Lourenço set to retain MPLA leadership unopposed (12 Nov 2026)", url: "https://africamonitoring.com/news/politics/991"}
     - {label: "Africa.com: Lourenço teases succession plans", url: "https://africa.com/top-10-news/angolas-president-teases-succession-plans-ahead-of-2027-exit"}
     - {label: "The EastAfrican: succession debate", url: "https://www.theeastafrican.co.ke/tea/news/southern-africa/angola-louren%C3%A7o-keeps-people-guessing-succession-debate-5152698"}
 
@@ -152,7 +155,9 @@ BDI:
     fight alongside Congo's army against the Rwanda-backed M23, and when M23 pushed into the
     lakeside city of Uvira in December 2025, hundreds of Burundian soldiers were reported captured
     and refugees crossed the border. Burundi accuses Rwanda of planning to attack it; Rwanda denies
-    it.
+    it. Ndayishimiye is running for a second term in the presidential election set for 3 May 2027,
+    and on 27 November 2026 the electoral commission rejected the candidacy of his main rival,
+    Agathon Rwasa.
   leaders: {state: "President Évariste Ndayishimiye, since 2020", gov: "Prime Minister Nestor Ntahontuye, since August 2025"}
   power: >-
     A presidential republic. The president is directly elected for seven years and appoints a prime
@@ -160,6 +165,8 @@ BDI:
     the army.
   story: war
   sources:
+    - {label: "Bloomberg: Burundi blocks election bid by incumbent president's main rival (27 Nov 2026)", url: "https://www.bloomberg.com/news/articles/2026-11-27/burundi-blocks-election-bid-by-incumbent-president-s-main-rival"}
+    - {label: "Anadolu: Burundi's president seeks nomination ahead of 2027 election (13 Nov 2026)", url: "https://www.aa.com.tr/en/africa/burundi-s-president-seeks-nomination-ahead-of-2027-election/4124678"}
     - {label: "The EastAfrican: M23's capture of Uvira", url: "https://theeastafrican.co.ke/tea/news/east-africa/regional-conflict-m23-s-capture-of-uvira-makes-burundi-fidget-5296732"}
 
 CPV:
@@ -1147,9 +1154,11 @@ ZAF:
     The ANC fell to 30.8 percent in the November 2026 municipal elections, its worst result ever, as the DA became the largest party in Johannesburg, Tshwane and Ekurhuleni and coalition talks began across most big cities.
   tags: [Coalition government, Rainbow nation, Deep inequality, Mining economy, Rugby world champions]
   update: >-
-    Final results of the 4 November municipal elections, declared on 8 November, gave the ANC 30.76 percent nationally, down from 45.59 percent in 2021 and its worst result since 1994, against 24.64 percent for the DA, about 9.7 percent for Jacob Zuma's MK party and about 6 percent for the EFF. The DA overtook the ANC in Johannesburg, Tshwane and Ekurhuleni and kept the only outright metro majority, in Cape Town, while more than half of councils have no majority; MK has asked for eThekwini's results to be frozen over alleged system failures. ANC secretary-general Fikile Mbalula called the result 'catastrophic'. New councils must meet within 14 days to elect mayors, a test for the ANC-DA national unity government.
-  update_date: 2026-11-09
+    Final results of the 4 November municipal elections, declared on 8 November, gave the ANC 30.76 percent nationally, down from 45.59 percent in 2021 and its worst result since 1994, against 24.64 percent for the DA, about 9.7 percent for Jacob Zuma's MK party and about 6 percent for the EFF. The DA overtook the ANC in Johannesburg, Tshwane and Ekurhuleni and kept the only outright metro majority, in Cape Town, while more than half of councils have no majority; MK has asked for eThekwini's results to be frozen over alleged system failures. ANC secretary-general Fikile Mbalula called the result 'catastrophic'. New councils had 14 days to elect mayors, a test for the ANC-DA national unity government; in Durban the ANC helped elect MK's Mxolisi Phakathi. On 25 November Ramaphosa won a court ruling overturning the independent panel report that found he may have a case to answer over the theft of cash from his Phala Phala farm, the report that had opened impeachment proceedings against him.
+  update_date: 2026-11-29
   sources_extra:
+    - {label: "News24: End of ANC's eThekwini reign as MK Party takes mayorship", url: "https://www.news24.com/politics/end-of-ancs-ethekwini-reign-as-mk-party-takes-mayorship-20261127-0851"}
+    - {label: "BBC: South Africa's Ramaphosa wins court battle over impeachment threat", url: "https://www.bbc.co.uk/news/articles/cq4gn6gj3z37o"}
     - {label: "US News (Reuters): South Africa's ANC battered by local election losses ahead of coalition talks", url: "https://www.usnews.com/news/world/articles/2026-11-08/south-africas-anc-battered-by-local-election-losses-ahead-of-coalition-talks"}
     - {label: "New Indian Express (AFP): ANC slumps to 30.76 per cent of votes in worst-ever election result", url: "https://www.newindianexpress.com/world/2026/Nov/08/south-africas-anc-slumps-to-3076-per-cent-of-votes-in-worst-ever-election-result"}
     - {label: "Business Day: MK Party wants eThekwini election results frozen over alleged IEC system failures", url: "https://www.businessday.co.za/politics/2026-11-07-mk-party-wants-ethekwini-election-results-frozen-over-alleged-iec-system-failures/"}

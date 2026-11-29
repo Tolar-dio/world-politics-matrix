@@ -18,13 +18,15 @@ ALB:
     against a luxury coastal development backed by Jared Kushner gave way in October to student-led
     demonstrations over corruption, jobs and schools, in which government buildings and banks were
     set on fire and hundreds of people were charged. Rama refused to resign, calling the protests a
-    threat to EU membership rather than to his government.
+    threat to EU membership rather than to his government. The protests go on: on Independence Day,
+    28 November, demonstrators threw stones and petrol bombs at police in Tirana.
   leaders: {state: "President Bajram Begaj, since 2022", gov: "Prime Minister Edi Rama, since 2013"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 140-seat Assembly; the
     president is elected by parliament and largely ceremonial.
   story: unrest
   sources:
+    - {label: "Reuters: Student-led protest against government turns violent in Albania (28 Nov 2026)", url: "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/"}
     - {label: "Reuters via The Star: Rama on the protests", url: "https://www.thestar.com.my/news/world/2026/10/18/albanian-pm-says-mass-protests-a-threat-to-eu-membership-not-government"}
     - {label: "Brussels Signal: government refuses to resign", url: "https://brusselssignal.eu/2026/10/albanian-government-refuses-to-resign-and-says-eu-accession-depends-on-it/"}
 

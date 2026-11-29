@@ -1,5 +1,135 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-11-29'
+  countries: [ESP]
+  category: political
+  headline: "Spain votes in a snap election that could bring the far-right Vox party into government for the first time"
+  summary: "About 38.7 million Spaniards were eligible to vote on 29 November for all 350 seats in the Congress of Deputies and 209 senators, in an election Prime Minister Pedro Sánchez called after parliament rejected his housing decrees in October. Final polls before the five-day publication ban put Alberto Núñez Feijóo's People's Party narrowly ahead of Sánchez's Socialists, with Vox third and the PP and Vox together near the 176 seats needed for a majority; Ada Colau leads the left-wing Frente Amplio. Polls close at 20:00 local time (19:00 GMT), with provisional results expected about an hour later. It matters because a PP-Vox majority would put the far right in a Spanish national government for the first time since the Franco dictatorship, and would remove one of the EU's few left-wing leaders."
+  sources:
+  - {label: "France 24: Polls open in election that could see Spain's far right enter government", url: "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers"}
+  - {label: "Anadolu: Spain votes as conservatives, far right seek to end Sanchez's rule", url: "https://www.aa.com.tr/en/politics/spain-votes-as-conservatives-far-right-seek-to-end-sanchez-s-rule/4141842"}
+  - {label: "BBC: Polls open in Spanish general election", url: "https://www.bbc.com/news/articles/cxvg29m9393do"}
+  thread: europe-incumbents
+- date: '2026-11-29'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Netanyahu offers Eisenkot the first turn as prime minister in a rotation, and the two meet for unity talks at the Kirya"
+  summary: "On the evening of 28 November caretaker Prime Minister Benjamin Netanyahu said that, given the 'existential threat' Israel faces, he would drop his claim as leader of the largest party and agree that Gadi Eisenkot serve first as prime minister in a unity government, with himself as alternate prime minister; he did not say how long Eisenkot's term would be. Eisenkot replied that he would test Likud's seriousness 'over the next 24 hours', said Likud had not answered a detailed policy proposal sent a week earlier, and the two met for about two hours at the Kirya in Tel Aviv on 29 November, joined by Ron Dermer, with no outcome announced. Ynet reported that Netanyahu wants the rotation delayed until after an unspecified security event, which Eisenkot's Yashar rejects, and that the post of alternate prime minister would have to be restored by law. It matters because Eisenkot's mandate runs out on 6 December, and the offer splits his bloc between those who want a unity deal and those who see a delaying tactic."
+  sources:
+  - {label: "The Guardian: Netanyahu offers to rotate Israeli premiership with main rival Eisenkot", url: "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"}
+  - {label: "Ynet: Eisenkot invites Netanyahu to unity talks tonight following premiership rotation offer", url: "http://www.ynetnews.com/article/hkuvsqdj7l"}
+  - {label: "Times of Israel: Eisenkot-Netanyahu meeting on potential unity government ends after some 2 hours", url: "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-ends-after-some-2-hours"}
+  - {label: "Ynet: Eisenkot bloc prepares for potential government vote, lawmakers told to remain in Israel", url: "http://www.ynetnews.com/article/hkdynufymx"}
+- date: '2026-11-29'
+  countries: [UKR, RUS, USA]
+  category: diplomatic
+  conflict: russia-ukraine-war
+  headline: "Zelensky tells Al Jazeera Ukraine is ready for a ceasefire on the current front line, calling it 'a very big compromise'"
+  summary: "In an interview broadcast on 29 November, President Volodymyr Zelensky said Ukraine was ready to 'stay and stop where we stay' with a ceasefire on the line of contact and move to diplomacy, because Vladimir Putin 'doesn't want to go out from our land', while repeating that Ukraine would not recognise Russian annexation. He said he hoped Donald Trump would keep looking for a way to end the war without Ukraine alone paying for it. Kremlin spokesman Dmitry Peskov told RIA Novosti that another round of US-mediated talks was planned in Abu Dhabi, with no date set. It matters because Moscow has so far rejected every ceasefire-first proposal and still demands the rest of Donetsk, so a front-line freeze remains Kyiv's offer rather than a shared position."
+  sources:
+  - {label: "Al Jazeera: Zelenskyy says Ukraine respects Libya's sovereignty after Russian ships hit", url: "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"}
+  - {label: "Anadolu: Zelenskyy says Ukraine ready for ceasefire along current front line", url: "https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880"}
+  - {label: "Kyiv Independent: Ukraine ready for ceasefire along current front line, Zelensky says", url: "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"}
+- date: '2026-11-29'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Coalition orders civilians out of Yemen's Ras Isa fuel port, and the Houthis threaten Jeddah and every Saudi Red Sea port"
+  summary: "The Saudi-led coalition told civilians on 29 November to leave Ras Isa, the main port for fuel imports into Houthi-held northern Yemen, and Houthi-run Al Masirah reported a Saudi attack on the port moments later; the coalition said it was carrying out a 'military response' without confirming a strike there. The Houthis then said Jeddah and Saudi Arabia's other Red Sea ports would be targeted and told shipping companies to pull their vessels out. Early the same day the coalition said it intercepted three Houthi ballistic missiles fired toward Riyadh and the Eastern Province, with debris but no injuries, after strikes on the evening of 28 November on what it called Houthi missile and drone facilities. It matters because both sides are now going after each other's economic lifelines, and fuel shortages in the north would deepen a crisis in which the IOM says more than 340,000 people have been displaced since August."
+  sources:
+  - {label: "Reuters via MWC: Houthis threaten Saudi Red Sea ports as coalition mounts 'military response'", url: "https://d2233.cms.socastsrm.com/2026/11/29/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-for-ras-isa-evacuation/"}
+  - {label: "Arab News: Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities", url: "https://www.arabnews.pk/saudi-arabia/coalition-urges-civilians-to-evacuate-ras-isa-port-amid-operations-against-houthi-facilities-3008379"}
+  - {label: "Anadolu: Morning Briefing Nov. 29, 2026", url: "https://aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754"}
+  - {label: "Dawn: Saudi-led coalition calls for evacuation of Houthi-controlled port in Yemen", url: "https://www.dawn.com/news/2047891/saudi-led-coalition-calls-for-evacuation-of-houthi-controlled-port-in-yemen"}
+- date: '2026-11-28'
+  countries: [PAK, SAU, TUR, YEM]
+  category: military
+  headline: "Pakistan publicly sends army troops to Saudi Arabia under the Makkah defence pact, as Houthi attacks on the kingdom go on"
+  summary: "Pakistan's military said on 29 November that a send-off ceremony had been held on 28 November for army troops deploying to Saudi Arabia, attended by Defence Minister Khawaja Asif and the Saudi ambassador, a day after the Makkah alliance's top committee met in Islamabad and condemned 'persistent and heinous' Houthi attacks on the kingdom. The army did not say how many soldiers were going or where they would be based, and said they would serve 'within Saudi territory'; Pakistan has said its forces will not cross into Yemen. It matters because it turns a long-quiet Pakistani presence in the kingdom into an open commitment under the August pact between Pakistan, Saudi Arabia and Turkey, which treats an attack on one as an attack on all."
+  sources:
+  - {label: "Dawn: Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR", url: "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr"}
+  - {label: "Al Jazeera: Pakistan sends troops to Saudi Arabia to boost defences against Houthis", url: "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"}
+  thread: gulf-realignment
+- date: '2026-11-29'
+  countries: [IRN, USA]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  confidence: reported
+  headline: "Iran says more tankers hit its mines in Hormuz and accuses a US drone of striking a fishing boat off Sirik"
+  summary: "Iran's regular navy said a tanker that entered a prohibited zone east of the Strait of Hormuz late on 28 November with its tracking systems off hit a mine and caught fire, and two others turned back into the Gulf, hours after the Revolutionary Guards said two tankers hit mines, one off Oman's Khasab port; no ships were named and the claims were not independently confirmed. On 29 November Iran's army said a US drone struck a fishing boat carrying three people off Sirik County, with two rescued and the owner missing; the US military did not comment. It matters because Iran says the strait stays closed until its demands are met, and each claimed strike adds to the risk for the ships the US is escorting through it."
+  sources:
+  - {label: "IRNA: Oil tanker catches fire east of Strait of Hormuz as two others reroute", url: "https://en.irna.ir/news/86335278/Oil-tanker-catches-fire-east-of-Strait-of-Hormuz-as-two-others"}
+  - {label: "Xinhua: Iran says 2 'violating' tankers exploded in Hormuz Strait", url: "https://english.news.cn/20261128/c90613af77d94e459d12fabd6e6a6eb7/c.html"}
+  - {label: "AFP via Arab News: Iran says US drone struck fishing boat in Hormuz: state media", url: "https://www.arabnews.com/middle-east/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media-3014452"}
+  - {label: "Reuters and Anadolu via Express Tribune: Iran says US drone hit fishing boat, one missing", url: "https://tribune.com.pk/story/2642944/iran-says-us-drone-hit-fishing-boat-one-missing"}
+- date: '2026-11-29'
+  countries: [CHE]
+  category: political
+  headline: "Swiss voters look set to ease arms export rules, letting 36 partner countries buy Swiss weapons even while at war"
+  summary: "Projections by gfs.bern for the SRG broadcaster and by Leewas for Tamedia showed Swiss voters backing an amendment to the War Materiel Act on 29 November, with Leewas putting the yes vote at about 54 percent; official results were due later in the day. The change lets the EU and EFTA states and countries such as the US, UK, Japan and Australia buy Swiss war materiel even when involved in an armed conflict, if compatible with neutrality, and drops the blanket requirement for Swiss consent before re-export, though deliveries to Ukraine stay barred. It matters because European buyers had begun shunning Swiss suppliers over re-export bans, and left-wing parties and aid groups that forced the referendum say it erodes Swiss neutrality."
+  sources:
+  - {label: "SRF: Ja-Trend zur Änderung des Kriegsmaterialgesetzes", url: "https://www.srf.ch/news/abstimmungssonntag-ja-trend-zur-aenderung-des-kriegsmaterialgesetzes"}
+  - {label: "Al Jazeera: Swiss vote on easing arms export rules amid debate over neutrality", url: "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"}
+  - {label: "AFP via BSS: Neutral Swiss vote on easing arms export rules", url: "https://www.bssnews.net/international/451321"}
+  confidence: reported
+- date: '2026-11-28'
+  countries: [TWN, CHN]
+  category: political
+  conflict: taiwan-strait
+  headline: "Final count: the DPP doubles its local posts to 10 and flips Taichung, the KMT holds Taipei, and voters back a return to nuclear power"
+  summary: "With counting complete, the Kuomintang won 11 of Taiwan's 22 city and county races, the ruling Democratic Progressive Party 10 and a KMT- and TPP-backed independent one, against 14 for the KMT and 5 for the DPP in 2022, according to Central Election Commission figures reported by CNA. Taipei mayor Chiang Wan-an was re-elected with about 53.7 percent against Puma Shen, and the KMT held New Taipei and Taoyuan, while the DPP kept Tainan and Kaohsiung and took Taichung, Changhua, Chiayi City, Hsinchu County, Yilan and Yunlin, losing Penghu; the Yunlin and Hualien races were decided by a few hundred votes and the runners-up there say they will seek recounts. A KMT-proposed referendum to abandon the 'nuclear-free homeland' policy passed with more than 7 million votes in favour, well above the roughly 5 million needed. It matters because it reverses the KMT's 2022 rout and sets up a closer 2028 presidential race, and puts pressure on the government to restart reactors."
+  sources:
+  - {label: "Focus Taiwan (CNA): DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei", url: "https://focustaiwan.tw/politics/202611290003"}
+  - {label: "Focus Taiwan (CNA): Nuclear power referendum passes", url: "https://focustaiwan.tw/politics/202611280030"}
+  - {label: "TaiwanPlus: KMT Taipei Mayor Chiang Wan-An wins second term as DPP expands local footprint", url: "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint"}
+  - {label: "Bloomberg: Taiwan election results", url: "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results"}
+  - {label: "Radio Taiwan International: 2026 local elections and referendum results", url: "https://election2026.rti.org.tw/en"}
+- date: '2026-11-28'
+  countries: [ALB]
+  category: political
+  headline: "Student-led protest against Edi Rama turns violent in Tirana on Albania's Independence Day"
+  summary: "Protesters calling for Prime Minister Edi Rama's resignation threw stones and petrol bombs at riot police in Tirana on 28 November, and police answered with water cannon, tear gas and rubber bullets, Reuters reported. Anadolu, citing local reports, said eight people were injured and three protesters arrested. It matters because it is the latest in months of anti-government demonstrations that have repeatedly turned violent, keeping pressure on Rama, in power since 2013, as Albania pursues EU membership talks."
+  sources:
+  - {label: "Reuters: Student-led protest against government turns violent in Albania", url: "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/"}
+  - {label: "Al Jazeera: Albania police, protesters clash as thousands rally against the government", url: "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"}
+  - {label: "Anadolu: Morning Briefing Nov. 29, 2026", url: "https://aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754"}
+- date: '2026-11-28'
+  countries: [GBR]
+  category: political
+  headline: "UK confirms a cyber-attack took down the online systems for pensions and benefits"
+  summary: "The Department for Work and Pensions confirmed on 28 November that a cyber-attack forced it to take nearly all its online services offline the day before, including systems for pensions, universal credit and disability benefit applications. The department said payments would be made as normal, and Work and Pensions Secretary Pat McFadden said services would be restored as soon as possible but could not say when. It matters because the department serves tens of millions of people, and a long outage would hit people trying to apply for or change their claims."
+  sources:
+  - {label: "The Guardian: Department for Work and Pensions confirms cyber-attack on its systems", url: "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"}
+  - {label: "BBC: DWP confirms cyber attack forced it to take pension and benefits systems offline", url: "https://www.bbc.com/news/live/c6rrg94lgjrjt"}
+- date: '2026-11-29'
+  countries: [BGD, IND]
+  category: political
+  headline: "Clashes between Awami League supporters and ruling party activists turn deadly in Bangladesh ahead of Hasina's planned return"
+  summary: "An Awami League activist, Ibrahim Sepahi, died after rival groups exchanged Molotov cocktails near a Padma Bridge link road in Shariatpur district, police told AFP; Anadolu reported two dead and several injured in clashes between supporters of ousted leader Sheikh Hasina and activists of the ruling party. It matters because Hasina, sentenced to death in absentia, says she will return from India on 16 December and the government has vowed to arrest her, and violence around her return is already rising."
+  sources:
+  - {label: "AFP: One killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return", url: "https://www.afp.com/en/one-killed-bangladesh-clashes-ahead-ex-pm-hasinas-avowed-return"}
+  - {label: "Anadolu: 2 killed, several injured as supporters of ousted leader Hasina clash with ruling party activists in Bangladesh", url: "https://aa.com.tr/en/asia-pacific/2-killed-several-injured-as-supporters-of-ousted-leader-hasina-clash-with-ruling-party-activists-in-bangladesh/4141933"}
+- date: '2026-11-26'
+  countries: [PER]
+  category: military
+  headline: "Peruvian military helicopter crashes in the VRAEM coca valley, killing eight on a mission to pull out an army patrol"
+  summary: "A Peruvian Air Force Mi-17 crashed near Sanabamba in the Apurímac, Ene and Mantaro river valley (VRAEM) on the night of 26 November while extracting an army patrol and was found the next day; five Air Force and three Army personnel were killed, the armed forces said, and the pilot was the only survivor and was flown to Lima for treatment. The cause has not been made public. It matters because the VRAEM is Peru's largest coca-growing area, where drug gangs and Shining Path remnants operate, and it is the second deadly crash of a military Mi-17 in Peru this year, after one killed all 15 aboard in February."
+  sources:
+  - {label: "BBC: Eight killed in Peruvian military helicopter crash", url: "https://www.bbc.com/news/articles/cwp9d85mlp88o"}
+  - {label: "Xinhua: 8 killed, 1 survives in Peruvian military helicopter crash", url: "https://english.news.cn/20261128/507214a2992d4d3083d6031305eb4bd3/c.html"}
+  - {label: "WAM: Eight killed in Peruvian military helicopter crash", url: "https://www.wam.ae/en/article/c3helg2-eight-killed-peruvian-military-helicopter-crash"}
+- date: '2026-11-27'
+  countries: [UGA, COD]
+  category: humanitarian
+  good: true
+  headline: "Uganda starts Africa's first trial of an mRNA vaccine against Bundibugyo Ebola, the first to include children"
+  summary: "The Uganda Virus Research Institute began a phase I trial of Moderna's mRNA-1469 vaccine against the Bundibugyo strain of Ebola on 27 November, enrolling about 224 healthy volunteers aged 1 to 65 and following them for a year; it is the first test of the vaccine in children. The same day the vaccine alliance Gavi said it had agreed to buy 1.5 million doses of Oxford's rival ChAdOx1 candidate, ready to deploy if trials succeed. It matters because there is no licensed vaccine for the strain behind Congo's outbreak, which has killed more than 5,700 people, and children are among the hardest hit."
+  sources:
+  - {label: "Uganda Virus Research Institute: Africa's first mRNA Phase I Bundibugyo ebolavirus vaccine trial launched", url: "https://www.uvri.go.ug/news/africas-first-mrna-phase-i-bundibugyo-ebolavirus-vaccine-trial-launched-uganda-virus-research"}
+  - {label: "Reuters via CNBC Africa: Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine", url: "https://www.cnbcafrica.com/2026/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine"}
+  - {label: "Africanews: Uganda launches first African trial of mRNA Bundibugyo Ebola vaccine", url: "https://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine"}
+  thread: congo-war
 - date: '2026-11-28'
   countries: [TWN, CHN]
   category: political
@@ -55,7 +185,7 @@ news:
   category: military
   conflict: yemen-civil-war
   headline: "Houthis say a Saudi strike killed 11 people in Taiz's al-Turbah, and Saudi Arabia shoots down a Houthi cruise missile aimed at Riyadh"
-  summary: "The Houthi-run health ministry said an airstrike early on 27 November hit a cinema building in al-Turbah in Taiz province, killing at least 11 people including children; the AP could not verify the toll and the coalition did not comment. The coalition said it intercepted Houthi drones heading for Riyadh and the south on 27 November and a cruise missile fired at the Riyadh region on 28 November, while extending strikes to Saada, Hodeidah, Taiz, Lahj and Sanaa. It matters because the two sides are now trading blows on each other's capitals and civilian areas,."
+  summary: "The Houthi-run health ministry said an airstrike early on 27 November hit a cinema building in al-Turbah in Taiz province, killing at least 11 people including children; the AP could not verify the toll and the coalition did not comment. The coalition said it intercepted Houthi drones heading for Riyadh and the south on 27 November and a cruise missile fired at the Riyadh region on 28 November, while extending strikes to Saada, Hodeidah, Taiz, Lahj and Sanaa. It matters because the two sides are now trading blows on each other's capitals and civilian areas."
   sources:
   - {label: "AP via ABC News: Houthis report 11 killed, including children, in an airstrike", url: "https://abcnews.com/International/wireStory/houthis-report-11-killed-including-children-airstrike-mideast-138478032"}
   - {label: "Al Jazeera: Saudi strike kills '11 civilians' in Yemen's Taiz: Houthi media", url: "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media"}
@@ -4707,6 +4837,12 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-09'
+  countries: [AGO]
+  event: "MPLA congress in Luanda (9 to 10 December), where João Lourenço is the only candidate for party leader"
+- date: '2027-05-03'
+  countries: [BDI]
+  event: "Burundi's presidential election, in which Évariste Ndayishimiye seeks a second term after his main rival Agathon Rwasa was barred"
 - date: '2026-11-30'
   countries: [GEO]
   event: "Georgia's Constitutional Court resumes hearings on Georgian Dream's lawsuit to ban five opposition parties"

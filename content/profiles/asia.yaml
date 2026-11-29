@@ -508,6 +508,12 @@ TWN:
     Taiwan's culture blends Hoklo, Hakka, mainland Chinese and Indigenous Austronesian heritage. Night markets, bubble tea and temple festivals like the Mazu pilgrimage draw huge crowds. Taiwan was the first place in Asia to legalise same-sex marriage, in 2019. A distinct Taiwanese identity has grown, especially among the young.
   society: >-
     Taiwan makes most of the world's most advanced chips, led by TSMC, which has made it central to the global economy and to US-China rivalry. It went from martial law to full democracy in the 1990s. Beijing claims the island and stages large military drills around it. Conscription was extended to a year in 2024.
+  update: >-
+    In local elections on 28 November the opposition Kuomintang won 11 of the 22 city and county posts, down from 14 in 2022, and President Lai Ching-te's Democratic Progressive Party doubled its tally to 10, flipping Taichung, Changhua, Chiayi City, Hsinchu County, Yilan and Yunlin while losing Penghu; an independent backed by the KMT and the Taiwan People's Party kept Hsinchu City. Taipei mayor Chiang Wan-an won a second term with about 53.7 percent, and the KMT held New Taipei and Taoyuan, so the six big cities split three each. A KMT-proposed referendum to abandon the 'nuclear-free homeland' policy passed with more than 7 million votes in favour, well above the roughly 5 million needed. The results reset the field for the presidential and legislative elections due in early 2028.
+  update_date: "2026-11-29"
+  sources_extra:
+    - {label: "Focus Taiwan (CNA): DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei", url: "https://focustaiwan.tw/politics/202611290003"}
+    - {label: "Focus Taiwan (CNA): Nuclear power referendum passes", url: "https://focustaiwan.tw/politics/202611280030"}
 
 TJK:
   pop: 10.8

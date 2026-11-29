@@ -266,7 +266,8 @@ threads:
       since it began, Israeli troops deep in south Lebanon, a possible new strike on Iran, and Trump's statement that
       US military aid will end this year.
     watch: >-
-      Whether Eisenkot builds a coalition by his deadline, and whether the caretaker cabinet strikes Iran first.
+      Whether Eisenkot accepts Netanyahu's rotation offer or forms a government without Likud before his 6 December
+      deadline, and whether the caretaker cabinet strikes Iran first.
     links:
       - {from: ISR, to: PSE, label: "Gaza ceasefire under strain; West Bank raids"}
       - {from: ISR, to: LBN, label: "Israeli forces hold a zone in south Lebanon"}
@@ -281,6 +282,7 @@ threads:
       - {date: "2026-11-07", text: "Herzog picks Eisenkot over Netanyahu to form a government.", news: "2026-11-07 Herzog picks"}
       - {date: "2026-11-10", text: "Eisenkot cancels coalition talks with Likud.", news: "2026-11-10 Eisenkot cancels"}
       - {date: "2026-11-11", text: "The caretaker cabinet reportedly orders preparations for a new attack on Iran.", news: "2026-11-11 Israel's caretaker cabinet"}
+      - {date: "2026-11-29", text: "Netanyahu offers Eisenkot the first turn as prime minister in a rotating unity government.", news: "2026-11-29 Netanyahu offers Eisenkot"}
 
   - id: trump-after-midterms
     title: "Trump after the midterms"
