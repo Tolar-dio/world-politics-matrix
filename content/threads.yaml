@@ -233,13 +233,13 @@ threads:
     dek: "From Budapest to Brussels, long-serving leaders and coalitions are losing power, majorities or the street."
     status: shifting
     why: >-
-      Orbán lost Hungary in April, Vučić conceded defeat in Serbia in October, Czech governing parties were shut out
+      Orbán lost Hungary in April, Vučić conceded defeat in Serbia in October, Sánchez lost Spain to a PP-Vox majority in November, Czech governing parties were shut out
       of the Senate, Slovakia's Fico lost his majority, Belgium's government nearly fell over its budget, and Poland's
       president and prime minister are locked in a constitutional standoff. Behind it are the cost of living, the
       war next door and anger at entrenched elites, which also drive the protests in France, Germany, Spain and
       Albania.
     watch: >-
-      Serbia's new government, Fico's survival, France's 17 November protests, and Poland's court crisis.
+      Whether Vox joins Feijóo's government in Spain, Serbia's new government, Fico's survival, and Poland's court crisis.
     links:
       - {from: HUN, to: UKR, label: "Magyar's Hungary lifts its block on Ukraine's EU talks"}
       - {from: SRB, to: HUN, label: "Two strongmen voted out in one year"}
@@ -255,6 +255,7 @@ threads:
       - {date: "2026-10-25", text: "The Student List wins Serbia's snap election and Vučić concedes.", news: "2026-10-25 Student List wins"}
       - {date: "2026-11-02", text: "Belgium's prime minister offers his resignation after budget talks collapse.", news: "2026-11-02 Belgian prime minister"}
       - {date: "2026-11-11", text: "Slovakia's parliament sinks a Fico priority bill, confirming he has lost his majority.", news: "2026-11-11 Slovakia's parliament sinks"}
+      - {date: "2026-11-29", text: "Spain's People's Party and Vox win an absolute majority, ending Sánchez's eight years in power.", news: "2026-11-29 Spain's People's Party and Vox"}
 
   - id: israel-after-netanyahu
     title: "Israel after Netanyahu?"

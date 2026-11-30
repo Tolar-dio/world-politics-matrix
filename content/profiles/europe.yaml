@@ -859,6 +859,19 @@ PRT:
   snapshot: >-
     Socialist António José Seguro beat far-right André Ventura by about two to one in February 2026's presidential runoff, the first time the far right reached a final round.
   tags: [Far-right rise, Tourism and tech, Housing crisis, Fado]
+  update: >-
+    Luís Montenegro's minority centre-right government is in a standoff with parliament over the
+    2027 budget. On 25 November, after the final vote, Montenegro said his government would not
+    apply zero VAT on essential foods or reverse a tax cut for landlords, both added by the
+    Socialists and the far-right Chega, and that it still aims for a surplus in 2027. Chega leader
+    André Ventura challenged him to call a confidence vote, constitutional experts are split on
+    whether a government can refuse to apply measures in an approved budget, and President António
+    José Seguro urged calm.
+  update_date: 2026-11-30
+  sources_extra:
+    - {label: "Reuters: Portugal aims for 2027 surplus, PM refuses to enact deficit-driving tax cuts", url: "https://www.reuters.com/markets/europe/portugal-aims-2027-surplus-pm-refuses-enact-deficit-driving-tax-cuts-2026-11-26/"}
+    - {label: "Portugal Resident: Constitutional experts divided over Montenegro's refusal to implement budget measures", url: "https://www.portugalresident.com/constitutional-experts-divided-montenegro-budget-measures/"}
+    - {label: "The Portugal News: Chega leader challenges Prime Minister to seek confidence vote", url: "https://www.theportugalnews.com/news/2026-11-26/chega-leader-challenges-prime-minister-to-seek-confidence-vote/1123072"}
   culture: >-
     Fado, the mournful song of Lisbon and Coimbra, is UNESCO-listed and expresses saudade, a longing for something lost. Portugal's age of discovery left a language spoken by more than 250 million people. Pastel de nata, salt cod and port wine are national staples. Football, and Cristiano Ronaldo, are a passion.
   society: >-
@@ -1007,20 +1020,21 @@ ESP:
   system: const-monarchy
   story: election
   snapshot: >-
-    A housing protest movement camped in Madrid's Puerta del Sol, and after parliament rejected his emergency decrees, Pedro Sánchez called a snap election for 29 November.
-  tags: [Snap election, Housing crisis, Fast growth, Regional nationalism]
+    Alberto Núñez Feijóo's People's Party and the far-right Vox won an absolute majority in the 29 November snap election, ending eight years of Pedro Sánchez's Socialist government.
+  tags: [Right-wing majority, Housing crisis, Fast growth, Regional nationalism]
   update: >-
-    Transport minister Óscar Puente resigned on 3 November and withdrew from the 29 November
-    election after the 28 October collision of two high-speed trains on the Madrid-Seville line
-    killed 69 people, Spain's second deadly rail disaster in a year after a January derailment in
-    Andalusia killed 46. Central controllers had let one train continue after a signal failure. The
-    crash has become a central issue in Pedro Sánchez's snap election campaign, which formally opened
-    on 13 November, while left-wing parties failed to agree a joint list. After the only head-to-head
-    debate on 19 November, four polls published on 22 November all put Alberto Núñez Feijóo's PP
-    first, between half a point and 6.4 points ahead of the Socialists, with the PP and far-right Vox
-    together on 190 to 210 of the 350 seats, above the 176 needed for a majority.
-  update_date: 2026-11-23
+    The People's Party and Vox won an absolute majority in the 29 November snap election. Provisional
+    results give Alberto Núñez Feijóo's PP 132 seats and Santiago Abascal's Vox 52, together 184 of 350
+    (186 with the PP's Navarrese ally UPN), against 116 for Pedro Sánchez's Socialists; Ada Colau's
+    Frente Amplio fell to about 10 seats and Podemos lost all of its own. Turnout was 79.5 percent, the
+    highest since 1982. Feijóo is expected to be voted in as prime minister when the new parliament
+    meets in December; whether Vox joins his cabinet or backs a PP minority government is the main open
+    question. Sánchez stays on as caretaker until then. The campaign was shaped by the housing crisis
+    and the 28 October Madrid-Seville high-speed train collision that killed 69 people.
+  update_date: 2026-11-30
   sources_extra:
+    - {label: "AP: Conservative and far-right parties secure victory in Spain's national election", url: "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"}
+    - {label: "Anadolu: Spain's right-wing bloc wins absolute majority", url: "https://www.aa.com.tr/en/europe/spains-right-wing-bloc-wins-absolute-majority-paving-way-for-end-to-sanchez-era-final-provisional-results/4142411"}
     - {label: "The Star (Reuters): Spain's right well ahead in polls for November 29 election", url: "https://www.thestar.com.my/news/world/2026/11/09/spain039s-right-well-ahead-in-polls-for-november-29-election"}
     - {label: "Anadolu: Spain kicks off election campaign ahead of Nov 29 vote", url: "https://www.aa.com.tr/en/europe/spain-kicks-off-election-campaign-ahead-of-nov-29-vote/4124041"}
     - {label: "Al Jazeera: Spanish transport minister resigns after train crash killed 69 people", url: "https://www.aljazeera.com/news/2026/11/4/spanish-transport-minister-resigns-after-train-crash-killed-69-people"}
@@ -1075,10 +1089,11 @@ CHE:
     The seven-member Federal Council is shared among the four largest parties, and Guy Parmelin of the
     Swiss People's Party (SVP) holds the rotating presidency in 2026. He leaves the Federal Council at
     the end of the year, and on 20 November the SVP nominated two German-speaking national councillors,
-    Thomas Aeschi and Michael Graber, for parliament's vote on his successor on 9 December. In 2025 the
-    US imposed a 39 percent tariff on Swiss goods before a deal lowered it. On 14 June 2026 voters
+    Thomas Aeschi and Michael Graber, for parliament's vote on his successor on 9 December. On 14 June 2026 voters
     rejected, by about 55 percent, the SVP's initiative to cap the population at 10 million, as a new
-    package of EU treaties heads toward a national vote.
+    package of EU treaties heads toward a national vote. On 29 November voters approved, by 54.3
+    percent, a change to the War Materiel Act that lets Switzerland sell arms to 36 partner countries
+    even while they are at war, and rejected a VAT rise to fund an extra pension payment.
   leaders: {state: "Federal Council, with Guy Parmelin as President of the Confederation for 2026", gov: "Federal Council of seven members"}
   power: >-
     A federal directorial republic. Parliament elects a seven-member Federal Council that governs
@@ -1086,6 +1101,7 @@ CHE:
     any law.
   story: election
   sources:
+    - {label: "DW: Switzerland narrowly votes to ease weapons export rules", url: "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598"}
     - {label: "SRF: SVP setzt Aeschi und Graber aufs Bundesratsticket", url: "https://www.srf.ch/news/schweiz/parmelin-nachfolge-svp-setzt-aeschi-und-graber-aufs-bundesratsticket"}
     - {label: "Anadolu: voters reject the population cap", url: "https://www.aa.com.tr/en/politics/nearly-55-swiss-voters-reject-10m-population-cap-initiative/3966646"}
     - {label: "Swissinfo: Switzerland's Parmelin will leave government at year-end", url: "https://www.swissinfo.ch/eng/switzerlands-parmelin-will-leave-government-at-year-end/92155648"}
@@ -1105,15 +1121,19 @@ UKR:
   society: >-
     Russia's full-scale invasion has killed tens of thousands of civilians and soldiers, displaced millions and occupied about a fifth of the country. Ukraine has become a world leader in drone warfare. The economy depends on Western aid. Corruption scandals, including one in the energy sector in 2025, remain sensitive.
   update: >-
-    The first three-way US-Russia-Ukraine talks since February, held in Abu Dhabi on 10 and 11
-    November with Rustem Umerov leading Ukraine's team and Vladimir Medinsky Russia's, ended with
-    agreement on a large prisoner exchange, put by Zelensky at 1,000 to 1,500 a side, but no ceasefire
-    or energy truce; Russia again raised its territorial demands. Strikes continue on both sides:
-    on 11 November Russia hit six major substations in central Ukraine and Ukrainian drones set the
-    Baltic port of Ust-Luga on fire. On the ground, Ukraine has regained a little territory since
-    September, though Russian troops are about 9 km from Kramatorsk.
-  update_date: 2026-11-11
+    US-mediated talks in Abu Dhabi in November produced a large prisoner exchange but no ceasefire,
+    and Putin rejected an energy and Black Sea truce after Ukrainian strikes on 17 and 19 November
+    destroyed a section of the Crimean Bridge. On 29 November Zelensky told Al Jazeera Ukraine is
+    ready for a ceasefire on the current front line, calling it 'a very big compromise'; Moscow
+    still demands the rest of Donbas first. Both sides are escalating long-range strikes, with
+    Russia hitting the power grid as winter starts. On 28 November Zelensky ordered a ban on
+    reporting infrastructure damage and repairs, and Ukrainska Pravda accused his ally Davyd
+    Arakhamia and the SBU of pressuring its journalists.
+  update_date: 2026-11-30
   sources_extra:
+    - {label: "Kyiv Independent: Ukraine ready for ceasefire along current front line, Zelensky says", url: "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"}
+    - {label: "France 24 (AP): Russia continues to hammer Ukraine with deadly strikes", url: "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"}
+    - {label: "Kyiv Independent: Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure", url: "https://kyivindependent.com/leading-ukrainian-media-outlet-accuses-top-zelensky-ally-security-service-of-pressure/"}
     - {label: "The Moscow Times (Reuters): Russia and Ukraine agreed to prisoner exchange after latest peace talks", url: "https://www.themoscowtimes.com/2026/11/11/russia-and-ukraine-agreed-to-prisoner-exchange-after-latest-peace-talks-kremlin-adviser-says-a94227"}
     - {label: "Al Arabiya (Reuters): Russia hits six Ukrainian electricity facilities in four regions", url: "http://english.alarabiya.net/News/world/2026/11/11/russia-hits-six-ukrainian-electricity-facilities-in-four-regions-pm-says"}
     - {label: "RFE/RL: Russia strikes Kyiv's energy infrastructure, Northern Bridge ahead of Abu Dhabi talks", url: "https://www.rferl.org/a/russia-strikes-kyiv-ukraine-trilateral-talks/33892815.html"}

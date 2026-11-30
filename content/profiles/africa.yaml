@@ -1124,16 +1124,20 @@ SOM:
   society: >-
     The state collapsed in 1991, and the federal government still controls only parts of the south and centre, fighting al-Shabaab, which runs its own courts and taxes. Somaliland in the north has run itself since 1991 and seeks recognition. Remittances and mobile money keep the economy going, and droughts are frequent and deadly.
   update: >-
-    On 19 November the cabinet ordered the UAE ambassador to leave within 72 hours and recalled
-    Somalia's envoy from Abu Dhabi, accusing the Emirates of an 'open invasion', two days after
-    President Hassan Sheikh Mohamud said the UAE had set up bases and backed regional rivals without
-    federal consent; the UAE said it had already closed its Mogadishu embassy in January. The row comes
-    on top of the 5 November Supreme Court ruling that Mohamud's term expired in May 2026 and its order
-    to hold elections within 90 days, which the government disputes, keeping its own timetable of
-    parliamentary elections on 15 April 2027 and a presidential vote on 15 May. Election talks Mohamud
-    called for 14 November failed after the opposition, Puntland and Jubaland refused to attend.
-  update_date: "2026-11-19"
+    Somalia's mandate crisis continues after the Supreme Court ruled on 5 November that President
+    Hassan Sheikh Mohamud's term expired in May 2026 and ordered elections within 90 days. After
+    talks with Uganda's Yoweri Museveni in Entebbe in late November, the Somali Guardian reported
+    that Mohamud accepted a Museveni-mediated dialogue with the opposition and dropped his
+    unilateral one-person-one-vote plan, but the presidency denied agreeing to Ugandan mediation.
+    The opposition Somali Future Council, including Puntland's Said Abdullahi Deni and Jubaland's
+    Ahmed Madobe, has refused his invitations and boycotted Quartet-backed talks in mid-November. On
+    19 November the government expelled the UAE ambassador, accusing the Emirates of backing
+    regional rivals.
+  update_date: 2026-11-30
   sources_extra:
+    - {label: "Somali Guardian: Somalia's president accepts Museveni-mediated election dialogue", url: "https://www.somaliguardian.com/news/somalia-news/somalia-president-accepts-museveni-mediated-election-dialogue/"}
+    - {label: "Somalia Today: Somalia denies Uganda will mediate election dispute", url: "https://somaliatoday.com/politics/exclusive-somalia-denies-uganda-will-mediate-election-dispute-2026-11-24/"}
+    - {label: "AP: Somalia's top court rules president's term extension is unlawful", url: "https://apnews.com/article/somalia-elections-security-political-judicial-constitutional-0beacddf6ba0ef748fc99be4b45e0051"}
     - {label: "Reuters: Tanzania opposition leader cleared of treason, sentenced for inciting unrest", url: "https://www.reuters.com/world/africa/tanzanian-court-clears-opposition-leader-lissu-treason-2026-11-06"}
     - {label: "BBC: Tundu Lissu found guilty of incitement but acquitted of treason", url: "https://www.bbc.co.uk/news/articles/ckp8g4pm0y4lo"}
     - {label: "Security Council Report: Somalia, November 2026 Monthly Forecast", url: "https://www.securitycouncilreport.org/monthly-forecast/2026-11/somalia-44.php"}

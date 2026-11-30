@@ -1,5 +1,161 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-11-30'
+  countries: [PRK, CHN]
+  category: diplomatic
+  headline: "Kim Jong Un will make a state visit to China at Xi Jinping's invitation, his first since taking power"
+  summary: "China and North Korea announced on 30 November that Kim Jong Un will visit China at Xi Jinping's invitation, his first state visit there since he took power in 2011; no dates were given, and the trip is expected to focus on expanding cooperation with China, the North's main trading partner. Kim has visited China before for summits and a military parade, but not on a formal state visit. It matters because the trip comes as Donald Trump seeks a meeting Kim has not taken up and as Pyongyang deepens military ties with Russia, giving Beijing a chance to reassert its influence."
+  sources:
+  - {label: "NPR (AP): China's Xi Jinping to host North Korea's Kim Jong Un in state visit", url: "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"}
+  - {label: "Reuters: North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows", url: "https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/"}
+  - {label: "CNN: Kim Jong Un to visit China after resisting offer to meet Trump", url: "https://www.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"}
+- date: '2026-11-30'
+  countries: [PNG, CHN, TWN]
+  category: diplomatic
+  headline: "Papua New Guinea's Marape says he closed Taiwan's trade office to win China's backing at the UN over Bougainville"
+  summary: "Speaking at a conference in Sydney, Prime Minister James Marape said he shut Taiwan's representative office to secure Chinese support at the UN Security Council, telling Xi Jinping directly, because 'we have our own sovereignty contest back home' in Bougainville, which plans independence by 1 September 2027. Taiwan has responded by cutting its gas purchases from PNG. It matters because it is a rare open admission that a government downgraded ties with Taiwan in exchange for Beijing's support on the Security Council, and it signals how PNG intends to resist Bougainville's push to break away."
+  sources:
+  - {label: "Al Jazeera (AFP): PNG leader says he closed Taiwan office to win China's UN backing", url: "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing"}
+  - {label: "Taiwan News: Papua New Guinea admits closing Taiwan office to win China's backing", url: "https://www.taiwannews.com.tw/en/news/6482579"}
+- date: '2026-11-29'
+  countries: [ESP]
+  category: political
+  thread: europe-incumbents
+  headline: "Spain's People's Party and Vox win an absolute majority, ending eight years of Socialist rule under Sánchez"
+  summary: "Provisional Interior Ministry results from the 29 November snap election give Alberto Núñez Feijóo's People's Party 132 seats and Santiago Abascal's far-right Vox 52, a combined 184 in the 350-seat Congress, eight above the 176 needed for a majority; with the PP's Navarrese ally UPN the bloc reaches 186. Pedro Sánchez's Socialists fell to 116, Ada Colau's Frente Amplio won about 10, and Podemos lost all its seats. Turnout was 79.5 percent, the highest since 1982. It matters because Feijóo is expected to be voted in as prime minister when the new parliament meets in December, and Vox, which matched its best result, now holds the key to whether it joins a national government for the first time since the end of the dictatorship."
+  sources:
+  - {label: "AP: Conservative and far-right parties secure victory in Spain's national election", url: "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"}
+  - {label: "Anadolu: Spain's right-wing bloc wins absolute majority, paving way for end to Sanchez era", url: "https://www.aa.com.tr/en/europe/spains-right-wing-bloc-wins-absolute-majority-paving-way-for-end-to-sanchez-era-final-provisional-results/4142411"}
+  - {label: "Le Monde: Spanish conservatives' election victory paves the way for far-right Vox to enter power", url: "https://www.lemonde.fr/en/international/article/2026/11/30/spanish-conservatives-election-victory-paves-the-way-for-far-right-vox-to-enter-power_6791743_4.html"}
+  - {label: "Euronews: Spain's Popular Party wins election, secures majority with far-right Vox", url: "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"}
+- date: '2026-11-29'
+  countries: [CHE]
+  category: political
+  headline: "Swiss voters approve easier arms exports by 54.3 percent, letting 36 partner countries buy Swiss weapons even while at war"
+  summary: "Voters accepted the amendment to the War Materiel Act with 54.3 percent on a 48 percent turnout, President Guy Parmelin said. The change lets Switzerland supply weapons to 36 named partners, including EU states, the US, Canada, Japan and Australia, even if they are in an armed conflict, and drops the blanket requirement that buyers seek Swiss consent before re-exporting; Ukraine is not on the list. On the same day voters rejected a VAT rise to fund an extra pension payment and a new tax model for married couples, and backed a ban on private use of loud fireworks. It matters because Switzerland's refusal to let partners pass Swiss-made arms to Ukraine had strained ties with European allies and threatened its defence industry's place in their supply chains."
+  sources:
+  - {label: "DW: Switzerland narrowly votes to ease weapons export rules", url: "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598"}
+  - {label: "The Guardian: Switzerland votes to ease strict restrictions on arms exports", url: "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"}
+  - {label: "swissinfo: Swiss voters agree to loosen arms export rules", url: "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"}
+- date: '2026-11-29'
+  countries: [ISR, PSE, USA]
+  category: diplomatic
+  conflict: israel-hamas-gaza
+  headline: "Israel lets an initial pilot of the International Stabilization Force into Gaza, but limits its mission to disarming Hamas"
+  summary: "Israel's security cabinet approved an 'initial pilot' of the US-led International Stabilization Force (ISF) entering Gaza 'with one defined mission: disarming Hamas', the Foreign Ministry said, adding that no reconstruction would begin before Hamas is disarmed. Board of Peace envoy Nickolay Mladenov said Israel had signed a status of forces agreement, but no date, size or list of contributing countries was given; Morocco, Kosovo, Albania, Kazakhstan and Uganda have committed troops. Reuters noted the mandate is narrower than the November 2025 UN Security Council resolution, which also tasked the force with securing borders, protecting civilians and training Palestinian police. It matters because it is the first concrete step in months on Trump's stalled Gaza plan, taken under heavy US pressure, while Hamas says quitting the ceasefire remains an option."
+  sources:
+  - {label: "Reuters (via Internazionale): Israel approves limited International Stabilization Force mission to enter Gaza", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/11/29/israel-says-it-will-allow-an-initial-pilot-of-international-stabilization-force-into-gaza"}
+  - {label: "Israel Foreign Ministry on X: cabinet decision on the ISF pilot", url: "https://x.com/IsraelMFA/status/2127132031926620558"}
+  - {label: "Times of Israel: Israel approves initial deployment of international force in Gaza after US pressure", url: "https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure"}
+  - {label: "Anadolu: Morning briefing, 30 November 2026", url: "https://aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481"}
+- date: '2026-11-29'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Eisenkot plays down a unity government with Netanyahu after their meeting, with no further talks planned"
+  summary: "After meeting caretaker Prime Minister Benjamin Netanyahu on 29 November about his offer of a rotation with Eisenkot serving first, Yashar leader Gadi Eisenkot played down the prospect of a unity government and recommitted to his opposition partners, Reuters reported, with Israeli media saying the two sides found major gaps. Eisenkot has signed coalition deals with the Democrats and Yisrael Beiteinu and is still negotiating with Naftali Bennett's party; his partners hold about 48 of the Knesset's 120 seats against 53 for Netanyahu's bloc, with Arab parties and the ultra-Orthodox divided over joining. It matters because Eisenkot's mandate to form a government runs out on 6 December."
+  sources:
+  - {label: "Reuters: Israel's Eisenkot downplays unity government option after meeting Netanyahu", url: "https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/"}
+  - {label: "Times of India: Eisenkot, Netanyahu halt unity govt talks over major gaps", url: "https://timesofindia.indiatimes.com/world/middle-east/eisenkot-netanyahu-halt-unity-govt-talks-over-major-gaps-report/articleshow/136274976.cms"}
+- date: '2026-11-29'
+  countries: [IRN, USA]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "US aircraft destroys an Iranian sea drone trying to lay mines in Hormuz, as the IRGC says a third tanker hit a mine"
+  summary: "US Central Command said its forces watched the Revolutionary Guards launch an unmanned surface vessel in the Strait of Hormuz on 29 November and a US aircraft destroyed it with a precision munition 'before any sea mines were laid'. CENTCOM said the main transit routes remain clear of mines and more than 4,000 merchant ships have crossed under US protection in recent months. The IRGC said a third tanker struck a mine that afternoon about two kilometres off Ghanem Island and was abandoned, after two others it said were hit near Khasab and in the east of the strait; it named none of the ships, and the hits have not been independently confirmed. It matters because both sides now claim control of the waterway, a week after CENTCOM said it had cleared the shipping lanes."
+  sources:
+  - {label: "Arab News: US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz", url: "https://www.arabnews.jp/en/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3001681"}
+  - {label: "Saudi Gazette: US military destroys Iranian drone boat laying mines in Strait of Hormuz", url: "https://saudigazette.com.sa/article/666626/world/us-military-destroys-iranian-drone-boat-laying-mines-in-strait-of-hormuz"}
+  - {label: "ABC News: Iran live updates", url: "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands?id=138369648"}
+  thread: hormuz-shock
+- date: '2026-11-29'
+  countries: [SAU, YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Saudi-led coalition strikes Ras Isa fuel port, as the Houthis send ceasefire terms to Riyadh through Oman"
+  summary: "The coalition said it destroyed five Houthi military facilities at Ras Isa, the main fuel import terminal for Houthi-held Yemen, and 19 other missile and drone targets on 29 November; Reuters verified the location of its footage. It later said it shot down three cruise missiles and a drone fired at western Saudi Arabia and hit 41 more Houthi targets. On 30 November Houthi leader Mahdi al-Mashat said the group had answered peace proposals sent through Oman, offering a full ceasefire on land, sea and air, the reopening of airports and ports, resumed oil exports to pay salaries and a prisoner release, and accused Riyadh of not engaging. It matters because the coalition says the war could end if the Houthis accept the UN plan, but each side is still hitting the other's ports and oil."
+  sources:
+  - {label: "Reuters (via AnewZ): Saudi-led coalition strikes Yemen's Ras Isa port", url: "http://anewz.tv/region/middle-east/27473/saudi-led-coalition-strikes-yemens-ras-isa-port/news"}
+  - {label: "Gulf News: Middle East conflict live, Houthis outline terms for ceasefire with Saudi Arabia", url: "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"}
+  - {label: "Al Jazeera: Houthis say proposal sent to Oman for mediation with Saudis", url: "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"}
+- date: '2026-11-28'
+  countries: [MMR]
+  category: military
+  conflict: myanmar-civil-war
+  headline: "Myanmar military air strikes on a wedding in Shan state and a market in Rakhine kill about 50, taking the week's toll past 70"
+  summary: "A strike on a wedding venue in Moe Bye township on 28 November killed 21 people, the head of a local aid group told AFP, and two strikes on a market area of Mrauk-U in Rakhine state killed 29, according to a funeral organisation; an AFP journalist counted 28 bodies at a cemetery. With a strike on a school and monastery in Magway region on 26 November, opposition groups say more than 70 civilians were killed in the week, among them children. The military, the only side with combat aircraft, did not comment. It matters because the raids came as Min Aung Hlaing met regional leaders in Vietnam and a week after the World Court found Myanmar responsible for genocide against the Rohingya."
+  sources:
+  - {label: "AFP (via Sharjah24): Death toll from Myanmar weekend airstrikes rises to 50", url: "https://sharjah24.ae/en/Articles/2026/11/29/Death-toll-from-Myanmar-weekend-airstrikes-rises-to-50"}
+  - {label: "Al Jazeera (AP): Myanmar air raids kill at least 70 civilians, including children", url: "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"}
+  - {label: "ABC (Australia): Air strikes in Myanmar kill more than 70 people, opposition says", url: "https://www.abc.net.au/news/2026-11-30/air-strikes-myanmar-kill-more-70-bombs-wedding/107441346"}
+  - {label: "Sydney Morning Herald: A wedding, a monastery and a rehab centre, Myanmar's regime targets more civilians", url: "https://www.smh.com.au/world/asia/a-wedding-a-monastery-and-a-rehab-centre-myanmar-s-regime-targets-more-civilians-20261130-p61ig3.html"}
+  confidence: reported
+- date: '2026-11-30'
+  countries: [PHL]
+  category: political
+  headline: "Rodrigo Duterte pleads not guilty as his ICC trial for drug-war killings opens in The Hague"
+  summary: "The former Philippine president denied charges of murder and attempted murder as crimes against humanity when his trial opened before the International Criminal Court's Trial Chamber III on 30 November, the first trial of a former Asian head of state at the court. Prosecutors are expected to call about 100 witnesses; official figures put deaths in his anti-drug campaign above 6,000, and rights groups say the real number may be twice that. Duterte has been held in The Hague since his arrest in March 2025. It matters because the court ruled it keeps jurisdiction even though Duterte took the Philippines out of the ICC in 2019, and the case lands in the middle of a bitter feud between the Duterte and Marcos families."
+  sources:
+  - {label: "Reuters (via USA Today): Duterte pleads not guilty to crimes against humanity at ICC trial", url: "https://www.usatoday.com/story/news/world/2026/11/30/duterte-pleads-not-guilty-crimes-against-humanity-philippines-icc-trial/93014654007/"}
+  - {label: "The Guardian: Rodrigo Duterte trial begins over killings during Philippine war on drugs", url: "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"}
+  - {label: "ICC: Trial in the case of The Prosecutor v. Rodrigo Roa Duterte to open on 30 November", url: "https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november"}
+- date: '2026-11-28'
+  countries: [ARG, GBR]
+  category: diplomatic
+  headline: "Law of the Sea tribunal rejects Argentina's bid to halt the Sea Lion oil project off the Falklands"
+  summary: "The International Tribunal for the Law of the Sea voted 18 to 3 against ordering provisional measures, finding that Argentina's claims would require deciding sovereignty over the islands, which falls outside the UN Convention on the Law of the Sea. It noted British commitments not to drill before 21 March 2027 or begin commercial production before March 2028, and the ruling does not decide the full arbitration case. Britain welcomed it; Javier Milei's government has opened sanctions proceedings against about 60 people and firms linked to South Atlantic oil activity. It matters because the field, run by Navitas Petroleum and Rockhopper Exploration, would be the first oil production in Falklands waters and keeps the sovereignty dispute alive."
+  sources:
+  - {label: "Buenos Aires Times: ITLOS rejects Argentina's bid to halt Malvinas oil project", url: "https://batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml"}
+  - {label: "CNN: Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands", url: "https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl"}
+  - {label: "DW: Argentina loses bid to stop Falklands oil project, vows to continue", url: "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936"}
+- date: '2026-11-29'
+  countries: [MDA]
+  category: political
+  headline: "Former prosecutor general Alexandr Stoianoglo wins the runoff for governor of Moldova's Gagauzia region"
+  summary: "Preliminary results from the Central Election Commission show Stoianoglo, Maia Sandu's opponent in the 2024 presidential runoff, defeating Fedor Gagauz of the Party of Socialists for the post of bashkan of the autonomous Turkic-speaking region; he led with 57.5 percent with half the polling stations counted. He had won 38.4 percent in the first round on 15 November. It matters because Gagauzia is Moldova's most pro-Russian region, and who runs it shapes how far Chisinau can carry its EU membership push there."
+  sources:
+  - {label: "Anadolu: Former prosecutor general leads in runoff for governor of Moldova's Gagauzia region", url: "https://www.aa.com.tr/en/europe/former-prosecutor-general-leads-in-runoff-for-governor-of-moldova-s-gagauzia-region-preliminary-results/4142404"}
+  - {label: "Moldpres: Alexandr Stoianoglo emerges victorious in runoff for Bashkan of Gagauzia", url: "https://www.moldpres.md/eng/politics/video-preliminary-results-alexandr-stoianoglo-emerges-victorious-in-runoff-elections-for-position-of-bashkan-of-autonomous-territorial-unit-of-gagauzia"}
+  - {label: "Reuters: Restive pro-Russian Moldovan region set for runoff election on November 29", url: "https://www.reuters.com/world/restive-pro-russian-moldovan-region-holds-elections-2026-11-15/"}
+- date: '2026-11-29'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-war
+  headline: "Russia claims a village in Dnipropetrovsk and over 1,000 drones downed again, as Ukraine says it hit a Rubicon drone base in Berdiansk"
+  summary: "Russia's Defence Ministry said it shot down 1,017 Ukrainian drones over 19 regions and Crimea overnight into 29 November, after 1,246 the night before, and claimed its forces took the village of Kolomiitsi in Dnipropetrovsk region; Ukraine did not confirm the capture. Russian drones, missiles and glide bombs killed at least four people in Odesa, Zaporizhzhia, Vinnytsia and Dnipro and injured 13 in Kharkiv, Ukrainian officials said. Ukraine's Southern Forces said a 28 November strike on a base of Russia's elite Rubicon drone unit in occupied Berdiansk killed over 30 personnel and members of its command, a figure not independently verified. It matters because both sides are escalating long-range strikes even as Kyiv offers a ceasefire on the current line."
+  sources:
+  - {label: "France 24 (AP): Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks", url: "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"}
+  - {label: "Al Jazeera: Russian strikes on Ukraine kill three as Moscow claims to capture village", url: "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"}
+  - {label: "aNews (dpa): Russia hits Odessa and Zaporizhzhya in fresh attacks on Ukraine", url: "https://www.anews.com.tr/world/2026/11/30/russia-hits-odessa-and-zaporizhzhya-in-fresh-attacks-on-ukraine"}
+  - {label: "Kyiv Independent: Ukraine hits Russia's elite Rubicon drone unit base in occupied Zaporizhzhia Oblast", url: "https://kyivindependent.com/over-30-killed-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/"}
+- date: '2026-11-28'
+  countries: [UKR]
+  category: political
+  headline: "Zelensky bans reporting on infrastructure damage and repairs, as Ukrainska Pravda accuses his ally Arakhamia of pressuring its journalists"
+  summary: "A decree signed on 28 November directs the government to bar media reporting on damage to critical infrastructure, repair schedules and the building of protective structures, to make them harder for Russia to target this winter; how it will be enforced is unclear. The same day Ukrainska Pravda editor Sevgil Musaieva accused Davyd Arakhamia, leader of Zelensky's party in parliament, and the SBU security service of surveilling and smearing journalists investigating him. It matters because opposition figures say the decree could hide failures in winter preparations and misuse of money for shelters, at a time when press freedom is already under strain from wartime rules."
+  sources:
+  - {label: "New York Times: Ukraine press freedom", url: "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html"}
+  - {label: "Kyiv Independent: Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure", url: "https://kyivindependent.com/leading-ukrainian-media-outlet-accuses-top-zelensky-ally-security-service-of-pressure/"}
+  - {label: "Ukrainska Pravda", url: "https://www.pravda.com.ua/eng/news/2026/11/28/8065147/"}
+- date: '2026-11-29'
+  countries: [IRN]
+  category: economic
+  conflict: iran-war-2026
+  headline: "Iran's rial passes 3 million to the dollar for the first time, nine months into the war"
+  summary: "The rial fell to a record of about 3.05 million to the US dollar on 29 November, from 2.6 million a week earlier and 1.15 million a year ago, Al Jazeera reported. Annual inflation reached 88.7 percent in October and food prices rose 113 percent, as the US naval blockade cuts oil exports and the government prints money to cover its deficit. It matters because the collapse squeezes ordinary Iranians far harder than the strikes have, and raises the cost of Tehran's refusal to reopen Hormuz while talks with Washington stall."
+  sources:
+  - {label: "Al Jazeera: Iran's currency hits new grim milestone of 3 million rials to the dollar", url: "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"}
+  - {label: "Jerusalem Post: Iran news", url: "https://www.jpost.com/middle-east/iran-news/article-916465"}
+- date: '2026-11-30'
+  countries: [PAK, CHN]
+  category: diplomatic
+  good: true
+  headline: "Pakistan's first astronaut returns safely from China's Tiangong station, the first foreigner flown by China's space programme"
+  summary: "The Shenzhou-23 return capsule landed at the Dongfeng site in Inner Mongolia before dawn on 30 November carrying Pakistani astronaut Muhammad Zeeshan Ali, Chinese commander Zhang Zhiyuan and Lai Ka-ying, the first astronaut from Hong Kong. Prime Minister Shehbaz Sharif called it 'a proud new chapter in Pakistan-China all-weather friendship'. It matters because Pakistan becomes a spacefaring partner of China just as the International Space Station heads for retirement, and the mission shows Beijing offering its station to friendly countries."
+  sources:
+  - {label: "Reuters: Pakistani astronaut returns to Earth after historic trip to China's space station", url: "https://www.reuters.com/science/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-2026-11-29/"}
+  - {label: "CNN: China's space station just hosted a Pakistani astronaut in historic first", url: "https://www.cnn.com/2026/11/30/china/china-tiangong-space-station-hosts-pakistan-astronaut-intl-hnk"}
+  - {label: "Al Jazeera: Pakistan's first astronaut returns to Earth after historic space mission", url: "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission"}
 - date: '2026-11-29'
   countries: [ESP]
   category: political
@@ -4837,6 +4993,9 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-01'
+  countries: [BGD]
+  event: "BNP rally in Dhaka against any revival of Awami League activity, ahead of Sheikh Hasina's planned return"
 - date: '2026-12-09'
   countries: [AGO]
   event: "MPLA congress in Luanda (9 to 10 December), where João Lourenço is the only candidate for party leader"

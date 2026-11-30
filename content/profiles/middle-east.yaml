@@ -290,14 +290,19 @@ SAU:
   society: >-
     Oil funds the state and most citizens' jobs. Vision 2030 aims to diversify into tourism, entertainment and industry, including the giant NEOM project, though some plans have been scaled back. Dissent is not tolerated, and executions have hit record levels. The kingdom won the right to host the 2034 World Cup.
   update: >-
-    Houthi missile and drone attacks on Saudi airports in October killed 22 people and injured more
-    than 380, the deadliest attacks inside the kingdom since 2015. On 21 October the US ordered non-
-    emergency diplomats and families to leave. Britain is sending RAF Typhoons to help defend Saudi
-    airspace, and on 26 October Egypt's parliament authorised military support if Riyadh asks.
-    Defence Minister Khalid bin Salman went to Tehran the same day with Pakistani and Turkish envoys
-    to try to defuse the war.
-  update_date: 2026-10-26
+    Houthi missile and drone attacks on the kingdom intensified in late November: a strike on a
+    tower in Riyadh's King Abdullah Financial District injured 11, an attack on the Jazan refinery
+    killed a Nepali worker, and air defences intercepted ballistic and cruise missiles aimed at
+    Riyadh, the Eastern Province and the Red Sea coast almost daily. Pakistan announced on 28
+    November that it is sending army troops to Saudi Arabia under the Makkah defence pact signed
+    with Turkey in August. The Saudi-led coalition struck the Houthi-held Ras Isa fuel port on 29
+    November, and the Houthis threatened Jeddah and other Red Sea ports, while also sending
+    ceasefire terms to Riyadh through Oman.
+  update_date: 2026-11-30
   sources_extra:
+    - {label: "Arab News: Saudi Arabia intercepts missiles as Houthis target Riyadh, energy sites", url: "https://www.arabnews.jp/en/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3001671"}
+    - {label: "Merced Sun-Star (Reuters): Houthis threaten Saudi Red Sea ports as coalition mounts military response", url: "https://www.mercedsunstar.com/news/nation-world/world/article318301614.html"}
+    - {label: "SCMP: Pakistan will send troops to support Saudi Arabia after Houthi attacks", url: "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"}
     - {label: "Al Jazeera: US orders departure of personnel from Saudi Arabia", url: "https://www.aljazeera.com/news/2026/10/21/us-orders-departure-of-personnel-from-saudi-arabia-citing-houthi-threat"}
     - {label: "Wikipedia: 2026 Houthi attacks on Saudi airports", url: "https://en.wikipedia.org/wiki/2026_Houthi_attacks_on_Saudi_airports"}
     - {label: "Reuters: UK to fly RAF missions defending Saudi Arabia", url: "https://www.reuters.com/business/aerospace-defense/uk-fly-raf-missions-defending-saudi-arabia-against-houthi-attacks-bloomberg-2026-10-20/"}
@@ -394,10 +399,15 @@ YEM:
   society: >-
     Yemen was the poorest Arab country before war began in 2014; since then the UN has called it one of the world's worst humanitarian crises, with millions facing hunger and cholera. The Houthis control the north and most of the population. Their attacks on Red Sea shipping since 2023 drew US and Israeli strikes.
   update: >-
-    The Houthi war with Saudi Arabia and the government is at its most intense since 2015. Houthi
-    missiles hit the presidential palace in Aden on 15 October and an army training camp in Shabwah
-    on 19 October, while Saudi air strikes pound the Sanaa area. The government's 'Dawn of Yemen'
-    offensive is pushing around Marib, and the Houthis are besieging Taiz.
-  update_date: 2026-10-24
+    The war between the Houthis and the Saudi-backed government is at its most intense since 2015.
+    The Houthis took Mokha, Perim Island and much of the Red Sea coast toward Bab al-Mandeb in
+    September and claimed the strait itself in November after southern forces pulled back from
+    Dhubab, while the government's 'Dawn of Yemen' offensive pushes around Marib and the Houthis
+    besiege Taiz. The Houthis fire missiles and drones at Saudi cities and oil sites almost daily;
+    the coalition has struck Hodeidah and, on 29 November, the Ras Isa fuel port. On 30 November
+    Houthi leader Mahdi al-Mashat said the group had sent Riyadh ceasefire terms through Oman.
+  update_date: 2026-11-30
   sources_extra:
+    - {label: "Reuters (via AnewZ): Saudi-led coalition strikes Yemen's Ras Isa port", url: "http://anewz.tv/region/middle-east/27473/saudi-led-coalition-strikes-yemens-ras-isa-port/news"}
+    - {label: "Gulf News: Houthis outline terms for ceasefire with Saudi Arabia", url: "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"}
     - {label: "Al Jazeera: Houthis target presidential palace in Aden", url: "https://www.aljazeera.com/news/2026/10/15/houthis-target-yemens-presidential-palace-in-aden-with-missiles"}
