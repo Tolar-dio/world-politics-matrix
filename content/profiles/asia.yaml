@@ -390,13 +390,10 @@ PRK:
   society: >-
     North Korea is one of the world's most closed and repressive states, with political prison camps holding tens of thousands. Chronic food shortages persist. Its nuclear and missile programmes have advanced despite sanctions. Thousands of soldiers fought for Russia in Kursk, and the alliance has brought oil, food and technology.
   update: >-
-    China and North Korea announced on 30 November that Kim Jong Un will make a state visit to China
-    at Xi Jinping's invitation, his first state visit there since taking power in 2011, with no
-    dates given. It follows a burst of weapons tests in October and November and state media images
-    of Kim inspecting what it called a facility producing weapons-grade nuclear material, and comes
-    as Donald Trump has sought a meeting that Kim has not taken up.
-  update_date: 2026-11-30
+    Kim Jong Un left Pyongyang by armoured train on 30 November and arrived in Beijing on 1 December for his first state visit to China, at Xi Jinping's invitation, accompanied by his wife Ri Sol Ju, Foreign Minister Choe Son Hui and aide Jo Yong Won; he is expected to stay until 3 December. Kim and Xi have held seven summits since 2018. The trip follows a burst of weapons tests in October and November and comes as Donald Trump seeks a meeting Kim has not taken up and as Pyongyang deepens military ties with Russia.
+  update_date: 2026-12-01
   sources_extra:
+    - {label: "The Guardian: Kim Jong-un arrives in Beijing on armoured train for first state visit to China", url: "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"}
     - {label: "NPR (AP): China's Xi Jinping to host North Korea's Kim Jong Un in state visit", url: "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"}
     - {label: "Reuters: North Korea's Kim to make state visit to China as ties deepen", url: "https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/"}
     - {label: "CNN: Kim Jong Un to visit China after resisting offer to meet Trump", url: "https://www.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"}

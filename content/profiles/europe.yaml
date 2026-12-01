@@ -331,19 +331,14 @@ EST:
   society: >-
     Estonia runs almost all public services online, including voting, and produced Skype and many startups. About a quarter of the population is ethnic Russian, concentrated in Narva and Tallinn. Defence spending is among NATO's highest, reflecting fear of Russia. Tax rises to fund defence have hurt the government's popularity.
   baseline: >-
-    Kristen Michal of the Reform Party became prime minister in 2024 after Kaja Kallas left to become
-    the EU's foreign policy chief. In September 2026, parliament elected Ülle Madise, the chancellor of
-    justice, as president, succeeding Alar Karis; she was sworn in on 12 October. Michal's Reform-Eesti
-    200 coalition lost its majority in August 2026 and now holds 50 of 101 seats. On 20 November the
-    government decided to close all five road crossings with Russia from 1 December for at least six
-    months, after an arson attempt on a drone maker that it blames on Russian military intelligence. A
-    parliamentary election is due in March 2027.
+    Kristen Michal of the Reform Party became prime minister in 2024 after Kaja Kallas left to become the EU's foreign policy chief. In September 2026, parliament elected Ülle Madise, the chancellor of justice, as president, succeeding Alar Karis; she was sworn in on 12 October. Michal's Reform-Eesti 200 coalition lost its majority in August 2026 and now holds 50 of 101 seats. On 30 November Estonia closed all its road crossings with Russia for at least six months, after an arson attempt on a drone maker that it blames on Russian military intelligence; Russia denies it. Rail freight still runs. A parliamentary election is due in March 2027.
   leaders: {state: "President Ülle Madise, since October 2026", gov: "Prime Minister Kristen Michal, since 2024"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 101-seat Riigikogu; the
     president is elected by parliament or an electoral college and is largely ceremonial.
   story: election
   sources:
+    - {label: "Al Jazeera (AFP): Estonia closes border with Russia, alleging sabotage", url: "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"}
     - {label: "Euronews: Estonia to shut border with Russia over GRU-linked sabotage attack", url: "https://www.euronews.com/2026/11/20/estonia-to-shut-border-with-russia-over-gru-linked-sabotage-attack"}
     - {label: "ERR: Estonia elects a new president", url: "https://news.err.ee/1610126071/estonia-elects-new-president"}
     - {label: "Qatar Tribune (dpa): Estonia's new president Ulle Madise sworn in", url: "https://www.qatar-tribune.com/article/258816/world/estonias-new-president-ulle-madise-sworn-in"}
@@ -1023,16 +1018,10 @@ ESP:
     Alberto Núñez Feijóo's People's Party and the far-right Vox won an absolute majority in the 29 November snap election, ending eight years of Pedro Sánchez's Socialist government.
   tags: [Right-wing majority, Housing crisis, Fast growth, Regional nationalism]
   update: >-
-    The People's Party and Vox won an absolute majority in the 29 November snap election. Provisional
-    results give Alberto Núñez Feijóo's PP 132 seats and Santiago Abascal's Vox 52, together 184 of 350
-    (186 with the PP's Navarrese ally UPN), against 116 for Pedro Sánchez's Socialists; Ada Colau's
-    Frente Amplio fell to about 10 seats and Podemos lost all of its own. Turnout was 79.5 percent, the
-    highest since 1982. Feijóo is expected to be voted in as prime minister when the new parliament
-    meets in December; whether Vox joins his cabinet or backs a PP minority government is the main open
-    question. Sánchez stays on as caretaker until then. The campaign was shaped by the housing crisis
-    and the 28 October Madrid-Seville high-speed train collision that killed 69 people.
+    The People's Party and Vox won an absolute majority in the 29 November snap election. Provisional results give Alberto Núñez Feijóo's PP 132 seats and Santiago Abascal's Vox 52, together 184 of 350 (186 with the PP's Navarrese ally UPN), against 116 for Pedro Sánchez's Socialists; Ada Colau's Frente Amplio fell to about 10 seats and Podemos lost all of its own. Turnout was 79.5 percent, the highest since 1982. Feijóo is expected to be voted in as prime minister when the new parliament meets in December; whether Vox joins his cabinet or backs a PP minority government is the main open question. Sánchez stays on as caretaker until then, but on 30 November he resigned as Socialist leader, said he would not take his seat and left the presidency of the Socialist International; a caretaker team runs the party until a congress after the May 2027 local elections. The campaign was shaped by the housing crisis and the 28 October Madrid-Seville high-speed train collision that killed 69 people.
   update_date: 2026-11-30
   sources_extra:
+    - {label: "AP: Spanish Prime Minister Sánchez resigns as leader of Socialist Party", url: "https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3"}
     - {label: "AP: Conservative and far-right parties secure victory in Spain's national election", url: "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"}
     - {label: "Anadolu: Spain's right-wing bloc wins absolute majority", url: "https://www.aa.com.tr/en/europe/spains-right-wing-bloc-wins-absolute-majority-paving-way-for-end-to-sanchez-era-final-provisional-results/4142411"}
     - {label: "The Star (Reuters): Spain's right well ahead in polls for November 29 election", url: "https://www.thestar.com.my/news/world/2026/11/09/spain039s-right-well-ahead-in-polls-for-november-29-election"}
@@ -1049,22 +1038,20 @@ SWE:
   pop: 10.6
   religion: Lutheran church members about 52%, largely secular
   system: const-monarchy
-  story: election
+  story: steady
   snapshot: >-
-    Sweden's left-leaning bloc won a narrow majority in September 2026, but forming a government has dragged on, leaving Ulf Kristersson as caretaker.
+    Ulf Kristersson won a new term in November 2026 at the head of a four-party minority government, after the left-leaning bloc won a narrow majority in September but could not form a cabinet.
   tags: [Government formation, NATO's new member, Gang violence, Welfare model]
   culture: >-
     Sweden gave the world ABBA, IKEA, Spotify, Astrid Lindgren and the Nobel Prizes. Midsummer, fika coffee breaks and the concept of lagom, just enough, are cultural touchstones. Allemansrätten, the right to roam, gives everyone access to nature.
   society: >-
     Sweden has a generous welfare state and high equality, but gang shootings and bombings have made it an outlier in Europe for gun violence. Immigration, which changed the country fast, is a central political debate. It joined NATO in 2024, ending two centuries of military non-alignment.
   update: >-
-    On 24 November Magdalena Andersson told the speaker she could not form a government after the Left Party rejected a package from the Social Democrats, Centre and Greens, and the Centre Party said it was willing to resume talks with the centre-right.
-    Speaker Andreas Norlén then nominated caretaker Prime Minister Ulf Kristersson for a four-party
-    centre-right government, with a vote set for 30 November. He is rejected only if 175 of the 349
-    members vote against. If this third vote and a fourth one fail, a snap election must be held
-    within three months.
-  update_date: 2026-11-25
+    On 30 November the Riksdag let Ulf Kristersson continue as prime minister on its third vote since the September election: 158 members voted against him, short of the 175 needed to block him, 127 voted for and 63 abstained, ending a 78-day deadlock. His new minority government of the Moderates, Christian Democrats, Liberals and the Centre Party, which agreed to join on 29 November, holds 136 of 349 seats. The Sweden Democrats stay outside the cabinet, but the government will need their votes to pass some laws, and Magdalena Andersson called it weak and unstable.
+  update_date: 2026-11-30
   sources_extra:
+    - {label: "AP (via Washington Times): Sweden's parliament hands Kristersson a new term after the Center Party switches sides", url: "https://www.washingtontimes.com/news/2026/nov/30/swedens-parliament-hands-ulf-kristersson-new-term-center-party/"}
+    - {label: "Cyprus Inform: Kristersson reelected Swedish prime minister at third ballot", url: "https://www.kiprinform.com/en/news/kristersson-reelected-swedish-prime-minister-at-third-ballot-after-78-day-deadlock/"}
     - {label: "US News (Reuters): Swedish parliament to vote on Moderates leader Kristersson to remain prime minister", url: "https://www.usnews.com/news/world/articles/2026-11-24/swedish-parliament-to-vote-on-moderates-leader-kristersson-to-remain-prime-minister"}
     - {label: "Xinhua: Sweden's parliament to vote on Kristersson as prime minister", url: "https://english.news.cn/europe/20261125/9a4cc93d4dda4bc696960f5cedaf5be7/c.html"}
     - {label: "Sveriges riksdag: No to Elisabeth Thand Ringqvist (Cen) as Prime Minister", url: "https://www.riksdagen.se/en/news/articles/2026/nov/3/no-to-elisabeth-thand-ringqvist-cen-as-prime_cms6afacb7c-be00-432a-b75e-37e169872323en/"}

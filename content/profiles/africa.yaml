@@ -188,7 +188,7 @@ CPV:
     prime minister. On 15 November President José Maria Neves, from the PAICV, won a second five-year
     term in the first round with 64 percent, against 31 percent for former justice minister Joana Rosa,
     backed by the MpD, who conceded. More than two-thirds of registered voters stayed home, a record.
-  leaders: {state: "President José Maria Neves, since 2021", gov: "Prime Minister Francisco Carvalho (PAICV), since 2026"}
+  leaders: {state: "President José Maria Neves, since 2021, re-elected November 2026", gov: "Prime Minister Francisco Carvalho (PAICV), since 2026"}
   power: >-
     A semi-presidential republic. The prime minister, backed by a majority in the 72-seat National
     Assembly, runs the government; the directly elected president has limited powers, including a
@@ -1052,16 +1052,10 @@ SEN:
     Senegal has never had a coup and has seen three peaceful transfers of power. Oil and gas production began in 2024. Fishing communities have been hit by foreign trawlers, and many young people attempt the dangerous Atlantic crossing to the Canary Islands. Wolof is the everyday language, French the official one.
 
   update: >-
-    The standoff between President Faye and Ousmane Sonko, the former prime minister who now leads
-    Pastef and chairs the National Assembly, has become a budget crisis. The Assembly, where Pastef
-    holds 130 of 165 seats, rejected the revised 2026 budget on 3 November and on 18 November voted down
-    the first part of the 2027 budget by 126 to 18, according to RFI, which blocks the rest of the bill.
-    EFE reports that Pastef expelled Faye and 31 other members on 17 November. On 19 November Faye put
-    the revised 2026 budget into force by decree under a constitutional deadline clause. Without an
-    adopted budget, a 2.2 billion dollar IMF programme agreed in September cannot go to the Fund's
-    board.
-  update_date: 2026-11-21
+    The standoff between President Faye and Ousmane Sonko, the former prime minister who now leads Pastef and chairs the National Assembly, has become a budget crisis. The Assembly, where Pastef holds 130 of 165 seats, rejected the revised 2026 budget on 3 November and on 18 November voted down the first part of the 2027 budget by 126 to 18, according to RFI. EFE reports that Pastef expelled Faye and 31 other members on 17 November, and on 19 November Faye put the revised 2026 budget into force by decree. On 29 November Faye said on state television that the country must not be 'brought to a standstill' and threatened to dissolve the Assembly, which he can do from 2 December, possibly triggering early elections. Without an adopted budget, a 2.2 billion dollar IMF programme cannot go to the Fund's board.
+  update_date: 2026-11-30
   sources_extra:
+    - {label: "BBC: Why Senegal's president is threatening to dissolve parliament", url: "https://www.bbc.com/news/articles/ckge3rzjv0wvo"}
     - {label: "CNBC Africa (Reuters): Senegal's president to push through 2026 budget changes as parliament impasse drags", url: "https://www.cnbcafrica.com/2026/senegal-president-implements-2026-budget-changes-by-decree-amid-impasse-with-parliament"}
     - {label: "RFI: Sénégal, le projet de budget 2027 rejeté par les députés", url: "https://www.rfi.fr/fr/afrique/20261119-s%C3%A9n%C3%A9gal-le-projet-de-budget-2027-rejet%C3%A9-par-les-d%C3%A9put%C3%A9s"}
     - {label: "Swissinfo (EFE): El presidente de Senegal aprueba por decreto presupuestos", url: "https://www.swissinfo.ch/spa/el-presidente-de-senegal-aprueba-por-decreto-presupuestos-entre-tensiones-con-su-exaliados/92411524"}

@@ -1,5 +1,126 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-01'
+  countries: [PRK, CHN]
+  category: diplomatic
+  headline: "Kim Jong Un arrives in Beijing by armoured train for his first state visit to China"
+  summary: "Kim left Pyongyang on the evening of 30 November and reached Beijing at about 2pm local time on 1 December, accompanied by his wife Ri Sol Ju, Foreign Minister Choe Son Hui and his close aide Jo Yong Won, North Korean state media reported. He is expected to stay until Thursday. Kim and Xi Jinping have held seven summits since 2018, but this is his first full state visit. It matters because China, which accounts for almost all of North Korea's official trade, has stopped publicly pressing for denuclearisation, and diplomats say Beijing could carry messages between Pyongyang and Washington after Kim declined to meet Donald Trump."
+  sources:
+  - {label: "The Guardian: Kim Jong-un arrives in Beijing on armoured train for first state visit to China", url: "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"}
+  - {label: "NK News: Kim Jong Un departs North Korea by train for state visit to China", url: "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china"}
+  - {label: "NBC News: North Korea's Kim arrives in China on his first state visit", url: "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"}
+- date: '2026-11-30'
+  countries: [SWE]
+  category: political
+  thread: europe-incumbents
+  headline: "Sweden's Riksdag lets Ulf Kristersson form a new minority government after the Centre Party switches sides"
+  summary: "On the third vote since the 13 September election, 158 members voted against Kristersson, short of the 175 needed to block him under Sweden's rules, while 127 voted for him and 63 abstained, ending a 78-day deadlock. His new minority coalition of the Moderates, Christian Democrats, Liberals and the Centre Party holds 136 of the 349 seats; the Centre Party's council agreed to join on 29 November, though seven of its MPs voted against him. It matters because the left-leaning bloc won the election narrowly but Magdalena Andersson could not form a government, and Kristersson will still need the far-right Sweden Democrats, who stay outside the cabinet, to pass some laws."
+  sources:
+  - {label: "AP (via Washington Times): Sweden's parliament hands Kristersson a new term after the Center Party switches sides", url: "https://www.washingtontimes.com/news/2026/nov/30/swedens-parliament-hands-ulf-kristersson-new-term-center-party/"}
+  - {label: "Cyprus Inform: Kristersson reelected Swedish prime minister at third ballot after 78-day deadlock", url: "https://www.kiprinform.com/en/news/kristersson-reelected-swedish-prime-minister-at-third-ballot-after-78-day-deadlock/"}
+  - {label: "Riksdag: The Speaker proposes Ulf Kristersson as candidate for Prime Minister", url: "https://www.riksdagen.se/en/news/articles/2026/nov/24/the-speaker-proposes-ulf-kristersson-moderate_cmsb026a253-0745-4baf-835b-ad90ad447402en/"}
+- date: '2026-11-30'
+  countries: [ESP]
+  category: political
+  thread: europe-incumbents
+  headline: "Pedro Sánchez resigns as Socialist leader and gives up his seat after the election defeat"
+  summary: "The caretaker prime minister told a meeting of the PSOE leadership a day after the snap election that he was stepping down as secretary-general, would not take up his seat in parliament and would also leave the presidency of the Socialist International. A caretaker team will run the party until an extraordinary congress after the May 2027 local elections. It matters because it closes the Sánchez era that began when he won back the party leadership in 2017, and leaves the Socialists leaderless as Alberto Núñez Feijóo's People's Party opens coalition talks with Vox."
+  sources:
+  - {label: "AP: Spanish Prime Minister Sánchez resigns as leader of Socialist Party", url: "https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3"}
+  - {label: "Politico Europe: Spain's Sánchez quits as Socialist leader after election defeat", url: "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat"}
+  - {label: "El País: Spain's Pedro Sánchez resigns as PSOE leader after election defeat", url: "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html"}
+- date: '2026-11-30'
+  countries: [EST, RUS]
+  category: diplomatic
+  headline: "Estonia shuts all its road crossings with Russia for at least six months after a foiled arson attack it blames on Moscow"
+  summary: "The gates at Narva and the other road crossings closed at 7pm local time on 30 November, after a foiled attempt earlier in November to set fire to a drone factory near Tallinn that Estonia blames on the Russian military; rail freight is exempt for now, though Prime Minister Kristen Michal said it could also be suspended. Russia denies the sabotage and accused Tallinn of building a 'new Iron Curtain'. About 760,000 crossings were made this year, many by families visiting relatives. It matters because, with Finland's border shut since 2023, ABC News (Australia) notes that Latvia is now the last EU state with open road crossings into Russia."
+  sources:
+  - {label: "ABC News (Australia): Estonia closes land borders with Russia after sabotage attack", url: "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528"}
+  - {label: "Al Jazeera (AFP): Estonia closes border with Russia, alleging sabotage amid Ukraine war", url: "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"}
+  - {label: "Euronews (AFP, AP): Last people cross from Estonia into Russia ahead of border closure", url: "https://www.euronews.com/2026/11/30/last-people-cross-from-estonia-into-russia-ahead-of-border-closure-after-alleged-sabotage-"}
+  - {label: "Estonian Police and Border Guard Board: Road border crossings with Russia closed from 1 December", url: "https://www.politsei.ee/en/news/the-road-border-crossings-between-estonia-and-russia-will-be-closed-from-1-december-13972"}
+- date: '2026-11-30'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russia hits energy sites in six Ukrainian regions as EU and NATO officials hold talks in Kyiv"
+  summary: "Overnight strikes damaged high-voltage substations and caused outages in nine regions, and first deputy energy minister Artem Nekrasov said Russia hit energy and fuel infrastructure 79 times in the past week; a drone and glide-bomb attack wounded 11 people in Zaporizhzhia. Ukraine's General Staff said it struck the Yeysk airfield in Russia's Krasnodar region, and Russia said it downed 161 Ukrainian drones overnight. An EU delegation led by Björn Seibert, head of Ursula von der Leyen's cabinet, and NATO's top commander, General Alexus Grynkewich, discussed security guarantees and reconstruction in Kyiv. It matters because Russia is pressing its winter campaign against the grid while US-brokered talks remain stuck."
+  sources:
+  - {label: "AP (via ABC News): Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms", url: "https://abcnews.com/International/wireStory/russian-air-attacks-hit-ukrainian-energy-sites-6-138528429"}
+  - {label: "Washington Post (AP): Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv", url: "https://www.washingtonpost.com/world/2026/11/30/russia-ukraine-war-energy-attacks/5a38ec24-ecb8-11f1-9a60-dca748881cec_story.html"}
+  - {label: "Reuters: Russia hits energy sites in six Ukrainian regions, officials say", url: "https://www.reuters.com/business/energy/russia-hits-energy-sites-six-ukrainian-regions-officials-say-2026-11-30/"}
+- date: '2026-11-30'
+  countries: [FRA, LBY]
+  category: political
+  headline: "French appeals court upholds Nicolas Sarkozy's five-year sentence over Libyan campaign funding"
+  summary: "The Paris appeals court confirmed the former president's conviction for criminal conspiracy over seeking illegal financing from Muammar Gaddafi for his 2007 campaign, while acquitting him of three other charges and not finding that he received or used Libyan money. His lawyer said he will appeal to the Court of Cassation, which suspends the prison term, but a five-year loss of voting rights takes effect at once. Sarkozy, who spent 20 days in prison last year, denies wrongdoing. It matters because he already has two final convictions in other cases, and the ruling lands as the French right prepares for the 2027 presidential election."
+  sources:
+  - {label: "Le Monde: Sarkozy's five-year sentence upheld in Libyan funding case", url: "https://www.lemonde.fr/en/france/article/2026/11/30/sarkozy-s-five-year-sentence-upheld-in-libyan-funding-case_6792007_8.html"}
+  - {label: "France 24: Former French president Sarkozy to appeal Libya financing conviction at top court", url: "https://www.france24.com/en/france/20261130-live-french-ex-president-sarkozy-awaits-verdict-possible-return-prison-libyan-funding-case"}
+  - {label: "South China Morning Post: Former French president Sarkozy could return to jail over alleged Libya deal", url: "https://www.scmp.com/news/world/europe/article/3376319/former-french-president-sarkozy-could-return-jail-over-alleged-libya-deal"}
+- date: '2026-11-30'
+  countries: [USA, ISR, IRN]
+  category: diplomatic
+  thread: israel-after-netanyahu
+  headline: "Trump says he does not support a new Israeli strike on Iran until a new Israeli government is in place"
+  summary: "Donald Trump said he had not authorised renewed strikes by caretaker Prime Minister Benjamin Netanyahu and questioned whether Iran's alleged chemical weapons programme was an imminent threat, the Times of Israel reported, citing a senior source as saying Washington felt Netanyahu was trying to 'manipulate' Trump into fresh joint strikes. Gadi Eisenkot's Yashar party welcomed the comments. It matters because it puts Washington's weight behind waiting for the coalition talks, in which Eisenkot's mandate runs out on 6 December, before any new escalation with Iran."
+  sources:
+  - {label: "Times of Israel: Trump says he doesn't support an Israeli strike on Iran until new government in place", url: "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/"}
+  - {label: "The Independent: Trump, Netanyahu and Iran", url: "https://www.independent.co.uk/news/world/middle-east/trump-netanyahu-iran-israel-government-b3093998.html"}
+  - {label: "10 Things Global News: 1 December 2026", url: "https://www.10things.news/p/10-things-global-news-1st-december-21e"}
+- date: '2026-11-30'
+  countries: [SDN, ETH]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "RSF-led alliance says it took 'City 10' about 40 km from Ed Damazin, as both sides claim gains in Blue Nile"
+  summary: "The RSF-aligned Tasis alliance said it captured the settlement known as City 10 (Al-Madina 10) after clashes with the army and allied forces, seizing combat vehicles, a day after conflicting claims over nearby City 11 and the RSF's claim to have retaken Maganza, which the army said it recaptured on 27 November. The army said it destroyed an FB-10 air defence system near Dereng, and accused Ethiopia of training and supplying RSF fighters, which Addis Ababa has denied. The International Organization for Migration says more than 250,000 people have been displaced in Blue Nile since January. It matters because the fighting is closing in on the state capital and the Roseires dam; neither side's claims could be verified."
+  sources:
+  - {label: "Sudan Tribune: Sudanese army says it destroyed air defence system in Blue Nile region", url: "https://sudantribune.com/article/321812"}
+  - {label: "Radio Dabanga (via allAfrica): Fighting intensifies as Sudan's warring parties both claim control of Blue Nile territories", url: "https://allafrica.com/stories/202612010100.html"}
+  confidence: reported
+- date: '2026-11-30'
+  countries: [SOM, ARE, USA]
+  category: military
+  conflict: somalia-isis-puntland
+  headline: "Report says the UAE, with US support, has been carrying out covert drone strikes on Islamic State in Puntland that killed civilians"
+  summary: "The Guardian reported that Puntland security officials say Emirati forces have struck Islamic State fighters in northern Somalia with American support for almost two years, with operations intensifying over the past year, and that a strike on 10 November killed two civilians collecting frankincense; neither country has claimed the strikes. US Africa Command records show no declared US strike in Puntland since 6 May 2026, and Africom denied striking on 10 November; the UAE did not respond. It matters because Somalia's federal government has expelled the UAE ambassador and closed its airspace to Emirati military flights, and an undeclared air war on its soil deepens that rift."
+  sources:
+  - {label: "The Guardian: Civilians reportedly killed in wave of covert UAE-US strikes in Somalia", url: "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"}
+  - {label: "Anadolu: US-UAE covert drone strikes in Somalia reportedly killed civilians, report says", url: "https://www.aa.com.tr/en/africa/us-uae-covert-drone-strikes-in-somalia-reportedly-killed-civilians-report/4143274"}
+  confidence: reported
+- date: '2026-11-29'
+  countries: [SEN]
+  category: political
+  headline: "Senegal's President Faye threatens to dissolve the Sonko-led parliament in a row over the budget and debt"
+  summary: "Speaking on state television, Bassirou Diomaye Faye said he would act in Senegal's best interests and that the country must not be 'brought to a standstill', as a dispute with the National Assembly over the budget deepens. He gains the constitutional power to dissolve the assembly from 2 December, which could trigger fresh elections. It matters because the standoff exposes the split between Faye and his former mentor Ousmane Sonko, whom he dismissed as prime minister in May, and could complicate talks on a $2.2 billion IMF programme to deal with Senegal's hidden-debt crisis."
+  sources:
+  - {label: "BBC: Why Senegal's president is threatening to dissolve parliament", url: "https://www.bbc.com/news/articles/ckge3rzjv0wvo"}
+  - {label: "Africa Center for Strategic Studies: Africa Media Review, 30 November 2026", url: "https://africacenter.org/daily-media-review/africa-media-review-for-november-30-2026/"}
+- date: '2026-11-30'
+  countries: [IND]
+  category: political
+  headline: "Modi government brings back the delimitation bills to grow the Lok Sabha to up to 850 seats, with a vote due on 1 December"
+  summary: "In a special sitting, the government introduced the Constitution (132nd Amendment) Bill and two related bills, which would raise every state's and territory's seats by 50 percent, cap the Lok Sabha at 850, give effect to a one-third quota for women and freeze the balance between states until 2051. The debate ran past 1am; the DMK now backs the package after its demand for a uniform rise was met, while Congress, the Samajwadi Party and the Left oppose it. It matters because a constitutional amendment needs two-thirds of members voting, about 359, and the April version fell 54 votes short."
+  sources:
+  - {label: "ANI: Lok Sabha adjourned at 1 am after fierce debate over Delimitation Bill", url: "https://www.aninews.in/news/national/politics/lok-sabha-adjourned-at-1-am-after-fierce-debate-over-delimitation-bill20261201014547"}
+  - {label: "The Hindu: Delimitation Bill 2026, who's backing the Bill and who isn't?", url: "https://www.thehindu.com/news/national/delimitation-bill-2026-who-backs-nda-and-who-does-not-lok-sabha-parliament-bill-update/article71759956.ece"}
+  - {label: "Indian Express: 54 votes short in April, 360 needed now", url: "https://indianexpress.com/article/india/delimitation-bill-2026-850-lok-sabha-seats-women-reservation-10984807"}
+- date: '2026-11-30'
+  countries: [IRN]
+  category: humanitarian
+  headline: "Iran's Supreme Court upholds a death sentence on a woman blogger for sharing a photo of a missile impact site"
+  summary: "Sevda Ebrahimi, 32, who ran a video blog about economic hardship in southern Iran, was convicted in September of 'corruption on earth' for, among other things, sending a distant photo of a missile strike in her home region to Persian-language media abroad; the Supreme Court has confirmed the sentence, leaving her at imminent risk of execution, the Dadban monitor and HRANA said. HRANA says at least eight women have been sentenced to death on political and security charges. It matters because Iran has stepped up death sentences against protesters and critics since the January unrest and the war, as power cuts and a collapsing rial raise fears of new protests."
+  sources:
+  - {label: "France 24 (AFP): Iranian woman blogger sentenced to death over missile strike photo", url: "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo"}
+  confidence: reported
+- date: '2026-11-30'
+  countries: [PSE, ISR]
+  category: diplomatic
+  conflict: israel-hamas-gaza
+  headline: "Hamas calls for a 'genuine ceasefire' and repeats its commitment to disarm after Israel approves the stabilisation force pilot"
+  summary: "Hamas spokesman Hazem Kassem said the group is committed to the ceasefire and to the disarmament agreement reached with the Board of Peace and mediators earlier this year, and called for a Palestinian technocratic committee to run Gaza's daily affairs and aid and for the Israeli blockade to end. AP noted that Israel has not accepted that agreement, wants Hamas fully disarmed before rebuilding, and has carried out almost daily strikes since the October 2025 ceasefire. It matters because both sides now say they want the international force in, but disagree on what it is for."
+  sources:
+  - {label: "AP (via The Journal): Hamas urges real ceasefire in Gaza and repeats commitment to disarm", url: "https://www.the-journal.com/articles/associated-press/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news"}
 - date: '2026-11-30'
   countries: [PRK, CHN]
   category: diplomatic
@@ -4993,6 +5114,9 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-02'
+  countries: [SEN]
+  event: "President Faye gains the constitutional power to dissolve Senegal's National Assembly"
 - date: '2026-12-01'
   countries: [BGD]
   event: "BNP rally in Dhaka against any revival of Awami League activity, ahead of Sheikh Hasina's planned return"
