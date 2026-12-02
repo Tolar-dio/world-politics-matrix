@@ -11,6 +11,16 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-02"
+    where: {type: country, id: VNM}
+    what: "Vietnam's full account named Pham Minh Chinh as prime minister; Le Minh Hung has held the post since 7 April 2026"
+    was: "Who holds power: To Lam, general secretary and president; Prime Minister Pham Minh Chinh."
+    now: "The profile now lists To Lam as general secretary and state president and Le Minh Hung as prime minister since 7 April 2026."
+    why: "The October rewrite recorded To Lam taking the presidency but missed the change of prime minister made by the National Assembly the same day; the full account itself is left unchanged, and the profile's holders and update lines carry the fix."
+    sources:
+      - {label: "VOV: Politburo member Le Minh Hung elected as new Prime Minister for 2026-2031 term", url: "https://english.vov.vn/en/politics/domestic/politburo-member-le-minh-hung-elected-as-new-prime-minister-for-2026-2031-term-post1281963.vov"}
+      - {label: "Jakarta Post: Vietnam's top leader To Lam expands power, new PM elected", url: "https://www.thejakartapost.com/world/2026/04/07/vietnams-top-leader-to-lam-expands-power-new-pm-elected.html"}
+
   - date: "2026-11-23"
     where: {type: country, id: LVA}
     what: "Latvia's profile gave the United List 42 seats in the October 2026 election; the certified result is 41"

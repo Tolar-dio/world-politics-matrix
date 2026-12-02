@@ -1,6 +1,125 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
 - date: '2026-12-01'
+  countries: [IND]
+  category: political
+  headline: "India's Lok Sabha passes the delimitation amendment by 363 votes to 166, clearing the way for up to 850 seats"
+  summary: "The Constitution (132nd Amendment) Bill won the two-thirds special majority it failed to get in April, with 363 members voting in favour, 166 against and one abstention, after a debate that ran past 1am. The package would raise every state's seats by half, cap the Lok Sabha at 850, put the one-third quota for women into effect and freeze the balance between states until 2051. It matters because it is the biggest redrawing of India's parliament in half a century, and it now needs the same special majority in the Rajya Sabha and ratification by half the states."
+  sources:
+  - {label: "The Pioneer: Constitution Amendment Bill clears Lok Sabha with 363 votes in favour, 166 against", url: "https://dailypioneer.com/india/delimitation-bill-passes-with-23rd-majority"}
+  - {label: "The Bar Bulletin: Constitution (132nd Amendment) Bill, 2026 passes Lok Sabha with 363 votes in favour", url: "https://thebarbulletin.com/constitution-132nd-amendment-bill-2026-passes-lok-sabha-womens-reservation/"}
+- date: '2026-12-01'
+  countries: [PRK, CHN]
+  category: diplomatic
+  headline: "Xi and Kim reach 'important' agreements in Beijing, with no mention of denuclearisation"
+  summary: "After talks at the Great Hall of the People, Xi Jinping said the two sides agreed to keep up high-level exchanges, deepen practical cooperation and expand cultural ties, and that China's support for Kim Jong Un's leadership 'will not change'. North Korean state media said Kim called closer ties with China the 'first strategic task' of his foreign policy and that the two agreed to jointly defend their sovereignty and security; Kim then left Beijing by train, and South Korea's spy agency expects him home on Thursday. It matters because Beijing has dropped its old calls for denuclearisation, and Xi hosts Donald Trump in Miami in two weeks, where a Trump-Kim meeting could be discussed."
+  sources:
+  - {label: "France 24 (AFP): Xi says China and North Korea reached 'important' agreements during Kim's state visit", url: "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"}
+  - {label: "Korea Times: Kim, Xi agree on jointly defending sovereignty, security in Beijing talks, KCNA", url: "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna"}
+  - {label: "RTE: 'Important' agreements reached during Kim visit to China", url: "https://www.rte.ie/news/world/2026/1202/1601392-china-northkorea-meeting/"}
+- date: '2026-12-01'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Eisenkot signs a coalition deal with Bennett's party, bringing all his allies in but still 13 seats short of a majority"
+  summary: "Gadi Eisenkot's Yashar reached a coalition agreement with Naftali Bennett's B'Yachad, which has 12 seats, after deals last week with Yisrael Beytenu and the Democrats; Eisenkot said he would act swiftly to get a government sworn in. His bloc holds 48 of the Knesset's 120 seats, so he still needs 13 more votes, or enough abstentions, from the Arab-led parties' 19 seats or Netanyahu's camp. It matters because his mandate runs out on 6 December, with a possible two-week extension, and caretaker Prime Minister Netanyahu has ruled out any government that relies on Arab-led parties."
+  sources:
+  - {label: "Al Jazeera: Eisenkot inks deal with Bennett, can he form a government now?", url: "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"}
+  - {label: "Times of Israel: Eisenkot says he's reached coalition agreement with Bennett's B'Yachad", url: "https://www.timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government/"}
+  - {label: "US News (Reuters): Israel's Eisenkot closer to ousting Netanyahu after clinching key coalition deal", url: "https://www.usnews.com/news/world/articles/2026-12-01/israels-eisenkot-reaches-a-coalition-agreement-with-a-centre-right-political-party"}
+- date: '2026-12-01'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthi missiles kill at least 60 Yemeni government soldiers at a border village inside Saudi Arabia, military sources say"
+  summary: "Three missiles hit a unit of Saudi-commanded Yemeni troops overnight at Al-Thuwaylah in Saudi Arabia's Asir province, killing at least 60 and wounding more than 150, three Yemeni military sources told AFP; the troops had recently moved from the Bab al-Mandab area via Aden. There has been no official Saudi or Yemeni government toll. It matters because it is one of the deadliest attacks since the 2022 truce collapsed in July, coming days after Pakistan sent troops to Saudi Arabia and as the Houthis pass ceasefire terms to Riyadh through Oman."
+  sources:
+  - {label: "France 24 (AFP): Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border", url: "https://www.france24.com/en/middle-east/20261201-houthi-rebels-kill-60-yemeni-soldiers-in-missile-attack-near-saudi-border"}
+  - {label: "Al-Monitor (AFP): Houthi strike kills 60 Yemeni soldiers across Saudi border", url: "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border"}
+  - {label: "The Guardian: Houthi strike on Saudi Arabia reportedly kills Yemeni soldiers", url: "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"}
+  confidence: reported
+- date: '2026-11-30'
+  countries: [COD, BDI, RWA]
+  category: military
+  conflict: eastern-drc-m23-war
+  headline: "Kabila's FRN rebels take Luvungi on the Ruzizi Plain, about 60 km from Uvira, after an overnight battle"
+  summary: "Fighters of the Front for the Refoundation of the Nation, the coalition that includes M23, seized Luvungi from the Congolese army on 30 November, and a Red Cross official said thousands of civilians gathered near the Burundian border. On 1 December Joseph Kabila accused government forces of attacking his fighters and breaking the ceasefire, warned of a strong response and said he remained committed to the peace process. It matters because Luvungi sits on the road to Uvira, the city on the Burundi border that M23 briefly took in December 2025, and a Congolese government intelligence assessment names Uvira as the rebels' next objective, Reuters reported; FRN has not commented."
+  sources:
+  - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}
+  - {label: "Nile Post (Reuters): Rebels capture key town in eastern DR Congo in renewed push", url: "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push"}
+- date: '2026-12-01'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russia fires 40 missiles and about 100 drones in a daytime attack, killing five in Kyiv and hitting a Dnipro bridge at Cherkasy"
+  summary: "Zelensky said Russia used four ballistic missiles, 36 cruise missiles and about 100 drones; the attack killed five people and injured dozens in Kyiv and damaged one of the bridges over the Dnipro at Cherkasy. Kyiv closed its bridges during the morning missile alert, gridlocking the capital. It matters because Russia has now hit Dnipro crossings in Kyiv and Cherkasy within two weeks, a campaign against the links between Ukraine's east and west, as US envoys Witkoff and Kushner briefed US senators ahead of a new round of talks."
+  sources:
+  - {label: "NV: Russia launches massive missile and drone attack on Ukraine, killing five in Kyiv", url: "https://english.nv.ua/nation/russia-launches-massive-missile-and-drone-attack-on-ukraine-killing-five-in-kyiv-50664169.html"}
+  - {label: "AP: Russian drone and missile attacks on Kyiv and other cities", url: "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5"}
+  - {label: "Yahoo News (AFP): Massive Russian attack kills five in Kiev, Dnipro bridge targeted", url: "https://www.yahoo.com/news/world/articles/massive-russian-attack-kills-five-120340320.html"}
+- date: '2026-12-01'
+  countries: [LBN]
+  category: political
+  conflict: israel-hezbollah-lebanon
+  headline: "Hezbollah supporters block Beirut's roads after the cabinet sends its explosives case to the state security court"
+  summary: "Lebanon's cabinet referred the October seizure of half a tonne of Hezbollah explosives at Dahr al-Baidar, on the road from the Bekaa to Beirut, to the Judicial Council, the special court for crimes against state security; the two Hezbollah-aligned ministers walked out. Hundreds of supporters blocked major roads with trucks and burning tyres, and a soldier was hit by a car and killed; Prime Minister Nawaf Salam promised the driver would face justice, while Hezbollah called the decision 'American-Israeli' and warned of an 'internal explosion'. It matters because it is the sharpest test yet of the state's push to disarm Hezbollah."
+  sources:
+  - {label: "France 24: Hezbollah supporters take to Beirut streets over explosives court referral", url: "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests"}
+  - {label: "Foreign Exchanges: World roundup, 1 December 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-1-2026"}
+- date: '2026-12-01'
+  countries: [LBN, ISR]
+  category: humanitarian
+  conflict: israel-hezbollah-lebanon
+  headline: "UN human rights office finds reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon"
+  summary: "A report from the UN Human Rights Office on the war since March 2026 points to indiscriminate and targeted Israeli attacks and collective punishment of southern Lebanon, and says Hezbollah attacks on northern Israel amounted to war crimes. Israel rejected the report. It matters because the report is not binding but could be used by prosecutors in current or future cases."
+  sources:
+  - {label: "OHCHR: Lebanon, UN human rights report charges war crimes and crimes against humanity", url: "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against"}
+  - {label: "AP: UN rights office says Israel committed war crimes in Lebanon", url: "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c"}
+- date: '2026-12-01'
+  countries: [NGA]
+  category: military
+  conflict: nigeria-northwest-banditry-and-jihadists
+  headline: "Gunmen kill more than 40 people and leave hundreds missing in three villages in Niger state's Borgu area"
+  summary: "Dozens of gunmen on motorcycles attacked three villages in the Kainji area of Borgu local government from the afternoon of 30 November into 1 December, killing more than 40 people, some by beheading, residents and a village leader told Reuters; hundreds more are missing. The army and state police did not comment. It matters because Borgu, between the Kainji and Wawa forests, has suffered repeated massacres this year, and at least 30 people were killed there a week earlier."
+  sources:
+  - {label: "ThePrint (Reuters): Gunmen kill more than 40, hundreds missing in Nigeria attack, villagers say", url: "https://theprint.in/world/gunmen-kill-more-than-40-hundreds-missing-in-nigeria-attack-villagers-say/3114796/"}
+  - {label: "NewsNation: Nigerian bandits kill at least 40, including beheadings, as hundreds missing", url: "https://www.newsnationnow.com/world/nigeria-bandits-beheading-hundreds-missing/"}
+- date: '2026-12-01'
+  countries: [PSE, ISR]
+  category: humanitarian
+  conflict: west-bank-violence
+  headline: "Israeli settlers attack two Catholic churches in the West Bank villages of Taybeh and Aboud"
+  summary: "Attackers sprayed 'religious war' in Hebrew and a Star of David on the St George Melkite Greek Catholic church in Taybeh, and in Aboud tried to burn the Catholic parish church and set fire to the priest's car, residents and the Latin Patriarchate said. Italy's foreign minister Antonio Tajani said Palestinians in the West Bank face 'outright persecution', and the attacks drew rare condemnation from Israeli and US officials. It matters because settler violence is surging weeks before Christmas, and the West Bank's dwindling Christian communities say they are now targets too."
+  sources:
+  - {label: "AP: Israeli settlers attack churches in the West Bank", url: "https://apnews.com/article/israel-west-bank-attack-church-christmas-7827eb0be8e4f2dad23f9fb394232076"}
+  - {label: "Reuters: Italy denounces 'outright persecution' of Palestinians in West Bank", url: "https://www.reuters.com/world/middle-east/italy-denounces-outright-persecution-palestinians-west-bank-2026-12-01/"}
+  - {label: "Just Security: Early Edition, 1 December 2026", url: "https://www.justsecurity.org/166351/early-edition-december-1-2026/"}
+- date: '2026-11-30'
+  countries: [HTI, SLV]
+  category: military
+  conflict: haiti-gang-war
+  headline: "Haitian forces raid the Grand Ravine gang's Maranatha stronghold in Port-au-Prince"
+  summary: "Police and allied forces moved into Maranatha, in the heart of gang chief Ti Lapli's territory, where a former school campus has reportedly been used to hold kidnapping victims; police said several gang members were killed. Prime Minister Alix Didier Fils-Aimé said the police, army, the Gang Suppression Force and Salvadoran troops would keep hunting gangs, though it was not clear whether the Salvadorans took part. It matters because about 2,500 Salvadoran soldiers sent by Nayib Bukele to free four kidnapped technicians have freed Haiti's police to push into areas they had not entered for years."
+  sources:
+  - {label: "BBC: Haiti's security forces raid notorious gang stronghold", url: "https://www.bbc.com/news/articles/cm3eg0j8v9xzo"}
+  confidence: reported
+- date: '2026-11-30'
+  countries: [ARE, CRI]
+  category: diplomatic
+  headline: "UAE diplomat Lana Nusseibeh gains ground in the race for UN secretary-general as the Security Council stays deadlocked"
+  summary: "In the latest Security Council straw poll Nusseibeh won eight 'encourage' votes, one short of the nine needed, with one permanent member opposed, while former Costa Rican vice-president Rebeca Grynspan had 11 votes but two permanent members against her, Reuters reported. It matters because a candidate needs nine votes and no veto, and the winner takes over from António Guterres on 1 January."
+  sources:
+  - {label: "Reuters: Nusseibeh gains ground as UN chief race remains deadlocked", url: "https://www.reuters.com/world/china/nusseibeh-gains-ground-un-chief-race-remains-deadlocked-2026-11-30/"}
+  - {label: "Foreign Exchanges: World roundup, 1 December 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-1-2026"}
+- date: '2026-12-01'
+  countries: [GRC, CHN]
+  category: diplomatic
+  headline: "Greece says a Chinese group may be behind a cyberattack on its foreign and justice ministries"
+  summary: "Greece's cybersecurity agency said Chinese hackers may have been responsible, and a source told Reuters the attackers reached internal networks at the Foreign Ministry; Prime Minister Kyriakos Mitsotakis met security and intelligence chiefs after the breach was found on 30 November. It matters because a breach of the Foreign Ministry's internal networks could expose the diplomatic communications of an EU and NATO member."
+  sources:
+  - {label: "Reuters: Greek agency says Chinese group may be behind cyberattack on government ministries", url: "https://www.reuters.com/legal/litigation/greek-agency-says-chinese-group-may-be-behind-cyberattack-government-ministries-2026-12-01/"}
+  - {label: "Just Security: Early Edition, 1 December 2026", url: "https://www.justsecurity.org/166351/early-edition-december-1-2026/"}
+- date: '2026-12-01'
   countries: [PRK, CHN]
   category: diplomatic
   headline: "Kim Jong Un arrives in Beijing by armoured train for his first state visit to China"

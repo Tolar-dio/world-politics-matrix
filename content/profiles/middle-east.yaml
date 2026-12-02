@@ -117,9 +117,10 @@ ISR:
   society: >-
     Israel is a high-tech economy with mandatory military service for most Jewish citizens. Ultra-Orthodox exemption from the draft, judicial reform and the role of religion divide society. The 7 October 2023 Hamas attack, which killed about 1,200 people, and the war in Gaza that followed, which killed tens of thousands of Palestinians, transformed politics and Israel's standing in the world.
   update: >-
-    Israelis voted on 27 October with turnout of 77.7 percent, the highest since 1999. Netanyahu's bloc won 53 of 120 seats, the opposition led by Gadi Eisenkot 48 and Arab-led parties a record 19. On 8 November President Herzog gave Eisenkot the mandate, which runs to 6 December with a possible 14-day extension, and on 17 November the Knesset elected Yashar's Matan Kahana speaker. Netanyahu remains caretaker prime minister. Eisenkot has coalition deals with Avigdor Liberman's Yisrael Beytenu and Yair Golan's Democrats and draft principles with United Torah Judaism on a Haredi draft law, and is still talking to Naftali Bennett's B'Yachad. On 28 November Netanyahu offered a unity government in which Eisenkot would serve first as prime minister and he would be alternate, without saying for how long; the two met for about two hours at the Kirya on 29 November with no outcome announced. Yashar says policy, including a state inquiry into 7 October, matters more than the rotation, Ynet reports Netanyahu wants the handover delayed over a security matter, and the alternate prime minister post would need new legislation. Eisenkot's bloc has told its lawmakers to stay available for a possible confidence vote this week.
-  update_date: "2026-11-29"
+    Israelis voted on 27 October with turnout of 77.7 percent, the highest since 1999. Netanyahu's bloc won 53 of 120 seats, the opposition led by Gadi Eisenkot 48 and Arab-led parties a record 19. On 8 November President Herzog gave Eisenkot the mandate, which runs to 6 December with a possible 14-day extension, and on 17 November the Knesset elected Yashar's Matan Kahana speaker. Netanyahu remains caretaker prime minister. Eisenkot has coalition deals with Avigdor Liberman's Yisrael Beytenu and Yair Golan's Democrats and draft principles with United Torah Judaism on a Haredi draft law, and on 1 December signed a coalition deal with Naftali Bennett's 12-seat B'Yachad, bringing all his election allies in; his bloc holds 48 seats, so he still needs 13 more votes or enough abstentions to win a confidence vote. On 28 November Netanyahu offered a unity government in which Eisenkot would serve first as prime minister and he would be alternate, without saying for how long; the two met for about two hours at the Kirya on 29 November with no outcome announced. Yashar says policy, including a state inquiry into 7 October, matters more than the rotation, Ynet reports Netanyahu wants the handover delayed over a security matter, and the alternate prime minister post would need new legislation. Eisenkot's bloc has told its lawmakers to stay available for a possible confidence vote this week.
+  update_date: "2026-12-01"
   sources_extra:
+    - {label: "Al Jazeera: Eisenkot inks deal with Bennett, can he form a government now?", url: "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"}
     - {label: "The Guardian: Netanyahu offers to rotate Israeli premiership with main rival Eisenkot", url: "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"}
     - {label: "Ynet: Eisenkot bloc prepares for potential government vote, lawmakers told to remain in Israel", url: "http://www.ynetnews.com/article/hkdynufymx"}
     - {label: "Times of Israel: Bennett said to postpone coalition talks with Eisenkot", url: "https://www.timesofisrael.com/liveblog_entry/bennett-said-to-postpone-coalition-talks-with-eisenkot-over-military-service-demands"}
@@ -202,11 +203,17 @@ LBN:
     A 2019 financial collapse wiped out savings and pushed most people into poverty, and the 2020 Beirut port explosion killed over 200 people. The state shares power by sect: the president is Maronite Christian, the prime minister Sunni and the speaker Shia. Lebanon hosts more than a million Syrian refugees.
   update: >-
     Large-scale fighting has largely paused since June under a US-brokered framework, but Israeli troops
-    remain in the south and Israeli strikes continue. On 26 October Reuters, citing Lebanese security
-    sources, reported that Hezbollah is rearming with Iranian money; its leader Naim Qassem rejects
-    disarmament, and Beirut is pressing diplomatically for Israeli withdrawal.
-  update_date: 2026-10-31
+    remain in the south and Israeli strikes continue. Hezbollah's leader Naim Qassem rejects
+    disarmament. On 1 December the cabinet referred the October seizure of half a tonne of Hezbollah
+    explosives to the Judicial Council, the court for crimes against state security; the two
+    Hezbollah-aligned ministers walked out, supporters blocked roads around Beirut and a soldier was
+    killed by a car, and Hezbollah warned of an "internal explosion". The same day the UN Human Rights
+    Office said there were reasonable grounds to believe Israel had committed war crimes and crimes
+    against humanity in Lebanon since March.
+  update_date: "2026-12-01"
   sources_extra:
+    - {label: "France 24: Hezbollah supporters take to Beirut streets over explosives court referral", url: "https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests"}
+    - {label: "OHCHR: Lebanon, UN human rights report charges war crimes and crimes against humanity", url: "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against"}
     - {label: "Arab News: Lebanon bets on diplomacy to avert another war amid reports of Hezbollah preparing for battle", url: "https://www.arabnews.com/middle-east/lebanon-bets-on-diplomacy-to-avert-another-war-amid-reports-of-hezbollah-preparing-for-battle-3008917"}
     - {label: "Khaleej Times: Hezbollah prepares for regional war as Iran funds rebuild", url: "https://www.khaleejtimes.com/world/mena/hezbollah-prepares-regional-war-iran-funds"}
 

@@ -132,6 +132,15 @@ IND:
   snapshot: >-
     Modi's BJP finally captured West Bengal in 2026, while a film star's new party broke Tamil Nadu's 50-year duopoly, redrawing India's federal map.
   tags: [World's largest population, Hindu nationalism, Fast growth, Cricket, Bollywood]
+  update: >-
+    On 1 December the Lok Sabha passed the Constitution (132nd Amendment) Bill by 363 votes to 166,
+    the two-thirds majority the April version missed. It would raise each state's seats by half, cap
+    the house at 850, bring in the one-third quota for women and freeze the balance between states
+    until 2051. It still needs a two-thirds vote in the Rajya Sabha and ratification by half the states.
+  update_date: "2026-12-01"
+  sources_extra:
+    - {label: "The Pioneer: Constitution Amendment Bill clears Lok Sabha with 363 votes in favour, 166 against", url: "https://dailypioneer.com/india/delimitation-bill-passes-with-23rd-majority"}
+    - {label: "The Bar Bulletin: Constitution (132nd Amendment) Bill passes Lok Sabha", url: "https://thebarbulletin.com/constitution-132nd-amendment-bill-2026-passes-lok-sabha-womens-reservation/"}
   culture: >-
     India has 22 official languages and hundreds of others. Bollywood and the southern film industries in Tamil, Telugu and Malayalam reach billions, and cricket is close to a religion. Festivals like Diwali, Holi and Eid fill the calendar. Classical music and dance, yoga and a cuisine that changes every few hundred kilometres are global exports.
   society: >-
@@ -622,6 +631,17 @@ VNM:
   snapshot: >-
     To Lam, re-elected party chief in January 2026 and now also president, has become Vietnam's most powerful leader in decades while slashing the bureaucracy.
   tags: [Communist state, Manufacturing boom, Anti-corruption purge, US tariffs]
+  holders: >-
+    To Lam, Communist Party general secretary since 2024 and state president since 7 April 2026;
+    Prime Minister Le Minh Hung, elected by the National Assembly on 7 April 2026.
+  update: >-
+    Le Minh Hung, a Politburo member and former central bank governor who headed the party Central
+    Committee's Organisation Commission, has been prime minister since the National Assembly elected him on 7 April
+    2026, the same day it made To Lam state president.
+  update_date: "2026-12-02"
+  sources_extra:
+    - {label: "VOV: Politburo member Le Minh Hung elected as new Prime Minister for 2026-2031 term", url: "https://english.vov.vn/en/politics/domestic/politburo-member-le-minh-hung-elected-as-new-prime-minister-for-2026-2031-term-post1281963.vov"}
+    - {label: "Jakarta Post: Vietnam's top leader To Lam expands power, new PM elected", url: "https://www.thejakartapost.com/world/2026/04/07/vietnams-top-leader-to-lam-expands-power-new-pm-elected.html"}
   culture: >-
     Vietnam's culture draws on Confucian, Buddhist and Taoist traditions, and Tet, the lunar new year, is the year's great family festival. Pho, banh mi and street coffee culture are national treasures. Ancestor worship is practised in most homes. Water puppetry, performed on ponds in the Red River delta, is a centuries-old art.
   society: >-

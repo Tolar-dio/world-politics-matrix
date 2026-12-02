@@ -326,9 +326,13 @@ COD:
     as another name for the AFC rebel alliance. Since 16 November the army and allied Wazalendo militias
     have counter-attacked in Kalehe, with air strikes backed by Burundian troops near Minembwe, while
     fighting has spread to Masisi and Walikale in North Kivu and RFI reports new displacement in Kalehe,
-    Kabare, Uvira and Fizi. The Doha talks remain stalled.
-  update_date: 2026-11-21
+    Kabare, Uvira and Fizi. On 30 November FRN took Luvungi on the Ruzizi Plain, about 60 km north of
+    Uvira, the Burundi border city a Congolese intelligence assessment names as the rebels' next objective; Kabila accused the army of breaking the
+    ceasefire. The Doha talks remain stalled.
+  update_date: "2026-12-01"
   sources_extra:
+    - {label: "Nile Post (Reuters): Rebels capture key town in eastern DR Congo in renewed push", url: "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push"}
+    - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}
     - {label: "RFI: En RDC, les combats entre l'armée et le FRN provoquent de nouveaux déplacements dans le Sud-Kivu", url: "https://www.rfi.fr/fr/afrique/20261121-en-rdc-les-combats-entre-l-arm%C3%A9e-et-le-frn-provoquent-de-nouveaux-d%C3%A9placements-de-population-dans-le-sud-kivu"}
     - {label: "Al Jazeera: DR Congo's rival peace efforts fail to halt violence in the east", url: "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east"}
     - {label: "RFI via AllAfrica: FRN offensive in South Kivu, several localities fall", url: "https://fr.allafrica.com/stories/202611100235.html"}
