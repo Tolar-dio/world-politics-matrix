@@ -71,9 +71,10 @@ ARM:
   society: >-
     Armenia lost Nagorno-Karabakh to Azerbaijan in 2023, and more than 100,000 Armenians fled. Pashinyan has moved away from Russia, freezing membership of its military alliance. Remittances, IT and re-exports to Russia have powered growth. His feud with the Church's leadership led to arrests of senior clergy.
   update: >-
-    On 23 November Pashinyan launched construction of the US-backed TRIPP corridor in Syunik and unveiled a draft constitution that drops the reference to the 1990 independence declaration, which Azerbaijan reads as a claim to Karabakh and wants removed before it signs the peace treaty. He has promised to resign if voters reject it in a referendum. On 26 November he said Armenia would take over all border guarding from Russia's FSB border service in the coming years, ending a role that dates from 1992 and confirmed a visit to Moscow on 3 December.
-  update_date: "2026-11-26"
+    On 23 November Pashinyan launched construction of the US-backed TRIPP corridor in Syunik and unveiled a draft constitution that drops the reference to the 1990 independence declaration, which Azerbaijan wants removed before it signs the peace treaty; he has promised to resign if voters reject it in a referendum. On 26 November he said Armenia would take over all border guarding from Russia's FSB in the coming years. In Moscow on 2 December Putin told him Armenia could not belong to both the EU and the Russian-led Eurasian Economic Union, a day after Trump hosted Azerbaijan's Aliyev and lifted the 1992 curbs on US aid to Baku.
+  update_date: "2026-12-03"
   sources_extra:
+    - {label: "Turkiye Today (AFP): Putin hosts Pashinyan day after Aliyev meets Trump in Washington (3 Dec 2026)", url: "https://www.turkiyetoday.com/region/putin-hosts-pashinyan-a-day-after-aliyev-meets-trump-in-washington-3233729"}
     - {label: "Kyiv Independent: Armenia plans full withdrawal of Russian border guards in coming years", url: "https://kyivindependent.com/armenia-plans-full-withdrawal-of-russian-border-guards-in-coming-years-prime-minister-says"}
     - {label: "LIGA.net: Pashinyan announced the withdrawal of Russian border guards from Armenia", url: "https://news.liga.net/en/world/news/armenias-prime-minister-announced-the-complete-replacement-of-russian-border-guards-with-his-own"}
     - {label: "The New Arab (AFP): Armenia unveils draft constitution in push for peace with Azerbaijan", url: "https://www.newarab.com/news/armenia-unveils-draft-constitution-peace-azerbaijan"}
@@ -158,17 +159,10 @@ BEL:
   society: >-
     Brussels hosts the EU institutions and NATO. Politics is fragmented along language lines, and forming governments can take more than a year. The economy is rich but carries high public debt, which De Wever's coalition is trying to cut. Flemish nationalism has grown, and Wallonia has struggled since its heavy industry declined.
   update: >-
-    Prime Minister Bart De Wever offered his resignation on 2 November after his five-party coalition
-    (N-VA, MR, Vooruit, CD&V, Les Engagés) failed to agree about 10 billion euros of savings by 2029;
-    King Philippe refused it on 6 November and sent him back to the talks, then gave him more time again
-    on 16 and 23 November. Four parties now back his budget plan, but the Flemish socialists of Vooruit
-    reject it, demanding more from the wealthiest and fewer cuts to pensions and healthcare. On 23
-    November, as unions held their 11th national strike against the government, De Wever said that
-    without a deal by the end of the year, when emergency monthly budgets begin, his government would
-    in effect fall, which could lead to snap elections. The European Commission forecasts the deficit
-    rising to 5.5 percent of GDP in 2027 and debt to 113 percent.
-  update_date: 2026-11-23
+    Prime Minister Bart De Wever offered his resignation on 2 November after his five-party coalition (N-VA, MR, Vooruit, CD&V, Les Engagés) failed to agree about 10 billion euros of savings by 2029; King Philippe refused it on 6 November and sent him back to the talks, then gave him more time again on 16 and 23 November, and De Wever now reports to the king weekly. Four parties back his budget plan, but the Flemish socialists of Vooruit reject it: on 25 November their leader Conner Rousseau said they would not accept changes to wage indexation or a budget without a bigger contribution from the wealthiest, and told the other parties they would have to find a new coalition partner. The Flemish liberals of Anders said they could step in, but not with a blank cheque. On 23 November, as unions held another national strike and demonstration, De Wever said that without a deal by the end of the year, when emergency monthly budgets begin, his government would in effect fall, which could lead to snap elections. The European Commission forecasts the deficit rising to 5.5 percent of GDP in 2027.
+  update_date: 2026-12-03
   sources_extra:
+    - {label: "Brussels Times: 'They can find a new majority': Vooruit demands guarantees in budget talks (25 Nov 2026)", url: "https://www.brusselstimes.com/belgium/2422554/they-can-find-a-new-coalition-vooruit-demands-guarantees-in-budget-talks"}
     - {label: "Brussels Times: No budget deal, no government, De Wever issues year-end ultimatum", url: "https://www.brusselstimes.com/2419381/no-budget-deal-no-government-de-wever-issues-year-end-ultimatum"}
     - {label: "Xinhua: Belgian king regrets lack of progress in budget talks, urges PM to press on", url: "https://english.news.cn/20261123/143ec8fd9ce942fb9283a1d40a0872f4/c.html"}
     - {label: "Euronews: Belgian king grants PM De Wever more time to agree new budget", url: "https://www.euronews.com/2026/11/16/belgian-king-grants-pm-de-wever-more-time-to-agree-new-budget"}

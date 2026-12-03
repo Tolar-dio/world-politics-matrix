@@ -782,16 +782,18 @@ MWI:
     rerun to Lazarus Chakwera, amid anger over inflation and shortages. Relief has been slow. His
     government raised fuel prices by more than 40 percent in January 2026 and aims to bring
     inflation below 21 percent, but shortages of fuel and foreign currency persisted, and by October
-    motorists were queuing overnight at dry filling stations. Chakwera's MCP accuses the government
-    of ignoring the hardship. In early November Mutharika blamed the fuel and power shortages on
-    logistics, and the Human Rights Defenders Coalition demanded the energy minister's resignation
-    and called nationwide protests for 17 November.
+    motorists were queuing overnight at dry filling stations. In early November Mutharika blamed
+    the shortages on logistics, and the Human Rights Defenders Coalition called nationwide protests.
+    The Malawi Law Society says he has spent 77 of his first 422 days in office on private visits
+    to South Africa, and it and the Public Affairs Committee have demanded to know who exercises
+    executive authority while he is away; officials insist he is not ill.
   leaders: {state: "President Peter Mutharika, since October 2025", gov: "The president heads the government"}
   power: >-
     A presidential republic. The president is directly elected for five years and, since a 2020
     court ruling, needs more than half the vote; parliament is unicameral.
   story: shock
   sources:
+    - {label: "Mail & Guardian: Malawi's president under pressure to account for 77 days abroad (1 Dec 2026)", url: "https://mg.co.za/thought-leader/2026-12-01-malawi-s-president-under-pressure-to-account-for-77-days-abroad/"}
     - {label: "allAfrica: Energy Minister Mathanga faces calls to resign as HRDC plans protests", url: "https://allafrica.com/stories/202611030112.html"}
     - {label: "allAfrica: Mutharika blames fuel and power crises on logistics", url: "https://allafrica.com/stories/202611020036.html"}
     - {label: "The Star: fuel prices up more than 40 percent", url: "https://www.the-star.co.ke/news/world/2026-01-20-malawi-raises-fuel-prices-by-more-than-40"}
@@ -920,7 +922,7 @@ NAM:
   society: >-
     Namibia has one of the world's highest levels of inequality, rooted in land dispossession; most commercial farmland is still owned by a white minority. Mining of diamonds and uranium drives exports. Germany acknowledged in 2021 that its killing of Herero and Nama people in 1904 to 1908 was genocide, but descendants rejected the reparations offered.
   baseline: >-
-    Netumbo Nandi-Ndaitwah of SWAPO, the liberation movement in power since independence in 1990, won the November 2024 election with 58 percent and became Namibia's first woman president in March 2025. Big offshore oil discoveries by Shell and TotalEnergies have raised hopes of new wealth.
+    Netumbo Nandi-Ndaitwah of SWAPO, the liberation movement in power since independence in 1990, won the November 2024 election with 58 percent and became Namibia's first woman president in March 2025. Big offshore oil discoveries by Shell and TotalEnergies have raised hopes of new wealth. On 2 December 2026, citing slow delivery of government projects, she split the agriculture, education and urban development ministries into six portfolios, naming Inge Zaamwani minister of agriculture and Ruthy Masake minister of fisheries, and had ministers sign performance agreements with measurable targets.
   leaders: {state: "President Netumbo Nandi-Ndaitwah, since March 2025", gov: "Prime Minister Elijah Ngurare"}
   power: >-
     A presidential republic. The president is directly elected for five years, at most two terms,
@@ -928,6 +930,7 @@ NAM:
     independence in 1990.
   story: steady
   sources:
+    - {label: "The Brief: Nandi-Ndaitwah creates six ministerial portfolios in Cabinet shake-up (2 Dec 2026)", url: "https://thebrief.com.na/2026/12/nandi-ndaitwah-creates-six-ministerial-portfolios-in-cabinet-shake-up/"}
     - {label: "The Brief: named in TIME's 100 most influential", url: "https://thebrief.com.na/2026/04/president-nandi-ndaitwah-named-among-the-worlds-100-most-influential-people/"}
 
 NER:
@@ -1220,9 +1223,12 @@ SDN:
   society: >-
     More than 12 million people have been displaced by the war that began in April 2023, and famine has been confirmed in several areas. The RSF has been accused of genocide against the Masalit and other non-Arab groups in Darfur. Gold, much of it smuggled to the UAE, finances both sides. Khartoum was heavily destroyed before the army retook it.
   update: >-
-    The army's offensive from late July broke the RSF ring around El Obeid and pushed west into Kordofan, while the RSF and its SPLM-N allies opened a front in Blue Nile around Kurmuk. Drones are now the main killer of civilians, and the government accuses Ethiopia of letting drones be launched from its territory, a dispute that led to consular expulsions in early November. On 8 November the army detained Ahmed Haroun, the ICC-wanted chairman of Bashir's former ruling party, whose Islamist fighters back the army, without giving a reason. US-led Quad diplomacy has produced a draft truce text but no ceasefire.
-  update_date: 2026-11-09
+    The army's offensive from late July broke the RSF ring around El Obeid and pushed west into Kordofan, and in November the fighting shifted to Blue Nile, where the RSF-led Tasis alliance and SPLM-N fighters pressed toward Ed Damazin and more than 250,000 people have been displaced this year. Drones are the main killer of civilians, and the government accuses Ethiopia of letting them be launched from its territory. On 2 December the UAE, which the army accuses of backing the RSF, quit the US-led Quad mediation group, leaving the US, Saudi Arabia and Egypt; army chief al-Burhan had rejected a Quad initiative, accusing it of bias toward Abu Dhabi, and no truce is in place.
+  update_date: 2026-12-03
   sources_extra:
+    - {label: "Africanews (AFP): UAE withdraws from Sudan Quad peace talks as ceasefire efforts stall (2 Dec 2026)", url: "https://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall"}
+    - {label: "CNBC Africa (Reuters): UAE withdraws from Quad grouping set up to end war in Sudan (2 Dec 2026)", url: "https://www.cnbcafrica.com/2026/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan"}
+    - {label: "Radio Dabanga: Sudan's warring parties both claim control of Blue Nile territories (30 Nov 2026)", url: "https://allafrica.com/stories/202612010100.html"}
     - {label: "Straits Times (Reuters): Sudan detains ex-ruling party head Haroun wanted by ICC", url: "https://www.straitstimes.com/world/middle-east/sudan-detains-ex-ruling-party-head-haroun-wanted-by-icc"}
     - {label: "WRAL (AP): Sudan's military again detains International Criminal Court fugitive Haroun, lawyers say", url: "https://www.wral.com/news/ap/a47bd-sudan-s-military-again-detains-international-criminal-court-fugitive-haroun-lawyers-say/"}
     - {label: "Rio Times (citing UN, Reuters, AP): Sudan drone strikes kill 306 in October", url: "https://www.riotimesonline.com/sudan-drone-strikes-306-deaths-october/"}

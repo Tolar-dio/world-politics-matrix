@@ -1,5 +1,137 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-02'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian missile-drone hits Kharkiv's central bus station in the morning rush, killing six and injuring 13"
+  summary: "A Banderol, a jet-powered cross between a cruise missile and a drone, struck the bus station in Kharkiv's Osnovianskyi district at about 10am, killing six people and injuring 13, among them station staff, drivers and passengers, and damaging 13 buses, 22 cars, two apartment blocks and a power line. Zelensky called it 'terror for the sake of terror' and pressed allies to speed up air defence deliveries; Kharkiv declared 3 December a day of mourning. It matters because it came a day after the daytime missile attack on Kyiv, and the Banderol's low, fast flight makes it hard to intercept as Ukraine runs short of interceptors."
+  sources:
+  - {label: "Kyiv Independent: Russian missile strike on Kharkiv bus station kills 6, injures 13", url: "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"}
+  - {label: "Interfax-Ukraine: Strike on Kharkiv kills 6, leaves 13 affected, city partly without power", url: "http://en.interfax.com.ua/news/general/1245803.html"}
+  - {label: "Kyiv Post: Russian 'Banderol' strike on Kharkiv bus station kills 6, injures 13", url: "https://www.kyivpost.com/post/91825"}
+  - {label: "Euronews: Russian strike on bus station in Ukraine's Kharkiv kills at least six, mayor says", url: "https://www.euronews.com/2026/12/02/russian-strike-on-bus-station-in-ukraines-kharkiv-kills-at-least-six-mayor-says"}
+- date: '2026-12-02'
+  countries: [ARE, SDN, USA, SAU, EGY]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "UAE quits the US-led Quad mediating Sudan's war, saying its call for an unconditional ceasefire found no consensus"
+  summary: "The Emirati foreign ministry told the US, Saudi Arabia and Egypt it was leaving the group with immediate effect, calling it a difference of approach, not of goal, and said it would no longer take part in any talks on Sudan's future. Secretary of State Marco Rubio played down the exit but said it had been 'very frustrating' that countries backing the army and the RSF would not use their leverage. It matters because the UAE is widely accused of arming the RSF, which it denies, and Sudan's army had rejected the Quad's roadmap as biased toward Abu Dhabi, so the move could either clear the way for talks or end the main US-led track."
+  sources:
+  - {label: "UAE Ministry of Foreign Affairs: UAE withdraws from Quad on Sudan with immediate effect", url: "https://www.mofa.gov.ae/en/MediaHub/News/2026/12/2/uae-Sudan"}
+  - {label: "CNBC Africa (Reuters): UAE withdraws from Quad grouping set up to end war in Sudan", url: "https://www.cnbcafrica.com/2026/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan"}
+  - {label: "Africanews (AFP): UAE withdraws from Sudan Quad peace talks as ceasefire efforts stall", url: "https://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall"}
+  - {label: "Radio Tamazuj: US presses regional powers to help end Sudan war", url: "https://www.radiotamazuj.org/en/news/article/us-presses-regional-powers-to-help-end-sudan-war"}
+- date: '2026-12-02'
+  countries: [IRN, USA]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Iran threatens to stop all Gulf oil exports if the US blockade goes on, after Trump says he no longer wants a deal"
+  summary: "Parliament speaker and chief negotiator Mohammad Bagher Ghalibaf said 'if we don't sell oil, no one else can sell oil in the Persian Gulf, whether through tankers, docks, or oil pipelines', as Trump told reporters the same day 'we're not looking really for an agreement'. The Revolutionary Guards said five tankers hit mines in the strait on 1 December and the navy reported another fire on 2 December, claims with no ships named that have not been confirmed, while the UK's UKMTO verified that an LNG tanker leaving the strait was hit by an unknown projectile. It matters because both sides have hardened at once, Qatar says its mediation goes on, and US Treasury Secretary Scott Bessent says sanctions have 'halted the regime's oil trade'."
+  sources:
+  - {label: "Al Jazeera (Reuters): Iran threatens Gulf oil exports as Trump says he's not looking for a deal", url: "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"}
+  - {label: "Al Arabiya (Reuters): Iran says tanker catches fire after hitting sea mine in Strait of Hormuz", url: "https://english.alarabiya.net/News/middle-east/2026/12/02/iran-s-irgc-says-two-oil-tankers-hit-sea-mines-in-strait-of-hormuz"}
+  - {label: "AnewZ: Iran warns of retaliation over U.S. naval blockade as tankers catch fire", url: "https://anewz.tv/region/middle-east/27617/iran-warns-us-of-retaliation-over-naval-blockade/news"}
+  - {label: "Al Arabiya (Reuters): US Treasury says its moves to isolate Iran's economy are working", url: "http://english.alarabiya.net/News/world/2026/12/02/us-treasury-says-its-moves-to-isolate-iran-s-economy-are-working"}
+  - {label: "Gulf News: Trump rules out Iran deal; Saudi Arabia, Qatar deepen defence ties", url: "https://gulfnews.com/world/mena/middle-east-conflict-trump-rules-out-iran-deal-saudi-arabia-qatar-deepen-defence-ties-1.500768384"}
+- date: '2026-12-02'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Eisenkot lines up ministers and aims to swear in a minority government before his mandate ends on Sunday, even without the ultra-Orthodox"
+  summary: "Reported picks include Bennett at finance, Lapid at foreign affairs, Lieberman at defence and Oded Forer at justice, and Yashar says all 21 of its MPs will back any Eisenkot government or resign first. United Torah Judaism's rabbis are still weighing a draft deal; without them, Eisenkot would need the Arab-led parties to back or abstain, and the Joint List has signalled outside support, while Knesset Speaker Matan Kahana has voiced doubts about relying on it. It matters because it would be Israel's first post-election minority government, a confidence vote could come as early as 7 December, and Netanyahu is rallying supporters against a government that depends on Arab votes."
+  sources:
+  - {label: "The National: Eisenkot lines up key cabinet posts amid speculation he will stake claim without majority", url: "https://www.thenationalnews.com/news/mena/2026/12/02/israeli-government-eisenkot-lines-up-key-cabinet-posts-amid-speculation-he-will-stake-claim-without-majority/"}
+  - {label: "Al-Monitor (Reuters): Explainer, can Israel's Gadi Eisenkot form a government?", url: "https://www.al-monitor.com/originals/2026/11/explainer-can-israels-gadi-eisenkot-form-government"}
+  - {label: "Times of Israel: UTJ to review IDF draft deal, consult with rabbis, as Eisenkot eyes Monday swearing-in", url: "https://www.timesofisrael.com/liveblog_entry/utj-to-review-idf-draft-deal-consult-with-rabbis-as-eisenkot-eyes-monday-swearing-in-report/"}
+  - {label: "Jewish Journal (JTA): Eisenkot, Bennett reach coalition agreement, paving way for minority government", url: "https://jewishjournal.com/israel/394628/eisenkot-bennett-reach-coalition-agreement-paving-way-for-minority-government-in-israel/"}
+  - {label: "Times of Israel: Yashar says all its 21 MKs will vote for any Eisenkot government", url: "https://www.timesofisrael.com/liveblog_entry/yashar-says-mks-unwilling-to-back-government-formed-by-eisenkot-must-resign-from-knesset-reports"}
+- date: '2026-12-02'
+  countries: [ISR, PSE]
+  category: political
+  conflict: west-bank-violence
+  headline: "Israeli forces demolish six settler outposts near Ramallah in a rare crackdown a day after the church attacks"
+  summary: "The army, Shin Bet and police said they dismantled six unauthorised outposts in the Shiloh Valley area that they called focal points of violence against Palestinians, arrested 12 to 13 settlers and seized six vehicles; two vehicles were set on fire during the operation. Reuters could not independently confirm which outposts were razed. It matters because large operations against settler outposts are rare, and it followed attacks on churches in Taybeh and Aboud that the US ambassador, Mike Huckabee, called the work of 'Israeli terrorists'."
+  sources:
+  - {label: "US News (Reuters): Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown", url: "https://www.usnews.com/news/world/articles/2026-12-02/israeli-troops-demolish-six-settler-outposts-military-says-in-rare-west-bank-crackdown"}
+  - {label: "Jerusalem Post: IDF, Shin Bet expand West Bank crackdown on settler violence, target outposts", url: "https://www.jpost.com/israel-news/defense-news/article-916811"}
+- date: '2026-12-02'
+  countries: [PSE, ISR]
+  category: humanitarian
+  conflict: israel-hamas-gaza
+  headline: "Winter storm floods or damages more than 20,000 tents in Gaza and swamps hospital wards"
+  summary: "Gaza's government media office said rain and strong winds flooded or damaged more than 20,000 tents, the health ministry said water poured into hospital departments, and civil defence warned that more than 2,000 war-damaged buildings could collapse. Israel's COGAT says it has let in more than 103,000 tents with 67,000 more approved, while the UN says about 150,000 are waiting outside the Strip. It matters because more than 2 million people remain crammed into about a third of Gaza, mostly in tents, a year into a ceasefire that has not produced reconstruction."
+  sources:
+  - {label: "Al-Monitor (Reuters): Heavy rain floods tents, hospitals in war-battered Gaza", url: "https://www.al-monitor.com/originals/2026/12/heavy-rain-floods-tents-hospitals-war-battered-gaza"}
+  - {label: "Daily Sabah (Anadolu): Gaza storm floods 20,000 tents, threatens 1,000 displacement sites", url: "https://www.dailysabah.com/world/mid-east/gaza-storm-floods-20000-tents-threatens-1000-displacement-sites"}
+- date: '2026-12-02'
+  countries: [ARM, RUS]
+  category: diplomatic
+  headline: "Putin tells Pashinyan in Moscow that Armenia cannot be in both the EU and the Eurasian Economic Union"
+  summary: "Hosting the Armenian prime minister at the Kremlin, Putin called the relationship strategic but said Armenia's plan to join the EU 'presents a problem for us because it is impossible to be part of both organizations'. Putin put last year's trade with Russia, Armenia's largest partner, at $6.4 billion. It matters because the visit came a day after Azerbaijan's Aliyev was feted at the White House, and Moscow has already squeezed Armenian exports this year, prompting the EU to open its market to about 80% of them."
+  sources:
+  - {label: "Turkiye Today (AFP): Putin hosts Pashinyan day after Aliyev meets Trump in Washington", url: "https://www.turkiyetoday.com/region/putin-hosts-pashinyan-a-day-after-aliyev-meets-trump-in-washington-3233729"}
+  - {label: "Prime Minister of Armenia: Nikol Pashinyan, Vladimir Putin meeting", url: "https://www.primeminister.am/en/press-release/item/2026/12/02/Nikol-Pashinyan-Vladimir-Putin/"}
+- date: '2026-12-01'
+  countries: [AZE, USA, ARM, TUR]
+  category: diplomatic
+  headline: "Trump signs a strategic charter with Aliyev and lifts the 1992 curbs on US aid to Azerbaijan, and says Turkey will give up its S-400s"
+  summary: "At the White House Trump signed a presidential determination 'permanently lifting' Section 907 of the 1992 Freedom Support Act, which barred direct US aid to Azerbaijan over the Karabakh war, and the two signed a Comprehensive Strategic Partnership Charter and deals on defence, AI and energy; since Section 907 is an act of Congress, the legal effect is unclear. Trump also said Turkey had agreed to get rid of its Russian S-400 air defence systems so it can buy F-35s, a day after Turkey's defence minister announced the decision. It matters because Washington is building ties in a region long in Russia's orbit, around the US-backed TRIPP transit route through Armenia."
+  sources:
+  - {label: "Euronews: Trump and Aliyev sign Strategic Charter as US ends 34-year restrictions on Azerbaijan", url: "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan"}
+  - {label: "OC Media: Aliyev and Trump meet in the White House, sign agreements on defence, AI, and energy", url: "https://oc-media.org/aliyev-and-trump-meet-in-the-white-house-sign-agreements-on-defence-ai-and-energy-cooperation/"}
+  - {label: "NV: Turkey to give up Russian S-400s for F-35s", url: "https://english.nv.ua/nation/turkey-to-give-up-russian-s-400s-for-f-35s-50664326.html"}
+- date: '2026-12-01'
+  countries: [SAU, QAT]
+  category: diplomatic
+  thread: gulf-realignment
+  headline: "Saudi Arabia and Qatar sign a defence cooperation agreement in Riyadh"
+  summary: "Saudi Defence Minister Prince Khalid bin Salman and Qatar's defence minister Sheikh Saoud bin Abdulrahman Al Thani signed the pact, whose terms were not published, saying it would strengthen coordination for regional security. It matters because the two were at odds until 2021, and the deal comes as Houthi missiles and drones hit Saudi Arabia, Pakistan sends troops to the kingdom and Gulf states widen their defence ties; Qatar signed a mutual defence pact with Turkey last month."
+  sources:
+  - {label: "The National: Qatar and Saudi Arabia sign defence co-operation agreement", url: "https://www.thenationalnews.com/news/gulf/2026/12/02/qatar-and-saudi-arabia-sign-defence-co-operation-agreement"}
+  - {label: "Jerusalem Post: Saudi Arabia, Qatar sign defense cooperation agreement", url: "https://www.jpost.com/middle-east/article-916797"}
+  - {label: "Al Arabiya: Saudi Arabia, Qatar sign agreement for defense cooperation", url: "https://english.alarabiya.net/News/gulf/2026/12/02/saudi-arabia-qatar-sign-agreement-for-defense-cooperation"}
+- date: '2026-12-02'
+  countries: [MRT, SEN]
+  category: humanitarian
+  headline: "More than 100 feared dead after a migrant boat from Senegal reaches Mauritania with its passengers starving"
+  summary: "The IOM said the boat reached Nouadhibou with 176 people aboard after running out of food and water, a two-year-old died on arrival and another survivor died in hospital, and survivors said people died at sea. An official in Bargny, the Senegalese town it left on 19 November, said 395 had boarded and 224 were missing, figures not confirmed by others. It matters because the Atlantic route to Spain's Canary Islands is surging, with more than 8,200 arrivals in the first 12 days of November, and it follows other deadly sinkings on the route in November."
+  sources:
+  - {label: "ReliefWeb (IOM): More than 100 feared dead in shipwreck off the coast of Mauritania", url: "https://reliefweb.int/report/mauritania/more-100-feared-dead-shipwreck-coast-mauritania-iom-urges-stronger-cooperation"}
+  - {label: "Africanews (AFP): More than 100 feared dead on migrant boat off Mauritania", url: "https://www.africanews.com/2026/12/02/more-than-100-feared-dead-on-migrant-boat-off-mauritania"}
+  - {label: "Baird Maritime (Reuters): Boat carrying migrants from Senegal capsizes off Mauritania", url: "https://www.bairdmaritime.com/security/incidents/piracy/europe-bound-boat-carrying-illegal-migrants-from-senegal-capsizes-off-mauritania-at-least-100-dead"}
+- date: '2026-12-01'
+  countries: [VEN]
+  category: political
+  good: true
+  headline: "Venezuela's acting president Delcy Rodríguez promises pardons in December for jailed protesters and political prisoners"
+  summary: "Presenting her 'Venezuela Renace' economic plan to the National Assembly, Rodríguez said she would grant pardons this month to people who took part 'in periods of political violence', without saying how many or on what terms. The rights group Foro Penal counts 319 political prisoners. It matters because the US and the opposition have pressed for their release since Maduro's capture in January, and Rodríguez also said she wants a 'friendly' restructuring of Venezuela's foreign debt."
+  sources:
+  - {label: "Al Jazeera (AP): Venezuela's interim president announces pardons for jailed protesters", url: "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters"}
+  - {label: "Terra World News: Delcy Rodríguez promises pardons for political prisoners in December", url: "https://terraworldnews.com/en/news/2026/12/03/welt-venezuela-rodriguez-pardons-2026-12-03"}
+- date: '2026-12-02'
+  countries: [BGD]
+  category: political
+  headline: "Bangladesh police say they arrested 11,772 Awami League members in November ahead of Hasina's planned return"
+  summary: "Police headquarters data show 1,143 of the arrests were in Dhaka, mostly in the second half of the month, and police detained two former Awami League MPs on 1 and 2 December. Two suspected party activists died in explosions in Narsingdi, and border guards raised their deployment to 124 platoons, 57 of them in Hasina's home district of Gopalganj. It matters because Hasina, sentenced to death in absentia, says she will return from India on 16 December, and Prime Minister Tarique Rahman's government says she can return only through extradition."
+  sources:
+  - {label: "India Today: Nearly 12,000 Awami League members arrested in November ahead of Hasina's return", url: "https://www.indiatoday.in/world/story/bangladesh-arrests-11772-awami-league-members-sheikh-hasina-december-16-return-3051731-2026-12-02"}
+  - {label: "The Indian Awaaz: Bangladesh widens crackdown on Hasina loyalists, renews extradition demands", url: "https://theindianawaaz.com/bangladesh-widens-crackdown-on-hasina-loyalists-renews-extradition-demands"}
+- date: '2026-12-01'
+  countries: [COD, BDI, RWA]
+  category: military
+  conflict: eastern-drc-m23-war
+  headline: "Kabila's rebels pause short of Sange on the road to Uvira, but are reported to have taken Lemera in the hills"
+  summary: "Residents and officials told Reuters the army still holds Sange, 38 km north of Uvira, and the rebels had not advanced on it after taking Luvungi, though a civil society leader said they captured Lemera to the northwest, where fighting went on. Joseph Kabila said his fighters aimed to 'protect' civilians but would not reveal his 'war plan', and a government intelligence assessment names Uvira as their next target. It matters because Uvira is the last big government-held city in South Kivu and borders Burundi, whose troops fight alongside Congo's army."
+  sources:
+  - {label: "Sight Magazine (Reuters): Congo rebels pause southern advance towards strategic city after key gains", url: "https://sightmagazine.com.au/news/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains/"}
+- date: '2026-12-02'
+  countries: [KEN]
+  category: economic
+  headline: "Kenya starts commercial oil production, trucking its first crude from Turkana to Mombasa for export"
+  summary: "President William Ruto flagged off the first trucks carrying crude from the oil field in northwestern Kenya to the port of Mombasa. It matters because Kenya has waited more than a decade since oil was found in Turkana to export it, and the government is counting on oil to diversify Kenya's exports."
+  sources:
+  - {label: "The Independent (AP): Kenya starts commercial oil production in bid to diversify exports", url: "https://www.independent.co.uk/news/kenya-nairobi-mombasa-britain-b3095384.html"}
 - date: '2026-12-01'
   countries: [IND]
   category: political
@@ -5233,6 +5365,9 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-07'
+  countries: [ISR]
+  event: "Possible Knesset confidence vote and swearing-in of Gadi Eisenkot's government, if he tells President Herzog by 6 December that he has formed one"
 - date: '2026-12-02'
   countries: [SEN]
   event: "President Faye gains the constitutional power to dissolve Senegal's National Assembly"
@@ -5269,7 +5404,7 @@ upcoming:
 - date: '2026-12-02'
   countries: [USA]
   event: "NATO foreign ministers meet in Brussels"
-- date: '2026-12-03'
+- date: '2026-12-02'
   countries: [ARM, RUS]
   event: "Armenian Prime Minister Nikol Pashinyan visits Moscow"
 - date: '2026-11-30'

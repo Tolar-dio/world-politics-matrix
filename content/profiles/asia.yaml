@@ -279,14 +279,11 @@ MYS:
   society: >-
     Malaysia is a major hub for chip packaging and testing, and exports palm oil and gas. Policies favouring ethnic Malays, known as bumiputera, have shaped politics since 1971. The 1MDB scandal, in which billions were looted from a state fund, sent former prime minister Najib Razak to prison.
   update: >-
-    Barisan Nasional won 21 of 28 seats in the Melaka state election on 14 November, Perikatan
-    Nasional 3 and Anwar Ibrahim's Pakatan Harapan only 4, all DAP seats, on a turnout of about 72
-    percent. BN is a partner in Anwar's federal unity government but fought PH in Melaka, and the result
-    follows BN's 48-seat landslide in Johor in July, where PH was cut to 8. On 10 November former prime
-    minister Najib Razak moved from prison to house arrest under the king's conditional pardon; he still
-    faces a separate 15-year 1MDB sentence. The next general election is due by about February 2028.
-  update_date: 2026-11-15
+    Barisan Nasional won 21 of 28 seats in the Melaka state election on 14 November, Perikatan Nasional 3 and Anwar Ibrahim's Pakatan Harapan only 4, all DAP seats. BN is a partner in Anwar's federal unity government but fought PH in Melaka, and the result follows BN's 48-seat landslide in Johor in July. On 10 November former prime minister Najib Razak moved from prison to house arrest under the king's conditional pardon, and DAP leader Anthony Loke quit as transport minister in protest; Anwar has asked him to return. The lower house passed Anwar's 459.8 billion ringgit 2027 budget on 26 November, a key test amid calls for an early election, and on 30 November Anwar postponed a visit to Bangladesh because of political violence there. The next general election is due by about February 2028.
+  update_date: 2026-12-03
   sources_extra:
+    - {label: "Bloomberg: Malaysia's Anwar clears key test as $112 billion budget gets nod (26 Nov 2026)", url: "https://www.bloomberg.com/news/articles/2026-11-26/malaysia-s-anwar-clears-key-test-as-112-billion-budget-gets-nod"}
+    - {label: "CNA: Anwar urges Anthony Loke to resume duties as transport minister (29 Nov 2026)", url: "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-transport-minister-anthony-loke-6590351"}
     - {label: "Malay Mail: We still have until February 2028, Pakatan sec-gen says as GE16 chatter grows", url: "https://www.malaymail.com/amp/news/malaysia/2026/09/12/we-still-have-until-february-2028-pakatan-sec-gen-says-as-ge16-chatter-grows/234955"}
     - {label: "Malay Mail: Anwar calls for service over rhetoric as Pakatan targets Melaka victory", url: "https://www.malaymail.com/news/malaysia/2026/10/26/anwar-calls-for-service-over-rhetoric-as-pakatan-targets-melaka-victory/240627"}
     - {label: "Straits Times (Reuters): Malaysia court clears way for ex-PM Najib to start house arrest", url: "https://www.straitstimes.com/asia/se-asia/malaysian-attorney-general-seeks-high-court-review-of-najib-house-arrest-order-bernama-reports"}

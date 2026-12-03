@@ -140,3 +140,19 @@ MEX:
     - {date: "2026-11-27", who: "La Jornada", text: "Reported that Foreign Secretary Roberto Velasco lodged a formal complaint with US ambassador Ronald Johnson over the DEA tip lines, and that Sheinbaum insisted on security cooperation without subordination.", source: "La Jornada", url: "https://www.jornada.com.mx/noticia/2026/11/27/politica/mexico-presenta-queja-formal-ante-embajador-de-eu-por-iniciativa-de-dea-de-lineas-de-denuncia"}
   abroad:
     - {date: "2026-11-26", who: "Bloomberg", text: "Framed Sheinbaum's rebuke of the tip line as “interference” as the latest sign of a longstanding tension: she pushes back on what she sees as US overreach even while expanding cooperation against Mexico's most-wanted criminals.", source: "Bloomberg", url: "https://www.bloomberg.com/news/articles/2026-11-26/sheinbaum-slams-dea-s-cartel-tip-line-as-interference-in-mexico"}
+
+BEL:
+  leader:
+    - {date: "2026-11-23", who: "Royal Palace, after Bart De Wever's audience with King Philippe", text: "The king, “while expressing regret over the lack of significant progress”, encouraged the prime minister “to persevere in order to reach an agreement as soon as possible”.", source: "Euronews", url: "http://www.euronews.com/2026/11/23/belgian-unions-lead-protest-against-austerity-policies-as-governments-future-hangs-in-bala"}
+  press:
+    - {date: "2026-11-25", who: "The Brussels Times", text: "Led with Vooruit leader Conner Rousseau setting two conditions, protecting wage indexation and a contribution from the wealthiest, and telling partners they could find a new majority without his party.", source: "The Brussels Times", url: "https://www.brusselstimes.com/belgium/2422554/they-can-find-a-new-coalition-vooruit-demands-guarantees-in-budget-talks"}
+  abroad:
+    - {date: "2026-11-23", who: "Al Jazeera", text: "Covered a national strike against austerity that grounded flights and disrupted trains across Belgium.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/23/anti-austerity-strike-spurs-transport-chaos-across-belgium"}
+
+MYS:
+  leader:
+    - {date: "2026-11-26", who: "Anwar Ibrahim, prime minister, launching the National Security Policy 2026-2030", text: "On the South China Sea: “The security of this country must be safeguarded through good relations. That is the first priority.”", source: "Bernama", url: "https://www.bernama.com/en/general/news.php?id=2639838"}
+  press:
+    - {date: "2026-11-27", who: "Bernama, the national news agency", text: "Reported the 2027 budget clearing the Dewan Rakyat after 14 days of committee debate, with drug smuggling through air force bases among the issues that dominated.", source: "Bernama", url: "https://web26.bernama.com/en/region/news.php?id=2640159"}
+  abroad:
+    - {date: "2026-11-26", who: "Bloomberg", text: "Called the budget vote a key victory for Anwar amid calls for an early election.", source: "Bloomberg", url: "https://www.bloomberg.com/news/articles/2026-11-26/malaysia-s-anwar-clears-key-test-as-112-billion-budget-gets-nod"}
