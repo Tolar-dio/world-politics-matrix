@@ -1,5 +1,116 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-04'
+  countries: [IRN, USA, PAK]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Iran's Guards say three more tankers hit mines in Hormuz as CENTCOM says 163 ships have been turned back by the US blockade"
+  summary: "The IRGC Navy said three tankers trying to cross the strait struck mines from Thursday night, causing fires and explosions, and two others travelling with them turned back; the claims could not be independently verified and no ships were named. CENTCOM said 163 commercial vessels had been turned back under the blockade of Iranian ports as of 3 December, and the New York Times, citing US officials, reported that Iranian drones and missiles struck at least 15 ships leaving the strait under US protection in the second half of November. It matters because both sides are escalating at once, and Pakistan's prime minister Shehbaz Sharif arrived in Tehran on 4 December as mediation efforts continue, Gulf News reported."
+  sources:
+  - {label: "AP (via News4Jax): Iran says 3 tankers have struck mines in Strait of Hormuz", url: "https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"}
+  - {label: "Gulf News: Iran reports more tanker blasts in Hormuz; Saudi Arabia intercepts Houthi missile", url: "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"}
+  - {label: "New York Times: Hormuz situation more chaotic than US officials acknowledge", url: "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html"}
+- date: '2026-12-03'
+  countries: [UKR, RUS, DEU]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russia hits a Kyiv shopping centre on the third straight day of daytime strikes, after attacks on 2 December killed 24 and damaged the National Opera"
+  summary: "A strike on the roof of a Kyiv shopping centre on the morning of 3 December killed four people and wounded 12, and another person was killed elsewhere in the capital, city officials said. The day before, Russian drones and missiles killed 24 people across Ukraine, 10 of them in Kyiv, where a drone blast next to the National Opera killed its 80-year-old double bassist Oleksandr Melnyk and blew out windows at the German embassy; Germany summoned Russia's ambassador. It matters because Russia has moved to daytime raids on central Kyiv as Ukraine runs short of interceptors, while Ukraine says it hit a refinery complex in Nizhnekamsk and Russia claimed 918 Ukrainian drones downed overnight."
+  sources:
+  - {label: "AP (via ABC News): Russia strikes a mall and other sites across Ukraine, killing 5 civilians", url: "https://abcnews.com/Business/wireStory/straight-day-russian-daylight-strikes-kills-4-kyiv-138625910"}
+  - {label: "RFE/RL: Russia pounds Kyiv for third straight day, killing at least 5 in shopping mall strike", url: "https://www.rferl.org/a/ukraine-russia-war-deadly-attack-kyiv/33912852.html"}
+  - {label: "Ukrainska Pravda: Russian strikes kill 24 across Ukraine, including 10 in Kyiv", url: "https://www.pravda.com.ua/eng/news/2026/12/02/8065730"}
+  - {label: "BBC: German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine", url: "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"}
+  - {label: "France 24 (AFP): Man 'on fire', deadly strike shocks Ukraine's National Opera", url: "https://www.france24.com/en/live-news/20261203-man-on-fire-deadly-strike-shocks-ukraine-s-national-opera"}
+- date: '2026-12-03'
+  countries: [SAU, SYR, YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthi strike on a Saudi naval base kills Syria's navy commander and three other officers, Syrian officials say"
+  summary: "Syria's defence minister announced the deaths of four officers, led by navy commander Mohammed al-Saud, during what Damascus and Riyadh called a joint training exercise at a Saudi naval base, and Saudi Arabia set up a joint inquiry into an 'accident'; four Syrian officials told Reuters a Houthi strike killed them, and a Houthi adviser told AFP the group hit camps in Jazan and Asir housing Syrian troops. Hours earlier, debris from a Houthi cruise missile intercepted over Riyadh tore into an office tower in central Olaya, wounding four, the first strike to hit the capital's centre. It matters because Syria, Pakistan and Egypt are now sending forces to Saudi Arabia, drawing them into the Yemen war."
+  sources:
+  - {label: "BBC: Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack", url: "https://www.bbc.com/news/articles/cmwy8161dg59o"}
+  - {label: "Jerusalem Post (Reuters): Houthi strike kills senior Syrian military officers in Saudi Arabia", url: "https://www.jpost.com/middle-east/article-917028"}
+  - {label: "Devdiscourse (Reuters): Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say", url: "https://www.devdiscourse.com/article/international/4016080-houthi-strike-kills-syrian-officers-deployed-in-saudi-mission-syrian-officials-say"}
+  - {label: "France 24 (AFP): Attack hits centre of Saudi capital for first time in Houthi war", url: "https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war"}
+  - {label: "Middle East Eye: Why was Syria's navy chief in Saudi Arabia?", url: "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war"}
+- date: '2026-12-03'
+  countries: [ETH]
+  category: political
+  headline: "Ethiopia's parliament approves constitutional changes that will make Abiy Ahmed president with executive powers from April 2027"
+  summary: "In a joint session, the House of Peoples' Representatives and the House of Federation ratified amendments from the national dialogue that merge the head of state and head of government into one presidency with a six-year term, renewable once; Reuters says Abiy will be sworn in as president on 9 April 2027, when President Taye Atske Selassie's term ends. The package also partly liberalises land ownership and adds official working languages, and Abiy has said the secession clause in Article 39 should change, though the full text has not been published. It matters because critics say it concentrates power after a June election marred by a crackdown on the opposition and media, and Tigray, where war resumed in September, took no part in approving it."
+  sources:
+  - {label: "CNBC Africa (Reuters): Ethiopia's Prime Minister Abiy to become president following constitutional changes", url: "https://www.cnbcafrica.com/2026/ethiopias-prime-minister-abiy-to-become-president-following-constitutional-changes"}
+  - {label: "ENA: House of People's Representatives, House of Federation announce ratification of constitutional amendments", url: "https://www.ena.et/web/eng/w/eng_10027663"}
+  - {label: "Addis Standard: Constitutional amendment makes Abiy President, merging head of state and government offices", url: "https://addisstandard.com/constitutional-amendment-makes-abiy-president-merging-head-of-state-and-government-offices-under-six-year-term/"}
+  - {label: "allAfrica (Addis Standard): Amendment approved after rules interpreted to exclude Tigray", url: "https://allafrica.com/stories/202612030365.html"}
+  - {label: "Garowe Online (AFP): Ethiopia paves way for PM Abiy Ahmed to become powerful president", url: "https://www.garoweonline.com/en/news/somalia/ethiopia-paves-way-for-pm-abiy-ahmed-to-become-powerful-president"}
+- date: '2026-12-03'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Six of Bennett's MPs break with him to negotiate directly with Eisenkot after he refuses a government that relies on the Joint List"
+  summary: "Bennett said on 2 December he would not sit in a government that depends on the Arab-led Joint List, which he said 'identifies with our enemies'; by the next day the six other MPs in his faction had split from him and opened talks with Eisenkot themselves. Haaretz reported that United Torah Judaism had reached a deal with Eisenkot's Yashar on military service for the ultra-Orthodox, pending its rabbis' approval, which could give Eisenkot a narrow majority with UTJ and the United Arab List. It matters because Eisenkot's mandate runs out on 6 December unless President Herzog grants him 14 more days, after which Netanyahu could get a turn."
+  sources:
+  - {label: "Al Jazeera: Bennett's party dumps him, what it means for Eisenkot and Israel government talks", url: "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks"}
+  - {label: "Middle East Eye: Gadi Eisenkot may ask Israeli president for more time to form new government", url: "https://www.middleeasteye.net/news/gadi-eisenkot-may-ask-israeli-president-more-time-forming-new-government"}
+  - {label: "Haaretz: Eisenkot and ultra-Orthodox party reach deal pending rabbis' approval", url: "https://www.haaretz.com/israel-news/israel-politics/2026-12-03/ty-article/.premium/eisenkot-and-ultra-orthodox-party-reach-deal-pending-rabbis-approval/000001a2-3aa4-d609-a5fa-bebd3ebf0000"}
+  - {label: "Morning Star: Six Israeli MPs dump Bennett's party to enter talks with Eisenkot", url: "https://morningstaronline.co.uk/article/six-israeli-mps-dump-bennets-party-enter-talks-eisenkot"}
+- date: '2026-12-03'
+  countries: [VEN, ESP]
+  category: political
+  good: true
+  headline: "Edmundo González returns to Venezuela after 27 months in exile and is met by María Corina Machado"
+  summary: "The opposition's 2024 presidential candidate, whom the US and others recognised as the winner of that election, landed at Maiquetía on a commercial flight from Madrid on the evening of 3 December and passed immigration without being detained, although the 2024 arrest warrant against him has not been formally withdrawn. Machado, who returned on 25 October, greeted him with a crowd chanting 'presidente'. It matters because it comes 11 months after US forces captured Maduro, as government and opposition negotiators try to agree on a new supreme court and electoral council, and the opposition presses for elections in 2027."
+  sources:
+  - {label: "UOL (Reuters): Venezuelan opposition leader González heads home from Spain", url: "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/03/lider-da-oposicao-venezuelana-gonzalezvolta-para-casa-vindo-da-espanha.amp.htm"}
+  - {label: "Infobae (EFE): Edmundo González Urrutia regresa a Venezuela luego de más de dos años en el exilio", url: "https://www.infobae.com/america/agencias/2026/12/04/edmundo-gonzalez-urrutia-regresa-a-venezuela-luego-de-mas-de-dos-anos-en-el-exilio"}
+  - {label: "CiberCuba: Edmundo González lands in Venezuela after more than two years of exile", url: "https://en.cibercuba.com/noticias/2026-12-04-u1-e208574-s27061-nid347343-edmundo-gonzalez-aterriza-venezuela-tras-dos-anos"}
+- date: '2026-12-03'
+  countries: [PSE, ISR, USA]
+  category: military
+  conflict: israel-hamas-gaza
+  headline: "Stabilisation force commander says about 500 troops could deploy to Gaza within 60 days, at a base in Israeli-held Rafah"
+  summary: "US General Jasper Jeffers, who leads the Board of Peace's International Stabilization Force, said roughly 500 personnel could deploy within 60 days to a base in the Rafah area, which the Israeli army controls, to 'establish security and control and facilitate demilitarization'. Agreements with Morocco, Kosovo and Albania are in place, but how the force will work alongside Israeli troops is still unclear. It matters because the force is central to the ceasefire plan and has not yet deployed more than a year in, while Reuters reports settlers have already returned to West Bank outposts the army razed on 2 December."
+  sources:
+  - {label: "PBS (AP): US general says 500 troops could deploy to Gaza within 60 days", url: "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"}
+  - {label: "Reuters: Foreign peacekeepers to deploy in Gaza within 60 days, commander says", url: "https://www.reuters.com/world/europe/foreign-peacekeepers-deploy-gaza-within-60-days-commander-says-2026-12-03/"}
+  - {label: "Gulf News: US troops may deploy to Gaza within 60 days (live updates)", url: "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"}
+  - {label: "Reuters: Settlers return to West Bank outposts after Israeli raid", url: "https://www.reuters.com/world/middle-east/settlers-return-west-bank-outposts-after-israeli-raid-2026-12-03/"}
+- date: '2026-12-03'
+  countries: [LBN]
+  category: political
+  headline: "Aoun rebukes Hezbollah's street protests after its supporters clash with troops outside the government headquarters"
+  summary: "Protesters threw stones, fireworks and Molotov cocktails at soldiers guarding the Grand Serail late on 2 December and blocked roads across Beirut, after the cabinet referred the case of half a tonne of Hezbollah explosives seized at Dahr al-Baidar to the Judicial Council; a soldier was killed by a car on the airport road on 1 December, and the army said it arrested seven people. President Joseph Aoun asked 'what is the purpose of these street protests?' and Hezbollah called for rallies at mosques after Friday prayers. It matters because it is the sharpest street confrontation yet between the state and Hezbollah over the push to disarm it."
+  sources:
+  - {label: "Al Arabiya (AFP): Lebanese president slams Hezbollah street protests", url: "https://english.alarabiya.net/News/middle-east/2026/12/03/lebanese-president-slams-hezbollah-street-protests"}
+  - {label: "A News (Anadolu): Clashes erupt between Lebanese army, Hezbollah supporters in Beirut", url: "https://www.anews.com.tr/middle-east/2026/12/03/clashes-erupt-between-lebanese-army-hezbollah-supporters-in-beirut"}
+  - {label: "Arab News: Aoun urges calm after Hezbollah protests disrupt Beirut", url: "http://www.arabnews.com/middle-east/aoun-urges-calm-after-hezbollah-protests-disrupt-beirut-3015084"}
+  - {label: "L'Orient Today: Aoun stresses need to preserve 'the authority of institutions'", url: "https://today.lorientlejour.com/article/1556343/aoun-stresses-need-to-preserve-the-authority-of-institutions-after-hezbollah-protests.html"}
+- date: '2026-12-02'
+  countries: [IDN]
+  category: political
+  headline: "At least 17 killed as mobs burn homes and shops across Indonesia's Papua after independence anniversary protests"
+  summary: "Police said attackers torched buildings in Jayapura after midnight, killing six including a police officer, and 11 bodies, six of them children, were found in about 40 burned shops in Paniai regency; four more people were reported killed in an attack in Kenyam, Nduga. The violence followed 1 December rallies marking the 1961 independence declaration, a false report that Papuan students had been killed at a dormitory in Kendari, and a military raid in Paniai that the army says killed five rebels and the West Papua National Liberation Army says killed four civilians. It matters because the rebels said the dead were migrants and threatened more killings, and Prabowo has ordered security restored."
+  sources:
+  - {label: "AP: 17 dead in Indonesia's Papua region after clashes", url: "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe"}
+  - {label: "The Diplomat: 17 killed in clashes in Indonesia's Papua region following independence protests", url: "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests"}
+  - {label: "Kompas: Government says 7 dead, 22 injured in Kendari and Jayapura riots", url: "http://go.kompas.com/read/2026/12/02/151433174/government-7-dead-22-injured-due-to-riots-in-kendari-and-jayapura"}
+- date: '2026-12-01'
+  countries: [BGD, IND]
+  category: political
+  headline: "Sheikh Hasina puts off her 16 December return to Bangladesh and says she will go back before the end of the month"
+  summary: "In an audio call with supporters in New York, the deposed prime minister said she could not get tickets for 16 December and would return any day before 31 December; a political aide to Prime Minister Tarique Rahman said she would be arrested on arrival and executed under her death sentence. It matters because her announced return has been met with a mass police crackdown on her Awami League and a wave of bombings and arson, and India is still weighing Bangladesh's extradition request."
+  sources:
+  - {label: "Hindustan Times: Sheikh Hasina defers Bangladesh return, says couldn't get flight tickets", url: "https://www.hindustantimes.com/world-news/bangladesh-sheikh-hasina-return-december-date-awami-league-india-execution-death-sentence-latest-news-101796264990359.html"}
+  - {label: "Rediff (PTI): Sheikh Hasina delays return amid live execution threat", url: "https://m.rediff.com/news/report/sheikh-hasina-delays-return-amid-live-execution-threat/20261203.htm"}
+- date: '2026-12-02'
+  countries: [USA, SYR, TUR, JOR]
+  category: diplomatic
+  headline: "Trump declares Syria eligible for US military aid, as Syria reopens its embassy in Ankara after 14 years"
+  summary: "A presidential determination signed on 20 November and published in the Federal Register on 2 December makes Syria eligible for US military assistance, defence equipment and services under the Foreign Assistance Act and Arms Export Control Act, and Damascus welcomed it. The same day Foreign Minister Asaad al-Shaibani reopened Syria's embassy in Ankara, and Turkey, Syria and Jordan agreed in Damascus to restore links on the old Hejaz Railway. It matters because it is the furthest step yet in Washington's turn toward Ahmad al-Sharaa's government."
+  sources:
+  - {label: "Anadolu: Morning Briefing, 3 December 2026", url: "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"}
 - date: '2026-12-02'
   countries: [UKR, RUS]
   category: military
@@ -5365,6 +5476,15 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-05'
+  countries: [GMB]
+  event: "The Gambia's presidential election, in which Adama Barrow seeks a third term against Ousainou Darboe, Talib Bensouda and others"
+- date: '2026-12-14'
+  countries: [USA]
+  event: "G20 leaders' summit at Trump National Doral near Miami (14 to 15 December), with South Africa not invited"
+- date: '2026-12-06'
+  countries: [ISR]
+  event: "Gadi Eisenkot's mandate to form a government expires unless President Herzog grants a 14-day extension"
 - date: '2026-12-07'
   countries: [ISR]
   event: "Possible Knesset confidence vote and swearing-in of Gadi Eisenkot's government, if he tells President Herzog by 6 December that he has formed one"

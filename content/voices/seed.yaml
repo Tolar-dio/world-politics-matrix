@@ -125,10 +125,18 @@ NZL:
   abroad:
     - {date: "2026-11-27", who: "Al Jazeera", text: "Framed the result as setting up tricky talks for the conservative incumbent, with Opportunity's seven seats positioned as kingmaker.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/27/new-zealand-election-results-set-up-tricky-talks-for-conservative-incumbent"}
 
+LBN:
+  leader:
+    - {date: "2026-12-03", who: "Joseph Aoun, president, on Hezbollah's street protests", text: "“Lebanon belongs to all of us, not to a single community, camp or party.” And: “What is the purpose of these street protests?”", source: "Al Arabiya (AFP)", url: "https://english.alarabiya.net/News/middle-east/2026/12/03/lebanese-president-slams-hezbollah-street-protests"}
+  press:
+    - {date: "2026-12-02", who: "L'Orient Today", text: "Led with Aoun praising the army's handling of the protests and stressing 'the authority of institutions', a day after a soldier was killed on the airport road.", source: "L'Orient Today", url: "https://today.lorientlejour.com/article/1556343/aoun-stresses-need-to-preserve-the-authority-of-institutions-after-hezbollah-protests.html"}
+
 ETH:
   leader:
+    - {date: "2026-12-03", who: "Abiy Ahmed, prime minister, after parliament ratified the constitutional amendments", text: "“This does not mean, however, that the Constitution has reached its final stage of amendment.”", source: "ENA", url: "https://www.ena.et/web/eng/w/eng_10026478"}
     - {date: "2026-11-26", who: "Abiy Ahmed, prime minister, addressing parliament", text: "To Eritrea: “What do we want from the Eritrean government? Two things. First, stop arming Ethiopia’s enemies, being a supply line, and cooperating with Ethiopia’s enemies. Second, let us work together for shared development in every sphere.” On the Red Sea: “we will not wage an invasion. Invasion is not needed; we want it peacefully and through dialogue.”", source: "Addis Standard", url: "https://addisstandard.com/stop-arming-ethiopias-enemies-abiy-tells-eritrea-says-addis-abeba-seeks-red-sea-access-through-dialogue/"}
   press:
+    - {date: "2026-12-03", who: "Addis Standard", text: "Led its analysis with doubts over the amendment's validity and inclusiveness, noting that the Council of Constitutional Inquiry interpreted the rules so that Tigray, which has no functioning regional council, was left out of the approval.", source: "Addis Standard via allAfrica", url: "https://allafrica.com/stories/202612030365.html"}
     - {date: "2026-11-27", who: "Addis Standard", text: "Led with Asmara's rebuttal: Eritrea's foreign ministry accused Ethiopia of using maritime diplomacy to “camouflage its irredentist ambitions”, a day after Abiy told parliament he would seek Red Sea access only through dialogue.", source: "Addis Standard", url: "https://addisstandard.com/eritrea-accuses-ethiopia-of-using-maritime-diplomacy-to-camouflage-its-irredentist-ambitions/"}
   abroad:
     - {date: "2026-11-26", who: "bne IntelliNews", text: "Framed the speech as Abiy accusing Eritrea of arming rebels and warning of consequences as troops mass on the border, a sign of how sharply relations between the neighbours have deteriorated.", source: "bne IntelliNews", url: "https://www.intellinews.com/ethiopia-s-abiy-accuses-eritrea-of-arming-rebels-warns-of-consequences-as-border-troops-mass-488766"}

@@ -38,12 +38,15 @@ BGD:
   society: >-
     Bangladesh is the world's second-largest garment exporter, and millions of women work in its factories. Microcredit and NGOs helped cut poverty sharply. It is one of the most densely populated countries on Earth and among the most exposed to floods, cyclones and sea-level rise. It hosts about a million Rohingya refugees from Myanmar.
   update: >-
-    Sheikh Hasina, sentenced to death in absentia, says she will return from India on 16 December,
-    Victory Day. The government says she will be arrested on arrival and has asked India to
-    extradite her. Bomb blasts and arson blamed on her banned Awami League have hit many districts,
-    and paramilitary troops were deployed nationwide on 18 November.
-  update_date: 2026-11-24
+    Sheikh Hasina, sentenced to death in absentia, said on 1 December she would not return from
+    India on 16 December as announced but would come back before 31 December. The government of
+    Prime Minister Tarique Rahman says she will be arrested on arrival and has asked India to
+    extradite her. Police say they arrested 11,772 Awami League members in November, bomb blasts and
+    arson blamed on her banned party have hit many districts, and paramilitary troops have been
+    deployed nationwide since 18 November.
+  update_date: "2026-12-03"
   sources_extra:
+    - {label: "Hindustan Times: Sheikh Hasina defers Bangladesh return", url: "https://www.hindustantimes.com/world-news/bangladesh-sheikh-hasina-return-december-date-awami-league-india-execution-death-sentence-latest-news-101796264990359.html"}
     - {label: "AP: Bangladesh's ousted leader Sheikh Hasina plans to return from exile", url: "https://apnews.com/article/bangladesh-sheikh-hasina-exile-india-1c668d190907b8ff9c041427fd25c8cb"}
     - {label: "Reuters: Bangladesh vows to arrest Hasina if she returns from India", url: "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/bangladesh-vows-arrest-hasina-if-she-returns-india-2026-11-23/"}
     - {label: "Gulf News (AFP): Ex-Bangladesh PM Hasina to return home despite threat of death", url: "https://gulfnews.com/world/asia/ex-bangladesh-pm-hasina-to-return-home-despite-threat-of-death-2-1.500748778"}
@@ -155,20 +158,21 @@ IDN:
     Fuel price rises triggered by the Iran war brought students back onto the streets against Prabowo Subianto, whose free school meals programme has become a lightning rod.
   tags: [World's largest Muslim population, Nickel boom, Archipelago of 17,000 islands, Ex-general president]
   update: >-
-    On 12 November Vice President Gibran Rakabuming Raka, son of former president Joko Widodo,
-    resigned after the Constitutional Court and Supreme Court ruled in October that his school
-    credentials did not meet the requirements to run, and hours before the House was to take up an
-    impeachment petition signed by more than 120 lawmakers. Prabowo accepted the resignation; the
-    post stays vacant until the People's Consultative Assembly picks a successor from two
-    presidential nominees: on 23 November Prabowo nominated cabinet ministers Andi Amran Sulaiman
-    and Sugiono, and the assembly will vote on 11 December. Earlier, on 3 November, police arrested
-    Prabowo's chief of staff and former police chief Listyo Sigit Prabowo on suspicion of
-    wiretapping the president.
-  update_date: 2026-11-25
+    On 2 December mobs burned homes and shops across Papua after rallies marking the 1961
+    independence declaration, killing at least 17 people in Jayapura and Paniai, police said, and
+    Prabowo ordered security forces to restore order; the West Papua National Liberation Army called
+    the dead migrants and threatened more attacks. On 12 November Vice President Gibran Rakabuming
+    Raka, son of former president Joko Widodo, resigned after the courts ruled his school
+    credentials did not meet the requirements to run; the People's Consultative Assembly will choose
+    a successor on 11 December from Prabowo's nominees, cabinet ministers Andi Amran Sulaiman and
+    Sugiono.
+  update_date: "2026-12-03"
   holders: >-
     President Prabowo Subianto, since October 2024; the vice presidency is vacant since Gibran
     Rakabuming Raka resigned on 12 November 2026.
   sources_extra:
+    - {label: "AP: 17 dead in Indonesia's Papua region after clashes", url: "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe"}
+    - {label: "The Diplomat: 17 killed in clashes in Indonesia's Papua region", url: "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests"}
     - {label: "Cabinet Secretariat of Indonesia: President Prabowo Subianto submits two vice presidential nominees to MPR", url: "https://setkab.go.id/en/president-prabowo-subianto-submits-two-vice-presidential-nominees-to-mpr/"}
     - {label: "Bloomberg: Prabowo names Amran Sulaiman, Sugiono nominees for Indonesia VP", url: "https://www.bloomberg.com/news/articles/2026-11-23/prabowo-names-amran-sulaiman-sugiono-nominees-for-indonesia-vp"}
     - {label: "Al Jazeera: Indonesian president's chief of staff dismissed over alleged wiretapping", url: "https://www.aljazeera.com/news/2026/11/4/indonesian-presidents-chief-of-staff-dismissed-over-alleged"}

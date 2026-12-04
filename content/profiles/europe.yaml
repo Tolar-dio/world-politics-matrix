@@ -121,12 +121,17 @@ AZE:
   society: >-
     Oil and gas exports, including a pipeline to Europe, fund the state. Aliyev succeeded his father Heydar in 2003, and his wife is first vice-president. Independent journalists and activists are routinely jailed. The 2020 war and 2023 offensive returned Nagorno-Karabakh to Azerbaijan, and its ethnic Armenian population fled.
   update: >-
-    Baku welcomed Armenia's launch of construction on the US-backed TRIPP corridor on 23 November.
-    It sits on a joint working group with Armenia and the United States and expects its own road and
-    rail links to the route to be ready by early 2027. Aliyev still will not sign the peace treaty
-    until Armenia adopts a new constitution.
-  update_date: 2026-11-24
+    On 1 December Ilham Aliyev was received at the White House, where he and Donald Trump signed a
+    Comprehensive Strategic Partnership Charter and deals on defence, AI and energy, and Trump
+    signed a determination 'permanently lifting' Section 907 of the 1992 Freedom Support Act, which
+    barred direct US aid to Azerbaijan; because Section 907 is a law passed by Congress, the legal
+    effect is unclear. Baku welcomed Armenia's start of construction on the US-backed TRIPP corridor
+    on 23 November and expects its own links to the route by early 2027, but Aliyev still will not
+    sign the peace treaty until Armenia adopts a new constitution.
+  update_date: "2026-12-01"
   sources_extra:
+    - {label: "Euronews: Trump and Aliyev sign Strategic Charter as US ends 34-year restrictions on Azerbaijan", url: "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan"}
+    - {label: "OC Media: Aliyev and Trump meet in the White House", url: "https://oc-media.org/aliyev-and-trump-meet-in-the-white-house-sign-agreements-on-defence-ai-and-energy-cooperation/"}
     - {label: "Euronews: US and Armenia launch Trump-backed regional transit route as Baku welcomes move", url: "https://www.euronews.com/2026/11/24/us-and-armenia-launch-trump-backed-regional-transit-route-as-baku-welcomes-move"}
     - {label: "bne IntelliNews: Armenia launches US-backed TRIPP corridor", url: "https://www.intellinews.com/armenia-launches-us-backed-tripp-corridor-487636?source=azerbaijan"}
 

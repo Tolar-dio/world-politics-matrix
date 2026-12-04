@@ -510,15 +510,18 @@ ETH:
   society: >-
     With some 135 million people, Ethiopia is Africa's second most populous country. State-led growth built roads, industrial parks and the Grand Ethiopian Renaissance Dam on the Blue Nile, inaugurated in 2025 over Egypt's objections. The 2020 to 2022 Tigray war killed hundreds of thousands. Inflation and a 2024 currency float have squeezed households.
   update: >-
-    The Tigray war has moved to the Eritrean border. After Eritrean troops retook the border town of
-    Badme in mid-November, federal forces and the allied Tigray Peace Force advanced on nearby villages
-    and, according to the conflict monitor ACLED, took Gual Gemhalo on 26 November after overnight
-    fighting with Eritrean and Tigrayan forces. Both countries are massing troops along the frontier.
-    Abiy Ahmed told parliament on 26 November that Eritrea must stop arming Ethiopia's enemies, while
-    saying Ethiopia would not invade for sea access, and Eritrea told UN officials the same day that
-    Ethiopia was preparing 'a massive war of aggression'.
-  update_date: 2026-11-28
+    On 3 December both houses of parliament ratified constitutional amendments from the national
+    dialogue that merge the offices of prime minister and president into a single presidency with a
+    six-year term, renewable once; Reuters reports Abiy Ahmed will be sworn in as president on 9
+    April 2027, when President Taye Atske Selassie's term ends. The package also partly liberalises
+    land ownership and adds official working languages, but its full text has not been published,
+    and Tigray took no part in the approval. On the northern front, federal forces and the allied
+    Tigray Peace Force took Gual Gemhalo near Badme from Eritrean and Tigrayan forces on 26
+    November, according to ACLED, and both countries are massing troops along the border.
+  update_date: "2026-12-03"
   sources_extra:
+    - {label: "CNBC Africa (Reuters): Ethiopia's Prime Minister Abiy to become president following constitutional changes", url: "https://www.cnbcafrica.com/2026/ethiopias-prime-minister-abiy-to-become-president-following-constitutional-changes"}
+    - {label: "Addis Standard: Constitutional amendment makes Abiy President", url: "https://addisstandard.com/constitutional-amendment-makes-abiy-president-merging-head-of-state-and-government-offices-under-six-year-term/"}
     - {label: "ACLED: Conflict in Ethiopia", url: "https://acleddata.com/country/conflict-ethiopia"}
     - {label: "Addis Standard: 'Stop arming Ethiopia's enemies', Abiy tells Eritrea", url: "https://addisstandard.com/stop-arming-ethiopias-enemies-abiy-tells-eritrea-says-addis-abeba-seeks-red-sea-access-through-dialogue/"}
     - {label: "Dawan Africa: Eritrea tells UN Ethiopia planning 'massive war' for sea access", url: "https://www.dawan.africa/news/eritrea-tells-un-ethiopia-planning-massive-war-for-sea-access-urges-pressure"}
