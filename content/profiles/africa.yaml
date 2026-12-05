@@ -266,20 +266,23 @@ TCD:
   system: presidential
   system_note: A military ruler turned elected president in 2024.
   snapshot: >-
-    A Sahel state ruled by Mahamat Déby, who took over when his father was killed in 2021, jailed his main rival and broke a long military alliance with France.
+    A Sahel state ruled by Mahamat Déby, who took over when his father was killed in 2021, jailed and then pardoned his main rival and broke a long military alliance with France.
   tags: [Déby dynasty, Sudan war spillover, Oil exporter, French troops gone]
   culture: >-
     Chad has more than 120 languages, with French and Arabic official and Chadian Arabic the everyday lingua franca. The north is Muslim and largely desert, home to Tubu and Arab nomads; the south is greener, more Christian and agricultural. Lake Chad, once one of Africa's largest lakes, has shrunk dramatically since the 1960s, and its shores support fishing and herding communities across four countries.
   society: >-
     Oil revenue since 2003 has done little to reduce deep poverty. Chad hosts well over a million refugees, most of them from Sudan's Darfur, in camps along the eastern border. Clashes between herders and farmers are frequent. The army is the backbone of power, built around the Zaghawa clan of the Déby family.
   baseline: >-
-    After Idriss Déby was killed fighting rebels in 2021, the army installed his son Mahamat. He won a 2024 election that the opposition called rigged and ended the defence pact with France, whose last troops left in January 2025. Opposition leader and former prime minister Succès Masra was sentenced in 2025 to 20 years in prison. A 2025 constitutional change lengthened presidential terms and removed limits.
+    After Idriss Déby was killed fighting rebels in 2021, the army installed his son Mahamat. He won a 2024 election that the opposition called rigged and ended the defence pact with France, whose last troops left in January 2025. Opposition leader and former prime minister Succès Masra was sentenced in 2025 to 20 years in prison; in August 2026 Déby pardoned and freed him and eight other opposition leaders, but their convictions stand, which bars them from elections. A 2025 constitutional change lengthened presidential terms and removed limits.
   leaders: {state: "President Mahamat Idriss Déby, since 2021", gov: "Prime Minister Allamaye Halina"}
   power: >-
     A presidential republic. A 2025 constitutional change lengthened presidential terms to seven
     years with no limit; the president appoints the prime minister, and the army, built around the
     Déby family's Zaghawa clan, is the backbone of power.
   story: steady
+  sources:
+    - {label: "Reuters: Chad's president pardons main rival and opposition leader in jail (14 Aug 2026)", url: "https://www.reuters.com/world/chads-president-pardons-main-rival-opposition-leader-jail-2026-08-14"}
+    - {label: "France 24: Chadian President Déby pardons jailed main rival and 8 opposition leaders", url: "https://www.france24.com/en/africa/20260814-chadian-president-d%C3%A9by-pardons-jailed-main-rival-and-8-opposition-leaders"}
 
 COM:
   pop: 0.88
@@ -573,7 +576,7 @@ GMB:
   society: >-
     Tourism, groundnuts and remittances drive the economy, and many young Gambians attempt the dangerous "back way" to Europe. Unemployment is high. A truth commission documented the killings and torture of Yahya Jammeh's 22-year rule, and a special court with ECOWAS is being set up to try abuses.
   baseline: >-
-    Adama Barrow defeated the dictator Yahya Jammeh in 2016; Jammeh left for exile only after a regional military intervention. Barrow won again in 2021 after breaking with the coalition that had backed him on a promise to serve three years. He is running for a third term in December 2026, and several opposition parties have united behind a single challenger.
+    Adama Barrow defeated the dictator Yahya Jammeh in 2016; Jammeh left for exile only after a regional military intervention. Barrow won again in 2021 after breaking with the coalition that had backed him on a promise to serve three years. He is running for a third term in December 2026, and several opposition parties have united behind a single challenger. Gambians voted on 5 December by dropping marbles into candidates' drums, choosing among seven candidates with about 1.15 million registered; whoever gets the most votes wins, with no run-off, and results are expected on 6 December.
   leaders: {state: "President Adama Barrow, since 2017", gov: "The president heads the government"}
   power: >-
     A presidential republic. The president is directly elected by simple plurality for five-year
@@ -582,6 +585,7 @@ GMB:
   story: election
   sources:
     - {label: "Dakaractu: election date and Barrow's candidacy", url: "https://www.dakaractu.com/%E2%80%8BGambie-presidentielle-le-5-decembre-2026-le-president-Barrow-candidat-a-un-3e-mandat_a265765.html"}
+    - {label: "AP (via ABC News): Gambians are voting with marbles for the next president", url: "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"}
 
 GHA:
   pop: 35.1

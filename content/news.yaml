@@ -1,5 +1,131 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-05'
+  countries: [GMB]
+  category: political
+  headline: "Gambians vote with marbles as Adama Barrow seeks a third term against six challengers"
+  summary: "Polls opened at 8am on 5 December at 1,773 polling stations for about 1.15 million registered voters, who drop a marble into a drum bearing their candidate's picture; the main rivals are Barrow of the National People's Party, his former vice president Ousainou Darboe of the United Democratic Party and Talib Bensouda of the UNITE party. There is no run-off, so the candidate with the most votes wins, and results are expected on 6 December. It matters because it is the first presidential vote since parliament rejected a constitution with a two-term limit, and observers fear some strongholds may reject the result after a clash between Barrow's motorcade and opposition supporters on 30 November injured several people."
+  sources:
+  - {label: "AP (via ABC News): Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term", url: "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"}
+  - {label: "Al Jazeera: The Gambia votes for new president with incumbent Barrow leading in polls", url: "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"}
+  - {label: "Commonwealth Secretariat: Marble voting begins in The Gambia as Commonwealth teams observe presidential polls", url: "https://thecommonwealth.org/news/marble-voting-begins-gambia-commonwealth-teams-observe-presidential-polls"}
+- date: '2026-12-04'
+  countries: [USA, IRN, OMN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "US F-16 goes down near the Strait of Hormuz and its pilot is rescued by a drone boat; Iran claims friendly fire"
+  summary: "CENTCOM said it rescued an Air Force F-16 pilot after an emergency ejection near the coast of Oman and that the cause was under investigation; the pilot spent less than an hour in the water before an unmanned Saronic Corsair boat and a rescue team picked him up, US media reported. Trump said the jet 'could have been hit' or had a mechanical fault, and US officials told CBS News and the Washington Post a surface-to-air missile was the likely cause, while Iran's military command said another US F-16 shot it down by mistake, after the Mehr agency had earlier claimed Iranian air defences shot it down. It matters because a confirmed Iranian shoot-down could bring US retaliation as Pakistan and Qatar try to revive a ceasefire."
+  sources:
+  - {label: "Al Arabiya (AFP): Trump says pilot rescued after F-16 lost near Iran", url: "https://english.alarabiya.net/News/middle-east/2026/12/05/trump-says-pilot-rescued-after-f16-lost-near-iran"}
+  - {label: "KESQ (CNN): Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire", url: "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/05/pilot-rescued-after-us-fighter-jet-went-down-near-strait-of-hormuz-sources-say/"}
+  - {label: "Iran International: US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat", url: "https://www.iranintl.com/en/202612053805"}
+- date: '2026-12-04'
+  countries: [PAK, AUS, CAN]
+  category: military
+  conflict: pakistan-insurgencies
+  headline: "Baloch militants storm a camp at the Reko Diq gold and copper project and take foreign hostages"
+  summary: "Gunmen attacked a camp at the Barrick-run Reko Diq project in Balochistan's Chagai district on 4 December; by the next day security forces had freed more than 950 people, four civilians, a member of the security forces and three attackers had been killed, and about two dozen hostages, including two Australians, were still held, chief minister Sarfraz Bugti said. The Balochistan Liberation Front claimed the attack and asked the Red Cross to arrange an exchange, while the government blamed the Baloch Liberation Army and called it an Indian proxy, which India denies. It matters because Reko Diq is one of the world's largest undeveloped copper-gold deposits and Pakistan's flagship mining investment, which Barrick had already slowed over security."
+  sources:
+  - {label: "AP (via ABC27): Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage", url: "https://www.abc27.com/international/ap-australia-says-at-least-2-citizens-are-among-the-hostages-at-a-mining-project-in-pakistan/"}
+  - {label: "Reuters (via ARN News Centre): Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued", url: "https://www.arnnewscentre.ae/news/international/militants-kill-5-at-barricks-pakistan-gold-mine-foreign-hostages-held-950-rescued/"}
+  - {label: "Arab News: Militants attack Barrick gold mine in southwest Pakistan, take foreign hostages", url: "http://www.arabnews.com/world/militants-attack-barrick-gold-mine-in-southwest-pakistan-take-foreign-hostages-3015292"}
+- date: '2026-12-04'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Eisenkot rejects Netanyahu's new unity offer and vows to present a government next week, with or without a majority"
+  summary: "Netanyahu offered to freeze his judicial overhaul and set up a state commission of inquiry into 7 October under an agreed judge, on top of letting Eisenkot serve first in a rotation, and Eisenkot's Yashar called his conduct 'frantic and reckless'. Eisenkot, who consulted President Herzog, said he would form 'the broadest possible government next week' and, failing that, put a national emergency government to the Knesset and broaden it later, and go back to voters if he could not. It matters because his mandate runs out on 6 December unless Herzog extends it, and he is courting the ultra-Orthodox United Torah Judaism with a compromise on military service."
+  sources:
+  - {label: "France 24 (AFP): Eisenkot promises new Israel government next week, rejecting Netanyahu", url: "https://www.france24.com/en/live-news/20261204-eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu"}
+  - {label: "Jerusalem Post: Benjamin Netanyahu offers further concessions in exchange for unity government agreement", url: "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917119"}
+  - {label: "Euronews: Eisenkot promises new Israel government next week without Netanyahu", url: "http://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu"}
+- date: '2026-12-04'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian ballistic missiles kill two in Kyiv on a fourth straight day of attacks, and a drone damages Suspilne's head office"
+  summary: "Missiles and drones struck Kyiv from about 9.20pm, partly destroying six private houses in the Dniprovskyi district, killing two people and wounding at least 12, two of them seriously, city officials and the emergency service said; earlier a drone fell on central Kyiv, wounding four including a 15-year-old boy and blowing out windows and doors at public broadcaster Suspilne's head office in central Kyiv. A drone also killed two people and wounded 10, four of them children, in Kremenchuk. It matters because Prime Minister Serhii Koretskyi said Russian attacks had killed 14 people in Kyiv in two days, and Russia has stepped up strikes on the power grid as winter begins."
+  sources:
+  - {label: "Kyiv Post: 2 killed, 12 wounded in Russian ballistic attack on Kyiv", url: "https://www.kyivpost.com/post/92114"}
+  - {label: "Kyiv Independent: Russian ballistic missiles slam homes in Kyiv, killing at least 2", url: "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"}
+  - {label: "Ukrinform: Russian strike damages Suspilne central office in Kyiv", url: "https://www.ukrinform.net/rubric-ato/4191868-russian-strike-damages-suspilne-central-office-in-kyiv.html"}
+  - {label: "Interfax-Ukraine: Two killed, 10 injured, incl 4 children, as result of Russian UAV attack in Kremenchuk", url: "https://en.interfax.com.ua/news/general/1247410.html"}
+- date: '2026-12-04'
+  countries: [SWE]
+  category: political
+  headline: "Kristersson names his new Swedish cabinet, with Ebba Busch as foreign minister and the Centre Party back in government"
+  summary: "Presenting his statement of government policy to the Riksdag, Ulf Kristersson named 24 ministers from the Moderates, Christian Democrats, Liberals and Centre Party, a minority holding 136 of 349 seats. Christian Democrat leader Ebba Busch replaces Maria Malmer Stenergard at the foreign ministry, and Centre leader Elisabeth Thand Ringqvist becomes deputy prime minister and business minister, the party's first time in government since 2014; Elisabeth Svantesson keeps finance and Pål Jonson defence. It matters because the government will still need the Sweden Democrats' votes, and Busch warned that a Europe that fails to stand up for a free Ukraine means a more dangerous Europe."
+  sources:
+  - {label: "Government Offices of Sweden: Sweden's new Government", url: "https://government.se/press-releases/2026/12/261204-swedens-new-government"}
+  - {label: "Xinhua: Swedish PM unveils new gov't, outlines policy agenda", url: "https://english.news.cn/20261204/248d9fa88b4d43a994e8be965c293ef9/c.html"}
+  - {label: "DW: Sweden's Kristersson begins second term as prime minister", url: "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310"}
+  - {label: "SVT: Ebba Busch (KD) blir ny utrikesminister", url: "https://www.svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister"}
+  - {label: "Morgonbladet: Kristerssons regering har 25 ministrar, åtta är nya", url: "https://morgonbladet.se/politik/kristerssons-regering-har-25-ministrar-atta-ar-nya"}
+- date: '2026-12-04'
+  countries: [LBN]
+  category: political
+  headline: "Hezbollah's 'day of rage' brings clashes outside Beirut's government headquarters, and a senior official threatens to 'cut off the hand' against it"
+  summary: "On the fourth day of protests against the cabinet's referral of a Hezbollah explosives case to the Judicial Council, supporters rallied outside mosques after Friday prayers, blocked part of the airport road and threw stones and fireworks at troops near the Grand Serail, who answered with tear gas; the army said troops had been attacked overnight with gunfire, grenades and Molotov cocktails in Zoqaq al-Blat and on the airport road, with five soldiers wounded and 13 people detained. Senior official Wafiq Safa told a sit-in 'we will cut off the hand that reaches out to harm the men of Hezbollah and the resistance' and warned of surprises in the coming days, and Hezbollah leader Naim Qassem is due to speak on 5 December. It matters because the standoff is the biggest test yet of the state's drive to disarm the group."
+  sources:
+  - {label: "Al-Monitor (AFP): Hezbollah supporters, Lebanese troops face off in Beirut", url: "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-lebanese-troops-face-beirut"}
+  - {label: "Arab News: Hezbollah warns of 'surprises' as clashes with Lebanese army continue", url: "https://www.arabnews.com/middle-east/hezbollah-warns-of-surprises-as-clashes-with-lebanese-army-continue-3015207"}
+  - {label: "Türkiye Today: Lebanon protests turn violent as 5 soldiers injured, 13 detained in Beirut", url: "https://www.turkiyetoday.com/region/lebanon-protests-turn-violent-as-5-soldiers-injured-13-detained-in-beirut-3233847"}
+- date: '2026-12-04'
+  countries: [SYR, ISR]
+  category: military
+  conflict: israel-syria-southern-zone
+  headline: "Israeli helicopters and tanks kill at least four armed men near its zone in southern Syria, and Damascus reaffirms the truce"
+  summary: "The Israeli army said six armed men were spotted approaching its security zone in the Yarmouk Basin of Daraa province; they downed an Israeli drone and hit a helicopter with small-arms fire, causing light damage, before helicopters, tanks and artillery struck them. Defence Minister Israel Katz said at least four were killed and that Israel would not leave its security zones, and the army later said all six were killed. It matters because Syria said it was investigating, told the US and mediators it would prevent any breach that threatens the de-escalation, and is moving closer to Washington, which has just made it eligible for military aid."
+  sources:
+  - {label: "Al Jazeera: Israeli army kills at least four people near southern Syria buffer zone", url: "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone"}
+  - {label: "Jerusalem Post: IDF strikes, kills six armed terrorists spotted approaching southern Syria buffer zone", url: "https://www.jpost.com/israel-news/defense-news/article-917116"}
+- date: '2026-12-04'
+  countries: [IDN]
+  category: political
+  headline: "Death toll from riots in Indonesia's Papua rises to at least 62, police say, with more than 11,000 evacuated"
+  summary: "National police spokesperson Johnny Eddizon Isir said on 4 December that at least 62 people had been killed and 69 injured since the riots began on 1 December, among them residents, soldiers and police, and that more than 11,000 residents had been evacuated. About 1,900 police have been sent from outside Papua to restore order. It matters because the toll has more than tripled since the first reports, and the unrest began with a false rumour that Papuan students had been killed on Sulawesi during protests marking the 1961 independence declaration."
+  sources:
+  - {label: "bdnews24 (Reuters): At least 62 killed in Indonesia's Papua riots since Tuesday, police say", url: "https://bdnews24.com/world/south-east-asia/nypcwbsesy"}
+- date: '2026-12-03'
+  countries: [RUS]
+  category: military
+  headline: "Blast and fire at Russia's main nuclear weapons centre in Sarov kill five staff"
+  summary: "The Russian Federal Nuclear Centre (VNIIEF) said a powder charge spontaneously detonated on the evening of 3 December at a site making conventional ammunition, starting a fire that killed five workers from an experimental assembly section, and that there was no threat to facilities holding fissile material; emergency officials said radiation levels were normal. The centre and local authorities said it was not linked to Ukrainian drone attacks on the Nizhny Novgorod region that night, and the IAEA asked Moscow for details. It matters because VNIIEF designs Russia's nuclear warheads, and the cause has not been independently confirmed."
+  sources:
+  - {label: "Euronews: Munitions blast kills five at Russian nuclear research centre", url: "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff"}
+  - {label: "DW (Reuters, AFP): Explosion at Russian nuclear research center kills 5 employees", url: "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476"}
+  - {label: "Al Jazeera (Reuters): Five staff killed in fire 'incident' at Russian nuclear research centre", url: "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"}
+- date: '2026-12-03'
+  countries: [HTI, SLV]
+  category: military
+  conflict: haiti-gang-war
+  good: true
+  headline: "Haitian forces and Salvadoran troops retake a power plant and the coast guard base in gang-held Carrefour"
+  summary: "In a sea landing that began on 2 December, Haitian police, the coast guard and the government drone task force, with Salvadoran soldiers, secured the Carrefour power plant and the Amiral Killick coast guard base in a suburb on the main road south that a gang led by Krisla has held for more than two years, El Salvador's President Nayib Bukele said; Reuters verified the location of his video. Haiti's army also said it retook the National Penitentiary, the country's largest prison, more than two years after gangs stormed it. It matters because it is the first big territorial gain for the 2,500 Salvadoran troops, though Bukele gave no casualty figures and Prime Minister Alix Didier Fils-Aimé said the next task is holding the ground."
+  sources:
+  - {label: "Reuters (via Internazionale): Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs"}
+  - {label: "Al Jazeera: Salvadoran troops in Haiti seize critical infrastructure from gangs", url: "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"}
+  - {label: "Infobae: Las fuerzas haitianas y salvadoreñas recuperaron la central eléctrica y la base costera de Carrefour", url: "https://www.infobae.com/america/america-latina/2026/12/04/las-fuerzas-haitianas-y-salvadorenas-recuperaron-la-central-electrica-y-la-base-costera-de-carrefour-tras-un-desembarco"}
+- date: '2026-12-03'
+  countries: [SDN]
+  category: humanitarian
+  conflict: sudan-saf-rsf
+  headline: "Drone strike hits a UN guesthouse in Nyala with aid workers inside, as a drone kills seven displaced people in Blue Nile"
+  summary: "A suspected drone strike in the early hours of 3 December badly damaged a humanitarian guesthouse and CARE's offices in RSF-held Nyala while UN and NGO staff, including Sudan's deputy humanitarian coordinator, were inside; all were reported physically unharmed, and UN coordinator Denise Brown said 'we are not a legitimate target'. A local rights group said a separate strike on a house in Nyala killed civilians, and in Blue Nile a drone strike that local civil society blamed on the army killed seven displaced people at dinner on 2 December. It matters because the UN counts at least 1,630 civilians killed in drone attacks in Sudan this year, a day after the UAE quit the main mediation group."
+  sources:
+  - {label: "UN News: UN condemns drone strike on humanitarian guesthouse in Sudan", url: "https://news.un.org/en/story/2026/12/1168923"}
+  - {label: "Xinhua: UN chief condemns attack on humanitarian house in Sudan", url: "https://english.news.cn/20261204/34ae0fb4c7e64f268392a6e3d2cbe607/c.html"}
+  - {label: "Xinhua: 8 civilians killed in drone strikes in W. Sudan, humanitarian guesthouse hit, rights group says", url: "https://english.news.cn/20261204/e4ce218838434ebcb57550186bc5eb1e/c.html"}
+  - {label: "Radio Dabanga: Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers' guest house in South Darfur", url: "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur"}
+- date: '2026-12-02'
+  countries: [ECU]
+  category: political
+  headline: "Ecuador's local elections leave Noboa's party with 7 of 23 provinces but only 24 of 222 mayoralties, as Correa's allies keep Quito"
+  summary: "In the 29 November vote, the first contested by Noboa's ADN, the party won seven prefectures including Guayas and narrowly led in Guayaquil, but candidates aligned with former president Rafael Correa, running on other tickets because his party was suspended, won 43 mayoralties, including Quito, where Pabel Muñoz was re-elected with about 40%, and Cuenca. Noboa called the vote proof of 'full democracy'. It matters because El País and others read it as a limit on a president whose critics accuse him of sidelining the opposition, including the arrest of his rival Luisa González; results become official by February 2027."
+  sources:
+  - {label: "El País: El resultado de las elecciones regionales pone límites al poder de Daniel Noboa en Ecuador", url: "https://elpais.com/america/2026-12-01/el-resultado-de-las-elecciones-regionales-pone-limites-al-poder-de-daniel-noboa-en-ecuador.html"}
+  - {label: "Primicias: La alianza correísta consiguió 43 alcaldías y ADN se quedó con 24", url: "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-cne-alcaldias-cantones-correismo-adn-quito-guayaqui-138416"}
+  - {label: "Bloomberg: Noboa's party suffers setbacks in Ecuador's major cities after municipal vote", url: "https://www.bloomberg.com/news/articles/2026-11-30/noboa-s-opposition-wins-key-cities-in-ecuador-s-municipal-vote"}
 - date: '2026-12-04'
   countries: [IRN, USA, PAK]
   category: military
@@ -5476,6 +5602,12 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-06'
+  countries: [GMB]
+  event: "Expected announcement of results in The Gambia's presidential election"
+- date: '2026-12-10'
+  countries: [CYP]
+  event: "UN Secretary-General Guterres hosts Cypriot President Nikos Christodoulides and Turkish Cypriot leader Tufan Erhürman in New York"
 - date: '2026-12-05'
   countries: [GMB]
   event: "The Gambia's presidential election, in which Adama Barrow seeks a third term against Ousainou Darboe, Talib Bensouda and others"

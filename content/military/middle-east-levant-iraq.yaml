@@ -401,7 +401,8 @@ conflicts:
     summary: "Since Assad's fall Israel has occupied the UN buffer zone on the Golan, the Syrian side of Mount Hermon and positions deeper in Quneitra and Daraa, raiding villages and striking Syrian forces. It also acts as protector of Sweida's Druze, flying equipment into the province."
     background: "On 8 December 2024 Israel declared the 1974 disengagement agreement void and moved troops into the demilitarised buffer zone and onto Mount Hermon. Over the following year the UN logged about 900 Israeli ground incursions in Quneitra and Enab Baladi counted about 830 air raids across Syria. Israel says it is preventing hostile forces and weapons from reaching its border; Damascus calls it an occupation. US-mediated security talks in 2025 did not produce an agreement."
     year: "On 28 November 2025 an Israeli arrest raid in Beit Jinn on the slopes of Mount Hermon turned into a firefight that killed 13 Syrians and wounded Israeli soldiers. Netanyahu visited Israeli-held Syrian territory on 19 November 2025 and pledged to protect the Druze. On 20 March 2026 Israeli jets struck government positions at Izraa in Daraa during fighting in Sweida. Incursions and detentions continued (e.g. two people detained in Quneitra on 20 May 2026), and in October 2026 Israel was reported to be building up in Sweida province and airlifting hardware to hills held by the Druze National Guard, while a Syrian was killed in a raid in mid-October, sparking protests."
-    situation: "Israel holds a strip of southwestern Syria along the Golan, including the Hermon summit, and patrols and raids villages beyond it. It demands a demilitarised south and is extending a military presence toward Sweida. There is no Israel-Syria security agreement."
+    updated: "2026-12-05"
+    situation: "Israel holds a strip of southwestern Syria along the Golan, including the Hermon summit, and patrols and raids villages beyond it. It demands a demilitarised south and is extending a military presence toward Sweida. There is no Israel-Syria security agreement. On 4 December Israeli helicopters, tanks and drones struck armed men the army said were approaching its zone in the Yarmouk Basin of Daraa province; Defence Minister Israel Katz said at least four were killed and the army later put the toll at six. The gunmen downed an Israeli drone and lightly damaged a helicopter. Katz said Israel would not withdraw from its security zones, and Syria said it was investigating and had told the US and mediators it would not allow breaches of the de-escalation (Al Jazeera, Jerusalem Post, SANA)."
     technical:
       - "About 900 Israeli ground incursions in Quneitra from Dec 2024 to end-2025 (UN HRC via EUAA)."
       - "About 830 Israeli air raids and 15 artillery bombardments in the year after Assad's fall (Enab Baladi via EUAA)."
@@ -426,12 +427,15 @@ conflicts:
       - {date: "2025-11-28", event: "Beit Jinn raid and firefight kill 13 Syrians."}
       - {date: "2026-03-20", event: "Israeli strikes on Syrian army positions at Izraa, Daraa."}
       - {date: "2026-10-22", event: "Israel reported airlifting equipment into Sweida province."}
+      - {date: "2026-12-04", event: "Israeli forces kill at least four armed men approaching the zone in the Yarmouk Basin, Daraa; an Israeli helicopter is lightly damaged by gunfire (Al Jazeera, Jerusalem Post)."}
     outlook: "Watch for a formal Israel-Syria security arrangement (blocked partly by Sweida), any Israeli base inside Sweida province, and clashes if Syrian troops move against the Druze National Guard."
     sources:
       - {label: "EUAA: Syria Security Situation (Jul 2026)", url: "https://www.euaa.europa.eu/sites/default/files/publications/2026-07/2026_07_EUAA_COI_Report_Security_Situation_Syria.pdf"}
       - {label: "The National: Syria sends troops to Sweida front line as Israel moves hardware into area (22 Oct 2026)", url: "https://www.thenationalnews.com/news/mena/2026/10/22/syria-druze-israel/"}
       - {label: "Jerusalem Post: Damascus struggles to assert control in southern Syria (26 Oct 2026)", url: "https://www.jpost.com/middle-east/article-912903"}
       - {label: "Wikipedia: Southern Syria conflict (2025-present)", url: "https://en.wikipedia.org/wiki/Southern_Syria_conflict_(2025%E2%80%93present)"}
+      - {label: "Al Jazeera: Israeli army kills at least four people near southern Syria buffer zone (4 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone"}
+      - {label: "Jerusalem Post: IDF strikes, kills six armed terrorists spotted approaching southern Syria buffer zone (4 Dec 2026)", url: "https://www.jpost.com/israel-news/defense-news/article-917116"}
 
   - id: iraq-militias-us-isis
     name: "Iraq: Iran-aligned militias vs US and neighbours, plus ISIS remnants"

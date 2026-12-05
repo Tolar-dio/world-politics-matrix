@@ -84,24 +84,10 @@ IRQ:
     - {label: "Asharq Al-Awsat: Iraq refers oil smuggling case to judiciary as security forces deploy in Jurf al-Sakhar", url: "https://english.aawsat.com/arab-world/5344017-iraq-refers-oil-smuggling-case-judiciary-security-forces-deploy-jurf-al-sakhar"}
     - {label: "Al Arabiya (Reuters): Iraq's top court says Baghdad can deploy troops to secure borders in Kurdistan", url: "https://english.alarabiya.net/News/middle-east/2026/11/25/iraq-s-top-court-says-baghdad-can-deploy-troops-to-secure-borders-in-kurdistan-state-tv"}
     - {label: "Anadolu: Iraq to hold national dialogue on constitutional dispute with Kurdish Regional Government", url: "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066"}
+    - {label: "Al-Monitor (Reuters): Reformist Iraqi leader gains support of followers of influential cleric", url: "https://www.al-monitor.com/originals/2026/12/reformist-iraqi-leader-gains-support-followers-influential-cleric"}
   update: >-
-    US forces completed their withdrawal from Iraq on 30 September, and the government has given
-    Iran-backed armed factions until mid-2027 to hand their weapons to the state. On 7 October the
-    central bank devalued the dinar. On 17 October an explosion hit a Popular Mobilisation Forces
-    base in Baghdad where Chinese-made air-defence missiles were stored. Iraqi sources blamed
-    Israel, and Israeli media appeared to confirm a strike. On 26 October al-Zaidi dismissed
-    intelligence chief Hamid al-Shatri, his chief of staff and 69 advisers in a shake-up of his
-    team, as a dispute over the closure of the al-Sheeb crossing with Iran stirred protest in Maysan.
-    On 20 November army and police units entered Kataib Hezbollah's stronghold of Jurf al-Sakhar for
-    the first time in more than a decade, after al-Zaidi accused the militia of smuggling state oil;
-    under a deal its brigades are to leave within a month, and the first battalion began withdrawing
-    on 21 November. On 24 November al-Zaidi ordered federal authorities to take over all border
-    crossings in the Kurdistan Region and the federal Oil Ministry to run oil fields under Kurdish
-    security control in Kirkuk, Nineveh, Salahuddin and Diyala, after an oil smuggling inquiry.
-    The Kurdistan Regional Government called the orders unconstitutional, but on 25 November the
-    Federal Supreme Court ruled that Baghdad may deploy forces on all borders, including in the
-    Kurdish region, and the country's top leaders called a national dialogue for 1 December.
-  update_date: 2026-11-26
+    US forces completed their withdrawal from Iraq on 30 September, and the government has given Iran-backed armed factions until mid-2027 to hand their weapons to the state. On 7 October the central bank devalued the dinar. On 17 October an explosion hit a Popular Mobilisation Forces base in Baghdad where Chinese-made air-defence missiles were stored. Iraqi sources blamed Israel, and Israeli media appeared to confirm a strike. On 26 October al-Zaidi dismissed intelligence chief Hamid al-Shatri, his chief of staff and 69 advisers in a shake-up of his team, as a dispute over the closure of the al-Sheeb crossing with Iran stirred protest in Maysan. On 20 November army and police units entered Kataib Hezbollah's stronghold of Jurf al-Sakhar for the first time in more than a decade, after al-Zaidi accused the militia of smuggling state oil; under a deal its brigades are to leave within a month, and the first battalion began withdrawing on 21 November. On 24 November al-Zaidi ordered federal authorities to take over all border crossings in the Kurdistan Region and the federal Oil Ministry to run oil fields under Kurdish security control in Kirkuk, Nineveh, Salahuddin and Diyala, after an oil smuggling inquiry. The Kurdistan Regional Government called the orders unconstitutional, but on 25 November the Federal Supreme Court ruled that Baghdad may deploy forces on all borders, including in the Kurdish region, and the country's top leaders called a national dialogue for 1 December. On 4 December tens of thousands of followers of cleric Moqtada al-Sadr filled Baghdad's Tahrir Square for prayers backing al-Zaidi's drive against corruption and oil smuggling and his push to disarm Iran-backed factions, and al-Zaidi said in a televised address that chaos would not overpower the state.
+  update_date: 2026-12-04
 
 ISR:
   pop: 10.0
@@ -215,15 +201,8 @@ LBN:
   society: >-
     A 2019 financial collapse wiped out savings and pushed most people into poverty, and the 2020 Beirut port explosion killed over 200 people. The state shares power by sect: the president is Maronite Christian, the prime minister Sunni and the speaker Shia. Lebanon hosts more than a million Syrian refugees.
   update: >-
-    Large-scale fighting has largely paused since June under a US-brokered framework, but Israeli
-    troops remain in the south and Israeli strikes continue. Hezbollah's leader Naim Qassem rejects
-    disarmament. On 1 December the cabinet referred the October seizure of half a tonne of Hezbollah
-    explosives to the Judicial Council, the court for crimes against state security, and a soldier
-    was killed by a car as supporters blocked roads. On the night of 2 December protesters threw
-    stones, fireworks and Molotov cocktails at troops guarding the Grand Serail, who answered with
-    tear gas; the army arrested seven people, President Joseph Aoun asked 'what is the purpose of
-    these street protests?', and Hezbollah called for rallies after Friday prayers on 4 December.
-  update_date: "2026-12-03"
+    Large-scale fighting has largely paused since June under a US-brokered framework, but Israeli troops remain in the south and Israeli strikes continue. Hezbollah's leader Naim Qassem rejects disarmament. On 1 December the cabinet referred the October seizure of half a tonne of Hezbollah explosives to the Judicial Council, the court for crimes against state security, and a soldier was killed by a car as supporters blocked roads. On the night of 2 December protesters threw stones, fireworks and Molotov cocktails at troops guarding the Grand Serail, who answered with tear gas; the army arrested seven people, President Joseph Aoun asked 'what is the purpose of these street protests?', and Hezbollah called for rallies after Friday prayers on 4 December. On 4 December, the fourth day of protests, Hezbollah called supporters onto the streets after Friday prayers; protesters blocked the airport road and threw grenades, fireworks and stones at troops near the Grand Serail, the army said five soldiers were wounded and 13 people detained overnight, and senior Hezbollah official Wafiq Safa warned of surprises to come.
+  update_date: 2026-12-04
   sources_extra:
     - {label: "Al Arabiya (AFP): Lebanese president slams Hezbollah street protests", url: "https://english.alarabiya.net/News/middle-east/2026/12/03/lebanese-president-slams-hezbollah-street-protests"}
     - {label: "Arab News: Aoun urges calm after Hezbollah protests disrupt Beirut", url: "http://www.arabnews.com/middle-east/aoun-urges-calm-after-hezbollah-protests-disrupt-beirut-3015084"}
@@ -231,6 +210,7 @@ LBN:
     - {label: "OHCHR: Lebanon, UN human rights report charges war crimes and crimes against humanity", url: "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against"}
     - {label: "Arab News: Lebanon bets on diplomacy to avert another war amid reports of Hezbollah preparing for battle", url: "https://www.arabnews.com/middle-east/lebanon-bets-on-diplomacy-to-avert-another-war-amid-reports-of-hezbollah-preparing-for-battle-3008917"}
     - {label: "Khaleej Times: Hezbollah prepares for regional war as Iran funds rebuild", url: "https://www.khaleejtimes.com/world/mena/hezbollah-prepares-regional-war-iran-funds"}
+    - {label: "Al-Monitor (AFP): Hezbollah supporters, Lebanese troops face off in Beirut", url: "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-lebanese-troops-face-beirut"}
 
 OMN:
   pop: 5.5

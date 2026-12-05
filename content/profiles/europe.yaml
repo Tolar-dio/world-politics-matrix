@@ -1046,8 +1046,8 @@ SWE:
   society: >-
     Sweden has a generous welfare state and high equality, but gang shootings and bombings have made it an outlier in Europe for gun violence. Immigration, which changed the country fast, is a central political debate. It joined NATO in 2024, ending two centuries of military non-alignment.
   update: >-
-    On 30 November the Riksdag let Ulf Kristersson continue as prime minister on its third vote since the September election: 158 members voted against him, short of the 175 needed to block him, 127 voted for and 63 abstained, ending a 78-day deadlock. His new minority government of the Moderates, Christian Democrats, Liberals and the Centre Party, which agreed to join on 29 November, holds 136 of 349 seats. The Sweden Democrats stay outside the cabinet, but the government will need their votes to pass some laws, and Magdalena Andersson called it weak and unstable.
-  update_date: 2026-11-30
+    On 4 December Ulf Kristersson presented his new minority government of the Moderates, Christian Democrats, Liberals and Centre Party, which holds 136 of 349 seats, after the Riksdag let him continue as prime minister on 30 November on its third vote since the September election. Christian Democrat leader Ebba Busch became foreign minister, replacing Maria Malmer Stenergard, who is leaving politics, and Centre Party leader Elisabeth Thand Ringqvist became deputy prime minister and business minister as her party returned to government for the first time since 2014. Elisabeth Svantesson stays at finance and Pål Jonson at defence. Kristersson named growth, organised crime and more nuclear power as priorities and promised regular talks with all party leaders; the Sweden Democrats stay outside the cabinet, but the government will need their votes to pass some laws.
+  update_date: 2026-12-04
   sources_extra:
     - {label: "AP (via Washington Times): Sweden's parliament hands Kristersson a new term after the Center Party switches sides", url: "https://www.washingtontimes.com/news/2026/nov/30/swedens-parliament-hands-ulf-kristersson-new-term-center-party/"}
     - {label: "Cyprus Inform: Kristersson reelected Swedish prime minister at third ballot", url: "https://www.kiprinform.com/en/news/kristersson-reelected-swedish-prime-minister-at-third-ballot-after-78-day-deadlock/"}
@@ -1058,6 +1058,10 @@ SWE:
     - {label: "AA: Swedish parliament votes against Andersson as prime minister", url: "https://www.aa.com.tr/en/europe/swedish-parliamet-votes-against-andersson-as-prime-minister-/4089695"}
     - {label: "Wikipedia: 2026 Swedish government formation", url: "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"}
     - {label: "Anadolu via aNews: Swedish premier gets another week to form government", url: "https://www.anews.com.tr/world/2026/11/10/swedish-premier-gets-another-week-to-form-government"}
+    - {label: "Government Offices of Sweden: Sweden's new Government (4 Dec 2026)", url: "https://government.se/press-releases/2026/12/261204-swedens-new-government"}
+    - {label: "SVT: Ebba Busch (KD) blir ny utrikesminister", url: "https://www.svt.se/nyheter/inrikes/ebba-busch-kd-blir-ny-utrikesminister"}
+    - {label: "Morgonbladet: Kristerssons regering har 25 ministrar, åtta är nya", url: "https://morgonbladet.se/politik/kristerssons-regering-har-25-ministrar-atta-ar-nya"}
+    - {label: "Xinhua: Swedish PM unveils new gov't, outlines policy agenda (4 Dec 2026)", url: "https://english.news.cn/20261204/248d9fa88b4d43a994e8be965c293ef9/c.html"}
 
 CHE:
   pop: 9.0

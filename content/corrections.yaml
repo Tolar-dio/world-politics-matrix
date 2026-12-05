@@ -143,3 +143,13 @@ corrections:
     why: "The profile had not been checked since August."
     sources:
       - {label: "Sahara Reporters: Niger arrests dozens of soldiers over attempted coup", url: "https://saharareporters.com/2026/08/30/niger-republic-arrests-dozens-soldiers-over-attempted-coup-nigeria-calls-constitutional"}
+
+  - date: "2026-12-05"
+    where: {type: country, id: TCD}
+    what: "Chad profile still described opposition leader Succès Masra as jailed"
+    was: "The snapshot said Déby 'jailed his main rival', and the profile mentioned only Masra's 20-year sentence."
+    now: "Masra and eight other opposition leaders were pardoned and freed in August 2026; their convictions stand and bar them from elections."
+    why: "The pardon of 14 August 2026 was missed when the profile was last updated."
+    sources:
+      - {label: "Reuters: Chad's president pardons main rival and opposition leader in jail", url: "https://www.reuters.com/world/chads-president-pardons-main-rival-opposition-leader-jail-2026-08-14"}
+      - {label: "France 24: Chadian President Déby pardons jailed main rival and 8 opposition leaders", url: "https://www.france24.com/en/africa/20260814-chadian-president-d%C3%A9by-pardons-jailed-main-rival-and-8-opposition-leaders"}

@@ -122,6 +122,13 @@ BOL:
     Bolivia has the largest Indigenous share of any South American country, with Quechua and Aymara the biggest groups, and 37 official languages. Cholitas, Aymara women in bowler hats and layered skirts, have reclaimed a once-derided style and even appear as wrestlers in El Alto. The Oruro Carnival and its Diablada devil dance are UNESCO-listed.
   society: >-
     Under Evo Morales, the first Indigenous president, gas revenues cut poverty sharply. As gas output fell, dollars ran out, fuel imports dried up and inflation rose. Bolivia holds some of the world's largest lithium deposits. Coca leaf, chewed and drunk as tea, is legal and culturally central.
+  update: >-
+    An indefinite national transport strike began on 30 November after the market-linked diesel price, freed from subsidy in September, rose to 20.57 bolivianos a litre. About 1,300 troops were deployed under the state of exception in force since June to help clear roadblocks, and the ombudsman counted at least 45 arrests in the first two days. The government cut the reference period of its price formula to seven days, which brought the price down to 18.55 bolivianos by 4 December, but refused drivers' demand to scrap the decree, and talks continued as the strike lost strength.
+  update_date: 2026-12-04
+  sources_extra:
+    - {label: "Al Jazeera (AP, Reuters): Bolivia deploys army nationwide amid strike over diesel price hike", url: "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"}
+    - {label: "Andina (AFP): Bolivia: huelga de transportistas por el alza del diésel deja al menos 45 detenidos", url: "https://andina.pe/agencia/noticia-bolivia-huelga-transportistas-por-alza-del-diesel-deja-al-menos-45-detenidos-1102192.aspx"}
+    - {label: "Infobae: Quinto día de paro en Bolivia", url: "https://www.infobae.com/america/america-latina/2026/12/04/quinto-dia-de-paro-en-bolivia-choferes-se-reunen-con-el-gobierno-tras-una-nueva-baja-en-el-precio-del-diesel"}
 
 BRA:
   pop: 212
@@ -242,6 +249,12 @@ CRI:
     "Pura vida" is Costa Rica's greeting, farewell and philosophy. The country abolished its army in 1948 and spent the money on schools and hospitals, which it celebrates every December. A quarter of its land is protected, and eco-tourism is central to national identity. Gallo pinto, rice and beans, starts the day.
   society: >-
     Costa Rica has one of Latin America's highest life expectancies and nearly all its electricity comes from renewables. Medical device factories and tourism drive the economy. But homicides have hit record highs as Caribbean ports became transit points for cocaine, unsettling a country used to being the region's safe haven.
+  update: >-
+    On 29 November President Laura Fernández's own Pueblo Soberano lawmakers voted down her 2027 budget, 38 to 15, after the Constitutional Court ordered that cuts to university funding and spending rules imposed on the judiciary be removed. On 2 December the party used its majority, 29 to 21, to declare in force the version passed at first reading on 5 November, which keeps those cuts, against the advice of the Assembly's own legal services; the opposition accused it of defying the court and said it would take legal action.
+  update_date: 2026-12-02
+  sources_extra:
+    - {label: "Infobae: Partido de Laura Fernández rechaza su propio presupuesto para 2027", url: "https://www.infobae.com/costa-rica/2026/11/30/partido-de-laura-fernandez-rechaza-su-propio-presupuesto-para-2027-y-deja-a-costa-rica-ante-una-incertidumbre-constitucional"}
+    - {label: "Teletica: Pueblo Soberano da por aprobado presupuesto 2027 sin correcciones ordenadas por Sala IV", url: "https://www.teletica.com/politica/pueblo-soberano-da-por-aprobado-presupuesto-2027-sin-correcciones-ordenadas-por-sala-iv_422273"}
 
 CUB:
   pop: 10.9
@@ -327,15 +340,8 @@ ECU:
   society: >-
     Ecuador uses the US dollar and is the world's largest banana exporter. In a few years, drug gangs turned it from one of the region's safest countries into one of its most violent, with prisons run by cartels. Noboa declared an "internal armed conflict" in 2024. Indigenous movements have led powerful protests against fuel price rises.
   update: >-
-    On 22 October police arrested Luisa González, the Citizen Revolution candidate who came second to
-    Noboa in 2023 and 2025, in a money laundering investigation into alleged undeclared funding for her
-    2023 campaign, and a judge ordered her held before trial. Her party, led by exiled former president
-    Rafael Correa, calls it political persecution; Correa says Ecuador is living under a dictatorship.
-    An electoral court had already barred her from the 29 November local elections. On 1 November Noboa
-    imposed the year's fourth night curfew, in five provinces. On 10 November the National Assembly
-    granted Noboa 14 days' leave to campaign in the local elections, in two blocks from 12 to 18 and 20
-    to 26 November, and Vice President María José Pinto is acting president while he is away.
-  update_date: "2026-11-17"
+    In the 29 November local elections, the first contested by Noboa's ADN, it won 7 of 23 provincial prefectures, including Guayas, but only 24 of 222 mayoralties, and narrowly led in Guayaquil. Candidates aligned with Rafael Correa's movement, running on other parties' tickets because their own party was suspended, won 43 mayoralties, including Quito, where Pabel Muñoz was re-elected, and Cuenca. Results become official by February 2027. Earlier, on 22 October police arrested Luisa González, the Citizen Revolution candidate who came second to Noboa in 2023 and 2025, in a money laundering investigation into alleged undeclared funding for her 2023 campaign, and a judge ordered her held before trial. Her party, led by exiled former president Rafael Correa, calls it political persecution; Correa says Ecuador is living under a dictatorship. An electoral court had already barred her from the 29 November local elections. On 1 November Noboa imposed the year's fourth night curfew, in five provinces. On 10 November the National Assembly granted Noboa 14 days' leave to campaign in the local elections, in two blocks from 12 to 18 and 20 to 26 November, and Vice President María José Pinto is acting president while he is away.
+  update_date: "2026-12-02"
   sources_extra:
     - {label: "Al Jazeera (Reuters): Ecuador opposition leader Luisa Gonzalez arrested in campaign finance probe", url: "https://www.aljazeera.com/news/2026/10/22/ecuador-opposition-leader-luisa-gonzalez-arrested-in-campaign-finance-probe"}
     - {label: "Bloomberg: Ecuador arrests Noboa opponent Luisa Gonzalez in money laundering probe", url: "https://www.bloomberg.com/news/articles/2026-10-22/ecuador-arrests-noboa-opponent-luisa-gonzalez-in-money-laundering-probe"}
@@ -343,6 +349,8 @@ ECU:
     - {label: "El Nacional (EFE): Ecuador inicia el cuarto toque de queda del año", url: "https://www.elnacional.com/2026/11/ecuador-inicia-el-cuarto-toque-de-queda-del-ano-para-aplacar-altos-indices-de-criminalidad"}
     - {label: "Vistazo: María José Pinto asume temporalmente la Presidencia de Ecuador durante la licencia de Daniel Noboa", url: "https://www.vistazo.com/politica/2026-11-12-maria-jose-pinto-asume-temporalmente-presidencia-ecuador-licencia-daniel-noboa-CC11317137"}
     - {label: "Primicias: Daniel Noboa estará ausente de la Presidencia por 14 días", url: "https://www.primicias.ec/politica/asamblea-licencia-daniel-noboa-campana-politica-elecciones-seccionales-136810/"}
+    - {label: "El País: El resultado de las elecciones regionales pone límites al poder de Daniel Noboa en Ecuador", url: "https://elpais.com/america/2026-12-01/el-resultado-de-las-elecciones-regionales-pone-limites-al-poder-de-daniel-noboa-en-ecuador.html"}
+    - {label: "Primicias: La alianza correísta consiguió 43 alcaldías y ADN se quedó con 24", url: "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-cne-alcaldias-cantones-correismo-adn-quito-guayaqui-138416"}
 
 SLV:
   pop: 6.4
@@ -457,8 +465,8 @@ HTI:
   society: >-
     Haiti is the poorest country in the Americas. Since the assassination of President Jovenel Moïse in 2021, gang coalitions have taken most of the capital and spread to the countryside, and more than a million people have been displaced. A Kenyan-led security mission struggled for lack of funds before the UN approved a new gang suppression force.
   update: >-
-    More than 2,000 Salvadoran troops, most of them operating outside the UN-backed Gang Suppression Force, have joined combat against gangs around Port-au-Prince since late October, after four Salvadoran air force technicians went missing in an 18 October ambush. On 7 November Prime Minister Alix Didier Fils-Aimé confirmed the death of Nan Boston gang leader Mathias Saintil, while the UN and analysts have raised concerns about who commands the new troops. The electoral council has moved the first national elections in a decade to 18 July 2027, with a runoff on 4 October 2027.
-  update_date: 2026-11-09
+    On 2 and 3 December Haitian police, the coast guard and the government drone task force, with Salvadoran troops landing by sea, secured the power plant and the Amiral Killick coast guard base in Carrefour, a suburb on the main road south that a gang led by Krisla has held for more than two years, and the army said it had retaken the National Penitentiary. It is the first big gain for the roughly 2,500 troops El Salvador sent after four Salvadoran personnel went missing in October, many of them operating outside the UN-backed Gang Suppression Force. Prime Minister Alix Didier Fils-Aimé called it a new phase and said the task now is to hold the ground; elections remain postponed to July 2027.
+  update_date: 2026-12-04
   sources_extra:
     - {label: "Al Jazeera: 'One less gang leader', Haiti's prime minister celebrates police operation", url: "https://www.aljazeera.com/news/2026/11/7/one-less-gang-leader-haitis-prime-minister-celebrates-police-operation"}
     - {label: "ABC News (AP): Haiti's prime minister Fils-Aimé speaks on concerns over El Salvador troops", url: "https://abcnews.com/International/wireStory/haitis-prime-minister-fils-aim-speaks-concerns-el-137821853"}
@@ -466,6 +474,7 @@ HTI:
     - {label: "Reuters: Four Salvadoran air force members missing after gang ambush in Haiti", url: "https://www.reuters.com/business/aerospace-defense/four-salvadoran-air-force-members-missing-after-gang-ambush-haiti-2026-10-19/"}
     - {label: "AP: El Salvador sends special forces to Haiti", url: "https://apnews.com/article/el-salvador-haiti-special-forces-gangs-03ec2bf89616d8b313c54da34c24eab1"}
     - {label: "Yahoo News (Al Jazeera, AFP, Reuters): El Salvador pledges more than 2,000 soldiers as Haiti delays elections", url: "https://www.yahoo.com/news/world/articles/el-salvador-pledges-more-2-073638689.html"}
+    - {label: "Reuters (via Internazionale): Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs"}
 
 HND:
   pop: 11.0
