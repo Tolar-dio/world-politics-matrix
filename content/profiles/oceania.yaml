@@ -46,14 +46,15 @@ FJI:
     referendum, first named for 9 December, would now be held together with the general election, which
     must take place by 6 February 2027. On 14 November he said that if parliament rejects the bill it
     will die with the current parliament. Military commander Jone Kalouniwai told parliament the armed
-    forces do not want immunity, and Rabuka said the clause could be dropped.
-  update_date: "2026-11-17"
+    forces do not want immunity, and Rabuka said the clause could be dropped. On 30 November parliament unanimously approved extra sittings from 14 to 18 December to debate the bill before parliament is dissolved; if it passes, it goes to Fiji's first national referendum.
+  update_date: "2026-12-06"
   sources_extra:
     - {label: "RNZ (via Scoop): Fiji PM Rabuka delays vote on Constitution Bill after mounting pressure", url: "https://www.scoop.co.nz/stories/WO2611/S00009/fiji-pm-rabuka-delays-vote-on-constitution-bill-after-mounting-pressure.htm"}
     - {label: "Fiji Sun: Constitution Bill report delayed, vote set for December", url: "https://fijisun.com.fj/news/nation/constitution-bill-report-delayed-vote-set-for-december"}
     - {label: "RNZ (via Scoop): Fiji military chief urges accountability to the people amid coup immunity debate", url: "https://www.scoop.co.nz/stories/WO2611/S00015/fiji-military-chief-urges-accountability-to-the-people-amid-coup-immunity-debate.htm"}
     - {label: "Fijivillage: National referendum and general elections expected together by Feb 6th 2027 - PM", url: "https://www.fijivillage.com/news/national-referendum-and-general-elections-expected-together-by-feb-6th-2027-pm-ab8cd9/"}
     - {label: "Fijivillage: Bill will die with current Parliament if rejected - Rabuka", url: "https://www.fijivillage.com/news/bill-will-die-with-current-parliament-if-rejected-rabuka-10df1d/"}
+    - {label: "Fiji Sun: Parliament approves extra week for Constitution Amendment Bill", url: "https://fijisun.com.fj/news/nation/parlt-approves-extra-week-for-constitution-amendment-bill"}
 
 KIR:
   pop: 0.13

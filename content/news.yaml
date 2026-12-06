@@ -1,5 +1,101 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-06'
+  countries: [GMB]
+  category: political
+  confidence: reported
+  headline: "Barrow leads the early count in The Gambia's presidential election as constituency results come in"
+  summary: "On the results the Independent Electoral Commission had posted from eight of 53 constituencies by early 6 December, Adama Barrow had 30,384 votes, Ousainou Darboe of the United Democratic Party 17,359 and Talib Ahmed Bensouda of UNITE 8,419, according to a tally of the sheets by Ghana's 3News; Darboe won Janjanbureh and Jarra West. IEC chairman Joseph Colley described polling as peaceful and orderly but has not declared a winner, and the final result is expected on the night of 6 December. It matters because there is no run-off, so the most votes wins, and Barrow is seeking a third term after parliament rejected a constitution with a two-term limit."
+  sources:
+  - {label: "3News: Barrow leads as Gambia's IEC declares 8 of 53 constituencies", url: "https://3news.com/news/world/gambia-presidential-election-barrow-results"}
+  - {label: "Radio Nigeria (FRCN): Barrow leads early count in Gambia presidential election", url: "https://radionigeria.gov.ng/2026/12/06/barrow-leads-early-count-in-gambia-presidential-election/"}
+  - {label: "The Gambia Journal: Barrow takes early lead as Gambia awaits results from 53 constituencies", url: "https://gambiaj.com/news/politics/gambia-decides-2026/barrow-takes-early-lead-as-gambia-awaits-results-from-53-constituencies/"}
+- date: '2026-12-06'
+  countries: [PSE, ISR]
+  category: military
+  conflict: israel-hamas-gaza
+  headline: "Israel says it killed Nafez Sabih, head of Hamas's armed wing in Gaza, in an overnight strike on a Gaza City tower"
+  summary: "Prime Minister Netanyahu's office said the commander of the Qassam Brigades in Gaza was killed overnight into 6 December, and sources close to Hamas confirmed to AFP that he died in an airstrike on an apartment in the Al-Quds residential tower in Gaza City. The Israeli army called him the fifth Qassam commander killed since 7 October 2023. A day earlier Gaza's health ministry said three people had been killed in 48 hours, bringing its count of deaths since the October 2025 ceasefire to 1,739. It matters because Israel is still striking Hamas's leadership more than a year into the ceasefire, as the first international stabilisation troops prepare to deploy and Hamas is pressed to disarm."
+  sources:
+  - {label: "Asharq Al-Awsat (AFP): Israel says killed Hamas military commander in Gaza", url: "https://english.aawsat.com/arab-world/5349591-israel-says-killed-hamas-military-commander-gaza"}
+  - {label: "Sawa: Gaza: 3 killed, 7 wounded in 48 hours as death toll climbs", url: "https://palsawa.com/en/palestinian-news/2026/12/05/gaza-3-killed-7-wounded-in-48-hours-as-death-toll-climbs"}
+- date: '2026-12-05'
+  countries: [PAK, AUS, ZAF]
+  category: military
+  conflict: pakistan-insurgencies
+  headline: "Reko Diq siege ends with eight workers dead, among them an Australian and two South Africans, and Barrick halts the project"
+  summary: "Pakistan's government said army special forces ended the roughly 24-hour standoff at the Barrick-run Reko Diq camp in Chagai district, killing all seven attackers and evacuating more than 1,000 employees, and that three foreign employees and five Pakistani workers had been killed by the militants, with a soldier killed in the first exchange of fire. South Africa said its two citizens and the Australian were separated from the other hostages and killed by the Balochistan Liberation Front before their bodies were recovered. Barrick said four employees and four contractors died and suspended all operations at Reko Diq. It matters because the mine is the centrepiece of Pakistan's military-backed push for foreign investment in Balochistan's minerals."
+  sources:
+  - {label: "Reuters (via Al-Monitor): Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack", url: "https://www.al-monitor.com/originals/2026/12/australian-south-african-nationals-among-eight-killed-pakistans-barricks-gold"}
+  - {label: "Dawn: Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack", url: "https://www.dawn.com/news/2049413"}
+  - {label: "Punch (AFP): Eight killed in Pakistan mine attack", url: "https://punchng.com/eight-killed-in-pakistan-mine-attack"}
+- date: '2026-12-05'
+  countries: [LBN]
+  category: political
+  headline: "Hezbollah's Qassem vows open-ended protests against the government, and Salam says more than 80 troops and police have been hurt"
+  summary: "In a televised speech Naim Qassem said 'today we are in a defensive posture regarding our existence', promising sit-ins, demonstrations and other peaceful means with allies led by Amal until the government reverses its decision to bring all weapons under state control and its referral of the Dahr al-Baidar explosives case to the Judicial Council; he said Hezbollah did not want to clash with the army. Supporters blocked the airport road and other routes for a fifth day, and Prime Minister Nawaf Salam said more than 60 soldiers and more than 20 security personnel had been hurt since Tuesday, calling some protesters' actions 'warfare, not exercising the right to protest' and refusing to withdraw the decision. It matters because the standoff is the sharpest test yet of the state's authority over Hezbollah."
+  sources:
+  - {label: "Al-Monitor (AFP): Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares", url: "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"}
+  - {label: "The New Arab (Reuters): Hezbollah chief vows more protests against Lebanese government", url: "https://www.newarab.com/news/hezbollah-chief-vows-more-protests-against-lebanese-government"}
+  - {label: "Arab News: Hezbollah vows open-ended protests as Beirut unrest enters 5th day", url: "https://www.arabnews.com/middle-east/hezbollah-vows-open-ended-protests-as-beirut-unrest-enters-5th-day-3015335"}
+- date: '2026-12-05'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Six MKs who left Bennett agree to merge into Eisenkot's Yashar as he prepares to tell Herzog he has a government"
+  summary: "The six lawmakers who broke from Naftali Bennett's B'Yachad agreed on 5 December to merge with Yashar, which the party said would give it 27 seats, and Eisenkot was expected to tell President Herzog on 6 December, the day his mandate runs out at midnight, that he has formed a government whether or not United Torah Judaism joins. UTJ's leaders consulted Degel HaTorah rabbis Dov Lando and Moshe Hillel Hirsch on a compromise conscription framework without a final answer; failing a deal, Eisenkot plans a limited-term emergency government that would rely on the Joint List abstaining. It matters because either route could end Netanyahu's caretaker rule within days, but a minority government would be fragile, and Bennett called it a government 'leaning on anti-Zionist parties'."
+  sources:
+  - {label: "Jerusalem Post: Live updates, Eisenkot holds talks ahead of expected government announcement Sunday", url: "https://www.jpost.com/israel-election-2026/2026-12-05/live-updates-917160"}
+  - {label: "Ynet: Eisenkot weighs announcing new government before mandate expires", url: "https://www.ynetnews.com/article/byk7fh11xmg"}
+  - {label: "aNews (Anadolu): Israel's Eisenkot may announce formation of government Saturday night", url: "http://www.anews.com.tr/world/2026/12/05/israels-eisenkot-may-announce-formation-of-government-saturday-night"}
+- date: '2026-12-05'
+  countries: [UKR, RUS]
+  category: diplomatic
+  conflict: russia-ukraine-war
+  good: true
+  headline: "Zaporizhzhia nuclear plant gets external power back after 10 days on diesel, thanks to an IAEA-brokered local ceasefire"
+  summary: "The ninth localised ceasefire negotiated by the IAEA took effect on 5 December and let crews repair the 330 kV Ferosplavna-1 line on the north bank of the Dnipro, and the plant was reconnected to the grid that evening, the IAEA, Ukraine's Energoatom and Russia's Rosatom said. Europe's largest nuclear plant had relied on emergency diesel generators since 25 November, its 28th complete loss of off-site power in the war, and had switched off on-site heating as temperatures fell to minus 7C. It matters because it removes an immediate nuclear safety risk, although Grossi said diesel deliveries to the site still need to be arranged under IAEA monitoring."
+  sources:
+  - {label: "IAEA: Update 378, IAEA Director General statement on situation in Ukraine", url: "http://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine"}
+  - {label: "Anadolu: Zaporizhzhia nuclear plant reconnected to power grid after localized ceasefire", url: "https://www.aa.com.tr/en/russia-ukraine-war/zaporizhzhia-nuclear-plant-reconnected-to-power-grid-after-localized-ceasefire-iaea/4148847"}
+  - {label: "Kyiv Post: Zaporizhzhia Nuclear Plant restores external power from Ukraine's grid", url: "https://www.kyivpost.com/post/92188"}
+- date: '2026-12-05'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russia fires 25 cruise missiles, ballistic missiles and 123 drones at Ukraine, with the Kaniv hydroelectric plant a main target"
+  summary: "Ukraine's air force said all 25 Kh-101 cruise missiles and 92 of the drones launched from the evening of 4 December were shot down or suppressed, but recorded impacts at 36 locations; Prime Minister Serhii Koretskyi said 13 regions were hit and named the Kaniv hydroelectric plant in Cherkasy region as a main target, and Zelensky said four people were killed. Later on 5 December a drone struck people gathered at the Christmas tree on Zaporizhzhia's Artists' Square, wounding five including two young children, Zelensky said. It matters because Russia is concentrating on power and dams as winter sets in, and EU foreign policy chief Kaja Kallas said the recent attacks 'could amount to war crimes'."
+  sources:
+  - {label: "Euronews (AP): EU says recent Russian attacks could be war crimes as strikes kill four in Ukraine", url: "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"}
+  - {label: "RBC-Ukraine: Russia massively strikes Ukraine with drones, ballistic and cruise missiles", url: "https://newsukraine.rbc.ua/news/russia-massively-strikes-ukraine-with-drones-1796463919.html"}
+  - {label: "The Guardian: Russian drones target people gathering round Christmas tree in Zaporizhzhia", url: "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"}
+- date: '2026-12-05'
+  countries: [ARE, IRN, IND, PAN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Three tankers are hit by projectiles off the UAE's east coast in two days, outside the Strait of Hormuz"
+  summary: "UKMTO said a tanker at anchor in the Gulf of Oman was struck by an unknown projectile early on 5 December, starting a fire that was put out with all crew safe; the security firm Vanguard said it was India-flagged and about 18 nautical miles east of Fujairah. On 4 December a Panama-flagged tanker caught fire after being hit nine miles east of Fujairah, injuring three crew, and UKMTO later reported another tanker struck at anchor 15 miles east of Dibba. Nobody has claimed the attacks, though Iran's Revolutionary Guards said a tanker was hit by an explosion east of Hormuz. It matters because Fujairah's port is the main export route that avoids the strait, and the attacks follow the loss of a US F-16 nearby."
+  sources:
+  - {label: "Gulf Times (AFP): Three tankers attacked off UAE, maritime agencies", url: "https://www.gulf-times.com/article/739576/region/three-tankers-attacked-off-uae-maritime-agencies"}
+  - {label: "Al Arabiya (AFP): Three tankers attacked off UAE, maritime agencies", url: "https://english.alarabiya.net/News/gulf/2026/12/05/two-tankers-catch-fire-of-uae-after-attacks-maritime-agencies"}
+  - {label: "aNews (Anadolu): Tanker attacked off UAE's Fujairah coast, UK maritime agency says", url: "https://www.anews.com.tr/world/2026/12/05/tanker-attacked-off-uaes-fujairah-coast-uk-maritime-agency-says"}
+- date: '2026-12-04'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  confidence: reported
+  headline: "Ukraine says it hit a major explosives plant in Dzerzhinsk and an army arsenal in Russia's Nizhny Novgorod region"
+  summary: "Ukraine's General Staff said on 5 December that its forces struck the Sverdlov plant in Dzerzhinsk, one of Russia's largest makers of explosives for shells, bombs and missile warheads, damaging lines that produce octogen and hexogen, and the 53rd arsenal of the Main Missile and Artillery Directorate near Yuganets, which assembles ammunition including aerial bombs. A satellite image shared by a Ukrainian channel showed damage at the Sverdlov site; the claims could not be independently verified. It matters because Ukraine is aiming at the supply chain behind Russia's strikes, and the strikes came in the same region as the fatal 3 December blast at the Sarov nuclear weapons centre, which Russian officials said was not linked to drone attacks."
+  sources:
+  - {label: "Kyiv Independent: Ukraine strikes key Russian explosives factory, ammunition depot, General Staff confirms", url: "https://kyivindependent.com/ukraine-strikes-key-russian-explosives-factory-ammunition-depot-general-staff-confirms-2/"}
+- date: '2026-12-04'
+  countries: [IRN, PAK, USA]
+  category: diplomatic
+  headline: "At an ECO summit in Tehran, Pezeshkian says Iran is still ready for talks and Pakistan's Sharif invites both sides to Islamabad"
+  summary: "Hosting the 18th Economic Cooperation Organization summit, President Masoud Pezeshkian said 'those who claim to be in favour of dialogue attacked us three times' during past talks, but that Iran 'is still ready for dialogue and welcomes your proposals', while stressing its right to self-defence. Prime Minister Shehbaz Sharif called the June Islamabad memorandum a framework for a settlement and offered to host new US-Iran talks; Pakistan takes the ECO chair for 2026-27. The same day security council member Mohsen Rezaei said Hormuz would stay closed until Iran's seven conditions are met, and Trump told NewsNation that renewed Israeli strikes on Iran would 'certainly make sense'. It matters because mediation has stalled for weeks while attacks on shipping and on Saudi Arabia continue."
+  sources:
+  - {label: "Dawn: PM renews peace bid as Pezeshkian ready for US talks", url: "https://www.dawn.com/news/2049102"}
+  - {label: "Jerusalem Post (Reuters): Trump says renewed Israeli strikes on Iran 'make sense' as Pakistan calls for renewed peace talks", url: "https://www.jpost.com/middle-east/iran-news/article-917124"}
 - date: '2026-12-05'
   countries: [GMB]
   category: political
@@ -5602,6 +5698,15 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-12'
+  countries: [BGD, IND]
+  event: "The 1996 Ganges Water Sharing Treaty between India and Bangladesh expires, with no date set for talks on a new one"
+- date: '2026-12-17'
+  countries: [PHL]
+  event: "Philippine Senate impeachment court's tentative date to vote on the case against Vice President Sara Duterte, after closing arguments on 16 December"
+- date: '2026-12-23'
+  countries: [MLI, BFA, NER]
+  event: "Third summit of Alliance of Sahel States leaders in Ouagadougou"
 - date: '2026-12-06'
   countries: [GMB]
   event: "Expected announcement of results in The Gambia's presidential election"

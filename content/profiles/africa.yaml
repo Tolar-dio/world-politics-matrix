@@ -576,7 +576,7 @@ GMB:
   society: >-
     Tourism, groundnuts and remittances drive the economy, and many young Gambians attempt the dangerous "back way" to Europe. Unemployment is high. A truth commission documented the killings and torture of Yahya Jammeh's 22-year rule, and a special court with ECOWAS is being set up to try abuses.
   baseline: >-
-    Adama Barrow defeated the dictator Yahya Jammeh in 2016; Jammeh left for exile only after a regional military intervention. Barrow won again in 2021 after breaking with the coalition that had backed him on a promise to serve three years. He is running for a third term in December 2026, and several opposition parties have united behind a single challenger. Gambians voted on 5 December by dropping marbles into candidates' drums, choosing among seven candidates with about 1.15 million registered; whoever gets the most votes wins, with no run-off, and results are expected on 6 December.
+    Adama Barrow defeated the dictator Yahya Jammeh in 2016; Jammeh left for exile only after a regional military intervention. Barrow won again in 2021 after breaking with the coalition that had backed him on a promise to serve three years. He ran for a third term on 5 December 2026 against six challengers, led by his former vice president Ousainou Darboe of the United Democratic Party and Talib Ahmed Bensouda of UNITE. Gambians vote by dropping marbles into candidates' drums, about 1.15 million are registered, and whoever gets the most votes wins, with no run-off. Early constituency results on 6 December put Barrow ahead, with the final result due that night.
   leaders: {state: "President Adama Barrow, since 2017", gov: "The president heads the government"}
   power: >-
     A presidential republic. The president is directly elected by simple plurality for five-year
@@ -586,6 +586,7 @@ GMB:
   sources:
     - {label: "Dakaractu: election date and Barrow's candidacy", url: "https://www.dakaractu.com/%E2%80%8BGambie-presidentielle-le-5-decembre-2026-le-president-Barrow-candidat-a-un-3e-mandat_a265765.html"}
     - {label: "AP (via ABC News): Gambians are voting with marbles for the next president", url: "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"}
+    - {label: "3News: Barrow leads as Gambia's IEC declares 8 of 53 constituencies", url: "https://3news.com/news/world/gambia-presidential-election-barrow-results"}
 
 GHA:
   pop: 35.1
@@ -635,7 +636,7 @@ GNB:
   society: >-
     Cashew nuts make up most exports and employ much of the rural population. The country has had more coups and attempts than almost any other since independence from Portugal in 1974. Weak institutions have made it a transit point for South American cocaine heading to Europe.
   baseline: >-
-    On 26 November 2025, the day before provisional results of presidential and legislative elections, officers seized power and named General Horta Inta-A, known as N'Tam, as transitional president for what was meant to be one year. President Umaro Sissoco Embaló left for Senegal and later Morocco, and the junta has blocked his return. A constitutional referendum in late August 2026 moved the country to a stronger presidency. On 26 November 2026, the coup's first anniversary, Inta-A decreed that presidential and legislative elections due on 6 December 2026 will instead be held on 26 November 2028, saying the technical, material and financial conditions for credible elections were not in place.
+    On 26 November 2025, the day before provisional results of presidential and legislative elections, officers seized power and named General Horta Inta-A, known as N'Tam, as transitional president for what was meant to be one year. President Umaro Sissoco Embaló left for Senegal and later Morocco, and the junta has blocked his return. A constitutional referendum in late August 2026 moved the country to a stronger presidency. On 26 November 2026, the coup's first anniversary, Inta-A put off elections due on 6 December to 26 November 2028, citing a lack of money and preparation, and on 30 November the transition council scrapped the ban on him and the prime minister standing. ECOWAS and the African Union have urged a shorter timetable.
   leaders: {state: "Transitional President General Horta Inta-A, since November 2025", gov: "Prime Minister Ilídio Vieira Té"}
   power: >-
     A military transition. The junta's transitional president governs by decree with an appointed
@@ -647,6 +648,8 @@ GNB:
     - {label: "DW: Guinea-Bissau junta puts off election for another 2 years", url: "https://www.dw.com/en/guinea-bissau-junta-delays-presidential-vote-for-2-years/a-80068910"}
     - {label: "Wikipedia: Horta Inta-A", url: "https://en.wikipedia.org/wiki/Horta_Inta-A_Na_Man"}
     - {label: "eNCA (AFP): G.Bissau moves towards postponement of December general election", url: "https://www.enca.com/news/gbissau-moves-towards-postponement-december-general-election"}
+    - {label: "Madar (citing RFI): Guinea-Bissau charter revision lets the transition president and prime minister run", url: "https://eng.madar.mr/africa/guinea-bissau-transition-council-revises-charter-transition-president-horta-ntam-prime-minister-eligible-to-run-20261202"}
+    - {label: "Xinhua: AU urges Guinea-Bissau to reconsider elections extension", url: "https://english.news.cn/africa/20261201/44f262314e0c4883b8900f926921d3ba/c.html"}
     - {label: "TheNEWS: Guinea-Bissau postpones December 2026 transition elections", url: "https://thenewsnigeria.com.ng/2026/10/08/guinea-bissau-postpones-december-2026-transition-elections/"}
     - {label: "Africa Center: Guinea-Bissau constitutional referendum, an explainer", url: "https://africacenter.org/spotlight/guinea-bissau-constitutional-referendum-explainer/"}
 

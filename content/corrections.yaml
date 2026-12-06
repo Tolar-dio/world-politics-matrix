@@ -11,6 +11,16 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-06"
+    where: {type: country, id: GMB}
+    what: "The Gambia's profile said several opposition parties had united behind a single challenger to Adama Barrow; in fact six candidates ran against him"
+    was: "He is running for a third term in December 2026, and several opposition parties have united behind a single challenger."
+    now: "He ran for a third term on 5 December 2026 against six challengers, led by his former vice president Ousainou Darboe of the United Democratic Party and Talib Ahmed Bensouda of UNITE."
+    why: "An earlier line about a planned opposition coalition was not updated when the final candidate list showed Darboe, Bensouda and four others standing separately."
+    sources:
+      - {label: "The Gambia Journal: Barrow takes early lead as Gambia awaits results from 53 constituencies", url: "https://gambiaj.com/news/politics/gambia-decides-2026/barrow-takes-early-lead-as-gambia-awaits-results-from-53-constituencies/"}
+      - {label: "Al Jazeera: The Gambia votes for new president with incumbent Barrow leading in polls", url: "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"}
+
   - date: "2026-12-02"
     where: {type: country, id: VNM}
     what: "Vietnam's full account named Pham Minh Chinh as prime minister; Le Minh Hung has held the post since 7 April 2026"

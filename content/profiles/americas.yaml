@@ -415,11 +415,13 @@ GTM:
     The exit of attorney general Consuelo Porras in May 2026 ended a long siege on Bernardo Arévalo's anti-corruption presidency, with barely a year left before the 2027 election.
   tags: [Anti-corruption fight, Maya majority highlands, Migration to the US, Volcanoes]
   update: >-
-    Political violence is rising ahead of the 2027 general election. On 6 November gunmen killed congressman Julio César Portillo Paz of the UNE party and three police officers guarding him in Río Hondo, Zacapa; no motive or suspects have been named. The attack came three weeks after former anti-corruption prosecutor Juan Francisco Solórzano Foppa was shot dead in Guatemala City. President Arévalo condemned it and ordered security forces to support prosecutors.
-  update_date: 2026-11-09
+    Political violence is rising ahead of the 2027 general election. On 6 November gunmen killed congressman Julio César Portillo Paz of the UNE party and three police officers guarding him in Río Hondo, Zacapa; no motive or suspects have been named. The attack came three weeks after former anti-corruption prosecutor Juan Francisco Solórzano Foppa was shot dead in Guatemala City. President Arévalo condemned it and ordered security forces to support prosecutors. On 3 December Arévalo, who has said he will veto Congress's 2027 budget, ordered funds moved to the electoral tribunal now so the 27 June 2027 general election is paid for; the tribunal will formally call the vote on 22 January 2027.
+  update_date: "2026-12-06"
   sources_extra:
     - {label: "Al Jazeera (AFP, Reuters): Guatemalan lawmaker and three police officers killed in armed attack", url: "https://www.aljazeera.com/news/2026/11/7/guatemalan-lawmaker-and-three-police-officers-killed-in-armed-attack"}
     - {label: "Internazionale (Reuters): Guatemalan lawmaker, three police officers killed in armed attack", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/11/07/guatemalan-lawmaker-three-police-officers-killed-in-armed-attack"}
+    - {label: "Prensa Libre: Presidente Bernardo Arévalo ordena traslado de fondos al TSE para las elecciones del 2027", url: "https://www.prensalibre.com/guatemala/politica/presidente-bernardo-arevalo-ordena-traslado-de-fondos-al-tse-para-las-elecciones-del-2027"}
+    - {label: "Europa Press: El presidente de Guatemala pide a la ONU que se mantenga vigilante ante las elecciones generales de 2027", url: "https://www.europapress.es/internacional/noticia-presidente-guatemala-pide-onu-mantenga-vigilante-elecciones-generales-2027-20261205064721.html"}
   culture: >-
     More than 40 percent of Guatemalans are Maya, speaking over 20 languages, and the woven huipil blouses of each town are a living art form. The ruins of Tikal in the northern jungle were among the greatest Maya cities. Antigua Guatemala, ringed by volcanoes, is a colonial gem. Semana Santa processions over sawdust carpets are spectacular.
   society: >-
