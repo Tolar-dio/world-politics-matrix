@@ -150,9 +150,11 @@ NZL:
   society: >-
     Dairy, meat and wine exports and tourism drive the economy. The Treaty of Waitangi, signed in 1840 between the Crown and Māori chiefs, shapes law and politics; a 2024 bill to redefine it sparked a huge hīkoi protest march. Housing is expensive, and many young people move to Australia.
   update: >-
-    Official results released on 27 November erased the coalition's majority: National won 40 seats (two fewer than on election night), ACT 13 and New Zealand First 12, a total of 65 in a 130-seat parliament, one short of the 66 needed. Labour has 36, the Greens 17, Te Pāti Māori 5 and the new centrist Opportunity Party, led by Qiulae Wong, 7, so a left-wing government is impossible even with Opportunity. Luxon, who ruled out Opportunity before the vote, now says he is confident of a deal and that talks could take time; Wong says she will talk to National first, has five policy bottom lines including tougher competition law, lobbying limits and an end to bottom trawling, and refuses to serve in a government with Winston Peters as foreign minister. If no agreement is reached, a fresh election is possible. Recount applications are due within three working days.
-  update_date: "2026-11-27"
+    Official results released on 27 November erased the coalition's majority: National won 40 seats (two fewer than on election night), ACT 13 and New Zealand First 12, a total of 65 in a 130-seat parliament, one short of the 66 needed. Labour has 36, the Greens 17, Te Pāti Māori 5 and the new centrist Opportunity Party, led by Qiulae Wong, 7, so a left-wing government is impossible even with Opportunity. Luxon, who ruled out Opportunity before the vote, now says he is confident of a deal and that talks could take time; Wong says she will talk to National first, has five policy bottom lines including tougher competition law, lobbying limits and an end to bottom trawling, and refuses to serve in a government with Winston Peters as foreign minister. If no agreement is reached, a fresh election is possible. Recount applications are due within three working days. On 6 December Luxon, now caretaker prime minister, said he would also be acting finance minister from 9 December while coalition talks continue, and that he would 'love to have a deal done by Christmas', though 'it takes four to tango'.
+  update_date: "2026-12-07"
   sources_extra:
+    - {label: "Reuters: New Zealand acting Prime Minister Luxon to be acting finance minister (6 Dec 2026)", url: "https://www.reuters.com/world/asia-pacific/new-zealand-acting-prime-minister-luxon-be-acting-finance-minister-2026-12-06/"}
+    - {label: "interest.co.nz: Luxon wants a deal done by Christmas", url: "https://www.interest.co.nz/public-policy/141414/christopher-luxon-says-he-would-love-have-deal-done-christmas-appoints-himself"}
     - {label: "Electoral Commission: 2026 General Election official results", url: "https://elections.nz/media-and-news/2026/2026-general-election-official-results"}
     - {label: "CNA (Reuters): New Zealand's ruling coalition falls just short of majority in final election count", url: "https://www.channelnewsasia.com/world/new-zealand-ruling-coalition-majority-elections-6586571"}
     - {label: "RNZ: Election 2026 final results, coalition loses majority", url: "https://www.rnz.co.nz/news/politics_election-2026/2820329/election-2026-final-results-coalition-loses-majority-another-election-possible"}
@@ -309,10 +311,13 @@ VUT:
   society: >-
     Most people live from subsistence farming and fishing. Cyclones and earthquakes regularly strike. Vanuatu led the push for the ICJ's 2025 opinion that states have legal obligations to curb climate change. Its citizenship-by-investment programme lost EU visa-free access.
   baseline: >-
-    After a snap election in January 2025, Jotham Napat became prime minister at the head of a coalition, ending a period of frequent no-confidence votes.
+    After a snap election in January 2025, Jotham Napat became prime minister at the head of a coalition, ending a period of frequent no-confidence votes. He has since seen off two challenges: a no-confidence motion was defeated in December 2025, and in November 2026 the opposition withdrew another before it came to a vote, with the five coalition parties saying they stood united.
   leaders: {state: "President Nikenike Vurobaravu", gov: "Prime Minister Jotham Napat, since February 2025"}
   power: >-
     A parliamentary republic. Parliament elects the prime minister, and an electoral college chooses
     a largely ceremonial president; frequent no-confidence votes prompted reforms to curb party-
     switching.
   story: steady
+  sources:
+    - {label: "RNZ: No-confidence motion against Vanuatu PM Napat withdrawn before vote (Nov 2026)", url: "https://www.rnz.co.nz/news/pacific/2460411/coalition-united-no-confidence-motion-against-vanuatu-pm-napat-withdrawn-before-vote"}
+    - {label: "RNZ: No-confidence motion against Vanuatu PM defeated (19 Dec 2025)", url: "https://www.rnz.co.nz/news/pacific/582320/no-confidence-motion-against-vanuatu-pm-defeated"}

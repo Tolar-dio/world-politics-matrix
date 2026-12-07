@@ -1,5 +1,99 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-07'
+  countries: [UKR, RUS, USA]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russia sends 114 drones at Ukraine overnight as the CIA chief says Putin is unlikely to negotiate before spring"
+  summary: "Ukraine's air force said 88 of the 114 drones launched from the evening of 6 December, 78 of them jet-powered, were shot down or suppressed, with hits recorded at 19 locations; a strike on Kryvyi Rih killed one man and injured six, and strikes on Kharkiv injured several people including children. Zelensky said Russia had fired about 1,750 drones and 82 missiles in the past week. CIA Director John Ratcliffe said Putin is unlikely to engage in serious talks until at least spring 2027 because he expects to break Ukraine over the winter, though he judged that Ukraine would hold out. It matters because it dims hopes for the multilateral talks that US, European and Ukrainian officials have been preparing."
+  sources:
+  - {label: "UNN: Russia attacked Ukraine with more than a hundred drones, how many were destroyed by air defense", url: "https://unn.ua/en/news/russia-attacked-ukraine-with-more-than-a-hundred-drones-how-many-were-destroyed-by-air-defenses"}
+  - {label: "The Independent (Reuters): Ukraine-Russia war latest, 7 December", url: "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html"}
+  - {label: "The Guardian: Ukraine war briefing, Putin poised to fight through winter, says CIA chief", url: "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief"}
+  - {label: "Kyiv Post: ISW Russian Offensive Campaign Assessment, December 6, 2026", url: "https://www.kyivpost.com/post/92219"}
+- date: '2026-12-06'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Eisenkot tells Herzog he has formed Israel's 38th government, an emergency minority cabinet that could end Netanyahu's rule within a week"
+  summary: "Less than three hours before his mandate ran out, Gadi Eisenkot called President Isaac Herzog to say he would bring 'the 38th government of the State of Israel' to the Knesset, the President's Residence confirmed. His four-party bloc holds 47 of 120 seats, so the government would need Ra'am's support and the Joint List's abstention to win a confidence vote, which needs only more votes for than against; talks with United Torah Judaism on a conscription law continue, and UTJ warned it would vote against a minority government brought before a signed deal. Speaker Matan Kahana must now schedule the vote within seven days. Netanyahu said anyone who backs the 'disastrous government' would be 'remembered in infamy', and Likud accused Eisenkot of relying on 'partners who support terrorism'. It matters because a successful vote would end the longest premiership in Israel's history."
+  sources:
+  - {label: "AP: Israeli opposition leader Eisenkot says he has formed a new government for approval by parliament", url: "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"}
+  - {label: "JNS: Eisenkot tells President Herzog he has formed government, hours before midnight deadline", url: "https://www.jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline"}
+  - {label: "The Independent (Reuters): Israel's Eisenkot says he has formed a government for parliament approval", url: "https://www.the-independent.com/news/world/middle-east/eisenkot-israel-government-formation-netanyahu-b3097647.html"}
+  - {label: "JFeed: Eisenkot tells Herzog government formed", url: "https://www.jfeed.com/news-israel/eisenkot-herzog-government-formed"}
+- date: '2026-12-06'
+  countries: [GMB]
+  category: political
+  good: true
+  headline: "Adama Barrow wins a third term in The Gambia with 39 per cent after a peaceful vote, and his party says rivals have conceded"
+  summary: "Independent Electoral Commission chairman Joseph Colley declared Barrow of the National People's Party 'duly elected' with 309,774 votes (39.3 per cent) to 272,222 (34.5 per cent) for Ousainou Darboe of the United Democratic Party, with Talib Bensouda of UNITE third on about 13 per cent and the Jammeh-backed Almameh Gibba fourth on about 11 per cent; turnout was about 69 per cent of 1.15 million voters. Barrow's party said his rivals called to concede within hours. It matters because a peaceful vote and a quick acceptance are a good sign for a country that ended Yahya Jammeh's 22-year rule only a decade ago, though Barrow won with well under half the vote and The Gambia still has no presidential term limit, so he can serve until 2032."
+  sources:
+  - {label: "TimesLIVE (Reuters): Gambia's Barrow wins election for third term, provisional results show", url: "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show"}
+  - {label: "Premium Times via allAfrica: President Adama Barrow re-elected for third term", url: "https://allafrica.com/stories/202612070164.html"}
+  - {label: "Bernama (Xinhua): Gambian President Adama Barrow wins re-election for third term", url: "http://bernama.com/en/news.php?id=2644693"}
+  - {label: "DNE Africa: Barrow wins Gambia presidential election with 39.3%", url: "https://africa.dailynewsegypt.com/gambia-presidential-election-barrow-wins/"}
+- date: '2026-12-06'
+  countries: [CYP, TUR]
+  category: political
+  headline: "Pro-reunification CTP wins Turkish Cypriot election, one seat short of a majority, days before UN talks in New York"
+  summary: "The centre-left Republican Turkish Party (CTP), the party of Turkish Cypriot leader Tufan Erhürman, won about 40.2 per cent and 25 of the 50 seats in the north's snap parliamentary election, according to unofficial full results from the Supreme Election Council; outgoing prime minister Ünal Üstel's nationalist National Unity Party (UBP) took 31.6 per cent and 18 seats, the TDP and the Rebirth Party three each and the Democrat Party one. CTP leader Sıla Usar İncirli said no government could be formed without her party and that coalition work would start on 7 December, and Türkiye's foreign ministry pledged close cooperation. It matters because Erhürman, who wants to restart reunification talks, meets President Christodoulides and UN chief Guterres in New York on 10 December and would now have a friendlier government behind him."
+  sources:
+  - {label: "Free Malaysia Today (AFP): North Cyprus pro-unification party wins most seats in election", url: "https://www.freemalaysiatoday.com/category/world/2026/12/07/north-cyprus-pro-unification-party-wins-most-seats-in-election"}
+  - {label: "Daily Sabah (Anadolu): Opposition CTP wins Turkish Cypriot parliamentary elections", url: "https://www.dailysabah.com/politics/elections/opposition-ctp-wins-turkish-cypriot-parliamentary-elections"}
+  - {label: "Philenews: CTP comes first days before New York talks", url: "https://en.philenews.com/politics/occupied-north-elections-erhurman-ctp-first-government-talks"}
+- date: '2026-12-06'
+  countries: [SAU, YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthi drone hits Riyadh's landmark Al Faisaliah Tower and the Houthis attack a Saudi power plant on Farasan Island"
+  summary: "Saudi civil defence said a Houthi drone struck an office tower in Riyadh at 6:15pm, causing limited damage and no injuries, and released pictures of Al Faisaliah Tower, the kingdom's first skyscraper; a Reuters correspondent saw a drone fly low over the city before hitting its eastern face, and Houthi spokesman Yahya Saree claimed the strike. Late the same day the Saudi-led coalition said the Houthis attacked a power plant on Farasan Island in the Red Sea, also without injuries. The Houthis had threatened the tower and Aramco's headquarters by name after the coalition announced a 'decisive military response' on 5 December and Houthi media reported strikes on a fuel site in Sanaa. It matters because the Houthis are now hitting symbols in the heart of the Saudi capital, three days after missile debris wounded four in a nearby tower."
+  sources:
+  - {label: "Al Jazeera (Reuters): Houthi drone strikes iconic Riyadh tower", url: "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"}
+  - {label: "Al Arabiya: Houthi attacks target Riyadh office tower, Farasan power plant", url: "http://english.alarabiya.net/News/saudi-arabia/2026/12/06/riyadh-tower-targeted-with-projectile-no-injuries-coalition-"}
+  - {label: "Malay Mail (AFP): Houthis strike Saudi skyscraper, Red Sea power plant", url: "https://www.malaymail.com/news/world/2026/12/07/houthis-strike-saudi-skyscraper-red-sea-power-plant/246266"}
+  - {label: "The Defense Post: Houthi drone strikes Riyadh's landmark Faisaliah Tower", url: "https://thedefensepost.com/2026/12/07/houthi-drone-riyadh-faisaliah-tower/"}
+- date: '2026-12-06'
+  countries: [USA, IRN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "CENTCOM says the F-16 lost near Hormuz was hit by another US aircraft, and US forces disable a blockade-running tanker"
+  summary: "Central Command said its preliminary assessment was that the F-16 pilot ejected on 4 December 'due to incorrect targeting by another U.S. aircraft' in a 'highly dynamic operating environment' after IRGC drone and missile threats to shipping and US forces; the pilot is in good condition and the Pentagon said it would now use 'incorrect targeting' instead of 'friendly fire'. The same day a US aircraft disabled the Angola-flagged tanker Fogas in the Gulf of Oman with precision munitions after it tried to evade the blockade of Iranian ports, with no crew injuries reported; CENTCOM said it has redirected 166 ships and disabled seven since July. It matters because it rules out an Iranian shoot-down, which could have prompted US retaliation, while the blockade grows more forceful."
+  sources:
+  - {label: "ANI: US disables Angola-flagged tanker in Gulf of Oman over Iran blockade breach; 166 vessels redirected since July", url: "https://www.aninews.in/news/world/us/us-disables-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade-breach-166-vessels-redirected-since-july-centcom20261207030758"}
+  - {label: "Firstpost: Centcom admits F-16 went down due to 'incorrect targeting' by another US aircraft", url: "https://www.firstpost.com/world/centcom-admits-f-16-fighter-jet-went-down-due-to-incorrect-targeting-by-another-us-aircraft-14064901.html"}
+  - {label: "The Aviationist: 'Incorrect targeting' brought down the F-16 in the Strait of Hormuz", url: "https://theaviationist.com/2026/12/06/incorrect-targeting-brought-down-the-f-16-in-the-strait-of-hormuz/"}
+- date: '2026-12-06'
+  countries: [LBN]
+  category: political
+  headline: "Lebanon's army sets red lines as Hezbollah protests enter a sixth day and Salam says more than 111 troops and police are hurt"
+  summary: "Supporters blocked the Beirut airport road again on 6 December despite an appeal from President Joseph Aoun, who said provoking the state 'will only harm the nation', a day after protesters threw two grenades at a riot police unit in the Bechara El Khoury area, one of which exploded and injured 29 Internal Security Forces members. Prime Minister Nawaf Salam said on 6 December that more than 111 soldiers and police had been hurt in the week's protests. Army commander Rodolphe Haykal told Hezbollah MP Hassan Fadlallah that the airport highway and the offices of the president and prime minister were red lines, according to a security source, and Hezbollah then urged supporters to keep off the airport road. It matters because the army's ability to contain the protests without a clash will decide whether the state's push to disarm Hezbollah survives."
+  sources:
+  - {label: "Straits Times (AFP): Hezbollah supporters block Beirut airport road as protests flare", url: "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-airport-road-as-protests-flare"}
+  - {label: "Anadolu: 29 Lebanese security personnel injured in grenade attack on riot police in Beirut", url: "https://www.aa.com.tr/en/middle-east/29-lebanese-security-personnel-injured-in-grenade-attack-on-riot-police-in-beirut/4149207"}
+  - {label: "Anadolu: Morning Briefing, 7 December 2026", url: "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"}
+  - {label: "Alhurra: Lebanon's army chief draws 'red lines' for Hezbollah protests", url: "https://alhurra.com/en/59700"}
+- date: '2026-12-04'
+  countries: [NGA]
+  category: humanitarian
+  conflict: nigeria-middle-belt-violence
+  confidence: reported
+  headline: "Community leaders say 98 were killed in two days of attacks on villages in Plateau's Barkin Ladi, and Tinubu orders reinforcements"
+  summary: "Gunmen attacked villages in the Gashish and Ropp districts of Barkin Ladi and parts of Riyom from the night of 3 December into 5 December. The Berom Youth Moulders Association said 98 victims, nine of them from one family, were buried in a mass grave on 6 December, with 11 people missing and more than 2,000 homes burned, while state police confirmed only five deaths. Berom groups blame armed Fulani herders; the Plateau chairman of the Miyetti Allah herders' association called it a communal clash in which more than 10 Fulani were killed. Governor Caleb Mutfwang suspended political activity and banned motorcycles after 5pm, and President Tinubu ordered extra troops and police. It matters because it is among the deadliest attacks in Plateau this year, at the start of the dry season when clashes usually rise."
+  sources:
+  - {label: "Punch: Plateau killings, Tinubu orders military offensive, arrest of perpetrators", url: "https://punchng.com/plateau-killings-tinubu-orders-military-offensive-arrest-of-perpetrators"}
+  - {label: "Leadership via allAfrica: How gunmen killed scores in 2-day Plateau attacks", url: "https://allafrica.com/stories/202612070040.html"}
+  - {label: "New Telegraph: Plateau attacks, death toll rises to 98, nine members of one family killed", url: "https://newtelegraphng.com/plateau-attacks-death-toll-rises-to-98-nine-members-of-one-family-killed/"}
+  - {label: "Yeni Safak (Anadolu): Death toll rises to 62 in attacks on Nigeria's Plateau state", url: "https://en.yenisafak.com/world/death-toll-rises-to-62-in-attacks-on-nigerias-plateau-state-3726368"}
+- date: '2026-12-06'
+  countries: [SDN]
+  category: political
+  headline: "Sudan's prime minister Kamil Idris sacks three ministers in the first reshuffle of his 'Government of Hope'"
+  summary: "Idris dismissed Agriculture and Irrigation Minister Ismat Gurashi Abdallah, Industry and Trade Minister Mahasin Ali Yagoub and Higher Education Minister Ahmed Mudawi Musa, the cabinet's media office and the state news agency SUNA said, without giving reasons or naming successors. Local press had reported a wider reshuffle of up to five ministries. It matters because the army-backed government, appointed in May 2025, is under growing pressure over the currency's collapse, food prices and fuel shortages as the war with the RSF continues."
+  sources:
+  - {label: "Anadolu: Sudanese prime minister dismisses 3 Cabinet ministers", url: "http://aa.com.tr/en/middle-east/sudanese-prime-minister-dismisses-3-cabinet-ministers/4149726"}
+  - {label: "SUNA via allAfrica: Prime Minister relieves three ministers", url: "https://allafrica.com/stories/202612070158.html"}
+  - {label: "Madar: Kamil Idris dismisses agriculture, industry and higher education ministers in first reshuffle", url: "https://eng.madar.mr/africa/sudan-pm-kamil-idris-dismisses-three-ministers-agriculture-industry-higher-education-20261206"}
 - date: '2026-12-06'
   countries: [GMB]
   category: political
@@ -5722,9 +5816,9 @@ upcoming:
 - date: '2026-12-06'
   countries: [ISR]
   event: "Gadi Eisenkot's mandate to form a government expires unless President Herzog grants a 14-day extension"
-- date: '2026-12-07'
+- date: '2026-12-13'
   countries: [ISR]
-  event: "Possible Knesset confidence vote and swearing-in of Gadi Eisenkot's government, if he tells President Herzog by 6 December that he has formed one"
+  event: "Knesset confidence vote on Gadi Eisenkot's emergency government due by about this date, since the speaker must schedule it within seven days of notifying the Knesset"
 - date: '2026-12-02'
   countries: [SEN]
   event: "President Faye gains the constitutional power to dissolve Senegal's National Assembly"

@@ -802,7 +802,8 @@ conflicts:
 
     Why it matters: religious framing of the killings drove the US to designate Nigeria a ''country of particular concern'' in late 2025 and fed the Christmas strikes debate, while ACLED and other monitors find that both Christians and Muslims are victims and that most jihadist victims in the northeast are Muslim.'
   year: 'Attacks continued through the window: at least 12 killed at a Plateau mining site (16 Dec 2025); about 20 killed in an ambush on security forces at Kanam, Plateau (13 Mar 2026); 30 killed in Jos North on 29 Mar (ACLED cites 33 in a Palm Sunday Jos attack); at least 20 killed over several hours in Kwatas ward, Bokkos (9 Apr) with no security response; 20 at Kawel, Bokkos (21 Jun); and attacks around Otukpo in Benue (13 and 28 Jul, 8 and 14 killed) and Naridon, Kauru, Kaduna (27 Jul, 30 killed). April 2026 recorded the most political violence incidents in Plateau since ACLED coverage began in 1997, almost 60% of them attacks on civilians. Nine people were charged in Feb 2026 for a 2025 massacre that killed 150.'
-  situation: As of late October 2026 violence remains endemic in Plateau's Bokkos, Bassa, Mangu and Jos areas, Benue's Otukpo and Guma areas and southern Kaduna, with state-backed militias growing and federal forces stretched. No overarching peace process exists.
+  updated: "2026-12-07"
+  situation: "As of 7 December 2026 violence remains endemic in Plateau's Bokkos, Bassa, Mangu, Barkin Ladi and Jos areas, Benue's Otukpo and Guma areas and southern Kaduna, with state-backed militias growing and federal forces stretched. No overarching peace process exists. From the night of 3 December into 5 December gunmen attacked villages in the Gashish and Ropp districts of Barkin Ladi and parts of Riyom, Bassa and Bokkos. The Berom Youth Moulders Association put the dead at 62 on 5 December, then said on 6 December that 98 victims had been buried in a mass grave, 11 people were missing and more than 2,000 homes destroyed; police confirmed only five deaths. Berom groups blame armed Fulani herders, while the Plateau chairman of Miyetti Allah called it a communal clash and said more than 10 Fulani were killed. Governor Caleb Mutfwang suspended political activity, banned motorcycles after 5pm and stopped jerrycan fuel sales, and President Tinubu ordered extra troops and police and the arrest of the attackers (Punch, Leadership, New Telegraph)."
   technical:
   - 'Attack pattern: night raids by armed groups on motorcycles on isolated villages, lasting hours, often without security response (ACLED on Kwatas, Bokkos, 9 Apr 2026).'
   - Attacks on civilians made up almost 60% of violent incidents in Plateau in April 2026 (ACLED).
@@ -842,8 +843,13 @@ conflicts:
     event: At least 20 killed at Kawel, Bokkos.
   - date: '2026-07-27'
     event: At least 30 killed at Naridon, Kauru, Kaduna.
+  - date: '2026-12-04'
+    event: "Coordinated attacks on villages in Barkin Ladi and Riyom, Plateau, run into 5 December; Berom community leaders say 98 were buried in a mass grave, police confirm five deaths, and Tinubu orders reinforcements (Punch, Leadership, New Telegraph)."
   outlook: Watch the dry-season migration period (roughly November to April), when clashes typically rise, the growth of state militias, and how US religious-freedom pressure shapes Abuja's response.
   sources:
+  - {label: "Punch: Plateau killings, Tinubu orders military offensive, arrest of perpetrators (7 Dec 2026)", url: "https://punchng.com/plateau-killings-tinubu-orders-military-offensive-arrest-of-perpetrators"}
+  - {label: "Leadership via allAfrica: How gunmen killed scores in 2-day Plateau attacks (6 Dec 2026)", url: "https://allafrica.com/stories/202612070040.html"}
+  - {label: "New Telegraph: Plateau attacks, death toll rises to 98 (6 Dec 2026)", url: "https://newtelegraphng.com/plateau-attacks-death-toll-rises-to-98-nine-members-of-one-family-killed/"}
   - *id017
   - *id014
   - *id015
@@ -2309,3 +2315,24 @@ battles:
   - {label: "Nile Post (Reuters): Rebels capture key town in eastern DR Congo in renewed push", url: "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push"}
   - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}
   - {label: "Wikipedia: Luvungi (coordinates)", url: "https://en.wikipedia.org/wiki/Luvungi"}
+- id: barkin-ladi-attacks-dec-2026
+  name: Barkin Ladi village attacks
+  conflict: nigeria-middle-belt-violence
+  tier: mid
+  start: '2026-12-03'
+  end: '2026-12-05'
+  place: Gashish and Ropp districts, Barkin Ladi LGA, and parts of Riyom, Plateau state, Nigeria
+  lat: 9.567
+  lng: 8.917
+  sides:
+  - Gunmen (blamed by Berom community groups on armed Fulani herders; Miyetti Allah calls it a communal clash)
+  - Berom villagers and security forces
+  outcome: Villages burned; state suspends political activity and restricts motorcycles; Tinubu orders reinforcements.
+  forces: Coordinated night and day raids on at least ten communities, with ambushes on access roads, according to the Berom Youth Moulders Association.
+  losses: 98 buried in a mass grave and 11 missing, with more than 2,000 homes destroyed, according to the Berom Youth Moulders Association (6 Dec); police confirmed five deaths; Miyetti Allah says more than 10 Fulani were killed.
+  significance: Among the deadliest attacks in Plateau in 2026, at the start of the dry-season period when clashes usually rise and ahead of the 2027 election campaign.
+  sources:
+  - {label: "Punch: Plateau killings, Tinubu orders military offensive, arrest of perpetrators (7 Dec 2026)", url: "https://punchng.com/plateau-killings-tinubu-orders-military-offensive-arrest-of-perpetrators"}
+  - {label: "Leadership via allAfrica: How gunmen killed scores in 2-day Plateau attacks (6 Dec 2026)", url: "https://allafrica.com/stories/202612070040.html"}
+  - {label: "New Telegraph: Plateau attacks, death toll rises to 98 (6 Dec 2026)", url: "https://newtelegraphng.com/plateau-attacks-death-toll-rises-to-98-nine-members-of-one-family-killed/"}
+  - {label: "Wikipedia: Barkin Ladi (coordinates of the LGA seat)", url: "https://en.wikipedia.org/wiki/Barkin_Ladi"}

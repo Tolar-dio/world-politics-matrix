@@ -569,24 +569,26 @@ GMB:
   religion: Sunni Islam, about 95%
   system: presidential
   snapshot: >-
-    Mainland Africa's smallest country, a sliver along the Gambia River, where Adama Barrow is seeking a third term in the 5 December 2026 election.
-  tags: [Smallest mainland African state, Post-Jammeh democracy, Tourism, Election in December 2026]
+    Mainland Africa's smallest country, a sliver along the Gambia River, where Adama Barrow won a third term with 39% in the 5 December 2026 election.
+  tags: [Smallest mainland African state, Post-Jammeh democracy, Tourism, Barrow's third term]
   culture: >-
     The Gambia is a ribbon of land on both banks of its river, almost entirely surrounded by Senegal, with which it shares Wolof, Mandinka and Fula culture. Griots, hereditary praise singers and historians, play the kora, a 21-string harp-lute. Kunta Kinteh Island, linked to the story of Alex Haley's "Roots", draws heritage visitors from the African diaspora.
   society: >-
     Tourism, groundnuts and remittances drive the economy, and many young Gambians attempt the dangerous "back way" to Europe. Unemployment is high. A truth commission documented the killings and torture of Yahya Jammeh's 22-year rule, and a special court with ECOWAS is being set up to try abuses.
   baseline: >-
-    Adama Barrow defeated the dictator Yahya Jammeh in 2016; Jammeh left for exile only after a regional military intervention. Barrow won again in 2021 after breaking with the coalition that had backed him on a promise to serve three years. He ran for a third term on 5 December 2026 against six challengers, led by his former vice president Ousainou Darboe of the United Democratic Party and Talib Ahmed Bensouda of UNITE. Gambians vote by dropping marbles into candidates' drums, about 1.15 million are registered, and whoever gets the most votes wins, with no run-off. Early constituency results on 6 December put Barrow ahead, with the final result due that night.
+    Adama Barrow defeated the dictator Yahya Jammeh in 2016; Jammeh left for exile only after a regional military intervention. Barrow won again in 2021 after breaking with the coalition that had backed him on a promise to serve three years. On 5 December 2026 he won a third five-year term with 39.3% of the vote, ahead of his former vice president Ousainou Darboe of the United Democratic Party (34.5%), Talib Ahmed Bensouda of UNITE (13.2%) and the Jammeh-backed Almameh Gibba (about 11%), on about 69% turnout. Voting with marbles was peaceful, and Barrow's party said rivals conceded quickly. With no term limits and a divided opposition, he can rule until 2032.
   leaders: {state: "President Adama Barrow, since 2017", gov: "The president heads the government"}
   power: >-
     A presidential republic. The president is directly elected by simple plurality for five-year
     terms and heads the government; attempts to adopt a new constitution with term limits failed in
     2020 and 2024.
-  story: election
+  story: steady
   sources:
     - {label: "Dakaractu: election date and Barrow's candidacy", url: "https://www.dakaractu.com/%E2%80%8BGambie-presidentielle-le-5-decembre-2026-le-president-Barrow-candidat-a-un-3e-mandat_a265765.html"}
     - {label: "AP (via ABC News): Gambians are voting with marbles for the next president", url: "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089"}
-    - {label: "3News: Barrow leads as Gambia's IEC declares 8 of 53 constituencies", url: "https://3news.com/news/world/gambia-presidential-election-barrow-results"}
+    - {label: "3News: Adama Barrow wins third term as Gambia's electoral commission declares him winner", url: "https://3news.com/news/world/gambia-presidential-election-barrow-results"}
+    - {label: "TimesLIVE (Reuters): Gambia's Barrow wins election for third term", url: "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show"}
+    - {label: "Premium Times via allAfrica: President Adama Barrow re-elected for third term", url: "https://allafrica.com/stories/202612070164.html"}
 
 GHA:
   pop: 35.1

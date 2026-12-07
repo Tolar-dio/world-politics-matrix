@@ -264,6 +264,17 @@ CYP:
     Cyprus is said to be Aphrodite's birthplace, and its culture blends Greek, Turkish, Venetian and British influences. Halloumi cheese, meze and village festivals are central. The island has been divided since 1974, when Turkey invaded after a Greek-backed coup, and the Green Line runs through Nicosia, the last divided capital in Europe.
   society: >-
     The Republic of Cyprus, in the south, is an EU member with an economy built on tourism, shipping and finance, including a history of hosting Russian money. The north, recognised only by Turkey, depends on Ankara. Reunification talks have been stalled since 2017. Migration across the Green Line has become a political issue.
+  update: >-
+    In the Turkish Cypriot north, which only Turkey recognises, the pro-reunification Republican
+    Turkish Party (CTP) of leader Tufan Erhurman won 25 of 50 seats with about 40 percent in the 6
+    December snap election, one short of a majority, ahead of the nationalist UBP of outgoing prime
+    minister Unal Ustel with 18. CTP leader Sila Usar Incirli said coalition work would start on 7 December.
+    The result strengthens Erhurman before he meets President Christodoulides and UN Secretary-General
+    Guterres in New York on 10 December to try to restart reunification talks, stalled since 2017.
+  update_date: "2026-12-07"
+  sources_extra:
+    - {label: "Free Malaysia Today (AFP): North Cyprus pro-unification party wins most seats in election", url: "https://www.freemalaysiatoday.com/category/world/2026/12/07/north-cyprus-pro-unification-party-wins-most-seats-in-election"}
+    - {label: "Daily Sabah (Anadolu): Opposition CTP wins Turkish Cypriot parliamentary elections", url: "https://www.dailysabah.com/politics/elections/opposition-ctp-wins-turkish-cypriot-parliamentary-elections"}
 
 CZE:
   pop: 10.9

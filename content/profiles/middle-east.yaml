@@ -95,8 +95,8 @@ ISR:
   system: parliamentary
   story: election
   snapshot: >-
-    Israel's 27 October 2026 election left no bloc with a majority, and President Herzog gave Gadi
-    Eisenkot, not Netanyahu, the first chance to form a government.
+    Israel's 27 October 2026 election left no bloc with a majority; Gadi Eisenkot says he has formed
+    an emergency minority government and faces a Knesset confidence vote to replace Netanyahu.
   tags: [Election day 27 October, Gaza war aftermath, Iran war, Tech hub, Deep divisions]
   culture: >-
     Israel's culture mixes Jewish traditions from Europe, the Middle East and North Africa, Hebrew revived as a spoken language, and a large Arab minority. Shabbat shapes the week. Tel Aviv is a secular tech and nightlife hub, while Jerusalem holds sites sacred to Jews, Christians and Muslims. Israeli TV dramas like "Fauda" and "Shtisel" have found global audiences.
@@ -114,11 +114,17 @@ ISR:
     approval, which with Ra'am could give him a narrow majority. Netanyahu is rallying supporters
     against any government that relies on Arab votes. On 5 December the six MPs who left Bennett
     agreed to merge into Eisenkot's Yashar, giving it 27 seats, and Eisenkot was expected to tell
-    Herzog on 6 December that he had formed a government, with United Torah Judaism if its rabbis
-    approve the draft conscription deal or, failing that, as a limited-term emergency government
-    relying on the Joint List to abstain.
-  update_date: "2026-12-06"
+    Herzog on 6 December that he had formed a government. He did so less than three hours before
+    his mandate expired, saying he would bring an emergency government to the Knesset and keep
+    talking to United Torah Judaism, which warned it would vote against a minority government
+    without a signed deal. His 47-seat bloc needs Ra'am's support and the Joint List's abstention to
+    win the confidence vote, which needs only more votes for than against and must be held within
+    seven days; Netanyahu stays caretaker prime minister until then and called the plan a
+    "disastrous government".
+  update_date: "2026-12-07"
   sources_extra:
+    - {label: "AP: Israeli opposition leader Eisenkot says he has formed a new government for approval by parliament", url: "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"}
+    - {label: "JNS: Eisenkot tells President Herzog he has formed government, hours before midnight deadline", url: "https://www.jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline"}
     - {label: "Jerusalem Post: Live updates, Eisenkot holds talks ahead of expected government announcement Sunday", url: "https://www.jpost.com/israel-election-2026/2026-12-05/live-updates-917160"}
     - {label: "Ynet: Eisenkot weighs announcing new government before mandate expires", url: "https://www.ynetnews.com/article/byk7fh11xmg"}
     - {label: "Al Jazeera: Bennett's party dumps him, what it means for Eisenkot", url: "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks"}
