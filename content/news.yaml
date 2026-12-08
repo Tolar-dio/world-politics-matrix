@@ -1,6 +1,137 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
 - date: '2026-12-07'
+  countries: [SOM]
+  category: military
+  conflict: somalia-al-shabaab
+  headline: "Fighters loyal to ousted South West leader Laftagareen take most of Baidoa in two days of fighting that kill dozens"
+  summary: "Forces loyal to Abdiaziz Laftagareen, removed as South West State president when federal troops took Baidoa in March, attacked the city before dawn on 6 December. By 7 December residents told Reuters his fighters held most of Baidoa and that at least 40 people had been killed, while an army officer told AP that nearly 80 government soldiers had died; federal troops and the Mogadishu-backed state president Adan Mohamed Nur were confined to areas around the presidential palace and the airport. The federal defence ministry called the attackers al-Shabaab and said more than 100 had been killed, a charge Laftagareen's camp denies. MSF said crossfire damaged the emergency room of Bay Regional Hospital. It matters because the fight over Somalia's federal model is pulling troops away from the war on al-Shabaab, in a city that shelters hundreds of thousands of displaced people."
+  sources:
+  - {label: "Al Jazeera (Reuters, AP, AFP): Dozens reported killed in second day of clashes in Somalia", url: "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"}
+  - {label: "Addis Standard (Reuters): Hospital hit by crossfire as renewed fighting erupts in Somalia's Baidoa", url: "https://addisstandard.com/brief/n-61778/"}
+  - {label: "Garowe Online: Laftagareen says his forces have taken control of Baidoa", url: "https://www.garoweonline.com/en/news/somalia/laftagareen-says-his-forces-have-taken-control-of-baidoa"}
+  - {label: "Somali Report: Somali government says over 100 fighters killed as battles intensify in Baidoa", url: "https://somalireport.com/article/766/somali-government-says-over-100-fighters-killed-as-battles-intensifies-in-baidoa"}
+- date: '2026-12-07'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Knesset speaker starts the clock on Eisenkot's government, with the confidence vote due by 14 December and a swearing-in expected no earlier than Thursday"
+  summary: "Speaker Matan Kahana told the plenum on 7 December that Gadi Eisenkot had formed a government, which under Basic Law: The Government means the session to approve it must be held by Monday 14 December, at least 24 hours after the coalition agreements are tabled. Hebrew media reported that the swearing-in would come on Thursday at the earliest, as Eisenkot keeps talking to United Torah Judaism about a conscription framework; a leaked UTJ document seeking a veto over changes to religion-and-state arrangements caused an uproar. Without UTJ, Eisenkot's 47-seat bloc would need Ra'am's eight votes in favour and the Joint List's abstention to win, and some Yashar MKs who oppose that arrangement may resign their seats first. It matters because the vote will decide whether Netanyahu's caretaker rule ends this month or Israel heads towards another election."
+  sources:
+  - {label: "Times of Israel: Vote on new government not expected before Thursday, as Eisenkot said to be holding out for UTJ deal", url: "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal"}
+  - {label: "European Jewish Press (JNS): Confidence vote on Eisenkot government not before Wednesday", url: "https://ejpress.org/confidence-vote-on-eisenkot-government-not-before-wednesday/"}
+  - {label: "ANI: Israel's Knesset to hold confidence vote on Eisenkot govt within a week, says Speaker", url: "https://www.aninews.in/news/world/middle-east/israels-knesset-to-hold-confidence-vote-on-eisenkot-govt-within-a-week-says-speaker20261207191617"}
+  - {label: "Jerusalem Post: Live updates, 7 December", url: "https://www.jpost.com/israel-election-2026/2026-12-07/live-updates-917341"}
+- date: '2026-12-07'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Yemen's government says it carried out 507 strikes on the Houthis in a day, and Houthi media report deaths in Sanaa and Taiz"
+  summary: "The army spokesman said the Operation Dawn of Yemen strikes, backed by Saudi-led coalition aircraft, included 32 air strikes, 58 drone strikes and hundreds of artillery rounds on nine fronts from Saada to Marib, Al-Jawf, Lahj, Dhale and Taiz, and killed or wounded 92 Houthi commanders and fighters, figures that cannot be checked independently. The Houthi-run Al-Masirah channel said at least six people were killed on 7 December, two of them restaurant workers in a strike on a market in Sanaa's Hadda district and three at a water desalination plant in Taiz, and the coalition said it shot down a Houthi drone heading for western Saudi Arabia. It matters because the war that paused in 2022 has turned into a daily air and ground campaign since the Houthis began hitting Riyadh."
+  sources:
+  - {label: "Arab News: Yemen's military says it carried out 507 strikes on Houthi forces in 24 hours", url: "https://www.arabnews.com/middle-east/yemens-military-says-it-carried-out-507-strikes-on-houthi-forces-in-24-hours-3015571"}
+  - {label: "Xinhua: Yemen's Houthis report 6 killed in Saudi airstrikes as fresh blasts rock Sanaa", url: "https://english.news.cn/20261207/25beaac283b242899008adb1ffff74b5/c.html"}
+  - {label: "Asharq Al-Awsat: Coalition and Yemeni army strike Houthis across 7 governorates", url: "https://english.aawsat.com/arab-world/5350151-coalition-and-yemeni-army-strike-houthis-across-7-governorates"}
+- date: '2026-12-07'
+  countries: [IRN, USA]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "A tanker is hit by a projectile inside the Strait of Hormuz, and Iran's Guards say three tankers struck mines on an 'unauthorised' route under US air cover"
+  summary: "UKMTO said a tanker's company security officer reported being struck by an unknown projectile inside the strait at 09:15 UTC on 7 December, with the crew safe and no damage or pollution reported. Iran's navy said separately that a tanker caught fire after hitting a mine in the eastern strait, and the IRGC navy later said three tankers had hit mines, one in the east and two west of Ghannam Island, while using a southern route it has not authorised under the protection of US fighter jets; Reuters could not verify the Iranian claims. It matters because it is the seventh incident involving tankers around Hormuz since 4 December by UKMTO's count, a sign that Iran is contesting the US-escorted routes as the blockade of its ports tightens."
+  sources:
+  - {label: "UKMTO: Warning 236-26, attack in the Strait of Hormuz", url: "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_236_26.pdf"}
+  - {label: "Arab News (Reuters): Iran says oil tanker hit mine in Hormuz; UKMTO reports tanker struck by unknown projectile", url: "https://www.arabnews.com/middle-east/iran-says-oil-tanker-hit-mine-in-hormuz-ukmto-reports-tanker-struck-by-unknown-projectile-3015566"}
+  - {label: "WANA: IRGC Navy reports explosions and fires on three tankers in Strait of Hormuz", url: "https://wanaen.com/irgc-navy-reports-explosions-and-fires-on-three-tankers-in-strait-of-hormuz/"}
+  - {label: "ABC News: UKMTO issues advisories on incidents involving tankers south of Hormuz", url: "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying?id=138525913"}
+- date: '2026-12-07'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian strikes kill seven across Ukraine in a day, including two in Izium, and hit power plants and gas fields in five regions"
+  summary: "Ukrainian officials said Russian attacks killed seven people and injured 47 over 24 hours; a guided bomb on private homes in Izium on the morning of 7 December killed two and injured at least 11, among them five children. Prime Minister Serhii Koretskyi said overnight strikes hit power generation, high-voltage substations around Kyiv and gas production in the Poltava and Kharkiv regions, killing one gas worker. Russia's defence ministry said it shot down 210 Ukrainian drones and hit a cargo ship it said was carrying weapons at Chornomorsk, and Belgorod officials reported one person killed. It matters because Russia is concentrating on the energy grid as temperatures fall, which army chief Mykhailo Drapatyi warned would be its winter strategy."
+  sources:
+  - {label: "Kyiv Independent: Russian attacks kill 7, injure 47 across Ukraine over past day, as glide bomb injures 5 children in Izium", url: "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"}
+  - {label: "Kyiv Post: Russia once again targets Ukraine's energy infrastructure", url: "https://www.kyivpost.com/post/92284"}
+  - {label: "SANA: Russia, Ukraine exchange strikes as Zelensky warns of wider threats", url: "https://sana.sy/en/international/2365765/"}
+  - {label: "Ukrinform: Air defenses down 88 drones used by Russia to attack Ukraine overnight", url: "https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html"}
+- date: '2026-12-07'
+  countries: [UKR, GBR, RUS]
+  category: diplomatic
+  conflict: russia-ukraine-war
+  headline: "In London, Zelensky backs a British nuclear umbrella for Ukraine as Britain pledges more Storm Shadows, and Kyiv expects a swap of over 1,000 prisoners this week"
+  summary: "On a visit to Britain for talks with Prime Minister Andy Burnham and the Crimea Platform's parliamentary summit, Zelensky told the Telegraph that 'nobody in Ukraine now trusts in something like just paper' and that a nuclear umbrella would be important, while Defence Secretary Wes Streeting told the Commons that Britain would supply more Storm Shadow missiles and that the coming weeks would be 'critical'. Kyrylo Budanov, head of the presidential office, said an exchange of more than 1,000 prisoners agreed with Russia would take place in stages, he hoped by the end of the week, with the longest-held, the badly wounded and women first. It matters because Kyiv is pressing for guarantees stronger than the US has offered while the Kremlin questions Europe's place in the talks."
+  sources:
+  - {label: "Kyiv Independent: Zelensky endorses extending UK's nuclear deterrent to Ukraine as post-war guarantee", url: "https://kyivindependent.com/zelensky-endorses-extending-uks-nuclear-deterrent-to-ukraine-as-post-war-guarantee/"}
+  - {label: "The Independent: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of 'critical' weeks", url: "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html"}
+  - {label: "Kyiv Independent: Ukraine hopes to hold prisoner exchange involving over 1,000 people by end of week, Budanov says", url: "https://kyivindependent.com/ukraine-hopes-to-hold-prisoner-exchange-involving-over-1-000-people-by-end-of-week-budanov-says/"}
+  - {label: "Euromaidan Press: Zelensky addresses the Crimea Platform parliamentary summit in London", url: "https://euromaidanpress.com/2026/12/07/zelenskyy-said-released-ukrainian-captives-look-like-prisoners-liberated-from-auschwitz-while-russians-ukraine-sends-home-look-like-regular-people/"}
+- date: '2026-12-07'
+  countries: [SDN, EGY, ETH]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "Sudan's army rushes reinforcements to Blue Nile against an RSF offensive, Egypt warns against escalation from Ethiopia, and Burhan rules out reconciliation"
+  summary: "Witnesses told The National that hundreds of troops with heavy weapons, including Islamist militiamen once loyal to Omar al-Bashir, were arriving in Blue Nile, where one front is about 40 km from the state capital Ed Damazin; the Emergency Lawyers group says at least 200,000 people have fled within days and IOM counted 8,300 more displaced families between 30 November and 4 December. After the army said RSF fighters were massing in Ethiopia's Amhara region to attack Gedaref, Egypt briefed Security Council ambassadors and warned against any 'military adventure'. In Khartoum on 7 December army chief Abdel Fattah al-Burhan said the war would end only if the RSF disarms and assembles in camps or is defeated. It matters because the war is spreading to Sudan's borders with Ethiopia and South Sudan and drawing in neighbours."
+  sources:
+  - {label: "The National: Sudan's military moves troops into Blue Nile region to counter RSF offensive", url: "https://www.thenationalnews.com/news/mena/2026/12/07/sudans-military-moves-troops-into-blue-nile-region-to-counter-rsf-offensive"}
+  - {label: "Sudan Tribune: Egypt warns against escalation on Sudan-Ethiopia border", url: "https://sudantribune.com/article/322108"}
+  - {label: "Sudan Tribune: Sudan's army chief rules out reconciliation with RSF, demands surrender", url: "https://sudantribune.com/article/322117"}
+  - {label: "Darfur24 (IOM): New displacement of 8,300 families in Blue Nile", url: "https://darfur24.com/en/2026/12/07/new-displacement-of-8300-families-in-blue-nile/"}
+- date: '2026-12-07'
+  countries: [ARE, SDN, COL]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "Human Rights Watch says the UAE trained Colombian contractors and RSF fighters for Sudan's war and gave them instructions"
+  summary: "Based on interviews with seven Colombian fighters and 11 former RSF officers, some of them senior defectors, HRW said Colombian contractors were trained in drones, artillery, air defence and electronic warfare at the UAE's Ghiyathi base and a facility in Hatta, that RSF fighters were trained at Ghiyathi, and that apparent Emirati officers passed instructions to RSF commanders over an encrypted messaging app. The UAE, which denies arming the RSF, did not reply to HRW's letter. It matters because it is the most detailed evidence yet of direct Emirati involvement with a force the UN fact-finding mission accuses of acts bearing the hallmarks of genocide in El Fasher, and it comes after the UAE quit the Quad mediating the war."
+  sources:
+  - {label: "Human Rights Watch: Sudan, UAE trained, instructed Colombian and RSF fighters", url: "https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters"}
+  - {label: "Addis Standard: UAE trained Colombian fighters and RSF troops in drone operations and air defense for Sudan war, HRW says", url: "https://addisstandard.com/uae-trained-colombian-fighters-and-rsf-troops-in-drone-operations-and-air-defense-for-sudan-war-hrw-says/"}
+- date: '2026-12-07'
+  countries: [LBN]
+  category: political
+  headline: "Hezbollah protesters clash with security forces outside the Grand Serail on a seventh day, as the toll of injured troops and police passes 115"
+  summary: "Protesters threw firecrackers and stun grenades at the government headquarters and security forces answered with tear gas, while army commando units reopened the airport road, which had been blocked with trucks and earth; airport officials said flights ran normally. Information Minister Paul Morcos said more than 115 soldiers and police had been injured since the protests began on 1 December. The Amal movement has stayed off the streets after Speaker Nabih Berri rejected street mobilisation, and reporters described thinning crowds of mostly young supporters. It matters because the government is refusing to reverse its referral of the Dahr al-Baidar explosives case, and the standoff is testing whether the army can hold the line without a wider clash."
+  sources:
+  - {label: "The New Arab: Hezbollah ramps up pressure on government in 7th day of protests", url: "https://www.newarab.com/news/hezbollah-ramps-pressure-government-7th-day-protests"}
+  - {label: "tafs.uz: Clashes near the government headquarters in Beirut as protests enter seventh day", url: "https://tafs.uz/en/2026/12/08/clashes-near-the-government-headquarters-in-beirut-hezbollah-supporters-protests-enter-seventh-day"}
+  - {label: "Arab News (Asharq Al-Awsat): Protester turnout exposes unpopularity of Hezbollah demonstrations", url: "https://www.arabnews.com/middle-east/protester-turnout-exposes-unpopularity-of-hezbollah-demonstrations-3015519"}
+- date: '2026-12-07'
+  countries: [THA]
+  category: political
+  headline: "Thailand's opposition opens a four-day censure debate against Prime Minister Anutin and 17 ministers, with votes on Friday"
+  summary: "People's Party leader Natthaphong Ruengpanyawut accused Anutin Charnvirakul of building a 'Blue Regime' through patronage, interference in the civil service and independent bodies, and the 2024 Senate selection, which the Election Commission has moved to prosecute; former prime minister Chuan Leekpai of the Democrats called the last election the worst for vote-buying in Thai history. The motion, signed by 145 MPs, targets only Bhumjaithai ministers, not its coalition partner Pheu Thai. The House votes on each of the 18 on 11 December, and a minister falls only if more than half of all MPs vote against. It matters less for the outcome, since Anutin's coalition holds about 293 of 499 seats, than as the opposition's biggest test of his government since the February election."
+  sources:
+  - {label: "Al Jazeera (AP, Reuters): Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament", url: "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament"}
+  - {label: "Bangkok Post: Censure debate underway, targets only PM, Bhumjaithai ministers", url: "https://www.bangkokpost.com/thailand/politics/3367956/censure-debate-underway-targets-only-pm-bhumjaithai-ministers"}
+  - {label: "Bangkok Post: 'Anutin regime' under fire", url: "https://www.bangkokpost.com/thailand/politics/3368020/anutin-regime-under-fire"}
+  - {label: "DW: Thailand PM Anutin faces no-confidence motion", url: "https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603"}
+- date: '2026-12-07'
+  countries: [ESP]
+  category: political
+  headline: "Spain's caretaker government rebuffs some of the 93 handover demands sent by election winner Feijóo"
+  summary: "The People's Party sent Pedro Sánchez's outgoing government a 10-page list asking it to grant no pardons, make no multi-year spending commitments or non-routine appointments in the armed forces, police, intelligence service or embassies, sign no treaties, and open its books on the deficit and EU funds, the first such list in a Spanish transfer of power, El País reported. Government sources said it would carry out an 'exemplary' handover but not 'illegal or insidious' requests, since a caretaker's powers are set by the 1997 Government Act. Parliament convenes on 23 December, after which King Felipe VI is expected to ask Feijóo, whose PP has 134 seats, to form a government with the support of Vox's 52. It matters because the first clash sets the tone for a handover that will bring the far right into central government for the first time since Franco."
+  sources:
+  - {label: "Straits Times (Reuters): Spanish caretaker government rejects election winners' demands", url: "https://www.straitstimes.com/world/europe/spanish-caretaker-government-rejects-election-winners-demands"}
+  - {label: "Sur in English: First clash between Spain's caretaker government and PP over handover of powers", url: "https://www.surinenglish.com/spain/first-clash-between-20261207000500-nt.html"}
+  - {label: "Clash Report: Spain's PP sends caretaker government 93 demands before power handover", url: "https://clashreport.com/world/articles/spain-pp-93-demands-caretaker-government-handover-kek9ngvexu"}
+- date: '2026-12-07'
+  countries: [NGA]
+  category: humanitarian
+  good: true
+  headline: "Nigeria is declared free of Ebola after 42 days without a new case following one imported infection"
+  summary: "The Africa Centres for Disease Control and Prevention congratulated Nigeria on containing an imported case of the Bundibugyo strain and on its declaration as Ebola-free on 7 December, after the 42 days without further cases that the World Health Organization requires. It matters because Nigeria, Africa's most populous country, kept the virus from spreading while the outbreak in the eastern Democratic Republic of Congo, the largest in that country's history with more than 6,200 deaths since May, is being hampered by fighting."
+  sources:
+  - {label: "Africa CDC via Defcon Level: Nigeria declared Ebola-free, a victory for preparedness and continental solidarity", url: "https://www.defconlevel.com/alert/2026-12-07-nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity"}
+  - {label: "Outbreak News Today: The 17th Ebola outbreak continues to rage in the DRC", url: "https://outbreaknewstoday.substack.com/p/the-17th-ebola-virus-disease-outbreak"}
+- date: '2026-12-07'
+  countries: [MYS, MMR]
+  category: humanitarian
+  headline: "Malaysia sends 1,450 more detainees back to Myanmar by navy ship, weeks after the ICJ genocide ruling"
+  summary: "Malaysia's home ministry said 1,450 Myanmar nationals held in 14 immigration depots, including 33 children, were bussed to the Lumut naval base to board three Myanmar navy vessels, the second sea transfer after 1,476 in September, and that Malaysia has returned 14,263 people to Myanmar this year. It says those sent back have served sentences for immigration offences, chose to go and include no refugee-card holders, but Amnesty International called the deportations 'callous' and Human Rights Watch said some earlier returnees were given no option to refuse. It matters because Myanmar's civil war is still raging, and the returns come less than a month after the International Court of Justice found Myanmar responsible for genocide against the Rohingya."
+  sources:
+  - {label: "BusinessWorld (Reuters): Malaysia repatriates more Myanmar nationals as rights groups question process", url: "https://bworldonline.com/world/2026/12/07/799211/malaysia-repatriates-more-myanmar-nationals-as-rights-groups-question-process"}
+  - {label: "Amnesty International: Malaysia, authorities must stop fresh round of callous Myanmar deportations", url: "https://www.amnesty.org/en/latest/news/2026/12/malaysia-authorities-must-stop-fresh-round-of-callous-myanmar-deportations"}
+  - {label: "SANA (AFP): Malaysia begins second round of returns to Myanmar", url: "https://sana.sy/en/international/2365563/"}
+- date: '2026-12-07'
   countries: [UKR, RUS, USA]
   category: military
   conflict: russia-ukraine-strike-war
@@ -5792,6 +5923,15 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-11'
+  countries: [THA]
+  event: "Thai House votes separately on no-confidence motions against Prime Minister Anutin Charnvirakul and 17 ministers"
+- date: '2026-12-23'
+  countries: [ESP]
+  event: "Spain's new parliament convenes, after which King Felipe VI consults party leaders and is expected to ask Alberto Núñez Feijóo to form a government"
+- date: '2027-02-25'
+  countries: [MNG]
+  event: "Mongolia's extraordinary presidential election after Khurelsukh's resignation, with any runoff due by 19 March"
 - date: '2026-12-12'
   countries: [BGD, IND]
   event: "The 1996 Ganges Water Sharing Treaty between India and Bangladesh expires, with no date set for talks on a new one"

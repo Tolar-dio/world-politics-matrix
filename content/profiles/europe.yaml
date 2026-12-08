@@ -956,18 +956,20 @@ SRB:
     Serbia balances between the EU, which it hopes to join, and Russia and China, which back it on Kosovo and invest in its economy. The 2024 collapse of a railway station canopy in Novi Sad, which killed 16 people, set off the biggest protest movement in decades, led by students. Media freedom has declined under Vučić.
   update: >-
     The Student List won the 25 October early election with 140 of 250 seats, ending 14 years of
-    Progressive Party rule. The new parliament met on 17 November and on 19 November elected Student
-    List MP Aleksandar Čupić as speaker, which makes him acting president. On 26 November he set the
-    presidential election for 27 December, and the next day the student movement named chemistry
-    professor Radomir Saičić as its candidate, while Vučić's party will decide at a congress on 13
-    December whether to field one. The Student List has still not named a prime minister; a government
-    must be formed by 15 February 2027.
-  update_date: 2026-11-28
+    Progressive Party rule. On 19 November parliament elected Student List MP Aleksandar Čupić as
+    speaker, which makes him acting president, and on 26 November he set the presidential election for
+    27 December, with a possible runoff on 10 January; the student movement's candidate is chemistry
+    professor Radomir Saičić. The Student List has still not named a prime minister: by 7 December press
+    reports said it had narrowed the choice to four candidates for a vote by university faculties. A
+    government must be formed by 15 February 2027.
+  update_date: 2026-12-07
   holders: >-
     Acting President Aleksandar Čupić, speaker of parliament, since 19 November 2026; a caretaker
     government serves until the Student List, which won 140 of 250 seats, forms one. It has not yet
     named its candidate for prime minister.
   sources_extra:
+    - {label: "Government of Serbia: Presidential election called for 27 December", url: "https://www.srbija.gov.rs/vest/en/291453/presidential-election-called-for-27-december.php"}
+    - {label: "Newsmax Balkans: Student movement PM selection and presidential campaign underway", url: "https://newsmaxbalkans.com/english/vesti/85933/student-movement-pm-selection-and-presidential-campaign-underway/vest"}
     - {label: "Government of Serbia: Aleksandar Čupić voted in as Serbian parliament speaker", url: "https://www.srbija.gov.rs/vest/en/291246/aleksandar-cupic-voted-in-as-serbian-parliament-speaker.php"}
     - {label: "AP: Serbia sets presidential election for Dec. 27", url: "https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4"}
     - {label: "PBS News (AP): Serbia's student movement proposes a chemistry professor for presidency", url: "https://www.pbs.org/newshour/world/serbias-student-movement-proposes-a-chemistry-professor-for-presidency-ahead-of-dec-27-ballot"}
@@ -1028,9 +1030,17 @@ ESP:
     Alberto Núñez Feijóo's People's Party and the far-right Vox won an absolute majority in the 29 November snap election, ending eight years of Pedro Sánchez's Socialist government.
   tags: [Right-wing majority, Housing crisis, Fast growth, Regional nationalism]
   update: >-
-    The People's Party and Vox won an absolute majority in the 29 November snap election. Provisional results give Alberto Núñez Feijóo's PP 132 seats and Santiago Abascal's Vox 52, together 184 of 350 (186 with the PP's Navarrese ally UPN), against 116 for Pedro Sánchez's Socialists; Ada Colau's Frente Amplio fell to about 10 seats and Podemos lost all of its own. Turnout was 79.5 percent, the highest since 1982. Feijóo is expected to be voted in as prime minister when the new parliament meets in December; whether Vox joins his cabinet or backs a PP minority government is the main open question. Sánchez stays on as caretaker until then, but on 30 November he resigned as Socialist leader, said he would not take his seat and left the presidency of the Socialist International; a caretaker team runs the party until a congress after the May 2027 local elections. The campaign was shaped by the housing crisis and the 28 October Madrid-Seville high-speed train collision that killed 69 people.
-  update_date: 2026-11-30
+    The People's Party and Vox won an absolute majority in the 29 November snap election: Reuters gives
+    Alberto Núñez Feijóo's PP 134 of 350 seats and Santiago Abascal's Vox 52, against 116 for the
+    Socialists, and Pedro Sánchez quit as Socialist leader the next day. Sánchez's government stays on
+    as caretaker. On 7 December it said it would not carry out 'illegal or insidious'
+    requests in a list of 93 handover demands from the PP, which asked for no pardons and no
+    non-routine appointments. Parliament convenes on 23
+    December, after which King Felipe VI is expected to ask Feijóo to form a government, which would
+    bring the far right into central government for the first time since Franco.
+  update_date: 2026-12-07
   sources_extra:
+    - {label: "Straits Times (Reuters): Spanish caretaker government rejects election winners' demands", url: "https://www.straitstimes.com/world/europe/spanish-caretaker-government-rejects-election-winners-demands"}
     - {label: "AP: Spanish Prime Minister Sánchez resigns as leader of Socialist Party", url: "https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3"}
     - {label: "AP: Conservative and far-right parties secure victory in Spain's national election", url: "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"}
     - {label: "Anadolu: Spain's right-wing bloc wins absolute majority", url: "https://www.aa.com.tr/en/europe/spains-right-wing-bloc-wins-absolute-majority-paving-way-for-end-to-sanchez-era-final-provisional-results/4142411"}

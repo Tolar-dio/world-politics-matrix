@@ -65,7 +65,7 @@ BHS:
   power: >-
     A parliamentary democracy and Commonwealth realm. The prime minister leads the majority in the
     41-seat House of Assembly, elected by first past the post.
-  story: election
+  story: steady
   sources:
     - {label: "CBC Barbados: Davis guides his party to victory", url: "https://www.cbc.bb/news/caribbean-news/bahamas-prime-minister-davis-guides-ruling-party-to-victory-in-general-elections/"}
 
