@@ -1,5 +1,132 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-09'
+  countries: [CHE]
+  category: political
+  headline: "Swiss parliament elects SVP senator Marco Chiesa to the Federal Council to replace Guy Parmelin, and makes Ignazio Cassis president for 2027"
+  summary: "Chiesa, 52, a senator from Ticino and former president of the Swiss People's Party, won on the third ballot with 132 votes to 78 for the party's official candidate Thomas Aeschi and 34 for Céline Amaudruz, and was sworn in the same day. The SVP had put him forward on 7 December after Michael Graber withdrew. Parliament also elected Foreign Minister Ignazio Cassis, also from Ticino, as President of the Confederation for 2027. It matters because the choice of a more conciliatory SVP figure over the hardline Aeschi keeps the party's two seats in the consensus government as Switzerland heads for a national vote on new EU treaties, and for the first time gives Italian-speaking Ticino two of the seven seats."
+  sources:
+  - {label: "Swissinfo (Keystone-SDA): Marco Chiesa elected to Swiss government", url: "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-elects-marco-chiesa-to-federal-council/92511081"}
+  - {label: "Reuters: Swiss elect Marco Chiesa as new right winger in federal cabinet", url: "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/"}
+- date: '2026-12-09'
+  countries: [LBN]
+  category: political
+  headline: "Hezbollah supporters block roads across Lebanon in answer to calls for a general strike after President Aoun signs the explosives case referral"
+  summary: "President Joseph Aoun signed the decree on 8 December formalising the cabinet's referral of the case of a truck carrying Hezbollah explosives to the Judicial Council, the court for crimes against state security, and that night supporters burned tyres and clashed with police in Beirut. Calls for a nationwide strike and protests on 9 December were shared by a Hezbollah media official; the Times of Israel reported the party later said the calls came from supporters and were not official. From early on 9 December protesters blocked the airport road with burning tyres and sand and clashed with the army in several areas, the first coordinated action across the country since the protests began on 1 December, which officials say have injured more than 115 soldiers and police. It matters because the state is refusing to back down in its first street confrontation with Hezbollah since the cabinet committed to disarming the group."
+  sources:
+  - {label: "Al Jazeera: Hezbollah urges nationwide strike in Lebanon over explosives case", url: "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"}
+  - {label: "Dawn (AFP): Hezbollah calls for strike, protests across Lebanon", url: "https://www.dawn.com/news/2050040/hezbollah-calls-for-strike-protests-across-lebanon"}
+  - {label: "Al-Monitor: Hezbollah supporters protest after Lebanon president vows to press explosives case", url: "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-protest-after-lebanon-president-vows-press-explosives-case"}
+  - {label: "Times of Israel (AFP): Pro-Hezbollah protesters riot, block roads, as clashes with troops escalate across Lebanon", url: "https://www.timesofisrael.com/pro-hezbollah-protesters-riot-block-roads-as-clashes-with-troops-escalate-across-lebanon/"}
+- date: '2026-12-08'
+  countries: [DEU]
+  category: political
+  headline: "The AfD's Ulrich Siegmund is elected premier of Saxony-Anhalt, the first far-right head of a German state government since the Second World War"
+  summary: "Siegmund fell one vote short with 41 of 83 votes in the first round of the secret ballot in Magdeburg, then won 44 in the second, five more than the AfD's 39 seats, so at least five members of other parties backed him; the CDU's Tamara Zieschang, whom the other parties had rallied behind, got 25 and the Left's Eva von Angern nine. He was sworn in the same day and named a cabinet that includes two independents. His pledges include deporting failed asylum seekers, 'citizen patrols' to support the police and rewriting school history teaching. Chancellor Friedrich Merz called it a 'profound turning point for our country', President Frank-Walter Steinmeier reminded Siegmund in an open letter that the constitution applies in every state, and hundreds protested. It matters because it breaks the 'firewall' that other parties have kept around the AfD, whose state branch the regional intelligence service classifies as right-wing extremist."
+  sources:
+  - {label: "Al Jazeera (DPA): Germany's AfD to lead first far-right state government since World War II", url: "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"}
+  - {label: "Reuters: Far-right candidate fails in first bid to become Saxony-Anhalt premier", url: "https://www.reuters.com/world/europe/far-right-candidate-fails-first-bid-become-saxony-anhalt-premier-2026-12-08/"}
+- date: '2026-12-08'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Knesset sets Thursday's confidence vote on Eisenkot's government as a Yashar MK resigns his seat and Netanyahu calls a rally against it"
+  summary: "Speaker Matan Kahana called the session for 2pm on Thursday 10 December, Israeli media reported, four days before the legal deadline. Yashar MK Hili Tropper resigned on 8 December, citing the gap between his commitment to Eisenkot and his promises to voters, which Likud said cleared the way for a replacement who will back the government. Eisenkot's four-party bloc holds 47 of 120 seats; he is expected to rely on Arab-led parties and possibly United Torah Judaism, with which talks on a conscription compromise were still going on overnight, and Reuters says the vote could come down to a single member. Netanyahu urged supporters to rally outside the Knesset on 9 December against what he called a 'government of destruction'. It matters because Thursday's vote decides whether Netanyahu's caretaker rule ends."
+  sources:
+  - {label: "Al Jazeera (Reuters): Israel's Knesset to hold confidence vote on new Eisenkot government", url: "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"}
+  - {label: "Times of Israel: Eisenkot said to inform bloc new government will be sworn in Thursday afternoon", url: "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"}
+  - {label: "Times of Israel: Live blog, 8 December", url: "https://www.timesofisrael.com/liveblog-december-08-2026/"}
+- date: '2026-12-08'
+  countries: [SOM]
+  category: military
+  conflict: somalia-al-shabaab
+  headline: "Laftagareen's camp claims more than 85 percent of Baidoa as federal troops hold out at the palace, university and airport under Ethiopian protection"
+  summary: "Residents told Reuters on 8 December that forces loyal to ousted South West leader Abdiaziz Laftagareen had seized most of the city after two days of fighting, leaving federal and Mogadishu-backed South West forces in a shrinking enclave around the presidential palace, the university and the airport, protected by Ethiopian troops serving with AUSSOM. Local accounts say more than 60 members of the Turkish-trained Gorgor unit surrendered after being cut off at the university, and African Union officers have proposed a ceasefire under which the federal forces would withdraw, the Somali Guardian reported. The South West information minister insisted Baidoa remained under government control and said a counterattack would follow, and sources told Garowe Online that Laftagareen was expected to return after nine months abroad. It matters because Mogadishu's attempt to impose its own man on South West State is unravelling by force."
+  sources:
+  - {label: "The Defense Post (Reuters): Rival forces seize most of Somalia's Baidoa, residents say", url: "https://thedefensepost.com/2026/12/08/rival-forces-seize-somalia-baidoa/"}
+  - {label: "Kaab TV: Laftagareen forces reportedly capture federal troops in Baidoa", url: "https://en.kaabtv.com/laftagareen-forces-reportedly-capture-federal-troops-in-baidoa/"}
+  - {label: "Garowe Online: Residents gather in Baidoa streets as Laftagareen expected back", url: "https://www.garoweonline.com/en/news/somalia/residents-gather-in-baidoa-streets-as-laftagareen-expected-back"}
+  confidence: reported
+- date: '2026-12-08'
+  countries: [PAK, AFG]
+  category: military
+  conflict: pakistan-afghanistan-war
+  headline: "Pakistan strikes a compound in Afghanistan's Nimroz province in retaliation for the Reko Diq attack, and Kabul says three of its guards were killed"
+  summary: "Information Minister Attaullah Tarar said the overnight air strike hit a militant planning and logistics compound where the 5 December attack on the Reko Diq mine was planned, killing more than 36 'terrorists', among them a man he named as Sudais Baloch and called the link between Indian intelligence and the Afghan Taliban. Nimroz's provincial information department said the strike hit a security post, killing three guards and wounding four. The Taliban government denies that the attackers were trained or armed in Afghanistan, and neither side's figures can be checked. It matters because it is the first Pakistani strike on Afghan soil since the Reko Diq attack killed eight people, among them three foreigners, and it reopens a front that had been quieter since late October."
+  sources:
+  - {label: "DW (AFP, AP): Pakistan attacks Afghan site after terror attack on mine project", url: "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675"}
+  - {label: "Reuters: Pakistani airstrikes kill at least 3 security personnel in Afghanistan's Nimroz province", url: "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"}
+- date: '2026-12-07'
+  countries: [QAT, IRN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Qatar calls an attack on its LNG carrier Umm Slal 'a hostile act' and tells Iran to stop, as Iran says Hormuz stays shut until the US blockade ends"
+  summary: "The Qatar Gas Transport Company (Nakilat) said on the evening of 7 December that its tanker Umm Slal had been hit by an unidentified object while crossing the Gulf and was damaged, with no crew hurt. Qatar's foreign ministry called it 'a hostile act and a flagrant violation of international law' and demanded that Iran cease attacks on its neighbours. On 8 December Iran's navy said another tanker had caught fire after hitting a mine in a restricted area east of the strait, and that the waterway would not reopen until its demands, including the lifting of the US blockade and sanctions relief, were met. It matters because Qatar, one of the mediators trying to end the US-Iran war, is now openly blaming Tehran, and the International Maritime Organization has counted at least 150 incidents involving merchant ships since March."
+  sources:
+  - {label: "Al Jazeera: Qatar condemns Iran's attacks on gas carrier 'Umm Slal'", url: "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"}
+  - {label: "Bloomberg: Qatari LNG tanker caught fire in Strait of Hormuz after attack", url: "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack"}
+- date: '2026-12-08'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian drones black out Dnipro and about 285,000 customers in Chernihiv region as the energy campaign goes on"
+  summary: "Ukraine's air force said Russia launched 129 drones overnight into 8 December, 76 of them jet-powered, and that 96 were downed, with hits at 15 locations. A strike on an energy facility left about 285,000 customers in Chernihiv region without power, the regional grid operator said, and Dnipro mayor Borys Filatov said an attack caused a city-wide blackout; a drone hit an apartment block in Poltava. Russia's defence ministry said it struck a mining and processing plant in Kryvyi Rih and a cargo ship in Pivdennyi port. The Institute for the Study of War assessed that neither side made confirmed advances on the ground on 8 December. It matters because Ukraine's energy ministry counts more than 1,500 attacks on power plants, substations and lines since September."
+  sources:
+  - {label: "ISW: Russian Offensive Campaign Assessment, December 8, 2026", url: "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-8-2026"}
+  - {label: "The Independent: Ukraine-Russia war latest, 8 December", url: "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-nato-uk-b3099277.html"}
+- date: '2026-12-07'
+  countries: [USA, UKR]
+  category: political
+  conflict: russia-ukraine-war
+  headline: "Hegseth drafts an order to halt all support to Ukraine and start pulling US troops out of Europe if the government shuts down on Friday"
+  summary: "A draft memo from Defense Secretary Pete Hegseth, reported by Reuters and Politico, directs US European Command to suspend 'all activities in support of Ukraine' and to 'begin redeployment' of some of the 80,000 to 100,000 US troops in Europe if Congress has not passed funding by midnight on Friday 11 December, after President Trump threatened on Truth Social to cut foreign aid and move troops home in a shutdown. Democrats want limits on future funding for the Iran war, and Republicans have not agreed among themselves on a bill. Republican Senator Thom Tillis called the threat a 'Christmas gift' for Putin. It matters because it puts US support for Ukraine and the US presence in Europe on the table in a domestic budget fight, even though a deal before the deadline is still the likeliest outcome."
+  sources:
+  - {label: "BBC: Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down", url: "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"}
+  - {label: "Politico: Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals", url: "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"}
+  - {label: "The Independent: Trump's aid threat is a 'Christmas gift' for Putin, says Republican senator", url: "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-nato-uk-b3099277.html"}
+- date: '2026-12-08'
+  countries: [SDN]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "RSF raids on villages in South Kordofan's Al-Mureib district kill at least 14 civilians, Al Jazeera's sources say"
+  summary: "Military and government sources told Al Jazeera that RSF fighters looted and ransacked homes in several villages, sending thousands fleeing west towards Al-Abbasiya Tagali, an army-held area with no troops stationed in it. OCHA said two drone strikes in West Kordofan killed and injured dozens on 4 and 5 December, and that last week's suspected drone strike on a humanitarian guesthouse in Nyala, where UN staff were present, had prompted relief chief Tom Fletcher to call Sudan's foreign minister. It matters because the RSF is raiding behind army lines in Kordofan while Burhan says his forces are pushing towards Darfur."
+  sources:
+  - {label: "Al Jazeera: RSF raids in South Kordofan kill 14 civilians, force thousands to flee", url: "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"}
+  confidence: reported
+- date: '2026-12-07'
+  countries: [IDN]
+  category: humanitarian
+  headline: "Indonesia airlifts 3,664 people out of Wamena after Papua's worst riots in decades"
+  summary: "Air force spokesperson Feri Yunaldi said military planes flew 3,664 civilians out of the highland city to other parts of Papua, Java and Sulawesi, after riots that killed about 60 people the previous week, set off by false rumours that Papuan students had been killed on Sulawesi while marking the 1961 declaration of independence. Police named eight people as suspects for spreading misinformation, and rights groups called for an independent investigation. It matters because the exodus of settlers from the highlands deepens the divide between indigenous Papuans and migrants from elsewhere in Indonesia."
+  sources:
+  - {label: "Al Jazeera (Reuters): Indonesia evacuates more than 3,600 from riot-hit city in Papua", url: "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"}
+  - {label: "Reuters: Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says", url: "https://www.reuters.com/world/asia-pacific/indonesia-evacuates-more-than-3600-riot-hit-city-papua-military-says-2026-12-08/"}
+- date: '2026-12-07'
+  countries: [DNK, USA, RUS]
+  category: diplomatic
+  good: true
+  headline: "UN Security Council adopts a Danish resolution demanding an end to attacks on hospitals, ambulances and medics in war"
+  summary: "Thirteen of the 15 members voted for Resolution 2840, with the United States and Russia abstaining. Denmark said more than 17,000 attacks on health care and more than 3,600 health workers killed have been recorded since the council's last such resolution in 2016. The text condemns strikes on medics arriving to treat the wounded, says an allegation that a hospital is being misused is not enough to strip its protection without 'sufficient and credible information', covers cyberattacks and AI-enabled weapons, and asks the Secretary-General to report on attacks, but imposes no sanctions. The US said it misstated the law. It matters because it restates protections that have been widely ignored in Gaza, Sudan, Ukraine and Lebanon."
+  sources:
+  - {label: "Al Jazeera: UN Security Council demands end to attacks on hospitals in war", url: "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war"}
+  - {label: "AP: Security Council vote on attacks on hospitals and medical workers", url: "https://apnews.com/article/un-attacks-wounded-doctors-hospitals-us-russia-4fdc3eea5783c521bd41319cbd441aab"}
+- date: '2026-12-08'
+  countries: [KEN, USA]
+  category: political
+  headline: "Kenya's High Court declares the $2.5 billion health deal with the US unconstitutional over medical data privacy"
+  summary: "Justice Patricia Nyaundi ruled that the government had failed to meet constitutional requirements, including public participation and the protection of patients' health data, which the agreement treated as a national strategic asset that could not be shared with a foreign country without oversight. Under the five-year deal, signed in Washington a year ago as the first under Trump's 'America First' global health strategy, the US pledged $1.6 billion and Kenya promised to raise its own health spending by $850 million. It is unclear what immediate effect the ruling will have on funding. It matters because Kenya was the model for the bilateral deals replacing USAID across Africa."
+  sources:
+  - {label: "BBC: Kenya court declares $2.5bn US health deal unconstitutional", url: "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"}
+  - {label: "Reuters: Kenyan court says US health funding deal inconsistent with constitution", url: "https://www.reuters.com/business/healthcare-pharmaceuticals/kenyan-court-says-us-health-funding-deal-inconsistent-with-constitution-2026-12-08/"}
+- date: '2026-12-07'
+  countries: [NOR]
+  category: political
+  headline: "Norway's minority Labour government avoids collapse with a last-minute budget deal that widens the ban on Arctic oil drilling"
+  summary: "Prime Minister Jonas Gahr Støre's government had agreed the 2027 budget with the Centre Party, the Socialist Left and the Red Party on 25 November, but the Greens refused to back it, leaving it short of a majority and facing a possible confidence vote. The deal reached on 7 December brings the Greens in by extending the area near the Barents Sea ice edge where oil companies may not explore in future, while leaving fields already open untouched. It matters because Støre's Labour Party governs alone and needs four smaller parties to pass its budgets, and the price of their support is pushing Norway, western Europe's biggest oil and gas producer, to limit future exploration."
+  sources:
+  - {label: "Reuters: Norway's government limits future Arctic oil drilling to secure backing for budget", url: "https://www.reuters.com/world/europe/norway-government-last-minute-budget-talks-avert-collapse-2026-12-07/"}
+  - {label: "Euronews: Norway expands Barents Sea drilling zone ban as part of budget compromise", url: "https://www.euronews.com/2026/12/07/norway-expands-barents-sea-drilling-zone-ban-as-part-of-budget-compromise"}
+  - {label: "Anadolu: Norway averts government crisis with last-minute 2027 budget deal", url: "https://www.aa.com.tr/en/europe/norway-averts-government-crisis-with-last-minute-2027-budget-deal-report/4150303"}
 - date: '2026-12-07'
   countries: [SOM]
   category: military
@@ -438,6 +565,16 @@ news:
   - {label: "Xinhua: UN chief condemns attack on humanitarian house in Sudan", url: "https://english.news.cn/20261204/34ae0fb4c7e64f268392a6e3d2cbe607/c.html"}
   - {label: "Xinhua: 8 civilians killed in drone strikes in W. Sudan, humanitarian guesthouse hit, rights group says", url: "https://english.news.cn/20261204/e4ce218838434ebcb57550186bc5eb1e/c.html"}
   - {label: "Radio Dabanga: Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers' guest house in South Darfur", url: "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur"}
+- date: '2026-12-02'
+  countries: [PNG]
+  category: political
+  headline: "Papua New Guinea's parliament votes 81 to 25 against ratifying Bougainville's 2019 independence referendum"
+  summary: "The motion to recognise the referendum, in which 97.7 percent of Bougainville's voters backed independence, needed a three-quarters majority of MPs and was defeated, Reuters reported. Prime Minister James Marape said the result was 'not a vote against Bougainville' and has proposed 15 years of self-government instead, on condition that the region funds most of its own budget. Bougainville's own parliament has set 1 September 2027 as a target date for independence. It matters because the vote ends the formal ratification route of a 25-year peace process that followed a civil war in the 1990s that killed about 15,000 people."
+  sources:
+  - {label: "Reuters: Papua New Guinea parliament votes against Bougainville region's independence bid", url: "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/"}
+  - {label: "The Guardian: Papua New Guinea rejects Bougainville's bid for independence", url: "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"}
+  - {label: "Al Jazeera: Papua New Guinea rejects Bougainville's bid for independence", url: "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence"}
+  - {label: "Mongabay: The mine that helped plunge Bougainville into war could now fund its self-governance", url: "https://news.mongabay.com/2026/12/the-mine-that-helped-plunge-bougainville-into-war-could-now-fund-its-self-governance/"}
 - date: '2026-12-02'
   countries: [ECU]
   category: political
@@ -5923,6 +6060,12 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-10'
+  countries: [ISR]
+  event: "Knesset confidence vote on Gadi Eisenkot's emergency government, called for 2pm"
+- date: '2026-12-11'
+  countries: [USA]
+  event: "US federal funding runs out at midnight; the Pentagon has drafted plans to halt Ukraine support and start redeploying troops from Europe in a shutdown"
 - date: '2026-12-11'
   countries: [THA]
   event: "Thai House votes separately on no-confidence motions against Prime Minister Anutin Charnvirakul and 17 ministers"

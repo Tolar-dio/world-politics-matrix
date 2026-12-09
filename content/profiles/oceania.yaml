@@ -188,17 +188,12 @@ PNG:
   religion: Christian about 95%, often mixed with traditional belief
   system: const-monarchy
   story: steady
-  snapshot: >-
-    Bougainville's parliament set 1 September 2027 for independence, putting James Marape's government on the spot in a nation of more than 800 languages.
   tags: [Bougainville independence, 800+ languages, Mining and LNG, Australia defence treaty]
-  update: >-
-    Prime Minister James Marape told a conference in Sydney on 30 November that he closed Taiwan's
-    trade office in Port Moresby to win China's support at the UN Security Council, as PNG faces
-    Bougainville's push for independence by 1 September 2027; he said he told Xi Jinping directly.
-    Taiwan has cut its gas purchases from PNG in response. Bougainville's 2019 referendum, in which
-    97 percent backed independence, is non-binding and PNG's national parliament has the final say.
-  update_date: 2026-11-30
+  snapshot: "PNG's parliament voted 81 to 25 in December 2026 against ratifying Bougainville's independence referendum, while Bougainville's own parliament still targets 1 September 2027."
+  update: "On 2 December PNG's national parliament voted 81 to 25 against ratifying Bougainville's 2019 referendum, in which 97.7 percent backed independence; ratification needed a three-quarters majority. Prime Minister James Marape said it was 'not a vote against Bougainville' and has offered 15 years of self-government on condition that the region funds most of its own budget, while Bougainville's parliament has set 1 September 2027 as a target for independence. On 30 November Marape said he closed Taiwan's trade office in Port Moresby to win China's support at the UN Security Council over Bougainville, and Taiwan has cut its gas purchases from PNG in response."
+  update_date: "2026-12-09"
   sources_extra:
+    - {label: "Reuters: Papua New Guinea parliament votes against Bougainville region's independence bid", url: "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/"}
     - {label: "Al Jazeera (AFP): PNG leader says he closed Taiwan office to win China's UN backing", url: "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing"}
     - {label: "Taiwan News: Papua New Guinea admits closing Taiwan office to win China's backing", url: "https://www.taiwannews.com.tw/en/news/6482579"}
   culture: >-

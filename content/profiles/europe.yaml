@@ -438,22 +438,16 @@ DEU:
   religion: Catholic about 24%, Protestant about 22%, Muslim about 6%, no religion about 45%
   system: parliamentary
   story: election
-  snapshot: >-
-    The far-right AfD won nearly 44 percent in Saxony-Anhalt in September 2026, three seats short of a majority, a heavy blow to Chancellor Friedrich Merz.
+  snapshot: "The far-right AfD's Ulrich Siegmund became premier of Saxony-Anhalt in December 2026, the first far-right state leader since the Second World War, a heavy blow to Chancellor Friedrich Merz."
   tags: [AfD surge, Economic stagnation, Defence build-up, East-west divide]
   culture: >-
     Germany's culture spans Goethe and Beethoven, the Bauhaus, Berlin's techno clubs and a beer and sausage tradition with regional variations. Football, especially the Bundesliga, is the top sport. Remembrance of the Holocaust is built into schooling and public life. Christmas markets and Oktoberfest are global exports.
   society: >-
     Germany is Europe's largest economy, built on cars, machinery and chemicals, but it barely grew from 2023 to 2025 as cheap Russian gas vanished and Chinese competition rose. It took in more than a million refugees in 2015 to 2016 and again from Ukraine. The east, once communist, is poorer and older, and the AfD is strongest there.
-  update: >-
-    On 31 October 'Gen Z' protests against education and social cuts, living costs and conscription drew
-    tens of thousands in more than 30 cities and turned violent in the evening in Frankfurt, Berlin,
-    Cologne, Hamburg and Bremen, with looting in Frankfurt and dozens of officers hurt; Hesse's interior
-    minister blamed left-wing extremists. Earlier in October Baerbel Bas resigned as labour minister and
-    SPD co-leader, replaced at the ministry by Alexander Schweitzer. Merz's coalition trails in the
-    polls after September state election losses.
-  update_date: 2026-11-01
+  update: "On 8 December the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt with 44 of 83 votes in a second round, at least five of them from other parties, making him the first far-right head of a German state government since the Second World War; Merz called it a 'profound turning point' and hundreds protested in Magdeburg. The AfD won the state election on 6 September but fell short of a majority, and the other parties' candidate, the CDU's Tamara Zieschang, got 25 votes. Merz's coalition trails in the polls, and on 31 October 'Gen Z' protests against cuts, living costs and conscription drew tens of thousands in more than 30 cities."
+  update_date: "2026-12-09"
   sources_extra:
+    - {label: "Al Jazeera (DPA): Germany's AfD to lead first far-right state government since World War II", url: "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"}
     - {label: "Daily Sabah: riots and looting mar Gen Z protests", url: "https://www.dailysabah.com/world/europe/mass-riots-looting-in-germany-mar-nationwide-gen-z-protests"}
     - {label: "Oman Observer (Reuters): Germany's coalition hit by turmoil as labour minister quits", url: "https://www.omanobserver.om/article/1197678/world/europe/germanys-coalition-hit-by-turmoil-as-labour-minister-quits"}
 
@@ -820,13 +814,16 @@ NOR:
   religion: Lutheran about 63% (church members), many non-practising
   system: const-monarchy
   story: shock
-  snapshot: >-
-    Fights over new oil drilling and the oil fund's Israeli holdings nearly sank Labour's minority budget, which drew a record sum from the fund as the Iran war shook energy markets.
+  snapshot: "Labour's minority government survived a budget crisis in December 2026 by widening the ban on Arctic oil exploration to win the Greens' support, as the Iran war shook energy markets."
   tags: [Oil fund, Minority government, Electric car leader, Fjords]
   culture: >-
     Norway's fjords, the northern lights and a love of friluftsliv, outdoor life, define identity. Constitution Day on 17 May sees children's parades in bunads, traditional costumes. Its cross-country skiers dominate the Winter Olympics. Ibsen, Munch and black metal are cultural exports.
   society: >-
     Oil and gas made Norway one of the world's richest countries, and its sovereign wealth fund, worth more than $1.8 trillion, owns about 1.5 percent of all listed shares worldwide. Nearly all new cars sold are electric. The Sámi, the Indigenous people of the north, have their own parliament.
+  update: "On 7 December Prime Minister Jonas Gahr Støre's minority Labour government averted a collapse by bringing the Greens into its 2027 budget deal with the Centre Party, the Socialist Left and the Red Party, in return for extending the area near the Barents Sea ice edge closed to future oil exploration; fields already open are unaffected. The Greens had refused to back the deal agreed on 25 November, leaving the government facing a possible confidence vote."
+  update_date: "2026-12-09"
+  sources_extra:
+    - {label: "Euronews: Norway expands Barents Sea drilling zone ban as part of budget compromise", url: "https://www.euronews.com/2026/12/07/norway-expands-barents-sea-drilling-zone-ban-as-part-of-budget-compromise"}
 
 POL:
   pop: 37.4
@@ -1098,20 +1095,21 @@ CHE:
     Switzerland is among the world's richest countries, with pharma giants like Roche and Novartis, banking and precision industry. It remains outside the EU but tied to it by bilateral treaties. Neutrality has been tested by sanctions on Russia. Glacier loss from climate change is visible across the Alps.
   baseline: >-
     The seven-member Federal Council is shared among the four largest parties, and Guy Parmelin of the
-    Swiss People's Party (SVP) holds the rotating presidency in 2026. He leaves the Federal Council at
-    the end of the year, and on 20 November the SVP nominated two German-speaking national councillors,
-    Thomas Aeschi and Michael Graber, for parliament's vote on his successor on 9 December. On 14 June 2026 voters
-    rejected, by about 55 percent, the SVP's initiative to cap the population at 10 million, as a new
-    package of EU treaties heads toward a national vote. On 29 November voters approved, by 54.3
-    percent, a change to the War Materiel Act that lets Switzerland sell arms to 36 partner countries
-    even while they are at war, and rejected a VAT rise to fund an extra pension payment.
-  leaders: {state: "Federal Council, with Guy Parmelin as President of the Confederation for 2026", gov: "Federal Council of seven members"}
+    Swiss People's Party (SVP) holds the rotating presidency in 2026. On 9 December parliament elected
+    SVP senator Marco Chiesa of Ticino to succeed Parmelin, who leaves at the end of the year, choosing
+    him on the third ballot over the party's hardline candidate Thomas Aeschi, and elected Foreign
+    Minister Ignazio Cassis as president for 2027. On 14 June 2026 voters rejected, by about 55 percent,
+    the SVP's initiative to cap the population at 10 million, as a new package of EU treaties heads
+    toward a national vote. On 29 November voters approved, by 54.3 percent, a change to the War
+    Materiel Act that lets Switzerland sell arms to 36 partner countries even while they are at war.
+  leaders: {state: "Federal Council, with Guy Parmelin as President of the Confederation for 2026 and Ignazio Cassis elected for 2027", gov: "Federal Council of seven members"}
   power: >-
     A federal directorial republic. Parliament elects a seven-member Federal Council that governs
     collectively; the cantons are powerful, and citizens can force national referendums on almost
     any law.
   story: election
   sources:
+    - {label: "Swissinfo: Marco Chiesa elected to Swiss government", url: "https://www.swissinfo.ch/eng/swiss-politics/swiss-parliament-elects-marco-chiesa-to-federal-council/92511081"}
     - {label: "DW: Switzerland narrowly votes to ease weapons export rules", url: "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598"}
     - {label: "SRF: SVP setzt Aeschi und Graber aufs Bundesratsticket", url: "https://www.srf.ch/news/schweiz/parmelin-nachfolge-svp-setzt-aeschi-und-graber-aufs-bundesratsticket"}
     - {label: "Anadolu: voters reject the population cap", url: "https://www.aa.com.tr/en/politics/nearly-55-swiss-voters-reject-10m-population-cap-initiative/3966646"}

@@ -1136,18 +1136,10 @@ SOM:
     Somalis are often called a nation of poets: oral poetry has long carried news, politics and love, and a good poet can sway clan elders. Somali is spoken by nearly everyone, giving the country unusual ethnic and linguistic unity despite deep clan divisions. Camel herding, tea and an enormous diaspora in Minneapolis, London and Nairobi tie the culture together.
   society: >-
     The state collapsed in 1991, and the federal government still controls only parts of the south and centre, fighting al-Shabaab, which runs its own courts and taxes. Somaliland in the north has run itself since 1991 and seeks recognition. Remittances and mobile money keep the economy going, and droughts are frequent and deadly.
-  update: >-
-    On 6 December fighters loyal to Abdiaziz Laftagareen, ousted as South West State president when
-    federal troops took Baidoa in March, attacked the city, and by 7 December residents told Reuters
-    they held most of it, with at least 40 dead; an army officer told AP nearly 80 government soldiers
-    were killed. Mogadishu calls the attackers al-Shabaab. The fighting deepens the mandate crisis after
-    the Supreme Court ruled on 5 November that President Hassan Sheikh Mohamud's term expired in May
-    2026 and ordered elections within 90 days. The opposition Somali Future Council, including
-    Puntland's Said Abdullahi Deni and Jubaland's Ahmed Madobe, still refuses his invitations to talks,
-    and on 19 November the government expelled the UAE ambassador, accusing the Emirates of backing
-    regional rivals.
-  update_date: 2026-12-07
+  update: "Fighters loyal to Abdiaziz Laftagareen, ousted as South West State president when federal troops took Baidoa in March, attacked the city on 6 December, and by 8 December residents told Reuters they held most of it; his camp claims more than 85 percent, federal forces are confined around the palace, university and airport under Ethiopian AUSSOM protection, and more than 60 Gorgor troops reportedly surrendered. Tolls range from at least 40 dead to nearly 80 soldiers, Mogadishu calls the attackers al-Shabaab, and AU officers have proposed a ceasefire with a federal withdrawal. The fighting deepens the mandate crisis after the Supreme Court ruled on 5 November that President Hassan Sheikh Mohamud's term expired in May 2026 and ordered elections within 90 days. The opposition Somali Future Council, including Puntland's Said Abdullahi Deni and Jubaland's Ahmed Madobe, still refuses his invitations to talks, and on 19 November the government expelled the UAE ambassador, accusing the Emirates of backing regional rivals."
+  update_date: "2026-12-09"
   sources_extra:
+    - {label: "The Defense Post (Reuters): Rival forces seize most of Somalia's Baidoa, residents say", url: "https://thedefensepost.com/2026/12/08/rival-forces-seize-somalia-baidoa/"}
     - {label: "Al Jazeera: Dozens reported killed in second day of clashes in Somalia", url: "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"}
     - {label: "Somali Guardian: Somalia's president accepts Museveni-mediated election dialogue", url: "https://www.somaliguardian.com/news/somalia-news/somalia-president-accepts-museveni-mediated-election-dialogue/"}
     - {label: "Somalia Today: Somalia denies Uganda will mediate election dispute", url: "https://somaliatoday.com/politics/exclusive-somalia-denies-uganda-will-mediate-election-dispute-2026-11-24/"}
