@@ -295,12 +295,18 @@ DMA:
   society: >-
     Hurricane Maria in 2017 damaged nearly every building and caused losses of more than twice the island's GDP. Citizenship by investment funds much of the reconstruction. Agriculture, especially bananas, has declined. Skerrit's Dominica Labour Party has won every election since 2000.
   baseline: >-
-    Roosevelt Skerrit won a sixth term in a 2022 snap election boycotted by the main opposition party. Sylvanie Burton, the first Kalinago head of state, became president in 2023.
+    Roosevelt Skerrit won a sixth term in a 2022 snap election boycotted by the main opposition parties,
+    taking 19 of 21 seats. On 18 November 2026 he called another early election for 16 December, more
+    than a year before it was due, saying reforms the opposition had demanded, a clean voters list and
+    voter ID cards, were now in place. Sylvanie Burton, the first Kalinago head of state, became
+    president in 2023.
   leaders: {state: "President Sylvanie Burton, since 2023", gov: "Prime Minister Roosevelt Skerrit, since 2004"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the House of Assembly; the
     president is elected by parliament and largely ceremonial.
-  story: steady
+  story: election
+  sources:
+    - {label: "Jamaica Gleaner (CMC): PM names December 16 as date for general election in Dominica", url: "http://jamaica-gleaner.com/article/world-news/20261118/pm-names-december-16-date-general-election-dominica"}
 
 DOM:
   pop: 11.5

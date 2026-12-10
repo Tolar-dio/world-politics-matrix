@@ -1,6 +1,163 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
 - date: '2026-12-09'
+  countries: [FRA, RUS, UKR, PSE]
+  category: humanitarian
+  good: true
+  headline: "Reporters Without Borders counts 35 journalists killed for their work this year, the lowest in the 20 years it has kept records"
+  summary: "RSF said 35 journalists were killed across 15 countries between 1 December 2025 and 1 December 2026, a 49 percent fall on the previous 12 months, mainly because fewer were killed in conflict zones in the Middle East, Ukraine and Sudan. It called the drop 'a deceptive sign of progress'. Reuters noted that France recorded the most protest-related attacks on journalists, 83 cases, and RSF says Russia holds more foreign journalists in prison than any other country, all but one of them Ukrainian. It matters because RSF itself calls the lull in conflict-zone killings temporary, so the record low may not last."
+  sources:
+  - {label: "RSF: Fewer journalists killed in 2026, a deceptive sign of progress", url: "https://rsf.org/en/fewer-journalists-killed-2026-deceptive-sign-progress"}
+  - {label: "Reuters: Deadly attacks on journalists fall worldwide although protest-related violence surges in France", url: "https://www.reuters.com/business/media-telecom/deadly-attacks-journalists-fall-worldwide-although-protest-related-violence-2026-12-09/"}
+  - {label: "DW: Deadly attacks against journalists declined in 2026, RSF report shows", url: "https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277"}
+- date: '2026-12-09'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Eisenkot signs a coalition deal with United Torah Judaism and his bloc repeals Netanyahu's judicial appointments law, on the eve of Thursday's confidence vote"
+  summary: "Eisenkot wrote on X on 9 December that all coalition agreements had been signed. The deal brings United Torah Judaism's seven seats over from Netanyahu's bloc, giving him 54 seats to Netanyahu's 46; UTJ's central demand was to restore the exemption from conscription for full-time yeshiva students that the Supreme Court struck down in 2024. The Arab-led Joint List and Ra'am, with 19 seats, have said they will abstain, which leaves him a majority of those voting. The same day the Knesset voted 65 to 44 to repeal the Netanyahu government's law changing the make-up of the committee that selects judges, the bloc's first move to undo the judicial overhaul. The confidence vote is set for 5.30pm local time on 10 December. It matters because if it passes, Eisenkot is sworn in at once and Netanyahu's time in office ends."
+  sources:
+  - {label: "Al Jazeera: Ahead of Eisenkot's vote of confidence, who stands where in the Knesset?", url: "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"}
+  - {label: "Jerusalem Post: How Israel's new government will be sworn in and what comes next", url: "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701"}
+  - {label: "Al Jazeera: Israel's Knesset repeals Netanyahu-backed law on judicial appointments", url: "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law"}
+- date: '2026-12-09'
+  countries: [RUS, UKR]
+  category: military
+  conflict: russia-ukraine-war
+  headline: "Putin tells his top general Russia will take all of Zaporizhzhia region, as Kyiv, Washington and European officials agree positions for further talks"
+  summary: "In a televised meeting on 9 December, Chief of the General Staff Valery Gerasimov told Putin that Ukraine now holds about 8 percent of Donetsk region, that Russian forces are close to Zaporizhzhia city and preparing to storm it, and that Russia is taking about 1,000 square km a month, more than 8,000 this year; Putin said Russia would take all of Zaporizhzhia region in time and that the rest of Donetsk remained a priority. These are Russian claims; Britain's MI6 chief Blaise Metreweli put Russia's gains this year at about 0.3 percent of Ukraine, about 1,811 square km. The same day Ukraine's chief negotiator Rustem Umerov said Ukrainian, US, European and NATO officials had 'agreed positions on the future of the talks process', and US envoy Jared Kushner said 'significant challenges remain'. Marco Rubio called Zelensky 'ungrateful' for saying the US does not want Ukraine to win. It matters because Moscow is restating maximal territorial aims just as the Western side prepares its next negotiating round."
+  sources:
+  - {label: "Al Jazeera (Reuters): Putin pledges to take Donetsk, Zaporizhia before US-Europe-Ukraine talks", url: "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"}
+  - {label: "Al Jazeera (AFP, Anadolu, Reuters): Ukraine, US and Europe weigh peace talks with Russia", url: "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"}
+- date: '2026-12-09'
+  countries: [RUS, UKR]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Ukrainian missile and drone attack on Taganrog kills eight and wounds 78, Russia's Rostov governor says"
+  summary: "Governor Yuri Slyusar said the afternoon attack on the port city on the Sea of Azov damaged four apartment blocks, a college building, factory workshops and more than 50 cars; Ukrainian media said the target was the Atlant-Aero drone plant. Russia said overnight it had hit the Zaporizhstal steel works and a locomotive in Zaporizhzhia and power facilities in Kyiv region, injuring seven people in Zaporizhzhia, and Putin said attacks on Ukraine's defence industry and logistics must continue. It matters because Taganrog, home to drone and aviation plants, was also hit by deadly strikes in July and November, and Ukraine is pressing its campaign against Russia's defence industry."
+  sources:
+  - {label: "Reuters via ThePrint: Eight killed in Ukrainian attack on Russia's Taganrog, governor says", url: "https://theprint.in/world/eight-killed-in-ukrainian-attack-on-russias-taganrog-governor-says/3122466/"}
+  - {label: "France 24 (AFP, AP): Deadly Ukrainian air strike hits Russian port city of Taganrog", url: "https://www.aol.com/articles/ukrainian-air-strike-hits-russian-125258000.html"}
+  - {label: "NV: Eight killed in Taganrog drone plant strike, Russia says", url: "https://english.nv.ua/russian-war/eight-killed-in-taganrog-drone-plant-strike-russia-says-50666713.html"}
+- date: '2026-12-09'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthi strike on Riyadh's Kingdom Tower wounds 13, and the government answers with 133 air strikes on Sanaa"
+  summary: "Saudi authorities said the Kingdom Tower in central Riyadh was damaged and 13 people were wounded early on 9 December, the latest in a series of strikes on Riyadh landmarks since late November, and the coalition said it destroyed two cruise missiles fired at the capital; the Houthis called it retaliation for Saudi air strikes. Yemen's government said it carried out 133 air strikes on Houthi targets in Sanaa in 24 hours, including a site in Beit Baws it said was used to make missile fuel and assemble drones, and 675 operations nationwide. The Houthi-run health ministry said 59 people were killed or wounded in the capital, which cannot be verified. It matters because both sides are now hitting each other's capitals almost daily."
+  sources:
+  - {label: "Al Jazeera: Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike", url: "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"}
+  - {label: "Al Jazeera: Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows", url: "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"}
+- date: '2026-12-09'
+  countries: [COL]
+  category: military
+  conflict: colombia-armed-conflict
+  headline: "Explosive drone kills a woman near a helipad in Pasto, in what President De la Espriella says was an attempt on his life"
+  summary: "De la Espriella said the drone was meant to hit his helicopter and security detail at the helipad in the Nariño capital but crashed a short distance away, killing a woman and leaving another person in critical condition. 'YOU DO NOT INTIMIDATE ME,' he wrote, adding that the military and police offensive against armed groups 'will continue 24 hours a day, seven days a week'. Reuters reported that initial evidence pointed to the Jacobo Arenas group of former FARC dissidents; that he was the target is his account. It matters because armed groups have carried out about 500 drone attacks since the start of 2024, killing 35 soldiers and injuring 475, according to Reuters, as the government presses an all-out offensive against them."
+  sources:
+  - {label: "Al Jazeera: One killed in drone attack that Colombian president says targeted him", url: "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"}
+  - {label: "Reuters: Colombia president says he was target of attack which killed one person", url: "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/"}
+- date: '2026-12-10'
+  countries: [PRK, KOR, JPN]
+  category: military
+  conflict: korean-peninsula
+  headline: "North Korea fires short-range ballistic missiles for a second day running"
+  summary: "South Korea's Joint Chiefs of Staff said multiple short-range ballistic missiles were fired from the Pyongyang area towards the sea on 10 December, a day after an earlier launch, and Japan's coastguard reported both. South Korea's presidential office held an emergency security meeting and called on the North to stop. The launches follow Kim Jong Un's recent visit to China, and analysts quoted by Al Jazeera read them as signalling ahead of the G20 summit in Miami, where Trump is due to host Xi Jinping. It matters because the North is testing again as Washington and Beijing prepare to meet."
+  sources:
+  - {label: "Al Jazeera (Reuters): North Korea spends second day launching ballistic missiles", url: "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"}
+- date: '2026-12-09'
+  countries: [SDN, USA, ARE]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "Rubio calls for an immediate 90-day ceasefire in Sudan's 'proxy war'"
+  summary: "At the State Department's last news conference of the year, Secretary of State Marco Rubio said 'what we need is a 90-day ceasefire', called the conflict a proxy war, and said the parties walk away from a deal whenever progress nears. It follows the UAE's withdrawal earlier this month from the Quad of the US, Saudi Arabia, Egypt and the UAE, which had been brokering a truce plan. ACLED has recorded more than 58,000 reported deaths since April 2023, and UN figures show drones killed more than 80 percent of the 1,390 civilians killed in the first half of 2026. It matters because Washington is restating its truce plan without the Quad partner most closely tied to the RSF."
+  sources:
+  - {label: "Al Jazeera: US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan", url: "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"}
+- date: '2026-12-09'
+  countries: [AFG, PAK]
+  category: military
+  conflict: pakistan-afghanistan-war
+  headline: "Afghanistan says it struck a Pakistani intelligence site in Balochistan, and Pakistan calls the claim baseless"
+  summary: "Afghanistan's defence ministry said its forces carried out air strikes in Balochistan on 8 December in retaliation for Pakistan's strike in Nimroz, killing or wounding 24 Pakistani intelligence and military personnel, and warned of 'an even stronger response' to any new violation. The Balochistan government called the claim 'baseless and unsubstantiated' and said a drone was intercepted without casualties. Reuters could not verify either side's account. It matters because the Reko Diq mine attack has set off direct strikes by each side on the other's territory."
+  sources:
+  - {label: "Reuters via Jerusalem Post: Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack", url: "https://www.jpost.com/international/article-917630"}
+  - {label: "The Hindu (AFP): Pakistan province says no injuries after Afghanistan claims strikes", url: "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece"}
+  confidence: disputed
+- date: '2026-12-08'
+  countries: [MDA]
+  category: political
+  headline: "Moldova's defence minister Anatolie Nosatîi resigns as prosecutors raid a ministry agency over procurement fraud"
+  summary: "Nosatîi said he was resigning 'out of honour' to protect the institution's credibility, after prosecutors said officials at the ministry's property management agency had favoured certain companies in contracts between 2024 and 2026, including for a military camp worth more than 13 million euros; Kyiv Post reports 13 people detained. President Maia Sandu said 'corruption will not be tolerated' as Moldova modernises its army. It matters because the scandal hits the ministry at the centre of Moldova's push to rebuild its defences next to the war in Ukraine."
+  sources:
+  - {label: "Kyiv Post (AFP): Moldova's defence minister quits as 13 detained in procurement probe", url: "https://www.kyivpost.com/post/92588"}
+  - {label: "Reuters: Moldova's defence minister resigns against background of corruption probe", url: "https://www.reuters.com/world/moldovas-defence-minister-resigns-against-background-corruption-probe-2026-12-08/"}
+- date: '2026-12-08'
+  countries: [AZE]
+  category: political
+  headline: "Azerbaijan jails opposition leader Ali Karimli for 17 years on charges of plotting a coup"
+  summary: "A Baku court sentenced Karimli, 61, the long-time leader of the Popular Front Party, for trying to seize power by force, charges he denies as politically motivated. He had been held for more than a year, and human rights groups call the case political. It matters because it removes the most prominent remaining opposition figure from public life under President Ilham Aliyev."
+  sources:
+  - {label: "Reuters: Azerbaijani opposition leader given 17 years in prison on coup charges", url: "https://www.reuters.com/world/azerbaijani-opposition-leader-given-17-years-prison-coup-charges-2026-12-08/"}
+  - {label: "RFE/RL: Azerbaijani opposition leader sentenced to 17 years in prison", url: "https://www.rferl.org/a/azerbaijan-opposition-leader-sentenced-to-17-years-in-prison/33915656.html"}
+  - {label: "DW: Azerbaijan opposition leader Karimli sentenced to 17 years in prison", url: "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095"}
+- date: '2026-12-09'
+  countries: [COD]
+  category: humanitarian
+  conflict: eastern-drc-m23-war
+  headline: "WHO asks the Security Council for a six-month truce in eastern Congo so teams can reach the Ebola outbreak"
+  summary: "Tedros Adhanom Ghebreyesus told the council that 'we cannot stop it in places we cannot reach due to violence', citing 119 verified attacks on health workers and facilities, and proposed a six-month humanitarian truce like the 90-day Covid-19 pause of 2020. Fighting between Congolese forces and the M23 displaced nearly 34,000 people in North Kivu last month, including five Ebola patients and more than 1,000 contacts. The outbreak has passed 12,700 confirmed cases and 6,300 deaths since May, the second deadliest on record. It matters because transmission continues in exactly the four provinces where the fighting does."
+  sources:
+  - {label: "Al Jazeera (AP): WHO calls for six-month truce to contain DR Congo Ebola outbreak", url: "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"}
+- date: '2026-12-09'
+  countries: [LBN, ISR]
+  category: political
+  conflict: israel-hezbollah-lebanon
+  headline: "Hezbollah supporters stage their largest day of road blockades, as Israel and Lebanon resume military talks"
+  summary: "On 9 December, the ninth and biggest day of protests against the referral of a Hezbollah explosives case to the Judicial Council, supporters shut roads in Beirut and in southern and northeastern Lebanon. Organisers announced an end at about 11am and roads briefly reopened, but demonstrations resumed later in the day and the airport road was blocked again by evening. Former prime ministers Najib Mikati, Fouad Siniora and Tammam Salam met President Aoun and backed taking the case to court. On 10 December Israeli and Lebanese military delegations were due to resume US-mediated talks by video, led on the Lebanese side by Gen. George Rizkallah, on verifying that Hezbollah does not return to areas the Israeli army leaves. It matters because the street pressure on the government continues as Rubio says Washington will press the talks with Israel's incoming government."
+  sources:
+  - {label: "Al Jazeera: Road closures in Beirut on the ninth and largest day of Hezbollah protests", url: "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"}
+  - {label: "Jerusalem Post: Israel, Lebanon to resume talks on Hezbollah disarmament", url: "https://www.jpost.com/middle-east/article-917725"}
+- date: '2026-12-10'
+  countries: [VEN, USA]
+  category: political
+  headline: "Fifth round of US-backed government-opposition talks opens in Venezuela, with Machado and González left out"
+  summary: "National Assembly president Jorge Rodríguez leads the government side, and the opposition delegation is made up of members of the 2015 National Assembly under Dinorah Figuera, which an International Crisis Group analyst says Washington handpicked; María Corina Machado and Edmundo González, both back from exile, are not included and want elections by 2027. Rubio said on 9 December he hoped for a new supreme court and electoral council by early next year, but would not back elections in 2027. Foro Penal counts 319 political prisoners. It matters because the US is steering a transition under acting President Delcy Rodríguez without a date for a vote."
+  sources:
+  - {label: "Al Jazeera: Fifth round of US-backed talks begin in Venezuela but no elections in sight", url: "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"}
+- date: '2026-12-09'
+  countries: [USA, UKR]
+  category: political
+  headline: "US House passes a stopgap funding bill but the Senate fails to advance its own, two days before a shutdown deadline"
+  summary: "The House approved a spending bill by a wide margin on 9 December to keep the government funded past midnight on Friday 11 December, by 344 votes to 74, funding agencies to 19 March, while the Senate's competing package failed 45 to 50, with Democrats joined by six Republicans. The House bill does not include the limits on Iran war funding that Democrats have demanded. It matters because Trump has threatened to cut Ukraine aid and pull troops from Europe, Asia and Africa if the government shuts down."
+  sources:
+  - {label: "Reuters: US House votes to avert shutdown as Senate fails to advance its own package", url: "https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/"}
+  - {label: "Al Jazeera: US House passes stopgap funding bill as government shutdown looms", url: "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"}
+- date: '2026-12-10'
+  countries: [PSE]
+  category: humanitarian
+  conflict: israel-hamas-gaza
+  headline: "Nine days of winter storms kill at least 15 people in Gaza and flood more than 100,000 tents"
+  summary: "A child was killed in Gaza City when a wall fell onto a tent, and rescuers recovered an elderly woman's body in Tel al-Hawa after the top floors of a building collapsed, Al Jazeera reported. Gaza's Winter Emergency Committee said more than 100,000 tents were flooded or damaged in a week, affecting about 187,000 people outside Gaza City and Khan Younis, and civil defence, which says it has lost 85 percent of its capacity, says more than 2,000 buildings are at risk of collapse. It matters because about 1.4 million people still live in tents more than a year after the ceasefire."
+  sources:
+  - {label: "Al Jazeera: Storms claim more victims as they batter Gaza's displaced population", url: "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"}
+  confidence: reported
+- date: '2026-12-08'
+  countries: [FRA]
+  category: political
+  headline: "Lecornu forces the 2027 social security budget through without a vote, and the left files no-confidence motions"
+  summary: "Prime Minister Sébastien Lecornu used Article 49.3 on 8 December to pass the revenue section of the bill, his fourth use of the power, and is expected to use it several more times to pass the state and social security budgets by the end of the year. France Unbowed, the Greens and the Communists filed one no-confidence motion and the Socialists another, which could be debated from Friday 11 December. Marine Le Pen's National Rally has signalled it may not bring the government down if it drops a plan to stop indexing some pensions to inflation. It matters because the RN now decides whether the government survives to the 2027 presidential election."
+  sources:
+  - {label: "France 24 (AFP, Reuters): French PM forces social security bill through parliament without vote", url: "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote"}
+  - {label: "Le Monde: Article 49.3, how France's government can pass a budget without a vote", url: "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/09/article-49-3-how-france-s-government-can-pass-a-budget-without-a-vote_6749616_9.html"}
+- date: '2026-12-06'
+  countries: [SVN]
+  category: political
+  headline: "Slovenian voters reject Janša's package of tax cuts and health reforms in a referendum"
+  summary: "Voters on 6 December turned down the right-wing government's broad package of economic and social reforms, which critics said favoured the wealthy. AP called it a political setback for Prime Minister Janez Janša six months after his government took office. It matters because it shows the limits of his mandate and will shape how far he can push his programme."
+  sources:
+  - {label: "AP via Killeen Daily Herald: Slovenian voters reject sweeping economic reforms critics said would favor the wealthy", url: "https://kdhnews.com/news/world/slovenian-voters-reject-sweeping-economic-reforms-critics-said-would-favor-the-wealthy/article_6d9d24ab-24a5-5f95-9fd6-8916d5073843.html"}
+  - {label: "Eurotopics: Slovenia, major reforms rejected in referendum", url: "https://www.eurotopics.net/en/368421/slovenia-major-reforms-rejected-in-referendum"}
+- date: '2026-12-09'
   countries: [CHE]
   category: political
   headline: "Swiss parliament elects SVP senator Marco Chiesa to the Federal Council to replace Guy Parmelin, and makes Ignazio Cassis president for 2027"
@@ -6060,6 +6217,12 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-11'
+  countries: [FRA]
+  event: "Earliest date for the National Assembly to debate the left's no-confidence motions after Lecornu forced the social security budget through under Article 49.3"
+- date: '2026-12-16'
+  countries: [DMA]
+  event: "Dominica's snap general election, called by Prime Minister Roosevelt Skerrit more than a year early"
 - date: '2026-12-10'
   countries: [ISR]
   event: "Knesset confidence vote on Gadi Eisenkot's emergency government, called for 2pm"

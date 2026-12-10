@@ -1048,7 +1048,7 @@ conflicts:
   type: civil-war
   intensity: high
   status: active
-  updated: '2026-12-03'
+  updated: "2026-12-10"
   started: 2025-01-27 (M23 capture of Goma; M23 resurgence began in late 2021)
   countries:
   - COD
@@ -1212,6 +1212,8 @@ conflicts:
     event: FRN takes Luvungi on the Ruzizi Plain, about 60 km north of Uvira, after an overnight battle; thousands of civilians head for the Burundian border (Reuters, AP).
   - date: '2026-12-01'
     event: 'Rebels pause their advance toward Uvira with the army holding Sange; a civil society leader says FRN took Lemera, northwest of Sange (Reuters).'
+  - date: '2026-12-09'
+    event: "WHO asks the Security Council for a six-month humanitarian truce to fight Ebola, citing 119 attacks on health care (AP)."
   outlook: Watch whether FRN attacks toward Uvira and the Ruzizi Plain, whether the late-October Doha meeting and a December round in Tanzania happen, whether Washington follows its sanctions with further pressure on Rwanda after the missed mid-July withdrawal expectation, the Burundi-Rwanda border, and the impact of the Ebola outbreak on operations in North Kivu.
   sources:
   - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}
@@ -1257,6 +1259,7 @@ conflicts:
     url: https://observer.ug/news/drc-66-soldiers-sentenced-to-death-for-cowardice
   - label: 'BBC: DR Congo sentences 66 soldiers to death for being cowards'
     url: https://www.bbc.com/news/articles/cmreye1q3dnjo
+  - {label: "Al Jazeera (AP): WHO calls for six-month truce to contain DR Congo Ebola outbreak (10 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"}
 - id: drc-adf-insurgency
   name: ADF (Islamic State Central Africa) insurgency in Ituri and North Kivu
   type: insurgency
