@@ -1,5 +1,92 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-11'
+  countries: [THA]
+  category: political
+  headline: "Thai Prime Minister Anutin Charnvirakul survives a no-confidence vote with 346 votes in the 499-seat House"
+  summary: "The opposition had accused Anutin's government of corruption, political patronage, abuse of power and manipulating the 2024 Senate election. Reuters reported that Anutin won 346 votes on 11 December, while separate votes on 17 of his ministers were still under way. It matters because the comfortable margin shows his coalition is holding together, though the abuse-of-power allegations will follow him."
+  sources:
+  - {label: "SCMP (Reuters): Thai PM Anutin wins no-confidence vote in parliament over corruption", url: "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption"}
+  - {label: "Free Malaysia Today: Thai PM survives no-confidence vote amid falling poll ratings", url: "https://freemalaysiatoday.com/category/world/2026/12/11/thai-pm-survives-no-confidence-vote-amid-falling-poll-ratings"}
+- date: '2026-12-11'
+  countries: [IRN, OMN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Iran's Revolutionary Guards say two oil tankers hit naval mines and caught fire in the Strait of Hormuz"
+  summary: "Iranian state TV quoted the Guards' navy as saying two 'rogue' tankers struck mines and suffered explosions and severe fires, one north of Oman's Ghanam Island, according to Reuters (Al Jazeera put it north of Iran's Qeshm Island), and the other in the eastern part of the strait. No tanker names, flags or casualties were given, and Reuters said it could not independently verify the report. Two days earlier Revolutionary Guards spokesman Hossein Mohebbi said the strait 'will be placed under Iran's control forever'. It matters because a confirmed mining campaign would make the strait far more dangerous for any ship that tries to run Iran's closure."
+  sources:
+  - {label: "Arab News (Reuters): Iran says two oil tankers hit naval mines in Strait of Hormuz", url: "https://www.arabnews.pk/middle-east/iran-says-two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-3009689"}
+  - {label: "Al Jazeera: Iran war live, 11 December", url: "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"}
+  - {label: "Democracy Now: Headlines for December 10, 2026", url: "https://www.democracynow.org/2026/12/10/headlines"}
+  confidence: reported
+- date: '2026-12-11'
+  countries: [IRN, USA]
+  category: economic
+  thread: hormuz-shock
+  headline: "Iran closes schools and offices to save fuel as the US naval blockade bites"
+  summary: "Iran shut government offices and schools nationwide for a day on 9 December to save fuel, and Bloomberg reported that provincial governors may keep offices, schools and universities closed until 21 December, and Al Jazeera said at least five provinces had done so. On 11 December government spokeswoman Fatemeh Mohajerani declared Saturday a public holiday to manage fuel use and slow a flu outbreak. Secretary of State Rubio said the US would keep up economic pressure rather than resume major combat for the foreseeable future. It matters because energy shortages inside one of the world's biggest oil and gas producers show how hard the blockade is squeezing Iran."
+  sources:
+  - {label: "Al Jazeera: Iran war live, Tehran closes some schools to save energy as shortages hit", url: "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"}
+  - {label: "FDD Overnight Brief (Bloomberg): December 10, 2026", url: "https://www.fdd.org/overnight-brief/december-10-2026/"}
+  - {label: "Democracy Now: Headlines for December 10, 2026", url: "https://www.democracynow.org/2026/12/10/headlines"}
+- date: '2026-12-10'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Gadi Eisenkot wins the Knesset confidence vote 58 to 50 and is sworn in as prime minister, ending Netanyahu's time in office"
+  summary: "The former army chief's minority government of Yashar, Yesh Atid, the Democrats, Yisrael Beytenu and United Torah Judaism won with outside backing from Ra'am, while the Joint List abstained; five lawmakers from Eisenkot's own bloc, including Naftali Bennett and two UTJ members, voted against. Eisenkot and his cabinet were sworn in straight after the vote, with Yair Lapid as foreign minister and, Al Jazeera reported, Avigdor Lieberman at defence and Yair Golan replacing Itamar Ben-Gvir at national security. 'We cannot change the past or the pain of the war, but we can write the future and open a new chapter,' Eisenkot said. Netanyahu, now opposition leader, vowed to topple what he called an 'evil and dangerous left-wing government', and his bloc sang the anthem and walked out. It matters because Israel has its first prime minister other than Netanyahu since 2022, but with fewer than 61 seats his government depends on Arab and ultra-Orthodox votes to survive."
+  sources:
+  - {label: "PBS NewsHour (AP): Eisenkot sworn in as Israel's next prime minister after winning vote in parliament", url: "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"}
+  - {label: "Al Jazeera: Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu", url: "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"}
+  - {label: "Times of Israel: Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Netanyahu era", url: "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"}
+  confidence: confirmed
+- date: '2026-12-10'
+  countries: [CYP, TUR]
+  category: diplomatic
+  good: true
+  headline: "Cypriot leaders agree two new crossing points at Guterres's last Cyprus meeting before he leaves office"
+  summary: "At a trilateral meeting at UN headquarters on 10 December, President Nikos Christodoulides and Turkish Cypriot leader Tufan Erhürman agreed new crossings at Mia Milia and on a route linking Athienou, Pyroi and Aglandjia that runs about three km through the UN buffer zone, with progress to be reported within three months. Guterres said he was 'encouraged by the progress' on confidence-building. No date was set to resume negotiations, Erhürman rejected Christodoulides's offer to return Varosha under UN administration as unacceptable and said 'we are still quite far from the start of negotiations'. It matters because the crossings are the first concrete step in years, though the gap on a settlement is unchanged as the next secretary-general takes over."
+  sources:
+  - {label: "Cyprus Mail: Leaders agree two new crossings at final Guterres meeting", url: "https://cyprus-mail.com/2026/12/11/leaders-agree-two-new-crossings-at-final-guterres-meeting"}
+  - {label: "Cyprus Mail: Erhurman, new crossings a positive step, rejects Varosha proposal", url: "https://cyprus-mail.com/2026/12/11/erhurman-new-crossings-a-positive-step-rejects-varosha-proposal"}
+  - {label: "Sigmalive: Cyprus talks remain deadlocked despite progress in New York", url: "https://en.sigmalive.com/cyprus-talks-remain-deadlocked-despite-progress-in-new-york/"}
+- date: '2026-12-10'
+  countries: [RUS, UKR]
+  category: military
+  conflict: russia-ukraine-war
+  thread: ukraine-talks
+  headline: "Putin says taking all of Donbas is 'inevitable' and promises to reinforce Kaliningrad at his year-end news conference"
+  summary: "In a four-hour televised session, Putin said the war would end only once Russia holds all of Donbas, adding 'the question, of course, is one of timing', and claimed Russian forces had taken roughly 8,100 square km this year; ISW called his claims of progress unprecedented exaggerations. He pledged to build up forces in Kaliningrad, citing claims of a European plan to blockade it that rest on a purported Franco-British call transcript of dubious origin, and made no mention of the US-mediated talks. The day before, Gerasimov told him Russian troops had taken Orikhiv in Zaporizhzhia region; Ukraine's General Staff accused him of 'repeated fabrication of battlefield victories', and the regional administration said 'Orikhiv is not captured'. ISW assessed that neither side advanced on 10 December. It matters because Moscow is publicly hardening its demands just as Ukraine, the US and Europe prepare their next negotiating positions."
+  sources:
+  - {label: "ABC News: Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region", url: "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"}
+  - {label: "The Moscow Times: Putin doubles down on Ukraine war demands in annual press conference", url: "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500"}
+  - {label: "Kyiv Independent: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff", url: "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"}
+  - {label: "Kyiv Post (ISW): Russian Offensive Campaign Assessment, December 10, 2026", url: "https://www.kyivpost.com/post/92654"}
+- date: '2026-12-09'
+  countries: [IRL]
+  category: political
+  headline: "Ireland's Dáil votes 89 to 76 to scrap the UN mandate requirement for sending troops abroad"
+  summary: "The Defence (Amendment) Bill removes the UN Security Council leg of the 'triple lock', which since 1960 has required UN, government and parliamentary approval to deploy more than 12 Irish troops overseas; the government argued Irish soldiers could be kept out of new peacekeeping missions indefinitely because the Security Council has been deadlocked. A ministerial amendment keeps a Security Council mandate for peace-enforcement missions. Sinn Féin's Mary Lou McDonald called it 'a profound betrayal of the Irish people'. The bill goes to the Seanad and is expected to pass before Christmas. It matters because it loosens one of the pillars of Irish military neutrality."
+  sources:
+  - {label: "Irish Times: Triple lock, Dáil passes legislation to sever UN link to Defence Forces deployment abroad", url: "https://www.irishtimes.com/politics/oireachtas/2026/12/09/triple-lock-dail-passes-legislation-to-sever-un-link-to-defence-forces-deployment-abroad/"}
+  - {label: "RTÉ: Dáil passes legislation to remove Triple Lock", url: "https://www.rte.ie/news/2026/1209/1602309-triple-lock/"}
+  - {label: "TheJournal.ie: Dáil approves legislation removing Triple Lock on overseas troop deployments", url: "https://www.thejournal.ie/triple-lock-leaders-questions-7252957-Dec2026/"}
+- date: '2026-12-08'
+  countries: [NGA]
+  category: humanitarian
+  headline: "Gunmen kidnap at least 25 students and kill a teacher in attacks on two schools in Nigeria's Kogi state"
+  summary: "Kogi police said gunmen attacked schools in Ogga, in Yagba West, and Ogbom, in Yagba East, on 8 December, killing a male teacher and abducting students; the exact number was still being established, and some teachers were injured, according to local lawmaker Leke Abejide. Police did not say who was behind the attack. It matters because mass school kidnappings for ransom keep spreading beyond the northwest into north-central Nigeria."
+  sources:
+  - {label: "Yahoo News (Reuters): Gunmen kidnap at least 25 students, kill teacher in Nigeria's Kogi", url: "https://www.yahoo.com/news/articles/gunmen-kidnap-students-kill-teacher-130714098.html"}
+  - {label: "SABC News: Gunmen kidnap at least 25 students, kill teacher in Nigeria's Kogi", url: "https://www.sabcnews.com/sabcnews/gunmen-kidnap-at-least-25-students-kill-teacher-in-nigerias-kogi/"}
+- date: '2026-12-03'
+  countries: [IND]
+  category: political
+  headline: "India's upper house passes Modi's package to expand parliament, redraw constituencies and reserve a third of seats for women"
+  summary: "Reuters reported that the Rajya Sabha approved the three bills on 3 December, two days after the Lok Sabha, so they now become law; the expansion of the lower house from 543 to nearly 850 seats still needs approval from at least half the state legislatures, which Modi's alliance controls. Modi said women's empowerment 'remains incomplete until women become part of the decision-making process'. Rahul Gandhi's Congress and other opposition parties say the BJP is using the women's quota to redraw constituency lines in its favour, which the government denies. It matters because it is the first increase in the number of seats in more than 50 years and will shape the next general election, due by 2029."
+  sources:
+  - {label: "Kuwait Times (Reuters): India's parliament approves bills to expand legislatures", url: "https://kuwaittimes.com/article/54892/world/subcontinent/india-parliament-approves-bills-to-expand-legislatures/"}
+  - {label: "The Star (Reuters): Analysis, Modi charts path to 2029 vote with sweeping electoral overhaul in India", url: "https://www.thestar.com.my/news/world/2026/12/02/analysis-modi-charts-path-to-2029-vote-with-sweeping-electoral-overhaul-in-india"}
 - date: '2026-12-09'
   countries: [FRA, RUS, UKR, PSE]
   category: humanitarian
@@ -6217,6 +6304,9 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2027-01-27'
+  countries: [KGZ]
+  event: "Kyrgyzstan's early presidential election, in which Sadyr Japarov seeks a second term; candidate registration closes on 23 December"
 - date: '2026-12-11'
   countries: [FRA]
   event: "Earliest date for the National Assembly to debate the left's no-confidence motions after Lecornu forced the social security budget through under Article 49.3"

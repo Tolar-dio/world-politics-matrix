@@ -259,7 +259,7 @@ threads:
 
   - id: israel-after-netanyahu
     title: "Israel after Netanyahu?"
-    dek: "Gadi Eisenkot says he has formed Israel's first government without Netanyahu in years and faces a confidence vote, as Gaza's ceasefire frays."
+    dek: "Gadi Eisenkot is prime minister at the head of a minority government, ending Netanyahu's time in office, as Gaza's ceasefire frays."
     status: shifting
     why: >-
       Israel's 27 October election left Netanyahu's bloc short of a majority, and President Herzog gave the mandate to
@@ -267,8 +267,9 @@ threads:
       since it began, Israeli troops deep in south Lebanon, a possible new strike on Iran, and Trump's statement that
       US military aid will end this year.
     watch: >-
-      Whether Eisenkot's 47-seat emergency government wins the Knesset confidence vote due within a week, which
-      turns on Ra'am's support, the Joint List abstaining and whether United Torah Judaism signs a conscription deal.
+      Whether Eisenkot's minority government holds together on Ra'am's support and United Torah Judaism's draft
+      deal, how it handles the Gaza ceasefire, Lebanon and a possible new strike on Iran, and how fast Netanyahu's
+      opposition moves to bring it down.
     links:
       - {from: ISR, to: PSE, label: "Gaza ceasefire under strain; West Bank raids"}
       - {from: ISR, to: LBN, label: "Israeli forces hold a zone in south Lebanon"}
@@ -286,6 +287,7 @@ threads:
       - {date: "2026-11-29", text: "Netanyahu offers Eisenkot the first turn as prime minister in a rotating unity government.", news: "2026-11-29 Netanyahu offers Eisenkot"}
       - {date: "2026-12-01", text: "Eisenkot signs a coalition deal with Bennett, uniting his allies at 48 seats, 13 short of a majority.", news: "2026-12-01 Eisenkot signs a coalition deal"}
       - {date: "2026-12-06", text: "Eisenkot tells Herzog he has formed an emergency minority government and heads for a confidence vote.", news: "2026-12-06 Eisenkot tells Herzog"}
+      - {date: "2026-12-10", text: "Eisenkot wins the confidence vote 58 to 50 and is sworn in as prime minister, ending Netanyahu's time in office.", news: "2026-12-10 Gadi Eisenkot wins the Knesset"}
 
   - id: trump-after-midterms
     title: "Trump after the midterms"

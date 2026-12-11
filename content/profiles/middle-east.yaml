@@ -95,16 +95,21 @@ ISR:
   system: parliamentary
   story: election
   snapshot: >-
-    Israel's 27 October 2026 election left no bloc with a majority; Gadi Eisenkot says he has formed
-    an emergency minority government and faces a Knesset confidence vote to replace Netanyahu.
-  tags: [Election day 27 October, Gaza war aftermath, Iran war, Tech hub, Deep divisions]
+    Gadi Eisenkot became prime minister on 10 December 2026 at the head of a minority government,
+    ending Benjamin Netanyahu's time in office after the inconclusive 27 October election.
+  tags: [New Eisenkot government, Gaza war aftermath, Iran war, Tech hub, Deep divisions]
   culture: >-
     Israel's culture mixes Jewish traditions from Europe, the Middle East and North Africa, Hebrew revived as a spoken language, and a large Arab minority. Shabbat shapes the week. Tel Aviv is a secular tech and nightlife hub, while Jerusalem holds sites sacred to Jews, Christians and Muslims. Israeli TV dramas like "Fauda" and "Shtisel" have found global audiences.
   society: >-
     Israel is a high-tech economy with mandatory military service for most Jewish citizens. Ultra-Orthodox exemption from the draft, judicial reform and the role of religion divide society. The 7 October 2023 Hamas attack, which killed about 1,200 people, and the war in Gaza that followed, which killed tens of thousands of Palestinians, transformed politics and Israel's standing in the world.
-  update: "Israelis voted on 27 October with turnout of 77.7 percent, the highest since 1999. Netanyahu's bloc won 53 of 120 seats, the opposition led by Gadi Eisenkot 48 and Arab-led parties a record 19. Herzog gave Eisenkot the mandate on 8 November; on 5 December six MPs who left Naftali Bennett merged into Eisenkot's Yashar, and on 6 December, less than three hours before his mandate expired, Eisenkot told Herzog he had formed an emergency government of Yashar, Yesh Atid, Yisrael Beiteinu and the Democrats. That bloc holds only 47 seats, so it needs Arab-led parties and possibly United Torah Judaism, with which it is negotiating a conscription compromise; the confidence vote needs only more votes for than against. Speaker Matan Kahana has called the vote for 2pm on Thursday 10 December, Yashar MK Hili Tropper resigned his seat on 8 December so a replacement could back the government, and Netanyahu, caretaker prime minister until then, called supporters to rally outside the Knesset against a 'government of destruction'."
-  update_date: "2026-12-09"
+  update: "Gadi Eisenkot won the Knesset confidence vote 58 to 50 on 10 December and was sworn in as prime minister with his cabinet straight afterwards, ending Benjamin Netanyahu's time in office. His minority government of Yashar, Yesh Atid, the Democrats, Yisrael Beytenu and United Torah Judaism, which signed a coalition deal on 9 December over restoring the draft exemption for yeshiva students, holds fewer than 61 seats and passed with outside backing from Ra'am while the Joint List abstained; five lawmakers from his own bloc, including Naftali Bennett, voted against. Yair Lapid is foreign minister, and Al Jazeera reported Avigdor Lieberman at defence and Yair Golan at national security. Netanyahu, now opposition leader, vowed to bring the government down. The 27 October election, on turnout of 77.7 percent, had given Netanyahu's bloc 53 seats, Eisenkot's allies 48 and Arab-led parties a record 19."
+  update_date: "2026-12-11"
+  holders: >-
+    Prime Minister Gadi Eisenkot (Yashar), sworn in on 10 December 2026; President Isaac Herzog, since 2021.
   sources_extra:
+    - {label: "PBS NewsHour (AP): Eisenkot sworn in as Israel's next prime minister after winning vote in parliament", url: "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"}
+    - {label: "Al Jazeera: Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu", url: "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"}
+    - {label: "Times of Israel: Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Netanyahu era", url: "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"}
     - {label: "Al Jazeera (Reuters): Israel's Knesset to hold confidence vote on new Eisenkot government", url: "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"}
     - {label: "AP: Israeli opposition leader Eisenkot says he has formed a new government for approval by parliament", url: "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"}
     - {label: "JNS: Eisenkot tells President Herzog he has formed government, hours before midnight deadline", url: "https://www.jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline"}
