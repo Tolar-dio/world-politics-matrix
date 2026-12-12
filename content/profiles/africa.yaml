@@ -789,16 +789,7 @@ MWI:
     Malawi calls itself "the warm heart of Africa". Lake Malawi, which runs along much of the country, holds more fish species than any other lake. The Gule Wamkulu masked dances of the Chewa people are UNESCO-listed. Chichewa is the national language alongside English.
   society: >-
     Most Malawians farm small plots, and tobacco is the main export. Chronic shortages of fuel and foreign exchange, and cyclones like Freddy in 2023, have hit the economy. A 2020 court ruling that annulled a flawed election and ordered a rerun was hailed as a landmark for judicial independence in Africa.
-  baseline: >-
-    In September 2025 voters returned former president Peter Mutharika, 85, who had lost the 2020
-    rerun to Lazarus Chakwera, amid anger over inflation and shortages. Relief has been slow. His
-    government raised fuel prices by more than 40 percent in January 2026 and aims to bring
-    inflation below 21 percent, but shortages of fuel and foreign currency persisted, and by October
-    motorists were queuing overnight at dry filling stations. In early November Mutharika blamed
-    the shortages on logistics, and the Human Rights Defenders Coalition called nationwide protests.
-    The Malawi Law Society says he has spent 77 of his first 422 days in office on private visits
-    to South Africa, and it and the Public Affairs Committee have demanded to know who exercises
-    executive authority while he is away; officials insist he is not ill.
+  baseline: "In September 2025 voters returned former president Peter Mutharika, 85, who had lost the 2020 rerun to Lazarus Chakwera, amid anger over inflation and shortages. Relief has been slow. His government raised fuel prices by more than 40 percent in January 2026, but fuel and foreign currency shortages persisted, and by November drivers were rationed to 20 litres a day. Protests called by the Human Rights Defenders Coalition for 17 November were postponed after police cited a ruling-party parade, and on 29 November the government admitted the hardship and promised fuel relief within days. The Malawi Law Society says he has spent 77 of his first 422 days in office on private visits to South Africa; officials insist he is not ill."
   leaders: {state: "President Peter Mutharika, since October 2025", gov: "The president heads the government"}
   power: >-
     A presidential republic. The president is directly elected for five years and, since a 2020
@@ -810,6 +801,8 @@ MWI:
     - {label: "allAfrica: Mutharika blames fuel and power crises on logistics", url: "https://allafrica.com/stories/202611020036.html"}
     - {label: "The Star: fuel prices up more than 40 percent", url: "https://www.the-star.co.ke/news/world/2026-01-20-malawi-raises-fuel-prices-by-more-than-40"}
     - {label: "TimesLIVE: motorists sleep at stations", url: "https://www.timeslive.co.za/news/africa/2026-10-13-malawi-motorists-sleep-at-stations-as-fuel-runs-dry/"}
+    - {label: "Al Jazeera: 'Completely messed up everything', Malawi's fuel crisis causes chaos (20 Nov 2026)", url: "https://aljazeera.com/news/2026/11/20/completely-messed-up-everything-malawis-fuel-crisis-causes-chaos"}
+    - {label: "allAfrica: Malawi govt admits hardship, Namalomba promises fuel relief within days", url: "https://allafrica.com/stories/202611300136.html"}
 
 MLI:
   pop: 25.2
@@ -855,8 +848,7 @@ MUS:
     Mauritius had no native population; its people descend from Indian indentured labourers, enslaved Africans and Malagasy, French settlers and Chinese traders. Mauritian Creole is the shared language, with English and French also used. Hindu festivals like Maha Shivaratri, when hundreds of thousands walk to the sacred lake Ganga Talao, share the calendar with Christian, Muslim and Chinese holidays. Sega music has roots in slavery.
   society: >-
     Mauritius is one of Africa's richest countries per head, with a welfare state, free education and healthcare. Its economy moved from sugar to textiles, tourism and offshore finance. Politics has long been dominated by a few families. A 2025 treaty transferred the Chagos Islands to Mauritius, with Britain and the US keeping the Diego Garcia base on a 99-year lease.
-  baseline: >-
-    Navin Ramgoolam's Alliance du Changement won all 60 directly elected seats in November 2024, ending Pravind Jugnauth's government after a wiretapping scandal. Ramgoolam, prime minister for a third time, revisited the terms of the Chagos deal before it was signed in 2025.
+  baseline: "Navin Ramgoolam's Alliance du Changement won all 60 directly elected seats in November 2024, ending Pravind Jugnauth's government after a wiretapping scandal. Ramgoolam, prime minister for a third time, revisited the terms of the Chagos deal before it was signed in 2025, but Britain has still not ratified it: Trump has withdrawn his support, and at the Commonwealth summit in Antigua on 4 November 2026 British Prime Minister Andy Burnham, who wants to recast the deal, and Ramgoolam agreed to produce a roadmap by the end of December."
   leaders: {state: "President Dharam Gokhool", gov: "Prime Minister Navin Ramgoolam, since November 2024"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the National Assembly,
@@ -864,6 +856,7 @@ MUS:
     chosen by parliament and largely ceremonial.
   story: steady
 
+  sources: [{"label": "Anadolu: British premier seeks to 'recast' UK-Mauritius deal over Chagos Islands (5 Nov 2026)", "url": "https://www.aa.com.tr/en/europe/british-premier-seeks-to-recast-uk-mauritius-deal-over-chagos-islands/4113380"}]
 MAR:
   pop: 38.4
   religion: Sunni Islam, about 99%

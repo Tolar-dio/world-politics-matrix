@@ -11,6 +11,25 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-12"
+    where: {type: news, id: ""}
+    what: "The 8 December item on Lecornu's use of Article 49.3 said it covered the revenue section of the social security budget; it covered the first part, on spending"
+    was: "used Article 49.3 on 8 December to pass the revenue section of the bill"
+    now: "used Article 49.3 on 8 December to pass the first part of the bill, on spending"
+    why: "Reporting on the 11 December censure votes makes clear the revenue part was the subject of a second 49.3 that day."
+    sources:
+      - {label: "Euronews: Budget de la Sécurité sociale, rejet des deux motions de censure de la gauche, nouveau 49.3 déclenché", url: "http://fr.euronews.com/2026/12/11/budget-de-la-securite-sociale-lecornu-face-a-deux-motions-de-censure-le-rn-maintient-la-pr"}
+
+  - date: "2026-12-12"
+    where: {type: country, id: FRA}
+    what: "France's profile said Lecornu's 8 December use of Article 49.3 covered the revenue part of the 2027 social security budget; it covered the first part, on spending, and the revenue part followed on 11 December"
+    was: "On 8 December Prime Minister Sébastien Lecornu used Article 49.3 to force the revenue part of the 2027 social security budget through the National Assembly without a vote"
+    now: "after he used Article 49.3 on 8 December to force part of the 2027 social security budget through without a vote; he invoked it again straight away on the next part of the bill"
+    why: "Reporting on the 11 December censure votes makes clear the first 49.3 covered the bill's first part and the second covered revenue."
+    sources:
+      - {label: "Euronews: Budget de la Sécurité sociale, rejet des deux motions de censure de la gauche, nouveau 49.3 déclenché", url: "http://fr.euronews.com/2026/12/11/budget-de-la-securite-sociale-lecornu-face-a-deux-motions-de-censure-le-rn-maintient-la-pr"}
+      - {label: "RTL (AFP): Les deux premières motions de censure de la gauche rejetées par l'Assemblée, un nouveau 49.3 déclenché", url: "https://www.rtl.fr/actu/politique/sebastien-lecornu-sauve-les-deux-motions-de-censure-de-la-gauche-rejetees-par-l-assemblee-nationale-7900706247"}
+
   - date: "2026-12-06"
     where: {type: country, id: GMB}
     what: "The Gambia's profile said several opposition parties had united behind a single challenger to Adama Barrow; in fact six candidates ran against him"

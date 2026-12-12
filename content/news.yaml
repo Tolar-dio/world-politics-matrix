@@ -1,13 +1,209 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-12'
+  countries: [SRB]
+  category: humanitarian
+  headline: "Explosions at the Prva Iskra explosives plant near Belgrade kill at least one firefighter and injure about 700"
+  summary: "A series of detonations hit the Prva Iskra defence plant in Barič, about 30 km southwest of Belgrade, from shortly after 3am on 12 December, and the national seismological institute recorded a 2.8-magnitude tremor. Luka Čaušić, head of the Interior Ministry's emergency sector, said about 700 people were injured and that there were fatalities, including a firefighter, without giving a full death toll. Obrenovac municipality declared a state of emergency and evacuated Barič, and Acting Defence Minister Bratislav Gašić said investigators were not ruling out sabotage. It matters because it is one of Europe's worst industrial explosions in years, at a defence plant in a residential area, two weeks before Serbia's presidential election."
+  sources:
+  - {label: "DW: Serbia explosives blast kills several, injures hundreds", url: "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839"}
+  - {label: "Gulf News (AFP): Serbia factory blasts injure 700, prompt evacuations in Baric and Obrenovac", url: "https://gulfnews.com/world/europe/serbia-factory-blasts-injure-300-spark-evacuations-in-baric-and-obrenovac-1.500781149"}
+  - {label: "N1: Massive explosions rock Prva Iskra defence factory in Serbia, leaving casualties and over 700 injured", url: "https://n1info.rs/english/news/massive-explosions-rock-prva-iskra-defence-factory-in-serbia-leaving-casualties-and-over-700-injured/"}
+  - {label: "Sacramento Bee (Reuters): Powerful explosion rips through industrial area in Serbia", url: "https://www.sacbee.com/news/nation-world/world/article318520334.html"}
+  confidence: confirmed
+- date: '2026-12-11'
+  countries: [USA, UKR]
+  category: political
+  headline: "US Senate passes a stopgap 82 to 14 hours before the deadline, averting a shutdown and a Pentagon halt to Ukraine aid"
+  summary: "The Senate approved the House-passed bill late on 11 December; the House had passed it 344 to 74 on 9 December. It funds most agencies at current levels until 19 March 2027 and gives veterans' affairs, military construction and Congress full-year funding, and AP reported that Trump had indicated he would sign it. Kyiv Post, citing the Wall Street Journal, reported that a Pentagon draft order would have halted all US aid to Ukraine and begun pulling troops from Europe if a shutdown had started. It matters because it removes the immediate threat to Ukraine support and US forces in Europe, though only until March, after Democrats take control of Congress in January."
+  sources:
+  - {label: "Al Jazeera: US Senate passes bill to avert government shutdown, sending it to Trump", url: "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"}
+  - {label: "ABC News: Senate passes funding bill to avert shutdown, sending measure to Trump", url: "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"}
+  - {label: "CP24 (AP): US Senate passes stopgap bill to keep government open, sends to Trump's desk", url: "https://www.cp24.com/news/world/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/"}
+  - {label: "Kyiv Post: US Senate passes stopgap bill to avert shutdown, preserving Ukraine aid and US troops in Europe", url: "https://www.kyivpost.com/post/92784"}
+- date: '2026-12-11'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian strikes on two buses in Zaporizhzhia kill 25, and at least 32 die across Ukraine in a day"
+  summary: "Prime Minister Serhii Koretskyi said 20 people were killed when a municipal bus was hit and five died in an earlier strike on a minibus in the city's Oleksandrivskyi district; the regional administration put the injured at 16. Al Jazeera counted at least 32 people killed across Ukraine that day, including two near Kyiv, three in Dnipro and two in Sumy, while Zelensky said Russia fired 16 ballistic missiles at Kyiv and Dnipro within an hour and called the bus strike deliberate. ISW counted 36 cruise missiles and 158 drones overnight, Kyiv's Southern Bridge was hit, and glide bombs had knocked out a Kherson power plant the day before. It matters because the deadliest strike on civilians in weeks came on the day Washington and Moscow discussed holiday truces."
+  sources:
+  - {label: "Al Jazeera: Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine", url: "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"}
+  - {label: "Kyiv Independent: Ukraine war latest, general and officers killed in Kyiv car bombing", url: "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/"}
+  - {label: "Kyiv Post (ISW): Russian Offensive Campaign Assessment, December 11, 2026", url: "https://www.kyivpost.com/post/92759"}
+  confidence: confirmed
+- date: '2026-12-11'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Car bomb in central Kyiv kills four, reportedly including a Ukrainian brigadier general"
+  summary: "An explosion on Velyka Zhytomyrska Street shortly before noon killed four people and injured one. A law enforcement source told the Kyiv Independent the dead included Brig. Gen. Serhii Sirchenko, deputy commander of Operational Command North and a former commander of the 11th Army Corps, and two other officers; authorities had not officially confirmed the names. The Prosecutor General's Office called it a suspected terrorist attack and the SBU linked it to Russian efforts to destabilise Ukraine. ISW said it was likely the first assassination of a Ukrainian general by Russian agents in the full-scale war. It matters because it brings targeted killings of senior commanders into the capital."
+  sources:
+  - {label: "Kyiv Independent: Ukraine war latest, general and officers killed in Kyiv car bombing", url: "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/"}
+  - {label: "Al Jazeera: Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine", url: "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"}
+  - {label: "RFE/RL: Deadly Russian strikes hit Ukraine as Trump says Putin agrees to holiday cease-fire", url: "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html"}
+  confidence: reported
+- date: '2026-12-11'
+  countries: [USA, RUS, UKR]
+  category: diplomatic
+  thread: ukraine-talks
+  headline: "Trump says Putin has agreed to holiday truces from 31 December to 2 January and 6 to 8 January, with a 3,404-person prisoner swap due next week"
+  summary: "After a call with Putin, Trump said Russia had agreed to both pauses and that a Christmas truce from 24 to 26 December was being considered by both sides; Kremlin aide Yuri Ushakov said Putin had proposed the pauses and Trump supported them. Zelensky backed the truces after his own call with Trump and renewed his invitation for Trump to visit Ukraine. An exchange of 1,702 prisoners on each side, agreed in Abu Dhabi in November, is due on 15 and 16 December, and US envoy Steve Witkoff called it the largest of the war. It matters because the truces and the swap are the first concrete results of the US-mediated process in weeks, though neither pause covers Christmas Day."
+  sources:
+  - {label: "KSAT (AP): Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set", url: "https://www.ksat.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/"}
+  - {label: "Axios: Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point", url: "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"}
+  - {label: "RFE/RL: Deadly Russian strikes hit Ukraine as Trump says Putin agrees to holiday cease-fire", url: "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html"}
+- date: '2026-12-11'
+  countries: [FRA]
+  category: political
+  headline: "Lecornu survives two left-wing no-confidence motions over the social security budget, then forces its next part through without a vote"
+  summary: "The motion from La France Insoumise, the Ecologists and the Communists won 125 votes and the Socialists' motion 172, far short of the 288 needed, as the National Rally declined to back them after winning full inflation indexing of pensions. Lecornu immediately invoked Article 49.3 again on the revenue part of the 2027 social security budget, which allows fresh censure motions, to be debated from 14 December. It matters because his minority government survives for now, but each use of 49.3 gives the opposition another chance to bring it down."
+  sources:
+  - {label: "LCP: Budget de la Sécu, les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3", url: "https://lcp.fr/actualites/budget-de-la-secu-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee-sebastien"}
+  - {label: "RTL (AFP): Les deux premières motions de censure de la gauche rejetées par l'Assemblée, un nouveau 49.3 déclenché", url: "https://www.rtl.fr/actu/politique/sebastien-lecornu-sauve-les-deux-motions-de-censure-de-la-gauche-rejetees-par-l-assemblee-nationale-7900706247"}
+  - {label: "Public Sénat: Sébastien Lecornu survit aux premières motions de censure déposées sur le budget 2027 de la Sécurité sociale", url: "https://www.publicsenat.fr/actualites/politique/sebastien-lecornu-survit-aux-premieres-motions-de-censure-deposees-sur-le-budget-2027-de-la-securite-sociale"}
+- date: '2026-12-11'
+  countries: [IDN]
+  category: political
+  headline: "Andi Amran Sulaiman becomes Indonesia's vice president by consensus after Sugiono withdraws"
+  summary: "The People's Consultative Assembly named Amran, Prabowo's agriculture minister, as the consensus candidate after a joint meeting of the two chambers, so the secret ballot prepared as a fallback was not needed, and he was sworn in the same day with Prabowo present and 715 of 727 members attending. He fills the post left empty when Gibran Rakabuming Raka resigned on 12 November amid legal challenges over his academic credentials. It matters because Prabowo now has a loyal technocrat as his deputy and constitutional successor for the rest of the term to 2029."
+  sources:
+  - {label: "ANTARA: Andi Amran Sulaiman sworn in as new VP", url: "https://en.antaranews.com/news/449411/andi-amran-sulaiman-sworn-in-as-new-vp"}
+  - {label: "Tirto: Siapa Wapres Terpilih? Cek update sidang MPR hari ini", url: "https://tirto.id/siapa-wapres-terpilih-cek-update-sidang-mpr-hari-ini-ieK5"}
+  confidence: confirmed
+- date: '2026-12-11'
+  countries: [PSE, ISR]
+  category: military
+  conflict: israel-hamas-gaza
+  headline: "Israeli strikes kill 10 in Gaza on the first full day of Eisenkot's government, civil defence says"
+  summary: "Gaza's civil defence said the dead included a six-year-old girl in a tent in al-Mawasi, two people in al-Zeytoun, two brothers in northern Gaza City and two at a school shelter. The Israeli military confirmed three strikes on what it called a Hamas terrorist and military operatives and said it was not aware of the girl's death. AFP counts more than 1,720 people killed in Gaza since the October 2025 ceasefire. It matters because it shows the new government continuing the pattern of strikes inside the ceasefire."
+  sources:
+  - {label: "Arab News (AFP): Israeli strikes kill 10 in Gaza hours after new government takes office", url: "https://www.arabnews.com/middle-east/israeli-strikes-kill-10-in-gaza-hours-after-new-government-takes-office-3016123"}
+  confidence: reported
+- date: '2026-12-11'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Eisenkot's first cabinet decision names an eight-member security cabinet, and Trump invites him to the White House"
+  summary: "In its first decision the new government approved a security cabinet of Eisenkot, Deputy Prime Minister Yoram Cohen, Yair Golan at national security, Avigdor Liberman at defence, Yair Lapid at foreign affairs, Finance Minister Liran Avisar Ben Horin, Justice Minister Oded Forer and Transport Minister Keren Terner. Eisenkot spoke to Trump by phone after the swearing-in, and Trump told Channel 12 he had invited him to the White House. Netanyahu, now leading the opposition, challenged the government's legitimacy and pledged to bring it down. It matters because the people who will now make Israel's war decisions on Gaza, Lebanon and Iran are new."
+  sources:
+  - {label: "Times of Israel: In first decision, Eisenkot government approves 8-member national security cabinet", url: "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/"}
+  - {label: "i24NEWS: Eisenkot opens first cabinet meeting following call with Trump", url: "https://www.i24news.tv/en/news/israel-election-s-2026/artc-we-aim-to-bring-israel-to-the-place-it-deserves-eisenkot-opens-first-cabinet-meeting-following-call-with-trump"}
+  - {label: "The Media Line: Eisenkot convenes 1st cabinet meeting after 58-50 confidence vote; Netanyahu pledges to topple government", url: "https://themedialine.org/headlines/eisenkot-convenes-1st-cabinet-meeting-after-58-50-confidence-vote-netanyahu-pledges-to-topple-government/"}
+- date: '2026-12-11'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Saudi-led strikes on Saada, Sanaa and Hodeidah kill more than 50, Houthi-run authorities say, as fighting near Taiz kills over 100"
+  summary: "Houthi-run authorities said strikes on a correctional facility in Saada killed 41, a fuel site in Sanaa seven, according to AFP, and Hodeidah five, with the port hit five times; the figures cannot be verified. AFP sources said more than 100 fighters were killed in fighting near Taiz, 31 of them government troops and 72 Houthis, as the Houthis tightened restrictions on the besieged city. On 12 December the coalition said it intercepted several ballistic missiles and drones fired at Saudi Arabia, and the Houthis issued evacuation warnings for Riyadh's financial district and the port of Jeddah. It matters because the war between Saudi Arabia and the Houthis is now hitting prisons, ports and capital cities on both sides."
+  sources:
+  - {label: "Al Jazeera: Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten", url: "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten"}
+  - {label: "Anews (Anadolu): Houthis report Saudi airstrikes on Yemen's Sanaa, Al Hudaydah, Saada", url: "https://www.anews.com.tr/world/2026/12/11/houthis-report-saudi-airstrikes-on-yemens-sanaa-al-hudaydah-saada"}
+  - {label: "Inquirer (AFP): Saudi-led coalition intercepts Houthi missiles, drones", url: "https://newsinfo.inquirer.net/2356494/saudi-led-coalition-intercepts-houthi-missiles-drones"}
+  confidence: reported
+- date: '2026-12-11'
+  countries: [IRN, OMN, USA]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "A tanker is hit by a projectile off Oman's Khasab, as Iran reportedly rejects a US offer of a 72-hour pause"
+  summary: "The UK Maritime Trade Operations centre said an unidentified projectile struck the port side of an outbound tanker about 15 nautical miles northeast of Khasab on the evening of 11 December; the crew were safe and the ship was not named. Axios reported that Iran rejected a US offer to halt attacks on Hormuz shipping for 72 hours in return for easier access for humanitarian cargo. It matters because a hit reported by UKMTO, on the same day as the Revolutionary Guards' unverified claim that two tankers struck mines, shows the strait remains dangerous for ships running the closure."
+  sources:
+  - {label: "Express Tribune: Tanker struck by unidentified projectile in Strait of Hormuz, UK maritime agency", url: "https://tribune.com.pk/story/2645200/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency"}
+  - {label: "IranWire: IRGC claims two more tankers hit mines in Strait of Hormuz", url: "https://iranwire.com/en/news/161452-irgc-claims-two-more-tankers-hit-mines-in-strait-of-hormuz/"}
+  confidence: reported
+- date: '2026-12-10'
+  countries: [ESP, IND]
+  category: diplomatic
+  headline: "EU postpones talks on its 2028-2034 budget to January after Spain's caretaker prime minister says he cannot legally commit"
+  summary: "Pedro Sánchez, who lost the 29 November election, wrote to European Council President António Costa that Spanish law bars a caretaker government from committing to the long-term budget, and Costa moved the negotiation from the 17 to 18 December summit to the second half of January. 'I truly regret the inconvenience this delay may cause,' Sánchez wrote. Next week's meeting shrinks to a dinner with India's Narendra Modi on 16 December, when the EU-India trade deal is due to be signed. It matters because the EU's biggest negotiation of the year now slides towards France's 2027 election season."
+  sources:
+  - {label: "Council of the EU: 17-18 December European Council, statement by the spokesperson", url: "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council"}
+  - {label: "Euronews: Caught up in the Spanish paella, Madrid's politics wreck EU budget talks", url: "http://www.euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks"}
+  - {label: "EUobserver: Crunch EU budget talks delayed to January after Spain's outgoing PM says he can't legally negotiate", url: "https://euobserver.com/255168/crunch-eu-budget-talks-delayed-to-january-after-spains-outgoing-pm-sanchez-says-he-cant-legally-negotiate"}
+- date: '2026-12-11'
+  countries: [VEN, ESP]
+  category: diplomatic
+  headline: "Spain asks the EU to delay lifting sanctions on Venezuela's acting president Delcy Rodríguez"
+  summary: "EU foreign ministers had been expected to remove Rodríguez from the sanctions list, where she has been since 2018, on 14 December, but Spain asked for the decision to be postponed; Venezuelan media citing EFE said Feijóo's People's Party had pressed for a veto until more than 300 political prisoners are freed. A fifth round of US-backed talks between the government and opposition opened on 10 December with no election date set. It matters because it shows Europe split on how fast to normalise ties with the post-Maduro government."
+  sources:
+  - {label: "Reuters: Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez", url: "https://www.reuters.com/world/americas/eu-expected-lift-sanctions-venezuelas-rodriguez-sources-say-2026-12-11/"}
+  - {label: "Informe21: Las noticias políticas del 11Dic en Venezuela", url: "https://www.informe21.com/post/las-noticias-pol%C3%ADticas-del-11dic-en-venezuela-2"}
+  - {label: "Al Jazeera: Fifth round of US-backed talks begin in Venezuela but no elections in sight", url: "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"}
+- date: '2026-12-10'
+  countries: [KOR]
+  category: political
+  headline: "South Korea's National Assembly impeaches Chief Justice Jo Hee-de, the first impeachment of a head of the judiciary"
+  summary: "The motion passed 169 to 4, with only 180 lawmakers present, and cites his handling of the 2024 martial law crisis, an election-law case against President Lee Jae Myung and an unfilled Supreme Court vacancy. Jo rejected the charges in a televised address, and the Constitutional Court must now decide whether to remove him. It matters because the fight over Yoon Suk Yeol's martial law decree has reached the top of the courts."
+  sources:
+  - {label: "Korea Herald: Impeached, but not removed, the legal battle ahead for Korea's chief justice", url: "https://www.koreaherald.com/article/10967182"}
+  - {label: "Xinhua: Daily World Briefing, Dec. 11", url: "https://english.news.cn/20261211/3b83893e9ef842868695aff8334f378c/c.html"}
+- date: '2026-12-11'
+  countries: [JPN, CHN]
+  category: military
+  headline: "Japan sets a record 66.3 trillion yen five-year defence plan, and China condemns its long-range missiles on Hokkaido"
+  summary: "Prime Minister Sanae Takaichi's government set defence spending of about 66.3 trillion yen (about $411 billion) for the 2027 to 2031 financial years, about 54 percent more than the current plan, according to Reuters, but short of the 3.5 percent of GDP Washington has asked for. The same day China's foreign ministry spokesperson Mao Ning condemned Japan's reported deployment of long-range missiles on Hokkaido as part of a 'remilitarization trend'. It matters because it is the biggest step yet in Japan's military build-up, amid its sharpest tensions with China in years."
+  sources:
+  - {label: "NBC News: Japan announces record defense spending to build up its military", url: "https://www.nbcnews.com/world/japan/japan-announces-record-defense-spending-build-military-rcna614092"}
+  - {label: "Japan Today: Japan sets record Y66.3 tril defense plan as U.S. presses allies for more", url: "https://japantoday.com/category/politics/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more1"}
+  - {label: "Xinhua: China slams Japan's deployment of long-range missiles", url: "https://english.news.cn/20261211/06e677f931a64a8287c2306bc5d8869f/c.html"}
+- date: '2026-12-10'
+  countries: [SSD]
+  category: humanitarian
+  headline: "Eight areas of South Sudan face a risk of famine next year, the UN-backed hunger monitor says"
+  summary: "The Integrated Food Security Phase Classification said eight areas risk famine between April and July 2027, with the number of people in catastrophic hunger set to rise by half to more than 110,000; conditions in Nyirol county have triggered a review by its Famine Review Committee. Renewed fighting and aid cuts are driving the crisis. It matters because a formal famine declaration could come just as the country heads to delayed elections in February."
+  sources:
+  - {label: "Reuters: Eight areas in South Sudan at risk of famine next year, hunger monitor says", url: "https://www.reuters.com/world/africa/hunger-monitor-says-eight-areas-south-sudan-face-risk-famine-april-july-2027-2026-12-10/"}
+  - {label: "Africa Center for Strategic Studies: Africa Media Review for December 10, 2026", url: "https://africacenter.org/daily-media-review/africa-media-review-for-december-10-2026/"}
+- date: '2026-12-11'
+  countries: [NGA]
+  category: humanitarian
+  good: true
+  headline: "Nigerian security forces rescue 11 of the 25 students kidnapped from two schools in Kogi state"
+  summary: "Kogi police commissioner Naziru Bello Kankarofi said soldiers, police and local security groups freed 11 of the students taken in the 8 December attacks in Yagba West and Yagba East, in which a teacher was killed, and that the search for the rest continues. It matters because quick rescues are rare in Nigeria's school kidnappings, which usually end only after ransoms or long negotiations."
+  sources:
+  - {label: "ThePrint (Reuters): Nigeria police rescue 11 of 25 students kidnapped from Kogi schools", url: "https://theprint.in/world/nigeria-police-rescue-11-of-25-students-kidnapped-from-kogi-schools/3124019/"}
+  - {label: "SABC News (Reuters): Nigeria police rescue 11 of 25 students kidnapped from Kogi schools", url: "https://www.sabcnews.com/sabcnews/nigeria-police-rescue-11-of-25-students-kidnapped-from-kogi-schools/"}
+- date: '2026-12-11'
+  countries: [SOM]
+  category: military
+  conflict: somalia-al-shabaab
+  headline: "Somali military helicopter crashes near Baidoa, killing all 13 aboard, the defence ministry says"
+  summary: "The defence ministry blamed an engine malfunction for the crash of the federal aircraft, which the civil aviation authority identified as a Bell 412 helicopter that came down about 30 km east of Baidoa; Garowe Online's sources said it fell in al-Shabaab-held territory. Fighters loyal to ousted South West leader Laftagareen still hold most of Baidoa, and Médecins Sans Frontières says its hospital there has treated 60 wounded since 6 December. It matters because the federal government is losing men and equipment as it tries to reinforce its last positions in the city."
+  sources:
+  - {label: "Garowe Online: 13 killed as federal military aircraft crashes near Baidoa", url: "https://www.garoweonline.com/en/live/federal-military-aircraft-carrying-12-comes-down-after-leaving-baidoa"}
+  - {label: "Garowe Online: Somalia blames al-Shabaab for Baidoa fighting as AU troops call it a political feud", url: "https://www.garoweonline.com/en/news/somalia/south-west-state/somalia-blames-al-shabaab-for-baidoa-fighting-as-au-troops-call-it-a-political-feud"}
+  - {label: "Dawan Africa: Somalia urges AU mission to protect civilians as fighting continues in Baidoa", url: "https://www.dawan.africa/news/somalia-urges-au-mission-to-protect-civilians-as-fighting-continues-in-baidoa"}
+  confidence: reported
+- date: '2026-12-10'
+  countries: [COD, RWA]
+  category: humanitarian
+  conflict: eastern-drc-m23-war
+  headline: "Congo's Ebola outbreak passes 13,000 confirmed cases as a rebel offensive pushes towards Uvira"
+  summary: "Government figures on 10 December showed 13,037 confirmed cases and 6,495 deaths since May from the Bundibugyo strain, the second-largest Ebola outbreak on record. The Rwanda-backed Front for the Refoundation of the Nation, which includes M23, has opened a new offensive in South Kivu towards Uvira on the Burundi border, and the France-chaired international contact group for the Great Lakes demanded that Rwanda withdraw its troops. WHO chief Tedros has asked the Security Council for truces of at least six months, saying 'we cannot stop it in places we cannot reach due to violence'. It matters because fighting is now the main obstacle to containing an epidemic that has already crossed borders."
+  sources:
+  - {label: "Africanews: Congo's Ebola outbreak worsens as conflict obstructs response", url: "https://www.africanews.com/2026/12/11/congos-ebola-outbreak-worsens-as-conflict-obstructs-response/"}
+  - {label: "Garowe Online: WHO asks UN for six-month truce as Congo's Ebola cases pass 13,000", url: "https://www.garoweonline.com/en/health/infectious-diseases/who-asks-un-for-six-month-truce-as-congos-ebola-cases-pass-13000"}
+  - {label: "Africa Center for Strategic Studies: Africa Media Review for December 11, 2026", url: "https://africacenter.org/daily-media-review/africa-media-review-for-december-11-2026/"}
+- date: '2026-12-12'
+  countries: [SRB]
+  category: political
+  headline: "Three candidates are on the ballot for Serbia's 27 December presidential election, and Vučić's party reportedly sits it out"
+  summary: "The Republic Electoral Commission drew the ballot order for Bogoljub Karić of the Strength of Serbia Movement, Ivica Dačić of the Socialist Party and Radomir Saičić of the student list; Zorana Mihajlović withdrew and Branimir Nestorović failed to collect enough signatures. TASS reported that the ruling Serbian Progressive Party is boycotting the vote, and it holds an extraordinary assembly in Belgrade on 13 December at which Vučić has announced big changes to the party's structure. It matters because the student movement's candidate goes in as favourite, and the Progressive Party, which ruled Serbia from 2012 until it lost October's election, is regrouping rather than competing."
+  sources:
+  - {label: "Vreme: REC determined the order of candidates in the presidential elections", url: "https://vreme.com/en/vesti/rik-zreb-redosled-kandidata-predsednicki-izbori-srbija/"}
+  - {label: "TASS: Three candidates enter Serbia's presidential race", url: "https://tass.com/world/2233975"}
+  - {label: "Telegraf: Vučić najavio velike promene, izborna skupština SNS-a u nedelju", url: "https://politika.telegraf.rs/4449452-vucic-najavio-velike-promene-izborna-skupstina-sns-a-u-nedelju-sednica-otvorena-za-javnost"}
+  confidence: reported
 - date: '2026-12-11'
   countries: [THA]
   category: political
-  headline: "Thai Prime Minister Anutin Charnvirakul survives a no-confidence vote with 346 votes in the 499-seat House"
-  summary: "The opposition had accused Anutin's government of corruption, political patronage, abuse of power and manipulating the 2024 Senate election. Reuters reported that Anutin won 346 votes on 11 December, while separate votes on 17 of his ministers were still under way. It matters because the comfortable margin shows his coalition is holding together, though the abuse-of-power allegations will follow him."
+  headline: "Thai Prime Minister Anutin Charnvirakul and all 17 targeted ministers survive no-confidence votes, Anutin with 346 votes in the 499-seat House"
+  summary: "The opposition had accused Anutin's government of corruption, political patronage, abuse of power and manipulating the 2024 Senate election. Reuters reported that Anutin won 346 votes to 148 on 11 December, and all 17 ministers facing separate votes also survived, with between 344 and 346 votes each, according to Naewna. It matters because the comfortable margin shows his coalition is holding together, though the abuse-of-power allegations will follow him."
   sources:
   - {label: "SCMP (Reuters): Thai PM Anutin wins no-confidence vote in parliament over corruption", url: "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption"}
   - {label: "Free Malaysia Today: Thai PM survives no-confidence vote amid falling poll ratings", url: "https://freemalaysiatoday.com/category/world/2026/12/11/thai-pm-survives-no-confidence-vote-amid-falling-poll-ratings"}
+  - {label: "ThePrint (Reuters): Thai PM Anutin, 17 ministers win parliamentary confidence vote", url: "https://theprint.in/world/thai-pm-anutin-17-ministers-win-parliamentary-confidence-vote/3123640/"}
+  - {label: "Naewna: เปิดผลโหวต ไว้วางใจท่วมท้น อนุทิน-17 รัฐมนตรี", url: "https://www.naewna.com/n/politics/250814/"}
 - date: '2026-12-11'
   countries: [IRN, OMN]
   category: military
@@ -232,7 +428,7 @@ news:
   countries: [FRA]
   category: political
   headline: "Lecornu forces the 2027 social security budget through without a vote, and the left files no-confidence motions"
-  summary: "Prime Minister Sébastien Lecornu used Article 49.3 on 8 December to pass the revenue section of the bill, his fourth use of the power, and is expected to use it several more times to pass the state and social security budgets by the end of the year. France Unbowed, the Greens and the Communists filed one no-confidence motion and the Socialists another, which could be debated from Friday 11 December. Marine Le Pen's National Rally has signalled it may not bring the government down if it drops a plan to stop indexing some pensions to inflation. It matters because the RN now decides whether the government survives to the 2027 presidential election."
+  summary: "Prime Minister Sébastien Lecornu used Article 49.3 on 8 December to pass the first part of the bill, on spending, his fourth use of the power, and is expected to use it several more times to pass the state and social security budgets by the end of the year. France Unbowed, the Greens and the Communists filed one no-confidence motion and the Socialists another, which could be debated from Friday 11 December. Marine Le Pen's National Rally has signalled it may not bring the government down if it drops a plan to stop indexing some pensions to inflation. It matters because the RN now decides whether the government survives to the 2027 presidential election."
   sources:
   - {label: "France 24 (AFP, Reuters): French PM forces social security bill through parliament without vote", url: "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote"}
   - {label: "Le Monde: Article 49.3, how France's government can pass a budget without a vote", url: "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/09/article-49-3-how-france-s-government-can-pass-a-budget-without-a-vote_6749616_9.html"}
@@ -6304,6 +6500,27 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-14'
+  countries: [ESP]
+  event: "Caretaker Prime Minister Pedro Sánchez receives Alberto Núñez Feijóo at La Moncloa to begin the handover of power"
+- date: '2026-12-15'
+  countries: [UKR, RUS]
+  event: "Exchange of 1,702 prisoners on each side, agreed in Abu Dhabi in November, due on 15 and 16 December"
+- date: '2026-12-16'
+  countries: [IND]
+  event: "EU leaders host Narendra Modi in Brussels for the signing of the EU-India trade deal, as the 17 to 18 December summit is cut short"
+- date: '2026-12-20'
+  countries: [COD]
+  event: "Mandate of the UN peacekeeping mission in Congo, MONUSCO, expires unless the Security Council renews it"
+- date: '2026-12-31'
+  countries: [UKR, RUS, USA]
+  event: "Holiday truce Trump says Putin agreed to, from 31 December to 2 January, with a second from 6 to 8 January"
+- date: '2026-12-14'
+  countries: [FRA]
+  event: "National Assembly votes on new no-confidence motions after Lecornu forced the revenue part of the social security budget through under Article 49.3"
+- date: '2027-01-01'
+  countries: [BEL]
+  event: "Bart De Wever's deadline for his coalition to agree a multi-year budget, after which he says his government would in effect fall"
 - date: '2027-01-27'
   countries: [KGZ]
   event: "Kyrgyzstan's early presidential election, in which Sadyr Japarov seeks a second term; candidate registration closes on 23 December"

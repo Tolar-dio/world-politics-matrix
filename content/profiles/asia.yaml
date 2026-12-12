@@ -160,12 +160,9 @@ IDN:
   snapshot: >-
     Fuel price rises triggered by the Iran war brought students back onto the streets against Prabowo Subianto, whose free school meals programme has become a lightning rod.
   tags: [World's largest Muslim population, Nickel boom, Archipelago of 17,000 islands, Ex-general president]
-  update: >-
-    On 2 December mobs burned homes and shops across Papua after rallies marking the 1961 independence declaration, killing at least 17 people in Jayapura and Paniai, police said, and Prabowo ordered security forces to restore order; the West Papua National Liberation Army called the dead migrants and threatened more attacks. On 12 November Vice President Gibran Rakabuming Raka, son of former president Joko Widodo, resigned after the courts ruled his school credentials did not meet the requirements to run; the People's Consultative Assembly will choose a successor on 11 December from Prabowo's nominees, cabinet ministers Andi Amran Sulaiman and Sugiono. By 4 December national police said at least 62 people had been killed and 69 injured in riots across the region since 1 December, more than 11,000 residents had been evacuated, and about 1,900 police had been sent in from outside Papua.
-  update_date: 2026-12-04
-  holders: >-
-    President Prabowo Subianto, since October 2024; the vice presidency is vacant since Gibran
-    Rakabuming Raka resigned on 12 November 2026.
+  update: "On 11 December the People's Consultative Assembly made Agriculture Minister Andi Amran Sulaiman vice president by consensus after the other nominee, Foreign Minister Sugiono, withdrew, and he was sworn in the same day; the post had been empty since Gibran Rakabuming Raka, son of former president Joko Widodo, resigned on 12 November after the courts ruled his school credentials did not meet the requirements to run. In Papua, riots after rallies marking the 1961 independence declaration killed at least 62 people from 1 December, national police said by 4 December, and more than 11,000 residents were evacuated."
+  update_date: "2026-12-12"
+  holders: "President Prabowo Subianto, since October 2024; Vice President Andi Amran Sulaiman, since 11 December 2026."
   sources_extra:
     - {label: "AP: 17 dead in Indonesia's Papua region after clashes", url: "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe"}
     - {label: "The Diplomat: 17 killed in clashes in Indonesia's Papua region", url: "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests"}
@@ -178,6 +175,8 @@ IDN:
     - {label: "ANTARA: MPR reschedules new VP election plenary session to December 9", url: "https://en.antaranews.com/news/443055/mpr-reschedules-new-vp-election-plenary-session-to-december-9"}
     - {label: "Jakarta Globe: Prabowo expected to submit two VP candidates to MPR on Nov. 25", url: "https://jakartaglobe.id/news/prabowo-expected-to-submit-two-vp-candidates-to-mpr-on-nov-25"}
     - {label: "bdnews24 (Reuters): At least 62 killed in Indonesia's Papua riots since Tuesday, police say", url: "https://bdnews24.com/world/south-east-asia/nypcwbsesy"}
+    - {label: "ANTARA: Andi Amran Sulaiman sworn in as new VP", url: "https://en.antaranews.com/news/449411/andi-amran-sulaiman-sworn-in-as-new-vp"}
+    - {label: "Tirto: Siapa Wapres Terpilih? Cek update sidang MPR hari ini", url: "https://tirto.id/siapa-wapres-terpilih-cek-update-sidang-mpr-hari-ini-ieK5"}
   culture: >-
     Indonesia's motto is "Unity in Diversity", for some 1,300 ethnic groups across 17,000 islands. Bahasa Indonesia, deliberately chosen as a neutral language, unites them. Javanese gamelan, wayang shadow puppetry and batik are UNESCO-listed, and Bali's Hindu culture draws millions of tourists. Badminton is a national passion.
   society: >-
@@ -279,9 +278,8 @@ MYS:
     Malaysia's Malay, Chinese and Indian communities each keep their own festivals, cuisines and languages, and "open house" visits during Hari Raya, Chinese New Year and Deepavali bring them together. Hawker food, from nasi lemak to char kway teow, is a shared passion. Its king is chosen every five years from nine hereditary sultans.
   society: >-
     Malaysia is a major hub for chip packaging and testing, and exports palm oil and gas. Policies favouring ethnic Malays, known as bumiputera, have shaped politics since 1971. The 1MDB scandal, in which billions were looted from a state fund, sent former prime minister Najib Razak to prison.
-  update: >-
-    Barisan Nasional won 21 of 28 seats in the Melaka state election on 14 November, Perikatan Nasional 3 and Anwar Ibrahim's Pakatan Harapan only 4, all DAP seats. BN is a partner in Anwar's federal unity government but fought PH in Melaka, and the result follows BN's 48-seat landslide in Johor in July. On 10 November former prime minister Najib Razak moved from prison to house arrest under the king's conditional pardon, and DAP leader Anthony Loke quit as transport minister in protest; Anwar has asked him to return. The lower house passed Anwar's 459.8 billion ringgit 2027 budget on 26 November, a key test amid calls for an early election, and on 30 November Anwar postponed a visit to Bangladesh because of political violence there. The next general election is due by about February 2028.
-  update_date: 2026-12-03
+  update: "Barisan Nasional won 21 of 28 seats in the Melaka state election on 14 November, Perikatan Nasional 3 and Anwar Ibrahim's Pakatan Harapan only 4, all DAP seats. BN is a partner in Anwar's federal unity government but fought PH in Melaka, and the result follows BN's 48-seat landslide in Johor in July. On 10 November former prime minister Najib Razak moved from prison to house arrest under the king's conditional pardon, and DAP leader Anthony Loke quit as transport minister in protest; Anwar has asked him to return. The lower house passed Anwar's 459.8 billion ringgit 2027 budget on 26 November, a key test amid calls for an early election, and on 30 November Anwar postponed a visit to Bangladesh because of political violence there. On 26 November Anwar said the next general election could be held around National Day in August 2027, and it must take place by February 2028."
+  update_date: "2026-12-12"
   sources_extra:
     - {label: "Bloomberg: Malaysia's Anwar clears key test as $112 billion budget gets nod (26 Nov 2026)", url: "https://www.bloomberg.com/news/articles/2026-11-26/malaysia-s-anwar-clears-key-test-as-112-billion-budget-gets-nod"}
     - {label: "CNA: Anwar urges Anthony Loke to resume duties as transport minister (29 Nov 2026)", url: "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-transport-minister-anthony-loke-6590351"}
@@ -292,6 +290,7 @@ MYS:
     - {label: "Bernama: Melaka polls, BN wins 21 seats, PN 3, PH 4, EC says", url: "https://prn.bernama.com/johor/news-en.php?id=2634493"}
     - {label: "The Edge Malaysia: PH routed in Melaka, retains just four seats", url: "https://theedgemalaysia.com/node/825776"}
     - {label: "Malay Mail: EC tally shows BN wins landslide Johor victory with 48 seats", url: "https://www.malaymail.com/amp/news/malaysia/2026/07/11/ec-tally-shows-bn-wins-landslide-johor-victory-with-48-seats-pakatan-reduced-to-eight/227242"}
+    - {label: "The Vibes: Anwar signals GE16 could be held around National Day 2027", url: "https://www.thevibes.com/articles/news/129977/anwar-signals-ge16-could-be-held-around-national-day-2027"}
 
 MDV:
   pop: 0.53
@@ -484,17 +483,13 @@ KOR:
     The Korean Wave, from BTS and Blackpink to "Squid Game" and Oscar-winning "Parasite", has made South Korean culture a global force. Hangul, the alphabet invented in the 15th century, is celebrated with a national holiday. Chuseok and Lunar New Year bring family gatherings, and kimchi-making is a shared tradition.
   society: >-
     South Korea went from war-ravaged poverty to one of the world's richest economies, with Samsung, Hyundai and SK Hynix as global giants. It has the world's lowest birth rate, under 0.8 children per woman, and intense competition in schools and jobs. Its democracy, won through mass protest in 1987, survived the 2024 martial law crisis.
-  update: >-
-    On 19 November the Supreme Court overturned former prime minister Han Duck-soo's 15-year sentence
-    and sent his insurrection case back to the Seoul High Court, finding no proof of intent to subvert
-    the constitution in his proposal of a cabinet meeting before martial law was declared, but upholding
-    findings on his later conduct. The court confirmed that Yoon Suk Yeol's 3 December 2024 martial law
-    decree was unconstitutional, and the same day upheld former first lady Kim Keon Hee's four-year
-    sentence.
-  update_date: "2026-11-19"
+  update: "On 10 December the National Assembly impeached Chief Justice Jo Hee-de by 169 votes to 4, the first impeachment of a head of South Korea's judiciary, over his handling of the 2024 martial law crisis, an election-law case against President Lee Jae Myung and an unfilled Supreme Court seat; Jo rejected the charges, and the Constitutional Court must now rule on his removal. On 19 November the Supreme Court had overturned former prime minister Han Duck-soo's 15-year sentence and sent his insurrection case back for retrial, while confirming that Yoon Suk Yeol's 3 December 2024 martial law decree was unconstitutional."
+  update_date: "2026-12-12"
   sources_extra:
     - {label: "The Korea Herald: Han Duck-soo case on insurrection sent back to appeals court", url: "https://www.koreaherald.com/article/10943172"}
     - {label: "Al Jazeera: South Korean court orders retrial for ex-PM Han over martial law attempt", url: "https://www.aljazeera.com/news/2026/11/19/south-korean-court-orders-retrial-for-ex-pm-han-over-martial-law-attempt"}
+    - {label: "Korea Herald: Impeached, but not removed, the legal battle ahead for Korea's chief justice", url: "https://www.koreaherald.com/article/10967182"}
+    - {label: "Xinhua: Daily World Briefing, Dec. 11", url: "https://english.news.cn/20261211/3b83893e9ef842868695aff8334f378c/c.html"}
 
 LKA:
   pop: 23.2
@@ -567,17 +562,13 @@ THA:
     Thailand was never colonised, and the monarchy is revered and protected by strict lese-majeste laws. Buddhism shapes daily life, and most young men spend time as monks. Thai food, Muay Thai boxing and Songkran, the April water festival, are global exports. Thai TV dramas and "boys' love" series have big audiences across Asia.
   society: >-
     Thailand is a manufacturing and tourism powerhouse, but growth has been sluggish and household debt is high. Since 2006, the army and courts have repeatedly removed elected governments, many linked to Thaksin Shinawatra. Insurgents in the Muslim-majority far south have fought the state for two decades.
-  update: >-
-    Anutin Charnvirakul survived a no-confidence vote on 11 December with 346 votes in the 499-seat
-    House, Reuters reported, after a four-day censure debate in which the opposition accused him and
-    17 of his Bhumjaithai ministers of corruption, patronage, abuse of power and manipulating the 2024
-    Senate selection, which they deny. Separate votes on the 17 ministers were still under way. His
-    coalition with Pheu Thai holds about 293 seats.
-  update_date: 2026-12-11
+  update: "Anutin Charnvirakul survived a no-confidence vote on 11 December by 346 votes to 148 in the 499-seat House, after a four-day censure debate in which the opposition accused him and 17 of his ministers of corruption, patronage, abuse of power and manipulating the 2024 Senate selection, which they deny. All 17 ministers also survived, with between 344 and 346 votes each. His coalition with Pheu Thai holds about 293 seats."
+  update_date: "2026-12-12"
   sources_extra:
     - {label: "SCMP (Reuters): Thai PM Anutin wins no-confidence vote in parliament over corruption", url: "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption"}
     - {label: "Al Jazeera: Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament", url: "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament"}
     - {label: "Bangkok Post: Censure debate underway, targets only PM, Bhumjaithai ministers", url: "https://www.bangkokpost.com/thailand/politics/3367956/censure-debate-underway-targets-only-pm-bhumjaithai-ministers"}
+    - {label: "ThePrint (Reuters): Thai PM Anutin, 17 ministers win parliamentary confidence vote", url: "https://theprint.in/world/thai-pm-anutin-17-ministers-win-parliamentary-confidence-vote/3123640/"}
 
 TLS:
   pop: 1.4

@@ -59,9 +59,9 @@ threads:
       refineries and Baltic ports. Every strike is also a message to the negotiators, and the talks now reach into
       US-China-Russia summitry.
     watch: >-
-      The prisoner exchange agreed in Abu Dhabi, whether Russia accepts Europe at the next round outside Moscow,
-      whether Kushner's claim that Moscow accepts Article 5-style guarantees holds, and how far Russia's
-      retaliation for the Crimean Bridge strikes goes, including into Poland.
+      Whether the 15 to 16 December prisoner exchange goes ahead, whether the holiday truces of 31 December to
+      2 January and 6 to 8 January hold and are extended to Christmas, whether Europe joins the next three-way
+      round, and whether Russia keeps up mass strikes on cities during the pauses.
     links:
       - {from: USA, to: RUS, label: "Witkoff and Kushner carry US proposals to Putin"}
       - {from: USA, to: UKR, label: "US mediates and sells Patriot missiles to Kyiv"}
@@ -83,6 +83,7 @@ threads:
       - {date: "2026-11-19", text: "Putin rules out an energy and sea truce after a third bridge strike, as Europe's allies meet US envoys in Berlin.", news: "2026-11-19 Ukraine hits the Crimean Bridge"}
       - {date: "2026-11-20", text: "Russia's retaliatory barrage hits three Kyiv bridges and sends a missile into Poland.", news: "2026-11-20 Russia answers the Crimean Bridge"}
       - {date: "2026-11-20", text: "European security advisers weigh Putin's invitation to Moscow as the Kremlin restates its prewar demands on NATO.", news: "2026-11-20 European security advisers weigh"}
+      - {date: "2026-12-11", text: "Trump says Putin has agreed to holiday truces and a 3,404-person prisoner swap is set, as Russian strikes on Zaporizhzhia buses kill 25.", news: "2026-12-11 Trump says Putin has agreed"}
 
   - id: gulf-realignment
     title: "The Gulf rearms and realigns"
