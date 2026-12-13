@@ -1,15 +1,87 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
 - date: '2026-12-12'
+  countries: [BEL]
+  category: political
+  headline: "Belgium's government falls as King Philippe accepts De Wever's resignation after budget talks collapse"
+  summary: "Prime Minister Bart De Wever tendered his five-party government's resignation on 12 December after another breakdown in talks on about 10 billion euros of savings by 2029, and the palace said the king accepted it and asked the government to stay on in a caretaker capacity. The king had refused his first offer to resign on 2 November and a 31 December deadline for a deal followed, but the Flemish socialists of Vooruit and the unions opposed the cuts, with Vooruit wanting more from the wealthiest. It matters because Belgium, with a deficit above 5% of GDP, now has only a caretaker government and no agreed path to a new coalition or early elections."
+  sources:
+  - {label: "ABC News (AP): Belgian prime minister Bart De Wever resigns after failing to break budget deadlock", url: "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"}
+  - {label: "Al Jazeera (AFP, Reuters): Belgian government collapses as king accepts prime minister's resignation", url: "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"}
+  confidence: confirmed
+- date: '2026-12-12'
+  countries: [CAN, IND]
+  category: economic
+  good: true
+  headline: "Canada and India conclude a free trade deal cutting or removing tariffs on more than 95% of their trade"
+  summary: "Mark Carney and Narendra Modi announced the end of negotiations on a comprehensive economic partnership agreement in Ottawa on 12 December during Modi's visit, little more than two years after each side expelled six diplomats in October 2024 over Canada's accusation that India was linked to the killing of a Sikh separatist in Canada. Carney called it 'one of the most comprehensive agreements India has ever negotiated', and the two aim to more than double trade in goods and services to 49 billion dollars by 2030. A joint statement said they aim to sign the agreement formally next year. It matters because it completes a fast reconciliation between two democracies that are both seeking partners beyond the United States."
+  sources:
+  - {label: "CBS News (AP): Canada, India announce trade deal to reduce or eliminate nearly all tariffs", url: "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"}
+  - {label: "Washington Times: Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says", url: "https://www.washingtontimes.com/news/2026/dec/12/trade-talks-canada-india-conclude-cut-eliminate-tariffs-95-trade/"}
+  - {label: "Washington Post: Canada and India reach free trade deal as Modi echoes Carney's Davos message", url: "https://www.washingtonpost.com/business/2026/12/12/canada-india-modi-trade/0a8c9498-f625-11f1-86fa-1c77a3d526b5_story.html"}
+  confidence: confirmed
+- date: '2026-12-13'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russia launches 105 drones overnight as attacks kill two and injure 23 across Ukraine, while ISW reports Ukrainian gains near Orikhiv"
+  summary: "Ukraine's air force said 80 of the 105 drones launched overnight into 13 December were downed and 18 hit targets; regional officials reported one dead in Dnipropetrovsk region, one in Sumy and 10 injured in Kherson, and Zaporizhzhia closed its bridges and the Dnipro dam road to traffic. ISW's 12 December assessment said Ukrainian forces had recently advanced in the Orikhiv area and western Zaporizhzhia region, as Russia stepped up strikes on western Zaporizhzhia region, including the city. It matters because neither side is easing off while Washington and Moscow talk about holiday truces."
+  sources:
+  - {label: "Kyiv Independent: Russian attacks kill 2, injure 23 across Ukraine over past day as Moscow launches 105 drones overnight", url: "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"}
+  - {label: "h.ua: Russia launches large drone attack on Ukraine", url: "https://en.h.ua/2026/12/13/russia-launches-large-drone-attack-on-ukraine"}
+  - {label: "Kyiv Post (ISW): Russian Offensive Campaign Assessment, December 12, 2026", url: "https://www.kyivpost.com/post/92807"}
+  confidence: confirmed
+- date: '2026-12-12'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthi drones hit the Yemeni coast guard headquarters in Aden, and Houthi authorities raise the Saada prison strike toll to 57"
+  summary: "Aden's local authority said the drone attack on the coast guard headquarters in al-Tawahi district on 12 December killed four people, injured three and left two missing; CTP-ISW counted three drones. The Houthi-run Saba agency quoted a security source saying 55 bodies had been recovered and 27 wounded treated after the Saudi-led strike on a correctional facility in Saada, and the Houthi health ministry later put the toll at 57, figures that cannot be verified; the coalition said it intercepted two ballistic missiles fired at Riyadh. It matters because the war now reaches the government's seat in Aden as well as Saudi cities, and the reported Saada toll, if accurate, would make it one of the deadliest strikes of the Saudi-Houthi war."
+  sources:
+  - {label: "Critical Threats: Iran Update, December 12, 2026", url: "https://www.criticalthreats.org/analysis/iran-update-december-12-2026"}
+  - {label: "Gulf News (AFP): Middle East war live, Houthis threaten Jeddah port and Riyadh towers", url: "https://gulfnews.com/world/gulf/middle-east-war-houthis-threaten-jeddah-port-and-riyadh-towers-gaza-strikes-kill-10-1.500780930"}
+  confidence: reported
+- date: '2026-12-11'
+  countries: [USA, SAU, ISR]
+  category: diplomatic
+  headline: "Trump holds back the US-Saudi civil nuclear deal until Riyadh joins the Abraham Accords, the Wall Street Journal reports"
+  summary: "The deal, signed in July, was due to take effect on 14 December, but a senior US official told the Wall Street Journal that 'its finalization is subject to Saudi Arabia joining the Abraham Accords'. A Saudi source told AFP that normalisation with Israel 'is not part of the signed deal' and remains conditional on a two-state solution, and, asked whether a US demand could collapse the agreement, answered 'Maybe'. It matters because Washington is using the nuclear pact to press Riyadh toward Israel just as Gadi Eisenkot's new government takes office and the Saudi-Houthi war intensifies."
+  sources:
+  - {label: "Israel Hayom: Trump holds up Saudi nuclear deal until kingdom normalizes ties with Israel", url: "https://israelhayom.com/2026/12/11/trump-holds-up-saudi-nuclear-deal-until-kingdom-normalizes-ties-with-israel"}
+  - {label: "Times of Israel: Liveblog, December 12, 2026", url: "https://www.timesofisrael.com/liveblog-december-12-2026/"}
+  - {label: "Gulf News (AFP): Middle East war live, Houthis threaten Jeddah port and Riyadh towers", url: "https://gulfnews.com/world/gulf/middle-east-war-houthis-threaten-jeddah-port-and-riyadh-towers-gaza-strikes-kill-10-1.500780930"}
+  confidence: reported
+- date: '2026-12-11'
+  countries: [USA, CUB, TUR]
+  category: political
+  headline: "US presses Cuba's leaders to accept exile in Turkey or risk a Venezuela-style operation, the New York Times reports"
+  summary: "Citing multiple people with knowledge of the effort, the Times reported that at least three and as many as six officials in Havana, including President Miguel Díaz-Canel, Raúl Castro and Castro's grandson Raúl Guillermo Rodríguez Castro, have been offered exile in Turkey, and that the administration has signalled it could repeat the operation that captured Nicolás Maduro. The White House and CIA declined to comment; Cuba's deputy foreign minister Carlos Fernández de Cossío dismissed reports that officials were willing to leave as 'tall tales'. It matters because it is the clearest sign yet that Washington is seeking regime change in Cuba after Venezuela."
+  sources:
+  - {label: "Philadelphia Inquirer (New York Times): U.S. escalates pressure on Cuban leadership, accept exile or risk invasion", url: "https://www.inquirer.com/news/nation-world/trump-cuba-leaders-exile-20261211.html"}
+  - {label: "GV Wire (New York Times): US escalates pressure on Cuban leadership, accept exile or risk invasion", url: "https://gvwire.com/2026/12/11/us-escalates-pressure-on-cuban-leadership-accept-exile-or-risk-invasion/"}
+  confidence: reported
+- date: '2026-12-11'
+  countries: [USA]
+  category: political
+  headline: "Gunman kills one in what police call a targeted attack on Milwaukee's Muslim community"
+  summary: "A 19-year-old opened fire at the Islamic Dawah Center in Milwaukee on 11 December, killing one person and wounding another before an armed bystander shot him; he later died in hospital. Police Chief Jeffrey Norman said 'we believe this was a targeted attack on the Muslim community', and police recovered rifles and body armour bearing a swastika, with the FBI assisting. It matters because it is a deadly hate attack on a US mosque while the country is at war with Iran."
+  sources:
+  - {label: "Michigan Public (NPR): Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say", url: "https://www.michiganpublic.org/2026-12-11/milwaukee-mosque-was-targeted-in-shooting-by-a-19-year-old-gunman-authorities-say"}
+  - {label: "Anadolu: 1 killed, another wounded in shooting at Milwaukee Islamic center", url: "https://aa.com.tr/en/world/1-killed-another-wounded-in-shooting-at-milwaukee-islamic-center/4156372"}
+  confidence: confirmed
+- date: '2026-12-12'
   countries: [SRB]
   category: humanitarian
-  headline: "Explosions at the Prva Iskra explosives plant near Belgrade kill at least one firefighter and injure about 700"
-  summary: "A series of detonations hit the Prva Iskra defence plant in Barič, about 30 km southwest of Belgrade, from shortly after 3am on 12 December, and the national seismological institute recorded a 2.8-magnitude tremor. Luka Čaušić, head of the Interior Ministry's emergency sector, said about 700 people were injured and that there were fatalities, including a firefighter, without giving a full death toll. Obrenovac municipality declared a state of emergency and evacuated Barič, and Acting Defence Minister Bratislav Gašić said investigators were not ruling out sabotage. It matters because it is one of Europe's worst industrial explosions in years, at a defence plant in a residential area, two weeks before Serbia's presidential election."
+  headline: "Explosions at the Prva Iskra explosives plant near Belgrade kill at least 11 and injure more than 1,700"
+  summary: "A series of detonations hit the Prva Iskra defence plant in Barič, about 30 km southwest of Belgrade, from shortly after 3am on 12 December, and the national seismological institute recorded a 2.8-magnitude tremor. By the afternoon Luka Čaušić, head of the Interior Ministry's emergency sector, confirmed 11 dead, and caretaker Prime Minister Đuro Macut said 1,772 people had sought medical help and declared three days of national mourning from 13 December. About 6,000 people were evacuated from Barič, Acting Defence Minister Bratislav Gašić said sabotage could not be ruled out, and the head of the Military Security Agency said it had no information pointing to sabotage; the organised crime prosecutor is investigating. It matters because it is one of Europe's worst industrial explosions in years, at a defence plant in a residential area, two weeks before Serbia's presidential election."
   sources:
   - {label: "DW: Serbia explosives blast kills several, injures hundreds", url: "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839"}
   - {label: "Gulf News (AFP): Serbia factory blasts injure 700, prompt evacuations in Baric and Obrenovac", url: "https://gulfnews.com/world/europe/serbia-factory-blasts-injure-300-spark-evacuations-in-baric-and-obrenovac-1.500781149"}
   - {label: "N1: Massive explosions rock Prva Iskra defence factory in Serbia, leaving casualties and over 700 injured", url: "https://n1info.rs/english/news/massive-explosions-rock-prva-iskra-defence-factory-in-serbia-leaving-casualties-and-over-700-injured/"}
   - {label: "Sacramento Bee (Reuters): Powerful explosion rips through industrial area in Serbia", url: "https://www.sacbee.com/news/nation-world/world/article318520334.html"}
+  - {label: "Euronews: At least eleven killed, hundreds injured in Serbian factory blast", url: "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"}
+  - {label: "IntelliNews: Death toll from blasts at Serbia's Prva Iskra explosives plant rises to 11, more than 1,700 seek treatment", url: "https://www.intellinews.com/death-toll-from-blasts-at-serbias-prva-iskra-explosives-plant-rises-to-11-more-than-1700-seek-treatment/"}
+  - {label: "ABC News (AP, Reuters): What we know about the deadly Serbian factory blast", url: "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"}
   confidence: confirmed
 - date: '2026-12-11'
   countries: [USA, UKR]
@@ -6500,6 +6572,9 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-14'
+  countries: [USA, SAU]
+  event: "Date the US-Saudi civil nuclear agreement was due to take effect, which Trump is reported to be holding back until Saudi Arabia joins the Abraham Accords"
 - date: '2026-12-14'
   countries: [ESP]
   event: "Caretaker Prime Minister Pedro Sánchez receives Alberto Núñez Feijóo at La Moncloa to begin the handover of power"

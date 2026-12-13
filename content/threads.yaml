@@ -228,6 +228,7 @@ threads:
       - {date: "2026-10-30", text: "US officials say Washington helped Venezuela strike an ELN camp in Apure.", news: "2026-10-30 US officials say Washington helped"}
       - {date: "2026-11-03", text: "Colombia's Congress passes a law ending Petro's 'total peace' talks.", news: "2026-11-03 Colombia's Congress passes"}
       - {date: "2026-11-12", text: "Trump says he wants to 'get Cuba done' and would consider force.", news: "2026-11-12 Trump says he wants to 'get Cuba done'"}
+      - {date: "2026-12-11", text: "The New York Times reports the US is pressing Cuba's leaders to accept exile in Turkey or risk invasion.", news: "2026-12-11 US presses Cuba's leaders"}
 
   - id: europe-incumbents
     title: "Europe's incumbents under pressure"
@@ -235,12 +236,12 @@ threads:
     status: shifting
     why: >-
       Orbán lost Hungary in April, Vučić conceded defeat in Serbia in October, Sánchez lost Spain to a PP-Vox majority in November, Czech governing parties were shut out
-      of the Senate, Slovakia's Fico lost his majority, Belgium's government nearly fell over its budget, and Poland's
+      of the Senate, Slovakia's Fico lost his majority, Belgium's government fell over its budget in December, and Poland's
       president and prime minister are locked in a constitutional standoff. Behind it are the cost of living, the
       war next door and anger at entrenched elites, which also drive the protests in France, Germany, Spain and
       Albania.
     watch: >-
-      Whether Vox joins Feijóo's government in Spain, Serbia's new government, Fico's survival, and Poland's court crisis.
+      Whether Vox joins Feijóo's government in Spain, who can form a new government in Belgium, Serbia's new government, Fico's survival, and Poland's court crisis.
     links:
       - {from: HUN, to: UKR, label: "Magyar's Hungary lifts its block on Ukraine's EU talks"}
       - {from: SRB, to: HUN, label: "Two strongmen voted out in one year"}
@@ -257,6 +258,7 @@ threads:
       - {date: "2026-11-02", text: "Belgium's prime minister offers his resignation after budget talks collapse.", news: "2026-11-02 Belgian prime minister"}
       - {date: "2026-11-11", text: "Slovakia's parliament sinks a Fico priority bill, confirming he has lost his majority.", news: "2026-11-11 Slovakia's parliament sinks"}
       - {date: "2026-11-29", text: "Spain's People's Party and Vox win an absolute majority, ending Sánchez's eight years in power.", news: "2026-11-29 Spain's People's Party and Vox"}
+      - {date: "2026-12-12", text: "Belgium's government falls as the king accepts De Wever's resignation.", news: "2026-12-12 Belgium's government falls"}
 
   - id: israel-after-netanyahu
     title: "Israel after Netanyahu?"

@@ -14,13 +14,19 @@ AFG:
   society: >-
     Since retaking power in 2021, the Taliban have barred girls from school beyond sixth grade and women from universities, most jobs, parks and gyms, a system the UN calls gender apartheid. Foreign aid cuts in 2025 closed clinics, and millions of Afghans have been forced back from Iran and Pakistan. Opium poppy cultivation fell sharply after a Taliban ban.
   update: >-
-    Supreme leader Hibatullah Akhundzada made a rare visit to Kabul in mid-November, demanding
-    obedience after Interior Minister Sirajuddin Haqqani publicly warned against making the whole
-    system depend on one man, and for the first time offering government posts to opponents.
-    Pakistan is keeping up military and trade pressure, and the Taliban accuse it of backing armed
-    resistance groups.
-  update_date: 2026-11-19
+    Overnight on 7 to 8 December Pakistan struck what it called a terrorist planning and facilitation
+    complex in Zaranj, capital of Nimroz province on the Iranian border, saying it killed more than three
+    dozen militants including the alleged organiser of the 4 December attack that killed eight people at
+    the Reko Diq mine in Balochistan; the Taliban said three Afghan security personnel were killed and
+    four wounded, and said they struck back at a Pakistani intelligence facility in Nushki, which Pakistani
+    officials said was a drone they brought down. In mid-November supreme leader Hibatullah Akhundzada made
+    a rare visit to Kabul, demanding obedience after Interior Minister Sirajuddin Haqqani publicly warned
+    against making the whole system depend on one man.
+  update_date: 2026-12-08
   sources_extra:
+    - {label: "Al Jazeera: Pakistani air strike kills three Afghan soldiers in Nimroz, official says", url: "https://aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"}
+    - {label: "Qatar Tribune (dpa): Pakistan strikes Afghanistan, says it killed mine attack leader", url: "https://www.qatar-tribune.com/article/268704/world/pakistan-strikes-afghanistan-says-it-killed-mine-attack-leader"}
+    - {label: "Afghanistan International: Taliban must lift restrictions on Afghan women and girls, says UN", url: "https://www.afintl.com/en/202612102554"}
     - {label: "Afghanistan International: Akhundzada visit to Kabul", url: "https://www.afintl.com/en/202611196351"}
     - {label: "Express Tribune: Taliban feel weight of Pakistan's pressure", url: "https://tribune.com.pk/story/2641755/taliban-feel-weight-of-pakistans-pressure"}
     - {label: "DW: Is Pakistan backing anti-Taliban groups in Afghanistan?", url: "https://www.dw.com/en/is-pakistan-backing-anti-taliban-groups-in-afghanistan/a-80004814"}
