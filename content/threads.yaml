@@ -291,6 +291,7 @@ threads:
       - {date: "2026-12-01", text: "Eisenkot signs a coalition deal with Bennett, uniting his allies at 48 seats, 13 short of a majority.", news: "2026-12-01 Eisenkot signs a coalition deal"}
       - {date: "2026-12-06", text: "Eisenkot tells Herzog he has formed an emergency minority government and heads for a confidence vote.", news: "2026-12-06 Eisenkot tells Herzog"}
       - {date: "2026-12-10", text: "Eisenkot wins the confidence vote 58 to 50 and is sworn in as prime minister, ending Netanyahu's time in office.", news: "2026-12-10 Gadi Eisenkot wins the Knesset"}
+      - {date: "2026-12-13", text: "Eisenkot moves to set up the state commission of inquiry into 7 October that Netanyahu refused for three years.", news: "2026-12-13 Eisenkot says his cabinet"}
 
   - id: trump-after-midterms
     title: "Trump after the midterms"

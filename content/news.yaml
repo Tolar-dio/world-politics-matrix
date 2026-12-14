@@ -1,5 +1,107 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-14'
+  countries: [FRA]
+  category: political
+  headline: "Lecornu survives two more no-confidence votes as the far right lets the social security budget's revenue section through"
+  summary: "French Prime Minister Sébastien Lecornu survived two censure motions on the morning of 14 December, which means the income section of the 2027 social security budget is adopted, and faced two more that afternoon after forcing the revenue part of the state budget through under Article 49.3. Marine Le Pen's National Rally said it would not oppose the government in Monday's four votes in return for a tax exemption on pensions, and Le Pen said a financial crisis would have 'absolutely cataclysmic consequences'. It matters because Lecornu now depends on the far right's restraint to pass a budget before Christmas, with public debt at about 120% of GDP and a presidential election due next year."
+  sources:
+  - {label: "Euronews (AFP): French PM Sébastien Lecornu survives new no-confidence votes in budget marathon", url: "https://www.euronews.com/2026/12/14/french-pm-sebastien-lecornu-survives-new-no-confidence-votes-in-budget-marathon"}
+  - {label: "Bloomberg: France's PM Lecornu survives no-confidence vote in boost for budget", url: "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [USA, RUS, CHN, UKR]
+  category: diplomatic
+  headline: "G20 leaders gather at Trump's Doral resort near Miami, with Putin joining by video and Zelensky not invited"
+  summary: "Leaders gathered on 14 December for two days of talks at Trump National Doral, with Foreign Minister Sergey Lavrov leading Russia's delegation in person and Putin due to take part by videoconference. Trump defended leaving Ukraine out, saying 'Russia is a member of the G20. Zelenskyy is not', after what AP described as a tense call on 11 December in which he urged Zelensky to make a deal with Putin; South Africa, a founding member, was not invited. It matters because the summit is Trump's stage for pressing a Ukraine settlement and meeting Xi Jinping, while the Iran blockade and the Saudi-Houthi war hang over the energy markets."
+  sources:
+  - {label: "KSAT (AP): Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says", url: "https://www.ksat.com/news/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/"}
+  - {label: "Wikipedia: 2026 G20 Miami summit", url: "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [GBR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "UK intelligence says Russia does not want war with NATO but will escalate in Ukraine and step up hybrid attacks in 2027"
+  summary: "Britain's Defence Ministry released a declassified Joint Intelligence Committee assessment on 14 December saying Russia is likely to escalate its war against Ukraine and intensify hybrid attacks in Europe next year. Chief of the Defence Staff Richard Knighton was due to tell the RUSI think tank that Russia has fired 120 Zircon hypersonic missiles at Ukraine in 2026 and that its short-range ballistic missile attacks are up 42%, while 'our intelligence experts still assess that Russia almost certainly does not want war with NATO'. It matters because it is an unusually public warning from a NATO government as Washington presses Kyiv toward a deal."
+  sources:
+  - {label: "KSAT (AP): Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says", url: "https://www.ksat.com/news/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/"}
+  - {label: "News4Jax (AP): Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says", url: "https://www.news4jax.com/news/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian drones hit a suburban train in Dnipropetrovsk region, killing a woman, as Russia launches 123 drones overnight"
+  summary: "Ukraine's air force said Russia launched 123 attack drones from 18:00 on 13 December, 99 of them Shahed-type, and that 93 were downed or jammed, with hits at 21 locations. A woman was killed and two people injured when a suburban electric train was struck in Dnipropetrovsk region, a strike on transport infrastructure in Dnipro killed one person according to preliminary reports, and a house was destroyed in Uman. Russia's Defence Ministry said it intercepted 248 Ukrainian drones overnight, and Rostov's governor reported fires at a grain hangar, warehouse and plant in Taganrog with no casualties. It matters because both sides keep up long-range strikes days before an agreed prisoner exchange and a proposed holiday truce."
+  sources:
+  - {label: "RBC-Ukraine: Russia launches 123 drones at Ukraine, air defense downs 93", url: "https://newsukraine.rbc.ua/news/russia-launches-123-drones-at-ukraine-how-1797234779.html"}
+  - {label: "h.ua: Russia launches 123-drone attack on Ukraine; 93 neutralised", url: "https://en.h.ua/2026/12/14/russia-launches-massive-drone-attack-on-ukraine"}
+  - {label: "KSAT (AP): Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says", url: "https://www.ksat.com/news/world/2026/12/14/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says/"}
+  confidence: confirmed
+- date: '2026-12-13'
+  countries: [ISR]
+  category: political
+  thread: israel-after-netanyahu
+  headline: "Eisenkot says his cabinet will approve a state commission of inquiry into the October 7 attack on Monday"
+  summary: "Prime Minister Gadi Eisenkot told Supreme Court President Yitzhak Amit on 13 December that the government would approve a state commission of inquiry into the Hamas-led attack of 7 October 2023 at its 14 December meeting, the Prime Minister's Office said. Under the 1968 law Amit appoints the members; the draft provides for five, and the coalition agreement asks it to examine political, security and civilian conduct in the decade before the attack and through the war, with an interim report within a year. It matters because Netanyahu's government refused such an inquiry for more than three years, and its findings could reach members of the new government too."
+  sources:
+  - {label: "Times of Israel: Eisenkot says cabinet will approve October 7 state commission of inquiry Monday", url: "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday"}
+  - {label: "Al Jazeera (Reuters): Israel's Eisenkot to establish inquiry into October 7 attack failures", url: "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"}
+  - {label: "Jerusalem Post: Eisenkot's government set to approve October 7 state commission of inquiry", url: "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917968"}
+  confidence: confirmed
+- date: '2026-12-13'
+  countries: [ISR, IRL, ESP]
+  category: diplomatic
+  good: true
+  headline: "Israel's new government moves to reopen its embassies in Ireland and Spain, and Dublin welcomes it"
+  summary: "AP reported on 13 December that Israel will seek to reopen its embassy in Dublin, closed in December 2024, and its embassy in Madrid, and that Ireland welcomed the step. New Foreign Minister Yair Lapid also said relations with the Palestinians were 'not a zero-sum game' and that Gaza's humanitarian crisis 'contributes nothing to Israel's security'. It matters as an early sign that Eisenkot's government wants to repair ties with European critics of the Gaza war that Netanyahu's government had cut."
+  sources:
+  - {label: "WSLS (AP): Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news", url: "https://www.wsls.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"}
+  confidence: confirmed
+- date: '2026-12-13'
+  countries: [PSE, ISR]
+  category: military
+  conflict: israel-hamas-gaza
+  headline: "Israeli fire kills a girl near Deir el-Balah and a strike on a tent kills three, as Gaza's toll since the ceasefire reaches 1,773"
+  summary: "Al Jazeera, citing the Wafa news agency and a medical source, said Israeli forces shot dead a Palestinian girl east of Deir el-Balah on 13 December and that a strike on a tent in the south of the town killed three people and wounded five. AP reported Gaza's Health Ministry as saying at least 15 people had been killed since 11 December and 1,773 since the October 2025 ceasefire. It matters because killings have continued into the first days of Eisenkot's government, which Arab and Muslim foreign ministers have called on to stop attacks on Gaza."
+  sources:
+  - {label: "Al Jazeera: Israeli forces kill Palestinian girl as deadly attacks continue in Gaza", url: "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"}
+  - {label: "WSLS (AP): Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news", url: "https://www.wsls.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"}
+  confidence: reported
+- date: '2026-12-13'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthis claim five attacks inside Saudi Arabia, including on Jeddah port and Riyadh's financial district, and say a Saudi strike killed six children in Saada"
+  summary: "The Houthis said they struck a pumping station on the East-West oil pipeline, Jeddah port, a Gasco gas plant, the King Abdullah Financial District in Riyadh and border guard positions on Ramin Island, claims that could not be independently verified; the Saudi-led coalition said only that it intercepted a drone heading for the Riyadh region early on 13 December. A spokesman for the Houthi-run health ministry told AP an air strike on a house in Sahar district of Saada killed at least nine people, six of them children, and a strike on a cement factory in Bajil, Hodeidah province, killed two; AP could not verify the claims and Saudi authorities did not respond. It matters because the Houthis say they will keep targeting Saudi oil and critical sites until the strikes on Yemen stop."
+  sources:
+  - {label: "WSLS (AP): Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news", url: "https://www.wsls.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/"}
+  - {label: "The Defense Post: Houthis claim five attacks on Saudi pipeline, Jeddah port, Riyadh", url: "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"}
+  confidence: reported
+- date: '2026-12-13'
+  countries: [IRN, USA, OMN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Iran claims tankers hit its mines in Hormuz on two straight days, which CENTCOM calls false, as UKMTO reports a tanker set ablaze by a projectile off Oman"
+  summary: "The Revolutionary Guards said five tankers hit naval mines and caught fire on 13 December, two north of Ghanam Island off Oman's Musandam peninsula, one north of Qeshm Island and two in the eastern strait, and Iran's navy said three more did so early on 14 December; no ships were named and Reuters could not verify the claims. US Central Command replied 'This is FALSE', saying no ships have hit mines in the internationally recognised traffic lanes. Separately UKMTO said an outbound tanker was struck on its starboard side by an unknown projectile about 11 nautical miles northeast of Limah, Oman, at 00:05 GMT on 14 December, starting a fire with no casualties reported. It matters because, whatever the cause, attacks on ships leaving the strait keep it largely closed while Foreign Minister Araghchi says Iran's offer to reopen it within two days if the US meets its demands still stands."
+  sources:
+  - {label: "investingLive: UKMTO says tanker struck by projectile and set alight off Oman as it left Strait of Hormuz", url: "https://investinglive.com/commodities/ukmto-says-tanker-struck-by-projectile-and-set-alight-off-oman-as-it-left-strait-of-hormuz/"}
+  - {label: "GSM Global News: Iran's Revolutionary Guards say five tankers hit mines and caught fire in the Strait of Hormuz on December 13", url: "https://gsmglobalnews.com/article/d20261213-hormuzfive1.html"}
+  - {label: "PiQ Markets: Iran says three more tankers hit mines near Strait of Hormuz", url: "https://piqmarkets.com/story/iran-says-three-more-tankers-hit-mines-near-strait-of-hormuz"}
+  - {label: "Garowe Online: Iran says two-day Hormuz offer still stands as the US presses its blockade", url: "https://www.garoweonline.com/en/news/world/middle-east/iran-says-two-day-hormuz-offer-still-stands-as-the-us-presses-its-blockade"}
+  confidence: disputed
+- date: '2026-12-12'
+  countries: [COL]
+  category: military
+  conflict: colombia-armed-conflict
+  headline: "Drone swarm attack kills six Colombian soldiers in Ábrego, capping two days of bombings that wounded more than 50"
+  summary: "The army's Second Division said a drone swarm dropped grenades on a unit of the 30th Brigade in rural Ábrego, Norte de Santander, at about 10:40 pm on 12 December, followed by rifle fire, killing six soldiers and wounding four; military intelligence linked it to an ELN front, El Tiempo reported. It came after a motorcycle bomb in El Paujil, Caquetá, wounded about 30 people on 11 December, a drone attack wounded five soldiers in Santa Rosa del Sur and an explosive attack on a police post in Ipiales hurt six. President Abelardo de la Espriella warned those responsible, 'we will hunt you down to the farthest corner of the country'. It matters because armed groups are answering his offensive with drones and bombs across the country, days after a drone attack near his own helicopter in Pasto."
+  sources:
+  - {label: "El Tiempo: Ataque con drones acondicionados con explosivos en Ábrego dejó seis militares muertos y otros cuatro uniformados heridos", url: "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-acondicionados-con-explosivos-en-abrego-norte-de-santander-dejo-seis-militares-muertos-y-otros-cuatro-uniformados-heridos-3609003"}
+  - {label: "El Tiempo: Ataques con drones dejan seis militares muertos y 52 heridos en dos días", url: "https://www.eltiempo.com/colombia/otras-ciudades/ataques-con-drones-dejan-seis-militares-muertos-y-52-heridos-en-5-departamentos-en-menos-de-48-horas-ellos-son-los-cabecillas-detras-del-terrorismo-3609025"}
+  - {label: "Yahoo (Al Jazeera): Six Colombian soldiers killed in attack near Venezuelan border", url: "https://www.yahoo.com/news/world/articles/six-colombian-soldiers-killed-attack-160003358.html"}
+  confidence: confirmed
 - date: '2026-12-12'
   countries: [BEL]
   category: political
