@@ -429,14 +429,29 @@ PAK:
   society: >-
     The army has ruled directly for decades at a time and shapes politics behind the scenes. The economy has survived repeated balance of payments crises with IMF help. Floods in 2022 submerged a third of the country. Insurgencies in Balochistan and Khyber Pakhtunkhwa claim many lives each year.
   update: >-
-    On 4 December separatist militants stormed a camp at the Barrick-run Reko Diq copper and gold project in Balochistan's Chagai district and took hostages, including foreigners. Special forces ended the siege on 5 December, killing all seven attackers; the government said the militants killed eight workers, an Australian, two South Africans and five Pakistanis, and a soldier also died, and Barrick suspended all work at the project. The Balochistan Liberation Front claimed the attack, and the government blamed the Baloch Liberation Army and India, which denies backing Baloch groups. The same day Prime Minister Shehbaz Sharif held talks in Tehran as Pakistan presses its mediation between Iran and the US. Earlier, on 11 October President Zardari declared a state of emergency and governor's rule in Khyber Pakhtunkhwa. The federal government suspended the PTI-led provincial government and detained hundreds of Imran Khan's supporters, including Chief Minister Sohail Afridi, and both houses of parliament endorsed the emergency on 14 and 15 October.
-  update_date: "2026-12-06"
+    On 4 December separatist militants stormed a camp at the Barrick-run Reko Diq copper and gold
+    project in Balochistan's Chagai district and took hostages, including foreigners. Special forces
+    ended the siege on 5 December, killing all seven attackers; the government said the militants killed
+    eight workers, an Australian, two South Africans and five Pakistanis, and a soldier also died, and
+    Barrick suspended all work at the project. The Balochistan Liberation Front claimed the attack, and
+    the government blamed the Baloch Liberation Army and India, which denies backing Baloch groups. The
+    same day Prime Minister Shehbaz Sharif held talks in Tehran as Pakistan presses its mediation
+    between Iran and the US. Earlier, on 11 October President Zardari declared a state of emergency and
+    governor's rule in Khyber Pakhtunkhwa. The federal government suspended the PTI-led provincial
+    government and detained hundreds of Imran Khan's supporters, including Chief Minister Sohail Afridi,
+    and both houses of parliament endorsed the emergency on 14 and 15 October. On 8 December parliament
+    extended governor's rule to 11 February 2027; the constitution allows one more two-month extension
+    after that. On 12 December a Balochistan Liberation Army ambush killed eight soldiers and a civilian
+    in Lasbela district.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "Reuters (via Al-Monitor): Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack", url: "https://www.al-monitor.com/originals/2026/12/australian-south-african-nationals-among-eight-killed-pakistans-barricks-gold"}
     - {label: "RFI (AFP): Pakistan detains hundreds from ex-PM Khan's party", url: "https://www.rfi.fr/en/international-news/20261012-pakistan-detains-hundreds-from-ex-pm-khan-s-party-as-protests-falter"}
     - {label: "Wikipedia: 2026 Khyber Pakhtunkhwa state of emergency", url: "https://en.wikipedia.org/wiki/2026_Khyber_Pakhtunkhwa_state_of_emergency"}
     - {label: "AP (via ABC27): Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage", url: "https://www.abc27.com/international/ap-australia-says-at-least-2-citizens-are-among-the-hostages-at-a-mining-project-in-pakistan/"}
     - {label: "Arab News: Militants attack Barrick gold mine in southwest Pakistan, take foreign hostages", url: "http://www.arabnews.com/world/militants-attack-barrick-gold-mine-in-southwest-pakistan-take-foreign-hostages-3015292"}
+    - {label: "IntelliNews: Pakistan's parliament keeps Khyber Pakhtunkhwa under federal control", url: "https://www.intellinews.com/pakistans-parliament-keeps-khyber-pakhtunkhwa-under-federal-control/"}
+    - {label: "Arab News (AFP): Gunmen kill eight soldiers and one civilian in southwestern Pakistan", url: "https://www.arabnews.pk/pakistan/gunmen-kill-eight-soldiers-and-one-civilian-in-southwestern-pakistan-security-officials-3009805"}
 
 PHL:
   pop: 116

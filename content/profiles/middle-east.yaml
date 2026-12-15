@@ -35,14 +35,17 @@ IRN:
   society: >-
     Iran has a young, highly educated population, with more women than men in universities, yet faces mandatory hijab laws that sparked the 2022 "Woman, Life, Freedom" protests. Sanctions and mismanagement have driven high inflation and a collapsing currency. The Revolutionary Guard controls large parts of the economy. Ethnic Kurds, Baluch, Azeris and Arabs have their own grievances.
   update: >-
-    Hopes of a deal faded in late November. Trump said on 22 November that US strikes could resume after
-    the New Year, and the next day Iran's army chief, citing orders from Supreme Leader Mojtaba
-    Khamenei, told the navy to close the Strait of Hormuz 'further day by day' until Iran's conditions
-    are met. The Revolutionary Guards say mines have hit tankers sailing under US escort, Bahrain and
-    Kuwait accuse Iran of new strikes on their territory, and the US keeps disabling ships that try to
-    run its blockade of Iranian ports, the sixth on 26 November. Qatar and Pakistan are still relaying
-    proposals, but Tehran says talks depend on the US first lifting the blockade and sanctions.
-  update_date: 2026-11-28
+    On 14 December security chief Mohsen Rezaei said the armed forces had a 'first order' to break the
+    US naval blockade by striking warships that come too close, and Iran claimed a strike on an air base
+    in Kuwait used by US forces. Hopes of a deal faded in late November. Trump said on 22 November that
+    US strikes could resume after the New Year, and the next day Iran's army chief, citing orders from
+    Supreme Leader Mojtaba Khamenei, told the navy to close the Strait of Hormuz 'further day by day'
+    until Iran's conditions are met. The Revolutionary Guards say mines have hit tankers sailing under
+    US escort, Bahrain and Kuwait accuse Iran of new strikes on their territory, and the US keeps
+    disabling ships that try to run its blockade of Iranian ports, the sixth on 26 November. Qatar and
+    Pakistan are still relaying proposals, but Tehran says talks depend on the US first lifting the
+    blockade and sanctions.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "Euronews: Iran orders Hormuz closed 'further day by day' as Qatar seeks to revive peace talks", url: "https://www.euronews.com/2026/11/24/iran-orders-hormuz-closed-further-day-by-day-as-qatar-seeks-to-revive-peace-talks"}
     - {label: "AFP: Bahrain says Iran struck industrial site as tankers hit in Hormuz", url: "https://www.afp.com/en/bahrain-says-iran-struck-industrial-site-tankers-hit-hormuz"}
@@ -55,6 +58,8 @@ IRN:
     - {label: "Al Jazeera: Mecca defence alliance members in Tehran", url: "https://www.aljazeera.com/news/2026/10/26/mecca-defence-alliance-members-in-tehran-to-defuse-iran-us-yemen-tensions"}
     - {label: "Al Jazeera: After meeting Qatar PM, Trump calls Iran war 'effectively over' militarily", url: "https://www.aljazeera.com/news/2026/11/9/trump-calls-iran-war-effectively-over-after-talks-with-qatar-pm"}
     - {label: "Al Monitor: Trump meets Qatar PM as mediators push Iran deal", url: "https://www.al-monitor.com/originals/2026/11/trump-meets-qatar-pm-mediators-push-iran-deal"}
+    - {label: "Economic Times (Reuters): Iran issues orders aimed at breaking the US naval blockade, top security official says", url: "https://cssm.etimg.com/news/defence/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/articleshow/136745400.cms"}
+    - {label: "Scripps News (AP): Iran claims a drone attack on a Kuwaiti air base used by the US military", url: "https://www.scrippsnews.com/us-news/iran-war/iran-claims-a-drone-attack-on-a-kuwaiti-air-base-used-by-the-us-military"}
 
 IRQ:
   pop: 47.0
@@ -102,8 +107,19 @@ ISR:
     Israel's culture mixes Jewish traditions from Europe, the Middle East and North Africa, Hebrew revived as a spoken language, and a large Arab minority. Shabbat shapes the week. Tel Aviv is a secular tech and nightlife hub, while Jerusalem holds sites sacred to Jews, Christians and Muslims. Israeli TV dramas like "Fauda" and "Shtisel" have found global audiences.
   society: >-
     Israel is a high-tech economy with mandatory military service for most Jewish citizens. Ultra-Orthodox exemption from the draft, judicial reform and the role of religion divide society. The 7 October 2023 Hamas attack, which killed about 1,200 people, and the war in Gaza that followed, which killed tens of thousands of Palestinians, transformed politics and Israel's standing in the world.
-  update: "Gadi Eisenkot won the Knesset confidence vote 58 to 50 on 10 December and was sworn in as prime minister with his cabinet straight afterwards, ending Benjamin Netanyahu's time in office. His minority government of Yashar, Yesh Atid, the Democrats, Yisrael Beytenu and United Torah Judaism, which signed a coalition deal on 9 December over restoring the draft exemption for yeshiva students, holds fewer than 61 seats and passed with outside backing from Ra'am while the Joint List abstained; five lawmakers from his own bloc, including Naftali Bennett, voted against. Yair Lapid is foreign minister, and Al Jazeera reported Avigdor Lieberman at defence and Yair Golan at national security. Netanyahu, now opposition leader, vowed to bring the government down. The 27 October election, on turnout of 77.7 percent, had given Netanyahu's bloc 53 seats, Eisenkot's allies 48 and Arab-led parties a record 19."
-  update_date: "2026-12-11"
+  update: >-
+    On 14 December the new cabinet voted unanimously to set up a state commission of inquiry into the 7
+    October 2023 attack, which Netanyahu had refused for three years. Gadi Eisenkot won the Knesset
+    confidence vote 58 to 50 on 10 December and was sworn in as prime minister with his cabinet straight
+    afterwards, ending Benjamin Netanyahu's time in office. His minority government of Yashar, Yesh
+    Atid, the Democrats, Yisrael Beytenu and United Torah Judaism, which signed a coalition deal on 9
+    December over restoring the draft exemption for yeshiva students, holds fewer than 61 seats and
+    passed with outside backing from Ra'am while the Joint List abstained; five lawmakers from his own
+    bloc, including Naftali Bennett, voted against. Yair Lapid is foreign minister, and Al Jazeera
+    reported Avigdor Lieberman at defence and Yair Golan at national security. Netanyahu, now opposition
+    leader, vowed to bring the government down. The 27 October election, on turnout of 77.7 percent, had
+    given Netanyahu's bloc 53 seats, Eisenkot's allies 48 and Arab-led parties a record 19.
+  update_date: "2026-12-15"
   holders: >-
     Prime Minister Gadi Eisenkot (Yashar), sworn in on 10 December 2026; President Isaac Herzog, since 2021.
   sources_extra:
@@ -147,6 +163,8 @@ ISR:
     - {label: "Ynet: Israel's 26th Knesset set to be sworn in as coalition talks intensify", url: "https://www.ynetnews.com/article/hjwy1tk0mg"}
     - {label: "i24NEWS: Netanyahu staff allegedly colluded with police, Shin Bet to undermine Israeli election - report", url: "https://www.i24news.tv/en/news/israel-election-s-2026/artc-netanyahu-staff-allegedly-colluded-with-police-shin-bet-to-undermine-israeli-election-report"}
     - {label: "Ynet: Report: Netanyahu aides suspected of fueling election fraud claims with planted intelligence", url: "https://www.ynetnews.com/article/h1vb2uvrmg"}
+    - {label: "The Forward (JTA): Eisenkot government unanimously approves Oct. 7 State Commission of Inquiry", url: "https://forward.com/fast-forward/868530/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry"}
+    - {label: "The Jewish Chronicle: Eisenkot cabinet approves state commission of inquiry into October 7", url: "https://www.thejc.com/news/israel/eisenkot-cabinet-approves-state-commission-inquiry-october-7-v35whiqo"}
 
 JOR:
   pop: 11.5
@@ -248,15 +266,20 @@ PSE:
   name: Palestine
   religion: Sunni Islam about 93%, Christian about 1 to 2%
   system: contested
-  system_note: The Palestinian Authority governs parts of the West Bank; Hamas still runs Gaza.
+  system_note: The Palestinian Authority governs parts of the West Bank; in Gaza, Hamas still exercises authority until a technocratic committee is allowed in.
   story: war
   snapshot: >-
-    A year after the Gaza ceasefire, Hamas still governs the strip, and Abbas postponed the first Palestinian parliamentary election in nearly 20 years to 2027.
+    A year after the Gaza ceasefire, Hamas has formally dissolved its government but still runs the
+    areas Israel does not hold, and Abbas postponed the first Palestinian parliamentary election in
+    nearly 20 years to 2027.
   tags: [Gaza aftermath, Occupation, Postponed elections, Divided rule, UN observer state]
   culture: >-
     Palestinian identity is bound up with the land and with the memory of the 1948 Nakba, when some 700,000 Palestinians fled or were expelled. Embroidered thobes, the keffiyeh and olive harvests are national symbols. Dabke dance and the poetry of Mahmoud Darwish are loved across the Arab world. Bethlehem and Jerusalem's Old City hold sites sacred to Christians and Muslims.
   society: >-
     Palestinians have a young, highly educated population but live under Israeli occupation in the West Bank, where settlements and settler violence have expanded, and in a Gaza largely destroyed by war, where most people are displaced and dependent on aid. Millions of refugees and their descendants live in Jordan, Lebanon and Syria. Most countries now recognise Palestine as a state.
+  sources_extra:
+    - {label: "ECFR: The power struggles remaking Hamas", url: "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas"}
+    - {label: "TRT World: Gaza committee representatives, Israeli army officials meet in UAE", url: "https://www.trtworld.com/article/f6b0f39f0f1d"}
 
 QAT:
   pop: 3.1

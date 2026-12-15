@@ -38,8 +38,17 @@ ARG:
   society: >-
     A century ago one of the world's richest countries, Argentina has since defaulted nine times. Poverty rose above 50 percent in early 2024 before falling as inflation eased. Peronism, the movement founded by Juan Perón, still shapes unions and politics. The pampas make it a farm superpower in beef, soy and wheat, and Vaca Muerta shale is a new oil frontier.
   update: >-
-    On 26 November Congress made law a new central bank charter that sets preserving the peso's value as the bank's main mission and bars it from financing the Treasury or lending to any level of government (Chamber of Deputies vote 141 to 0, with 99 abstentions). The same day the Senate passed Milei's electoral reform 43 to 29, suspending the PASO primaries for the 2027 elections and adding 'Ficha Limpia' rules against candidates with corruption convictions; it now needs the lower house, and Peronist governor Axel Kicillof accused Milei of changing the rules to help his reelection. Monthly data released on 24 November imply the economy shrank about 1.8 percent in the third quarter, a second straight fall that economists call a technical recession (official figures are due on 16 December), and the lower house was debating the 2027 budget.
-  update_date: "2026-11-26"
+    On 26 November Congress made law a new central bank charter that sets preserving the peso's value as
+    the bank's main mission and bars it from financing the Treasury or lending to any level of
+    government (Chamber of Deputies vote 141 to 0, with 99 abstentions). The same day the Senate passed
+    Milei's electoral reform 43 to 29, suspending the PASO primaries for the 2027 elections and adding
+    'Ficha Limpia' rules against candidates with corruption convictions; it now needs the lower house,
+    and Peronist governor Axel Kicillof accused Milei of changing the rules to help his reelection.
+    Monthly data released on 24 November imply the economy shrank about 1.8 percent in the third
+    quarter, a second straight fall that economists call a technical recession (official figures are due
+    on 16 December), and the lower house has passed the 2027 budget by 136 votes to 112, sending it to
+    the Senate.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "ABC News (AP): Argentina bans its central bank from printing money for the government", url: "https://abcnews.com/International/wireStory/argentina-bans-central-bank-printing-money-government-138472438"}
     - {label: "Buenos Aires Herald: Senate approves Milei's political reform bill postponing primaries for 2027", url: "https://buenosairesherald.com/politics/senate-approves-mileis-political-reform-bill-postponing-primaries-for-2027"}
@@ -47,6 +56,7 @@ ARG:
     - {label: "Infobae: Recesión técnica, qué dijo el Gobierno tras el dato", url: "https://www.infobae.com/economia/2026/11/24/recesion-tecnica-que-dijo-el-gobierno-tras-el-dato-que-dejo-a-la-economia-con-dos-trimestres-consecutivos-de-caida"}
     - {label: "La Nueva: Milei viaja a Paraguay para reunirse con el nuevo presidente Pedro Alliana", url: "https://www.lanueva.com/nota/2026-11-25-7-8-0-milei-viaja-a-paraguay-para-reunirse-con-el-nuevo-presidente-pedro-alliana"}
     - {label: "Boston Globe: Pope Leo urges Argentina to protect the vulnerable from Milei's austerity", url: "https://www.bostonglobe.com/2026/11/09/world/pope-leo-urges-argentina-protect-vulnerable-mileis-austerity-measures/"}
+    - {label: "Ámbito: Presupuesto 2027, Súper RIGI, ley de Soberanía y más", url: "https://www.ambito.com/politica/presupuesto-2027-super-rigi-ley-soberania-y-mas-uno-uno-los-proyectos-que-debatira-el-congreso-sesiones-extraordinarias-n6351102"}
 
 BHS:
   pop: 0.40
@@ -221,14 +231,16 @@ COL:
   society: >-
     A 2016 peace deal disarmed the FARC guerrillas after 50 years of war, but dissident factions, the ELN and the Clan del Golfo cartel still fight over coca and mining areas. Colombia remains the world's largest cocaine producer. It has taken in nearly three million Venezuelans. Inequality and land ownership are long-running grievances.
   update: >-
-    On 19 November unions and opposition groups held a second national strike in three months against
-    the government's fiscal rescue bill, which had already dropped a plan to put VAT on basic foods; the
-    government counted 285 protest actions with about 55,000 people. In Cali, former president Gustavo
-    Petro called the government illegitimate and urged permanent mobilisation, and President De la
-    Espriella replied that he would not allow a coup and asked US authorities to investigate Petro.
-    Earlier, on 29 October, he ordered a military build-up in Cúcuta after a killing and a bombing near
-    the Venezuelan border.
-  update_date: 2026-11-21
+    On 14 December President Abelardo de la Espriella broke off diplomatic relations with Cuba and
+    Nicaragua, which he called authoritarian regimes that shelter criminals, and gave their diplomats 24
+    hours to leave. On 19 November unions and opposition groups held a second national strike in three
+    months against the government's fiscal rescue bill, which had already dropped a plan to put VAT on
+    basic foods; the government counted 285 protest actions with about 55,000 people. In Cali, former
+    president Gustavo Petro called the government illegitimate and urged permanent mobilisation, and
+    President De la Espriella replied that he would not allow a coup and asked US authorities to
+    investigate Petro. Earlier, on 29 October, he ordered a military build-up in Cúcuta after a killing
+    and a bombing near the Venezuelan border.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "Infobae: De la Espriella respondió a declaraciones de Petro", url: "https://www.infobae.com/colombia/2026/11/20/de-la-espriella-respondio-a-declaraciones-de-petro-catalogadas-como-posible-incitacion-a-un-golpe-de-estado-este-gobierno-no-llego-al-poder-por-las-armas"}
     - {label: "Colombia One: Colombia holds second strike against De la Espriella government in three months", url: "https://colombiaone.com/2026/11/19/colombia-second-strike-de-la-espriella-government"}
@@ -236,6 +248,8 @@ COL:
     - {label: "UPI: Colombia orders military intervention in Cucuta amid violence", url: "https://www.upi.com/Top_News/World-News/2026/10/30/latam-colombia-cucuta-military-intervention-violence/7391793377840"}
     - {label: "The City Paper Bogota: De la Espriella orders temporary militarization of Cucuta", url: "https://thecitypaperbogota.com/news/de-la-espriella-orders-temporary-militarization-of-cucuta/"}
     - {label: "Reuters: Colombia opens embassy in Jerusalem", url: "https://www.reuters.com/world/americas/colombia-opens-embassy-jerusalem-restores-free-trade-deal-with-israel-2026-10-14/"}
+    - {label: "DW: Colombia cuts diplomatic ties with Cuba and Nicaragua", url: "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434"}
+    - {label: "Diario Libre (EFE): Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua", url: "https://www.diariolibre.com/mundo/america-latina/2026/12/14/abelardo-de-la-espriella-anuncia-ruptura-con-cuba-y-nicaragua/3749587"}
 
 CRI:
   pop: 5.2
@@ -809,16 +823,17 @@ VEN:
   update: >-
     Edmundo González, the opposition's 2024 presidential candidate, returned on 3 December after 27
     months in exile in Spain and was met at Maiquetía by María Corina Machado, who came home on 25
-    October; he was not detained, though his 2024 arrest warrant has not been formally withdrawn.
-    Acting president Delcy Rodríguez has promised pardons in December for people jailed over
-    political violence, and government and opposition negotiators are discussing a new supreme court
-    and electoral council. Rodríguez says elections will be held but has set no date; the opposition
-    wants them in 2027. On 18 November US Defense Secretary Pete Hegseth signed an agreement in
-    Caracas restoring military ties.
-  update_date: "2026-12-04"
+    October; he was not detained, though his 2024 arrest warrant has not been formally withdrawn. On 14
+    December acting president Delcy Rodríguez pardoned more than 1,000 people accused or convicted over
+    political unrest, about 300 of them in custody; rights groups want the list published. Government
+    and opposition negotiators are discussing a new supreme court and electoral council. Rodríguez says
+    elections will be held but has set no date; the opposition wants them in 2027. On 18 November US
+    Defense Secretary Pete Hegseth signed an agreement in Caracas restoring military ties.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "Infobae (EFE): Edmundo González Urrutia regresa a Venezuela", url: "https://www.infobae.com/america/agencias/2026/12/04/edmundo-gonzalez-urrutia-regresa-a-venezuela-luego-de-mas-de-dos-anos-en-el-exilio"}
     - {label: "UOL (Reuters): González heads home from Spain", url: "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/03/lider-da-oposicao-venezuelana-gonzalezvolta-para-casa-vindo-da-espanha.amp.htm"}
     - {label: "OC Register (AP): US and Venezuela sign a deal to reestablish military ties, Hegseth says in visit to Caracas", url: "https://www.ocregister.com/2026/11/18/hegseth-venezuela-visit/"}
     - {label: "Daily Maverick (Reuters): Venezuela opposition leader Machado returns home after fraught year away", url: "https://www.dailymaverick.co.za/article/2026-10-26-venezuela-opposition-leader-machado-returns-home-after-fraught-year-away.md"}
     - {label: "US News (Reuters): US has proposed Venezuela elections for 2027, opposition leader says", url: "https://www.usnews.com/news/world/articles/2026-10-29/us-has-proposed-venezuela-elections-for-2027-opposition-leader-says"}
+    - {label: "ABC News (AP): Venezuela's Delcy Rodríguez announces pardons for more than 1,000 people", url: "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506"}

@@ -638,7 +638,15 @@ GNB:
   society: >-
     Cashew nuts make up most exports and employ much of the rural population. The country has had more coups and attempts than almost any other since independence from Portugal in 1974. Weak institutions have made it a transit point for South American cocaine heading to Europe.
   baseline: >-
-    On 26 November 2025, the day before provisional results of presidential and legislative elections, officers seized power and named General Horta Inta-A, known as N'Tam, as transitional president for what was meant to be one year. President Umaro Sissoco Embaló left for Senegal and later Morocco, and the junta has blocked his return. A constitutional referendum in late August 2026 moved the country to a stronger presidency. On 26 November 2026, the coup's first anniversary, Inta-A put off elections due on 6 December to 26 November 2028, citing a lack of money and preparation, and on 30 November the transition council scrapped the ban on him and the prime minister standing. ECOWAS and the African Union have urged a shorter timetable.
+    On 26 November 2025, the day before provisional results of presidential and legislative elections,
+    officers seized power and named General Horta Inta-A, known as N'Tam, as transitional president for
+    what was meant to be one year. President Umaro Sissoco Embaló left for Senegal and later Morocco,
+    and the junta has blocked his return. Voters approved a constitution with a stronger presidency in a
+    referendum in late August 2026, but it is not yet in force. On 26 November 2026, the coup's first
+    anniversary, Inta-A put off elections due on 6 December to 26 November 2028, citing a lack of money
+    and preparation, and on 30 November the transition council scrapped the ban on him and the prime
+    minister standing. ECOWAS, which voiced deep concern at its 13 December summit, and the African
+    Union want a shorter timetable.
   leaders: {state: "Transitional President General Horta Inta-A, since November 2025", gov: "Prime Minister Ilídio Vieira Té"}
   power: >-
     A military transition. The junta's transitional president governs by decree with an appointed
@@ -654,6 +662,8 @@ GNB:
     - {label: "Xinhua: AU urges Guinea-Bissau to reconsider elections extension", url: "https://english.news.cn/africa/20261201/44f262314e0c4883b8900f926921d3ba/c.html"}
     - {label: "TheNEWS: Guinea-Bissau postpones December 2026 transition elections", url: "https://thenewsnigeria.com.ng/2026/10/08/guinea-bissau-postpones-december-2026-transition-elections/"}
     - {label: "Africa Center: Guinea-Bissau constitutional referendum, an explainer", url: "https://africacenter.org/spotlight/guinea-bissau-constitutional-referendum-explainer/"}
+    - {label: "ISS Africa: Guinea-Bissau needs more than elections to break its cycle of instability", url: "https://issafrica.org/iss-today/guinea-bissau-needs-more-than-elections-to-break-its-cycle-of-instability"}
+    - {label: "ECOWAS: Final communiqué of the 70th summit, Abuja, 13 December 2026", url: "https://ecowas.int/wp-content/uploads/2026/12/EN_Final-Communique_-ABUJA_VS.01.14.12.26@00H50.pdf"}
 
 KEN:
   pop: 57.5
@@ -871,14 +881,22 @@ MAR:
   society: >-
     The king controls defence, foreign policy and religion, and is officially Commander of the Faithful. Morocco is building high-speed rail and stadiums for the 2030 World Cup it will co-host with Spain and Portugal. Youth unemployment is high, and the 2025 Gen Z 212 protests contrasted stadium spending with crumbling hospitals. Its claim to Western Sahara has won growing international backing.
   update: >-
-    The UN's Western Sahara mission MINURSO lapsed on 31 October after Russia vetoed a US draft that would have renewed it while endorsing Morocco's autonomy plan, and a rival Russian draft failed; the UN began winding the 35-year mission down on 1 November. The royal palace called this a step toward closing the Sahara file at the UN, and on 4 November King Mohammed VI put the interior ministry in charge of coordinating the withdrawal and pledged to keep the ceasefire. Fatima Ezzahra El Mansouri's government, the first led by a woman, took office on 16 October.
-  update_date: 2026-11-09
+    On 14 December King Mohammed VI named Zineb Bentahila as Morocco's first ambassador to Israel,
+    raising a liaison office to an embassy six years after ties were restored. The UN's Western Sahara
+    mission MINURSO lapsed on 31 October after Russia vetoed a US draft that would have renewed it while
+    endorsing Morocco's autonomy plan, and a rival Russian draft failed; the UN began winding the
+    35-year mission down on 1 November. The royal palace called this a step toward closing the Sahara
+    file at the UN, and on 4 November King Mohammed VI put the interior ministry in charge of
+    coordinating the withdrawal and pledged to keep the ceasefire. Fatima Ezzahra El Mansouri's
+    government, the first led by a woman, took office on 16 October.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "AP: UN begins withdrawing Western Sahara peacekeepers", url: "https://apnews.com/article/western-sahara-un-peacekeepers-morocco-algeria-030e303c58207060265d8748c1db3778"}
     - {label: "Reuters: Morocco says it will uphold Western Sahara ceasefire after UN mission ends", url: "https://www.reuters.com/world/africa/morocco-says-it-will-uphold-western-sahara-ceasefire-after-un-mission-ends-2026-11-04"}
     - {label: "UN Press: Security Council fails to adopt resolution to extend MINURSO", url: "https://press.un.org/en/2026/sc16498"}
     - {label: "The Star (Reuters): Russia, US veto rival UN Western Sahara resolutions", url: "https://www.thestar.com.my/news/world/2026/10/31/russia-us-veto-rival-un-western-sahara-resolutions-leaving-peacekeeping-mission-in-limbo"}
     - {label: "Morocco World News: The Mansouri government", url: "https://www.moroccoworldnews.com/2026/10/342507/the-mansouri-government-when-ministry-names-become-a-map-of-the-morocco-being-built/"}
+    - {label: "Euronews: Morocco appoints Zineb Bentahila as first ever ambassador to Israel", url: "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac"}
   holders: >-
     King Mohammed VI, since 1999; Head of Government Fatima Ezzahra El Mansouri, whose coalition
     took office on 16 October 2026.
@@ -1221,8 +1239,16 @@ SDN:
   society: >-
     More than 12 million people have been displaced by the war that began in April 2023, and famine has been confirmed in several areas. The RSF has been accused of genocide against the Masalit and other non-Arab groups in Darfur. Gold, much of it smuggled to the UAE, finances both sides. Khartoum was heavily destroyed before the army retook it.
   update: >-
-    The army's offensive from late July broke the RSF ring around El Obeid and pushed west into Kordofan, and in November the fighting shifted to Blue Nile, where the RSF-led Tasis alliance and SPLM-N fighters pressed toward Ed Damazin and more than 250,000 people have been displaced this year. Drones are the main killer of civilians, and the government accuses Ethiopia of letting them be launched from its territory. On 2 December the UAE, which the army accuses of backing the RSF, quit the US-led Quad mediation group, leaving the US, Saudi Arabia and Egypt; army chief al-Burhan had rejected a Quad initiative, accusing it of bias toward Abu Dhabi, and no truce is in place.
-  update_date: 2026-12-03
+    On 14 December Sudan said RSF fighters were massing in Ethiopia opposite Gedaref state and asked the
+    African Union and UN to intervene; Ethiopia has denied earlier accusations. The army's offensive
+    from late July broke the RSF ring around El Obeid and pushed west into Kordofan, and in November the
+    fighting shifted to Blue Nile, where the RSF-led Tasis alliance and SPLM-N fighters pressed toward
+    Ed Damazin and more than 250,000 people have been displaced this year. Drones are the main killer of
+    civilians, and the government accuses Ethiopia of letting them be launched from its territory. On 2
+    December the UAE, which the army accuses of backing the RSF, quit the US-led Quad mediation group,
+    leaving the US, Saudi Arabia and Egypt; army chief al-Burhan had rejected a Quad initiative,
+    accusing it of bias toward Abu Dhabi, and no truce is in place.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "Africanews (AFP): UAE withdraws from Sudan Quad peace talks as ceasefire efforts stall (2 Dec 2026)", url: "https://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall"}
     - {label: "CNBC Africa (Reuters): UAE withdraws from Quad grouping set up to end war in Sudan (2 Dec 2026)", url: "https://www.cnbcafrica.com/2026/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan"}
@@ -1231,6 +1257,8 @@ SDN:
     - {label: "WRAL (AP): Sudan's military again detains International Criminal Court fugitive Haroun, lawyers say", url: "https://www.wral.com/news/ap/a47bd-sudan-s-military-again-detains-international-criminal-court-fugitive-haroun-lawyers-say/"}
     - {label: "Rio Times (citing UN, Reuters, AP): Sudan drone strikes kill 306 in October", url: "https://www.riotimesonline.com/sudan-drone-strikes-306-deaths-october/"}
     - {label: "Wikipedia: Sudanese civil war (2023 to present)", url: "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"}
+    - {label: "Sudan Tribune: Sudan voices concern over RSF buildup on Ethiopian border", url: "https://sudantribune.com/article/322370"}
+    - {label: "Anadolu: Türkiye, 7 other countries warn against military escalation in Sudan", url: "https://www.aa.com.tr/en/turkiye/turkiye-7-other-countries-warn-against-military-escalation-in-sudan/4159695"}
 
 TZA:
   pop: 70.5

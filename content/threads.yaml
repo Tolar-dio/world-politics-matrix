@@ -26,7 +26,8 @@ threads:
       tanker crews off Oman, fuel prices in Pakistan and Kenya, gas supplies in Japan and Korea, Qatar's role as
       mediator and Trump's political fortunes at home.
     watch: >-
-      Whether Qatar's mediation produces a reopening deal, or Washington and Israel resume strikes. Iran says the
+      Whether Iran acts on its order to strike US warships enforcing the blockade, whether more Qatari
+      gas carriers are hit, and whether Qatar's mediation produces a reopening deal. Iran says the
       strait stays shut until its seven conditions are met.
     links:
       - {from: IRN, to: USA, label: "At war since February 2026; US blockade of Iranian ports"}
@@ -47,6 +48,7 @@ threads:
       - {date: "2026-10-22", text: "Seven tankers are hit in the war's worst single day for shipping.", news: "2026-10-22 Seven tankers hit"}
       - {date: "2026-11-09", text: "Trump calls the war 'effectively over' militarily but keeps the blockade.", news: "2026-11-09 Trump calls the Iran war"}
       - {date: "2026-11-11", text: "Iran says Hormuz stays shut until its conditions are met.", news: "2026-11-11 Iran rejects moving"}
+      - {date: "2026-12-14", text: "Iran says its forces have a first order to strike US warships that come too close, to break the blockade.", news: "2026-12-14 Iran says its forces have orders"}
 
   - id: ukraine-talks
     title: "Talking while fighting in Ukraine"
@@ -59,9 +61,9 @@ threads:
       refineries and Baltic ports. Every strike is also a message to the negotiators, and the talks now reach into
       US-China-Russia summitry.
     watch: >-
-      Whether the 15 to 16 December prisoner exchange goes ahead, whether the holiday truces of 31 December to
-      2 January and 6 to 8 January hold and are extended to Christmas, whether Europe joins the next three-way
-      round, and whether Russia keeps up mass strikes on cities during the pauses.
+      Whether the 15 to 16 December prisoner exchange is completed, whether the three holiday truces (24
+      to 26 December, 31 December to 2 January, 6 to 8 January) hold and can be extended, and whether
+      Putin's new conditions sink Washington's hope of a deal by early January.
     links:
       - {from: USA, to: RUS, label: "Witkoff and Kushner carry US proposals to Putin"}
       - {from: USA, to: UKR, label: "US mediates and sells Patriot missiles to Kyiv"}
@@ -84,6 +86,7 @@ threads:
       - {date: "2026-11-20", text: "Russia's retaliatory barrage hits three Kyiv bridges and sends a missile into Poland.", news: "2026-11-20 Russia answers the Crimean Bridge"}
       - {date: "2026-11-20", text: "European security advisers weigh Putin's invitation to Moscow as the Kremlin restates its prewar demands on NATO.", news: "2026-11-20 European security advisers weigh"}
       - {date: "2026-12-11", text: "Trump says Putin has agreed to holiday truces and a 3,404-person prisoner swap is set, as Russian strikes on Zaporizhzhia buses kill 25.", news: "2026-12-11 Trump says Putin has agreed"}
+      - {date: "2026-12-14", text: "Russia adds a Christmas truce, making three holiday ceasefires both sides say they will observe.", news: "2026-12-14 Russia adds a Christmas truce"}
 
   - id: gulf-realignment
     title: "The Gulf rearms and realigns"
@@ -128,8 +131,9 @@ threads:
       South Sudan in. Each war feeds the others, and together they make the region the world's largest humanitarian
       crisis.
     watch: >-
-      The army's push from Al-Khuwei toward En Nahud in West Kordofan, drone strikes across the Sudan-Ethiopia border, and any Ethiopian move
-      toward Eritrea's port of Assab.
+      Whether RSF fighters said to be massing in Ethiopia attack Sudan's Gedaref state, the battle for
+      Ed Damazin in Blue Nile, drone strikes launched across the border, and any Ethiopian move toward
+      Eritrea's port of Assab.
     links:
       - {from: SDN, to: ETH, label: "Drone accusations and expelled consular staff"}
       - {from: ETH, to: ERI, label: "Relations cut on 1 October; troops face off at the border"}
@@ -147,6 +151,7 @@ threads:
       - {date: "2026-10-29", text: "Sudan accuses Ethiopia of letting 162 drone attacks be launched from its soil.", news: "2026-10-29 Sudan accuses Ethiopia"}
       - {date: "2026-11-04", text: "Ethiopia and Sudan expel each other's consular staff.", news: "2026-11-04 Ethiopia and Sudan expel"}
       - {date: "2026-11-13", text: "Sudan's army retakes Al-Khuwei, its first major gain in West Kordofan.", news: "2026-11-13 Sudan's army and allied Darfur forces"}
+      - {date: "2026-12-14", text: "Sudan asks the African Union and UN to stop what it calls an RSF build-up in Ethiopia, and the next day eight countries urge restraint.", news: "2026-12-14 Drones kill a woman in Khartoum"}
 
   - id: sahel-new-order
     title: "The Sahel's new order"
@@ -229,6 +234,7 @@ threads:
       - {date: "2026-11-03", text: "Colombia's Congress passes a law ending Petro's 'total peace' talks.", news: "2026-11-03 Colombia's Congress passes"}
       - {date: "2026-11-12", text: "Trump says he wants to 'get Cuba done' and would consider force.", news: "2026-11-12 Trump says he wants to 'get Cuba done'"}
       - {date: "2026-12-11", text: "The New York Times reports the US is pressing Cuba's leaders to accept exile in Turkey or risk invasion.", news: "2026-12-11 US presses Cuba's leaders"}
+      - {date: "2026-12-14", text: "Colombia breaks off relations with Cuba and Nicaragua.", news: "2026-12-14 Colombia breaks off relations"}
 
   - id: europe-incumbents
     title: "Europe's incumbents under pressure"
@@ -292,6 +298,7 @@ threads:
       - {date: "2026-12-06", text: "Eisenkot tells Herzog he has formed an emergency minority government and heads for a confidence vote.", news: "2026-12-06 Eisenkot tells Herzog"}
       - {date: "2026-12-10", text: "Eisenkot wins the confidence vote 58 to 50 and is sworn in as prime minister, ending Netanyahu's time in office.", news: "2026-12-10 Gadi Eisenkot wins the Knesset"}
       - {date: "2026-12-13", text: "Eisenkot moves to set up the state commission of inquiry into 7 October that Netanyahu refused for three years.", news: "2026-12-13 Eisenkot says his cabinet"}
+      - {date: "2026-12-14", text: "Israel's cabinet votes for the 7 October inquiry.", news: "2026-12-14 Israel's cabinet votes unanimously"}
 
   - id: trump-after-midterms
     title: "Trump after the midterms"
@@ -303,7 +310,7 @@ threads:
       leaning on foreign policy where he acts alone: Iran, Ukraine talks, a summit with Xi and Putin, threats against
       Cuba and a permanent base in Poland.
     watch: >-
-      The Shenzhen summit, a decision on new Iran strikes, and the new Congress's first moves in January.
+      A decision on new Iran strikes, whether Washington reaches its hoped-for Ukraine deal by early January, and the new Congress's first moves in January.
     links:
       - {from: USA, to: IRN, label: "The war that cost Republicans at the polls"}
       - {from: USA, to: CHN, label: "Tariff pause extended; Shenzhen summit"}

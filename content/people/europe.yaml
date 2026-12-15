@@ -93,7 +93,7 @@ DEU:
 GRC:
   eat: ["Souvlaki and gyros", "Moussaka", "Greek salad, olive oil and feta"]
   listen: ["Rebetiko, the 'Greek blues'", "Laïko and bouzouki nights", "Mikis Theodorakis"]
-  argue: ["The farm subsidy scandal", "The 2023 Tempi train crash", "Low wages and young people leaving"]
+  argue: ["The farm subsidy and wiretapping scandals", "The 2023 Tempi train crash", "Low wages and young people leaving"]
   say: {lang: el, name: Greek, phrases: [["Γεια σας (yia sas)", "Hello", "YAH sas"], ["Ευχαριστώ (efharistó)", "Thank you", "ef-ha-ree-STOH"]]}
 
 HUN:

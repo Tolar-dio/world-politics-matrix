@@ -1,12 +1,229 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-15'
+  countries: [UKR, RUS, BLR]
+  category: humanitarian
+  conflict: russia-ukraine-war
+  headline: "The war's largest prisoner exchange is due in Belarus, as Belarusian media say planes carrying Ukrainian prisoners land in Gomel"
+  summary: "Belarus's state news agency BelTA said the largest exchange of the war would take place on 15 and 16 December at the Novaya Huta border crossing, and that three aircraft carrying Ukrainian prisoners had landed at Gomel airport. Trump has said each side will free 1,702 people; neither Moscow nor Kyiv had confirmed a completed handover when this was written. It matters because prisoner swaps are the one part of the US-led talks that has produced results."
+  sources:
+  - {label: "Interfax-Ukraine: Ukrainian POWs arrive in Belarus's Gomel", url: "https://en.interfax.com.ua/news/general/1252362.html"}
+  - {label: "Euronews (AFP): Large Russia-Ukraine prisoner swap set for Tuesday and Wednesday, Belarus says", url: "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says"}
+  - {label: "BelTA: Belarus to host major Russia-Ukraine POW exchange on 15-16 December", url: "https://eng.belta.by/society/view/belarus-to-host-major-russia-ukraine-pow-exchange-on-1516-december-190397-2026/"}
+  confidence: reported
+  thread: ukraine-talks
+  good: true
+- date: '2026-12-14'
+  countries: [UKR, RUS, USA]
+  category: diplomatic
+  conflict: russia-ukraine-war
+  headline: "Russia adds a Christmas truce, making three holiday ceasefires that Moscow and Kyiv both say they will observe"
+  summary: "Russia's Defence Ministry ordered a halt to fire along the front and to missile and drone strikes from 24 to 26 December, 31 December to 2 January and 6 to 8 January, each starting and ending at 00:01 Moscow time. Zelensky said the three periods were agreed politically and that military terms should be settled in the coming days. Past truces have been broken repeatedly, and Moscow says it will answer any violation, so the dates will test whether a longer pause is possible."
+  sources:
+  - {label: "Kyiv Independent: Russia confirms ceasefire for Christmas, New Year holidays", url: "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays"}
+  - {label: "President of Ukraine: We have managed to agree on a ceasefire for three periods", url: "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"}
+  - {label: "ISW: Russian Offensive Campaign Assessment, December 14, 2026", url: "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-14-2026"}
+  confidence: confirmed
+  thread: ukraine-talks
+  good: true
+- date: '2026-12-14'
+  countries: [RUS, UKR, USA]
+  category: diplomatic
+  conflict: russia-ukraine-war
+  headline: "Putin tells the G20 by video the war is 'not about an invasion' and sets a new condition for peace, drawing rebukes from Europe"
+  summary: "Speaking to the Doral summit by video link, Putin said no peace deal could be reached until the legitimacy of Ukraine's Constitutional Court is confirmed. Macron, Burnham, Merz, Meloni and Carney called on him to end the war, and Macron suggested making the holiday truces permanent. Trump said it 'takes two to tango'. ISW said the demand cannot be met on Washington's timetable, which aims for a deal by early January."
+  sources:
+  - {label: "Kyiv Independent: At G20, Putin denies invading Ukraine, challenges Kyiv's legitimacy, and sets new conditions for peace", url: "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/"}
+  - {label: "Euronews (AFP): Large Russia-Ukraine prisoner swap set for Tuesday and Wednesday, Belarus says", url: "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says"}
+  - {label: "ISW: Russian Offensive Campaign Assessment, December 14, 2026", url: "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-14-2026"}
+  confidence: confirmed
+  thread: ukraine-talks
+- date: '2026-12-14'
+  countries: [RUS, UKR]
+  category: economic
+  conflict: russia-ukraine-war
+  headline: "EU ministers agree a 22nd sanctions package on Russia, covering banks, energy services, 74 more ships and athletes"
+  summary: "The package lists more than 160 people and entities, adds about 60 Russian banks and financial institutions to a transaction ban, and brings the number of blacklisted 'shadow fleet' vessels to 735. EU states must refuse short-stay visas to Russians who have fought in Ukraine, with limited exceptions. Diplomats told Politico the sanctions will stay in place for three years with a yearly review, and that any change needs unanimity, which makes them harder for a single member to undo. The measures become law once published this week."
+  sources:
+  - {label: "Yahoo News (Reuters): What's in the EU's 22nd package of sanctions against Russia?", url: "https://uk.news.yahoo.com/factbox-key-measures-european-commissions-174404148.html"}
+  - {label: "Politico Europe: EU approves new sanctions on Russian athletes, ex-fighters, crypto", url: "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [GBR, RUS]
+  category: diplomatic
+  headline: "Britain says Russia's FSB was behind a June cyberattack on its energy sector and sanctions the unit"
+  summary: "Prime Minister Andy Burnham said Britain was 'almost certain' of it. His office blamed the FSB's Centre 16 and said the same unit attacked Poland's energy grid in December 2025. It said the June attack had limited impact and never threatened supply. Russia's embassy says Moscow has no intention of attacking the UK. Burnham called it the first Russian state-inspired attack on British energy infrastructure, and said Britain does not seek escalation."
+  sources:
+  - {label: "Awani (Reuters): UK 'almost certain' Russia behind energy cyberattack, Burnham says", url: "https://international.astroawani.com/global-news/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [IRN, USA]
+  category: military
+  conflict: iran-war-2026
+  headline: "Iran says its forces have orders to strike US warships that come too close, as a first step to breaking the naval blockade"
+  summary: "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said on state television that the armed forces had been given 'the first order to break the blockade' and would hit US ships that come 'closer than a certain distance', which he did not define. No attack on a US ship had been reported. The blockade has cut Iran's visible crude exports to near zero, and a clash at sea could restart full-scale war."
+  sources:
+  - {label: "Economic Times (Reuters): Iran issues orders aimed at breaking the US naval blockade, top security official says", url: "https://cssm.etimg.com/news/defence/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/articleshow/136745400.cms"}
+  - {label: "Gulf News: Iranian forces ordered to break US blockade in 'first step', Rezaei says", url: "https://gulfnews.com/world/mena/iranian-forces-ordered-to-break-us-blockade-in-first-step-rezaei-1.500784120"}
+  confidence: confirmed
+  thread: hormuz-shock
+- date: '2026-12-14'
+  countries: [IRN, KWT, USA]
+  category: military
+  conflict: iran-war-2026
+  headline: "Iran claims a strike on Ali Al Salem air base in Kuwait, saying it answers a US air strike on Hengam Island"
+  summary: "Kuwait's army said its air defences responded to hostile drones early on 14 December, and its Foreign Ministry condemned a 'dangerous escalation'. The Revolutionary Guards said they destroyed a centre guiding US drones at the base, which nobody else has confirmed, and called it a response to a failed US strike on a telecoms tower on Iran's Hengam Island the night before. Reuters called it the first reported Iranian attack on Kuwait in weeks."
+  sources:
+  - {label: "Scripps News (AP): Iran claims a drone attack on a Kuwaiti air base used by the US military", url: "https://www.scrippsnews.com/us-news/iran-war/iran-claims-a-drone-attack-on-a-kuwaiti-air-base-used-by-the-us-military"}
+  - {label: "FMT (Reuters): Iran's IRGC says it targeted US drone communication centre in Kuwait", url: "http://www.freemalaysiatoday.com/category/world/2026/12/14/iran-s-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait"}
+  confidence: confirmed
+  thread: hormuz-shock
+- date: '2026-12-14'
+  countries: [QAT, OMN, IRN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "A second Qatari gas carrier is hit in Hormuz within a week, as Iran claims more tankers struck its mines"
+  summary: "Qatar's Nakilat said its jointly owned LNG carrier Al Kharsaah was damaged by an unidentified object in the strait on 14 December, with no crew hurt. The UK's maritime agency said an outbound LNG tanker was hit by a projectile 11 nautical miles west of Khasab, Oman, causing an engine-room fire, probably the same ship, and that another tanker was struck without serious damage. Iran's forces claimed a string of mine hits; US Central Command says the recognised lanes are clear of mines."
+  sources:
+  - {label: "Nakilat: Al Kharsaah, vessel incident in the Strait of Hormuz", url: "https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"}
+  - {label: "MarineLink (Reuters): LNG tanker hit in Hormuz as Iran reports two tanker mine strikes", url: "https://www.marinelink.com/news/lng-tanker-hit-hormuz-iran-reports-two-545066"}
+  - {label: "Iran International: Iran threatens to break US blockade, Trump defends military action", url: "https://iranintl.com/en/202612147071"}
+  confidence: confirmed
+  thread: hormuz-shock
+- date: '2026-12-15'
+  countries: [SAU, YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "A blast wakes Riyadh as the Saudi-led coalition says it shot down a Houthi ballistic missile, a day after foiling a drone attack"
+  summary: "Coalition spokesman Turki al-Malki said air defences destroyed a missile fired at the capital early on 15 December. On 14 December the coalition said it had stopped a drone attack on an unnamed civilian landmark in Riyadh, minutes after an AFP journalist heard an explosion and saw smoke near a prominent tower. Houthi strikes wounded 13 people at Kingdom Tower last week and have forced Saudi Arabia to cancel major events."
+  sources:
+  - {label: "Gulf News (AFP): Saudi coalition says intercepted Houthi ballistic missile fired at Riyadh", url: "https://gulfnews.com/world/mena/saudi-coalition-says-intercepted-houthi-ballistic-missile-fired-at-riyadh-1.500783956"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [ISR]
+  category: political
+  headline: "Israel's cabinet votes unanimously for a state commission of inquiry into the October 7 attack"
+  summary: "Gadi Eisenkot's government approved the inquiry at its second official cabinet meeting, meeting a central election promise. The president of the Supreme Court appoints the members, and the commission will examine the role of Benjamin Netanyahu, who refused to set one up for three years. Bereaved families have long demanded an independent inquiry into the failures of 2023."
+  sources:
+  - {label: "The Forward (JTA): Eisenkot government unanimously approves Oct. 7 State Commission of Inquiry", url: "https://forward.com/fast-forward/868530/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry"}
+  - {label: "The Jewish Chronicle: Eisenkot cabinet approves state commission of inquiry into October 7", url: "https://www.thejc.com/news/israel/eisenkot-cabinet-approves-state-commission-inquiry-october-7-v35whiqo"}
+  confidence: confirmed
+  thread: israel-after-netanyahu
+- date: '2026-12-14'
+  countries: [LBN, ISR]
+  category: military
+  conflict: israel-hezbollah-lebanon
+  headline: "Israel strikes Lebanon's Bekaa Valley, reported to be the first such attack approved by Eisenkot's government"
+  summary: "The Israeli army said it hit underground sites where Hezbollah stored weapons, one of them formerly used to make missiles and one inside a civilian area. Israel's Maariv daily said it was the first Bekaa strike authorised under Eisenkot; the last was on 26 November. It suggests the new government will keep striking Hezbollah despite the June ceasefire."
+  sources:
+  - {label: "Express Tribune (Anadolu): Israel strikes Lebanon's Bekaa Valley, claims Hezbollah weapons facilities targeted", url: "https://tribune.com.pk/story/2645668/israel-strikes-lebanons-bekaa-valley-claims-hezbollah-weapons-facilities-targeted"}
+  - {label: "Anadolu: Morning Briefing, Dec. 15, 2026", url: "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [ISR, PSE, ARE]
+  category: diplomatic
+  conflict: israel-hamas-gaza
+  headline: "Israeli officers meet Gaza's planned civilian administration for the first time, in Abu Dhabi"
+  summary: "A delegation led by Major General Yaakov Dolf met the National Committee for the Administration of Gaza, the body of technocrats meant to replace Hamas, according to Israeli media. Israel has so far kept the committee out of the strip. Ynet reported that Eisenkot's government also plans to let 4,000 Palestinian police officers train in Egypt and to speed up the arrival of an international force, first expected within 60 days. Netanyahu's government had approved the police training but blocked it in practice."
+  sources:
+  - {label: "Ynet: Israel to let 4,000 Palestinian police officers train in Egypt", url: "https://www.ynetnews.com/article/r1u9j0tlxe"}
+  - {label: "TRT World: Gaza committee representatives, Israeli army officials meet in UAE", url: "https://www.trtworld.com/article/f6b0f39f0f1d"}
+  confidence: confirmed
+  good: true
+- date: '2026-12-14'
+  countries: [MAR, ISR]
+  category: diplomatic
+  headline: "Morocco names its first ambassador to Israel, six years after the two restored ties"
+  summary: "King Mohammed VI appointed Zineb Bentahila, until now deputy head of mission in Washington, raising Morocco's liaison office to an embassy. Foreign Minister Yair Lapid and Prime Minister Eisenkot, who has Moroccan roots, welcomed it. It is an early diplomatic gain for Israel's new government."
+  sources:
+  - {label: "Euronews: Morocco appoints Zineb Bentahila as first ever ambassador to Israel", url: "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [SDN, ETH]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "Drones kill a woman in Khartoum, as Sudan says RSF fighters are massing in Ethiopia and eight countries urge restraint"
+  summary: "The Sudan Doctors Network said one-way drones hit the Arkaweet district at dawn, and Sudan's army said the Rapid Support Forces launched them from Ethiopia, which has denied earlier accusations of this kind. Khartoum asked the African Union and UN to press Ethiopia to stop what it calls an RSF build-up facing Gedaref state. On 15 December Egypt, Saudi Arabia, Turkey, Qatar and four others voiced concern over Blue Nile and the border, where a new front would widen the war."
+  sources:
+  - {label: "Al Jazeera: Drone attack on Sudan's capital Khartoum kills one", url: "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one"}
+  - {label: "Sudan Tribune: Sudan voices concern over RSF buildup on Ethiopian border", url: "https://sudantribune.com/article/322370"}
+  - {label: "Anadolu: Türkiye, 7 other countries warn against military escalation in Sudan", url: "https://www.aa.com.tr/en/turkiye/turkiye-7-other-countries-warn-against-military-escalation-in-sudan/4159695"}
+  confidence: confirmed
+  thread: horn-of-africa
+- date: '2026-12-14'
+  countries: [USA, IND, VNM]
+  category: economic
+  headline: "India and Vietnam sign trade statements with Trump at the G20, but final US tariff rates are still unsettled"
+  summary: "India and the US signed a joint statement on the 'substantial conclusion' of an interim deal, in which India says it intends to buy $500 billion of US goods over five years. Vietnam signed a similar statement. Neither agreement is in force: the final texts must still be signed, and US tariff rates depend on trade investigations. Washington has suggested 17% for India and capped Vietnam at 20% if a deal is reached."
+  sources:
+  - {label: "Business Standard: India-US trade deal explained", url: "https://www.business-standard.com/economy/news/india-us-trade-deal-explained-terms-tariffs-timeline-and-implementation-126121500077_1.html"}
+  - {label: "Daily Sun (Reuters): US, Vietnam sign trade document at G20 summit", url: "https://www.daily-sun.com/world/914938"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [SAU, USA]
+  category: military
+  headline: "Saudi Arabia signs a letter of offer for up to 48 F-35 jets, Bloomberg reports"
+  summary: "Bloomberg, citing three unnamed people, said Riyadh had accepted US terms for a package worth up to $24.3 billion, the last step before contract talks with Lockheed Martin and RTX. Neither the Saudi government nor Lockheed would comment. Saudi Arabia would be the first Arab state to fly the F-35, a concern for Israel, and deliveries would be years away."
+  sources:
+  - {label: "Defence Arabia: Bloomberg, Saudi Arabia and US agree on purchase of up to 48 F-35 fighters", url: "https://defencearabia.com/en/saudi-arabia-us-48-f35-loa-bloomberg-dec-2026-en/"}
+  - {label: "A News (Anadolu, citing Bloomberg): Saudi Arabia signs letter of offer for $24.3B F-35 deal with US", url: "https://www.anews.com.tr/middle-east/2026/12/15/saudi-arabia-signs-letter-of-offer-for-243b-f-35-deal-with-us"}
+  confidence: reported
+- date: '2026-12-14'
+  countries: [COL, CUB, NIC]
+  category: diplomatic
+  headline: "Colombia breaks off relations with Cuba and Nicaragua and gives their diplomats 24 hours to leave"
+  summary: "President Abelardo de la Espriella said Colombia would have no ties with 'authoritarian regimes' and accused both of sheltering criminals who threaten Colombian democracy. He had announced the break and the closure of Colombia's embassies there before taking office in August. The break isolates Cuba further as Washington presses its leaders to leave, and ends ties with a country that hosted Colombia's past peace talks."
+  sources:
+  - {label: "DW: Colombia cuts diplomatic ties with Cuba and Nicaragua", url: "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434"}
+  - {label: "Diario Libre (EFE): Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua", url: "https://www.diariolibre.com/mundo/america-latina/2026/12/14/abelardo-de-la-espriella-anuncia-ruptura-con-cuba-y-nicaragua/3749587"}
+  confidence: confirmed
+  thread: americas-campaign
+- date: '2026-12-14'
+  countries: [VEN]
+  category: political
+  headline: "Venezuela's acting president pardons more than 1,000 people accused over political unrest"
+  summary: "Delcy Rodríguez signed a decree covering people charged with or convicted of 'acts of violence and political destabilisation', many of them opposition protesters. She said about 300 are in custody. The rights group Foro Penal, which counts about 321 political detainees, called it a good step but asked for the list of names to be published."
+  sources:
+  - {label: "ABC News (AP): Venezuela's Delcy Rodríguez announces pardons for more than 1,000 people", url: "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506"}
+  confidence: confirmed
+  good: true
+- date: '2026-12-14'
+  countries: [PAK]
+  category: humanitarian
+  conflict: pakistan-insurgencies
+  headline: "Gunmen kill two polio vaccinators in Pakistan's Bajaur district"
+  summary: "The health workers were shot while going door to door on 14 December, two days after a police officer guarding a team was killed in the same district. Police said two suspects and a counter-terrorism officer died in a later shootout. Attacks on vaccinators are one reason Pakistan remains one of the last countries where polio is endemic."
+  sources:
+  - {label: "ABC News (AP): Gunmen kill 2 Pakistani health workers during polio vaccination campaign", url: "https://abcnews.com/International/wireStory/gunmen-kill-2-pakistani-health-workers-polio-vaccination-138900405"}
+  - {label: "NDTV (AFP): Gunmen kill 2 polio workers in Pakistan", url: "https://www.ndtv.com/world-news/gunmen-kill-2-polio-workers-in-pakistan-12465123"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [FJI]
+  category: political
+  headline: "Fiji's prime minister drops coup immunity from his constitution bill and wins over a coalition partner"
+  summary: "Sitiveni Rabuka tabled a committee report that removes the bill's proposed immunity provisions for coup makers and adds safeguards against overthrowing elected governments. SODELPA now says it will back the third reading, while the National Federation Party remains opposed. The bill needs 36 votes this week before it can go to a referendum."
+  sources:
+  - {label: "RNZ (via Scoop): Fijian PM makes major concessions in revised constitution bill", url: "https://www.scoop.co.nz/stories/WO2612/S00132/fijian-pm-makes-major-concessions-in-revised-constitution-bill.htm"}
+  - {label: "Fijivillage: SODELPA confirms support for Constitution Bill", url: "https://www.fijivillage.com/news/sodelpa-confirms-support-for-constitution-bill-9a8c05/"}
+  confidence: confirmed
+- date: '2026-12-12'
+  countries: [PAK]
+  category: military
+  conflict: pakistan-insurgencies
+  headline: "Separatist ambush on a military convoy in Balochistan kills eight soldiers and a civilian"
+  summary: "Security officials told AFP that the convoy came under fire in Lasbela district on its way to Karachi and that ten other people were wounded. The Balochistan Liberation Army claimed the attack. It came a week after militants stormed the Reko Diq mine in the same province."
+  sources:
+  - {label: "Arab News (AFP): Gunmen kill eight soldiers and one civilian in southwestern Pakistan", url: "https://www.arabnews.pk/pakistan/gunmen-kill-eight-soldiers-and-one-civilian-in-southwestern-pakistan-security-officials-3009805"}
+  confidence: confirmed
 - date: '2026-12-14'
   countries: [FRA]
   category: political
   headline: "Lecornu survives two more no-confidence votes as the far right lets the social security budget's revenue section through"
-  summary: "French Prime Minister Sébastien Lecornu survived two censure motions on the morning of 14 December, which means the income section of the 2027 social security budget is adopted, and faced two more that afternoon after forcing the revenue part of the state budget through under Article 49.3. Marine Le Pen's National Rally said it would not oppose the government in Monday's four votes in return for a tax exemption on pensions, and Le Pen said a financial crisis would have 'absolutely cataclysmic consequences'. It matters because Lecornu now depends on the far right's restraint to pass a budget before Christmas, with public debt at about 120% of GDP and a presidential election due next year."
+  summary: "French Prime Minister Sébastien Lecornu survived two censure motions on the morning of 14 December, which means the income section of the 2027 social security budget is adopted, and two more that afternoon over the revenue part of the state budget, also forced through under Article 49.3. He then used the article twice more on the spending parts, opening the way to further motions. Marine Le Pen's National Rally said it would not oppose the government in Monday's four votes in return for a tax exemption on pensions, and Le Pen said a financial crisis would have 'absolutely cataclysmic consequences'. It matters because Lecornu now depends on the far right's restraint to pass a budget before Christmas, with public debt at about 120% of GDP and a presidential election due next year."
   sources:
   - {label: "Euronews (AFP): French PM Sébastien Lecornu survives new no-confidence votes in budget marathon", url: "https://www.euronews.com/2026/12/14/french-pm-sebastien-lecornu-survives-new-no-confidence-votes-in-budget-marathon"}
+  - {label: "The Turkish Post: French budget, Lecornu survives 4 no-confidence votes", url: "https://turkishpost.com.tr/en/2026/12/14/french-budget-lecornu-no-confidence-votes/"}
+  - {label: "Straits Times (Reuters): Macron's government survives 4 more no-confidence votes over budget", url: "https://www.straitstimes.com/world/europe/macrons-government-survives-4-more-no-confidence-votes-over-budget"}
   - {label: "Bloomberg: France's PM Lecornu survives no-confidence vote in boost for budget", url: "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget"}
   confidence: confirmed
 - date: '2026-12-14'
@@ -6674,6 +6891,24 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-16'
+  countries: [FJI]
+  event: "Fiji's parliament debates the revised Constitution (Amendment) Bill, with the third-reading vote due by 18 December and 36 votes needed"
+- date: '2026-12-16'
+  countries: [FRA]
+  event: "National Assembly due to vote on new no-confidence motions after Lecornu forced through the spending parts of the 2027 budgets"
+- date: '2026-12-17'
+  countries: [GBR]
+  event: "Andy Burnham due to publish his 10-year 'Plan for Britain'"
+- date: '2026-12-24'
+  countries: [UKR, RUS]
+  event: "First of three agreed holiday truces, from 24 to 26 December, followed by 31 December to 2 January and 6 to 8 January"
+- date: '2026-12-31'
+  countries: [BGD, IND]
+  event: "Date by which Sheikh Hasina now says she will return to Bangladesh, after a planned 16 December return fell through"
+- date: '2027-02-11'
+  countries: [PAK]
+  event: "Governor's rule in Khyber Pakhtunkhwa expires unless parliament extends it a final time"
 - date: '2026-12-14'
   countries: [USA, SAU]
   event: "Date the US-Saudi civil nuclear agreement was due to take effect, which Trump is reported to be holding back until Saudi Arabia joins the Abraham Accords"
@@ -6797,9 +7032,6 @@ upcoming:
 - date: '2026-11-30'
   countries: [SWE]
   event: "Riksdag votes on Ulf Kristersson as prime minister, the third vote since the September election"
-- date: '2026-12-16'
-  countries: [BGD, IND]
-  event: "Sheikh Hasina's announced date to return to Bangladesh from exile in India; the government says she will be arrested"
 - date: '2026-11-25'
   countries: [SLB, AUS]
   event: "Solomon Islands Prime Minister Matthew Wale and Australia's Anthony Albanese sign the Australia-Solomon Islands Treaty in Canberra"

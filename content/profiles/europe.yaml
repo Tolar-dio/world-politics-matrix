@@ -421,17 +421,21 @@ GEO:
   society: >-
     Georgia fought a short war with Russia in 2008, and Russia occupies about a fifth of its territory in Abkhazia and South Ossetia. Most Georgians support joining the EU, and nightly protests followed the government's 2024 decision to suspend accession talks. Laws on "foreign agents" and LGBT rights mirror Russia's.
   update: >-
-    On 21 October the Constitutional Court in Batumi began hearing the ruling party's lawsuit to ban the
-    United National Movement, Coalition for Change, Strong Georgia-Lelo, the Federalists and For
-    Georgia, the last opposition party still in parliament. Georgian Dream says they threaten the
-    constitutional order; the EU and rights groups say a ban would amount to one-party rule. Hearings
-    resume on 9 November, the ruling, due by June 2027, cannot be appealed, and the opposition has
-    called a mass rally for 28 November.
-  update_date: 2026-10-30
+    Closing arguments began on 15 December in the ruling party's Constitutional Court case to ban five
+    opposition parties: the United National Movement, Coalition for Change, Strong Georgia-Lelo, the
+    Federalists and For Georgia. Georgian Dream says they threaten the constitutional order; the EU and
+    rights groups say a ban would amount to one-party rule. The ruling is due by June 2027 and cannot be
+    appealed. Tens of thousands marched in Tbilisi on 28 November, two years after the government
+    suspended EU accession talks, but the opposition alliance formed in March, originally of nine parties,
+    dissolved on 13 December after internal disputes.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "Reuters: Georgian court begins hearing lawsuit seeking ban on major opposition parties", url: "https://www.reuters.com/business/georgian-court-begins-hearing-lawsuit-seeking-ban-major-opposition-parties-2026-10-21"}
     - {label: "RFE/RL: Georgia faces new test as court weighs ban on 5 opposition parties", url: "https://www.rferl.org/a/georgia-faces-new-test-as-court-weighs-ban-on-five-opposition-parties/33880171.html"}
     - {label: "1TV: Constitutional Court to resume hearing of party ban lawsuit on November 9", url: "https://1tv.ge/lang/en/news/constitutional-court-to-resume-hearing-of-party-ban-lawsuit-on-november-9"}
+    - {label: "Interpressnews: Hearing of lawsuit seeking to ban five opposition parties has resumed", url: "https://www.interpressnews.ge/en/article/151600-the-hearing-of-the-georgian-dreams-lawsuit-seeking-to-ban-five-opposition-parties-has-resumed-at-the-constitutional-court/"}
+    - {label: "RFE/RL: Mass rally marks 2 years of Georgia's pro-EU protests", url: "https://www.rferl.org/a/georgia-tbilisi-pro-eu-rally-opposition-ban/33907919.html"}
+    - {label: "OC Media: Georgian opposition alliance collapses amid government bid to ban opposition parties", url: "https://oc-media.org/georgian-opposition-alliance-collapses-amid-government-bid-to-ban-opposition-parties/"}
 
 DEU:
   pop: 83.5
@@ -463,6 +467,17 @@ GRC:
     Greece is the cradle of Western philosophy, democracy and theatre, and the Acropolis remains its emblem. The Orthodox Church shapes holidays, with Easter the biggest. Islands like Santorini and Mykonos draw millions of visitors. Rebetiko, the "Greek blues" born in refugee communities, and bouzouki music fill tavernas.
   society: >-
     The 2010s debt crisis cost Greece a quarter of its economy and sent hundreds of thousands of young people abroad. Growth has returned and debt is falling. Tourism is about a fifth of GDP. The 2023 Tempi rail crash, which killed 57, sparked the largest protests in years over corruption and state failure.
+  update: >-
+    A wiretapping scandal from 2022 is back at the centre of politics. In December Tal Dilian, founder
+    of the company behind the Predator spyware, told an Athens appeals court that the state intelligence service had bought and run it, contradicting Prime Minister Kyriakos Mitsotakis's long-held account. Dilian is
+    appealing an eight-year sentence over the affair, in which more than 90 politicians, journalists,
+    business leaders and military officials were targeted, and his claim is unproven. Greek media
+    reported that Mitsotakis might call an election as early as January; his spokesman said on 14
+    December that nothing had changed and the vote is due in the spring.
+  update_date: "2026-12-15"
+  sources_extra:
+    - {label: "eKathimerini: Court summons former Greek intelligence chief to testify in Predator spyware trial", url: "https://www.ekathimerini.com/politics/1324211/court-summons-former-greek-intelligence-chief-to-testify-in-predator-spyware-trial"}
+    - {label: "Daily Sabah (AFP): Greek PM Mitsotakis dismisses possibility of snap vote amid pressure", url: "https://www.dailysabah.com/world/europe/greek-pm-mitsotakis-dismisses-possibility-of-snap-vote-amid-pressure"}
 
 VAT:
   pop: 0.0008
@@ -1135,15 +1150,17 @@ UKR:
   society: >-
     Russia's full-scale invasion has killed tens of thousands of civilians and soldiers, displaced millions and occupied about a fifth of the country. Ukraine has become a world leader in drone warfare. The economy depends on Western aid. Corruption scandals, including one in the energy sector in 2025, remain sensitive.
   update: >-
-    US-mediated talks in Abu Dhabi in November produced a large prisoner exchange but no ceasefire,
-    and Putin rejected an energy and Black Sea truce after Ukrainian strikes on 17 and 19 November
-    destroyed a section of the Crimean Bridge. On 29 November Zelensky told Al Jazeera Ukraine is
-    ready for a ceasefire on the current front line, calling it 'a very big compromise'; Moscow
-    still demands the rest of Donbas first. Both sides are escalating long-range strikes, with
-    Russia hitting the power grid as winter starts. On 28 November Zelensky ordered a ban on
-    reporting infrastructure damage and repairs, and Ukrainska Pravda accused his ally Davyd
-    Arakhamia and the SBU of pressuring its journalists.
-  update_date: 2026-11-30
+    Ukraine and Russia both say they will observe three holiday truces, from 24 to 26 December, 31
+    December to 2 January and 6 to 8 January, and the war's largest prisoner exchange, 1,702 from each
+    side according to Trump, is due in Belarus on 15 and 16 December. US-mediated talks in Abu Dhabi in
+    November produced a large prisoner exchange but no ceasefire, and Putin rejected an energy and Black
+    Sea truce after Ukrainian strikes on 17 and 19 November destroyed a section of the Crimean Bridge.
+    On 29 November Zelensky told Al Jazeera Ukraine is ready for a ceasefire on the current front line,
+    calling it 'a very big compromise'; Moscow still demands the rest of Donbas first. Both sides are
+    escalating long-range strikes, with Russia hitting the power grid as winter starts. On 28 November
+    Zelensky ordered a ban on reporting infrastructure damage and repairs, and Ukrainska Pravda accused
+    his ally Davyd Arakhamia and the SBU of pressuring its journalists.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "Kyiv Independent: Ukraine ready for ceasefire along current front line, Zelensky says", url: "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"}
     - {label: "France 24 (AP): Russia continues to hammer Ukraine with deadly strikes", url: "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"}
@@ -1155,6 +1172,9 @@ UKR:
     - {label: "Reuters: Putin hosts Trump envoy, agrees to new talks", url: "https://www.reuters.com/world/europe/putin-hosts-trump-envoy-new-ukraine-peace-talks-frees-us-citizen-held-russia-2026-10-21/"}
     - {label: "Kyiv Independent: local ceasefire for Oleshky", url: "https://kyivindependent.com/ukraine-war-latest-ukraine-russia-agree-to-local-ceasefire-for-russian-occupied-oleshky-mediated-by-melania-trump/"}
     - {label: "Reuters: Hungary and Ukraine agree to reset ties", url: "https://www.reuters.com/world/hungary-ukraine-agree-reset-ties-magyar-says-2026-10-16/"}
+    - {label: "Kyiv Independent: Russia confirms ceasefire for Christmas, New Year holidays", url: "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays"}
+    - {label: "President of Ukraine: We have managed to agree on a ceasefire for three periods", url: "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"}
+    - {label: "Interfax-Ukraine: Ukrainian POWs arrive in Belarus's Gomel", url: "https://en.interfax.com.ua/news/general/1252362.html"}
 
 GBR:
   pop: 69.6
@@ -1170,14 +1190,21 @@ GBR:
   society: >-
     Since leaving the EU in 2020, the UK has struggled with low growth, stagnant wages and strained public services, especially the NHS. Immigration and small boat crossings are central political issues and fuelled Reform UK's rise. Scotland and Wales have devolved governments, and Northern Ireland's power-sharing is fragile.
   update: >-
-    Andy Burnham has been prime minister since 20 July 2026, after Keir Starmer resigned. In a speech at
-    the Lord Mayor's Banquet in London on 16 November he said Britain had 'lost more than we have
-    gained' from Brexit and that 'the hard Brexit we were given is not good enough for Britain', citing
-    estimates that it has cost 4 to 8 percent of GDP. He goes to a UK-EU summit in Brussels on 20
-    November, where deals on food and drink trade, energy and emissions and a youth mobility scheme are
-    expected, but he remains bound by Labour's pledge not to rejoin the EU single market or customs
-    union.
-  update_date: "2026-11-17"
+    Andy Burnham has been prime minister since 20 July 2026, after Keir Starmer resigned. At a UK-EU
+    summit in Brussels on 20 November he agreed three deals: shared food and farm standards to end most
+    border checks from March 2028, linked carbon markets from 2028, and a scheme letting up to 100,000
+    young people a year from each side live and work in the other for up to three years. He remains
+    bound by Labour's pledge not to rejoin the EU single market or customs union. On 14 December his
+    government blamed Russia's FSB for a June cyberattack on the energy sector and sanctioned the unit
+    involved. He is due to publish a 10-year 'Plan for Britain' on 17 December, and Britain takes over
+    the G20 presidency in 2027.
+  update_date: "2026-12-15"
   sources_extra:
     - {label: "Al Jazeera: UK seeks closer ties with EU after Brexit fail", url: "https://www.aljazeera.com/news/2026/11/17/uk-seeks-closer-ties-with-eu-after-brexit-fail"}
     - {label: "US News (Reuters): UK PM Burnham ready to confront 'obvious truth' of Brexit's costs", url: "https://www.usnews.com/news/world/articles/2026-11-15/uk-pm-burnham-ready-to-confront-obvious-truth-of-brexits-costs"}
+    - {label: "GOV.UK: UK-EU Summit 2026 Joint Statement", url: "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html"}
+    - {label: "GOV.UK: UK-EU Summit 2026 Explainer", url: "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-html"}
+    - {label: "DW: Russia and Ukraine set for largest prisoner exchange (on Britain taking the G20 presidency in 2027)", url: "https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795"}
+    - {label: "The Guardian: What exactly is in the deal between the UK and the EU?", url: "https://www.theguardian.com/politics/2026/nov/20/what-is-in-deal-between-uk-eu-explainer"}
+    - {label: "Awani (Reuters): UK 'almost certain' Russia behind energy cyberattack, Burnham says", url: "https://international.astroawani.com/global-news/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says"}
+    - {label: "Politico Europe: Andy Burnham wrestles with his 10-year manifesto", url: "https://www.politico.eu/article/andy-burnham-wrestles-with-10-year-manifesto-britain-secrecy-strategy/"}

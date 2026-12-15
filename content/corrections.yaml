@@ -11,6 +11,15 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-15"
+    where: {type: country, id: GNB}
+    what: "Guinea-Bissau profile implied its new constitution was already in force"
+    was: "The profile said the August 2026 referendum 'moved the country to a stronger presidency'."
+    now: "Voters approved the constitution, but it has not been activated and the military's Transitional Charter still applies."
+    why: "The profile treated the referendum result as if it had taken effect."
+    sources:
+      - {label: "ISS Africa: Guinea-Bissau needs more than elections to break its cycle of instability", url: "https://issafrica.org/iss-today/guinea-bissau-needs-more-than-elections-to-break-its-cycle-of-instability"}
+
   - date: "2026-12-12"
     where: {type: news, id: ""}
     what: "The 8 December item on Lecornu's use of Article 49.3 said it covered the revenue section of the social security budget; it covered the first part, on spending"

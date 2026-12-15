@@ -89,10 +89,11 @@ bases:
     tier: important
     why: "Nicknamed 'The Rock', it is the main US airlift hub moving troops and cargo into Iraq, Syria and the Gulf, and a coalition base for Italian and Canadian forces. It shows how much of the coalition's logistics depends on a handful of airfields within missile range of Iran."
     assets: "386th Air Expeditionary Wing (airlift and ISR); Italian air task force with MQ-9 Reapers and Eurofighter Typhoons; Canadian contingent at Camp Canada."
-    year: "Hit repeatedly in 2026: drones on 28 February, missiles damaging Canadian bunkers on 2 March, an Italian MQ-9 destroyed and two Italian Typhoons damaged on 15 March, and a 6 April drone strike that reportedly injured 15 Americans."
+    year: "Hit repeatedly in 2026: drones on 28 February, missiles damaging Canadian bunkers on 2 March, an Italian MQ-9 destroyed and two Italian Typhoons damaged on 15 March, and a 6 April drone strike that reportedly injured 15 Americans. Iran claimed further strikes on 18 November and 14 December; Kuwait confirmed drone attacks on 14 December but not any damage to the base."
     sources:
       - {label: "Wikipedia: Ali Al Salem Air Base", url: "https://en.wikipedia.org/wiki/Ali_Al_Salem_Air_Base"}
       - {label: "Wikipedia: 2026 Iranian strikes on Kuwait", url: "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Kuwait"}
+      - {label: "Scripps News (AP): Iran claims a drone attack on a Kuwaiti air base used by the US military", url: "https://www.scrippsnews.com/us-news/iran-war/iran-claims-a-drone-attack-on-a-kuwaiti-air-base-used-by-the-us-military"}
 
   - id: camp-buehring
     name: "Camp Buehring"
