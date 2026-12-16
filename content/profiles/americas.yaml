@@ -231,17 +231,19 @@ COL:
   society: >-
     A 2016 peace deal disarmed the FARC guerrillas after 50 years of war, but dissident factions, the ELN and the Clan del Golfo cartel still fight over coca and mining areas. Colombia remains the world's largest cocaine producer. It has taken in nearly three million Venezuelans. Inequality and land ownership are long-running grievances.
   update: >-
-    On 14 December President Abelardo de la Espriella broke off diplomatic relations with Cuba and
-    Nicaragua, which he called authoritarian regimes that shelter criminals, and gave their diplomats 24
-    hours to leave. On 19 November unions and opposition groups held a second national strike in three
-    months against the government's fiscal rescue bill, which had already dropped a plan to put VAT on
-    basic foods; the government counted 285 protest actions with about 55,000 people. In Cali, former
-    president Gustavo Petro called the government illegitimate and urged permanent mobilisation, and
-    President De la Espriella replied that he would not allow a coup and asked US authorities to
-    investigate Petro. Earlier, on 29 October, he ordered a military build-up in Cúcuta after a killing
-    and a bombing near the Venezuelan border.
-  update_date: "2026-12-15"
+    On 14 December gunmen killed at least 13 people at a house in Yarumales, Cauca. On 14 December
+    President Abelardo de la Espriella broke off diplomatic relations with Cuba and Nicaragua, which
+    he called authoritarian regimes that shelter criminals, and gave their diplomats 24 hours to
+    leave. On 19 November unions and opposition groups held a second national strike in three months
+    against the government's fiscal rescue bill, which had already dropped a plan to put VAT on
+    basic foods; the government counted 285 protest actions with about 55,000 people. In Cali,
+    former president Gustavo Petro called the government illegitimate and urged permanent
+    mobilisation, and President De la Espriella replied that he would not allow a coup and asked US
+    authorities to investigate Petro. Earlier, on 29 October, he ordered a military build-up in
+    Cúcuta after a killing and a bombing near the Venezuelan border.
+  update_date: "2026-12-16"
   sources_extra:
+    - {label: "Al Jazeera: Thirteen killed in Colombia's Cauca region amid wave of attacks", url: "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"}
     - {label: "Infobae: De la Espriella respondió a declaraciones de Petro", url: "https://www.infobae.com/colombia/2026/11/20/de-la-espriella-respondio-a-declaraciones-de-petro-catalogadas-como-posible-incitacion-a-un-golpe-de-estado-este-gobierno-no-llego-al-poder-por-las-armas"}
     - {label: "Colombia One: Colombia holds second strike against De la Espriella government in three months", url: "https://colombiaone.com/2026/11/19/colombia-second-strike-de-la-espriella-government"}
     - {label: "Al Arabiya: Colombia president orders military buildup in border city", url: "https://english.alarabiya.net/News/world/2026/10/30/colombia-president-orders-military-buildup-in-border-city"}
@@ -492,9 +494,20 @@ HTI:
   society: >-
     Haiti is the poorest country in the Americas. Since the assassination of President Jovenel Moïse in 2021, gang coalitions have taken most of the capital and spread to the countryside, and more than a million people have been displaced. A Kenyan-led security mission struggled for lack of funds before the UN approved a new gang suppression force.
   update: >-
-    On 2 and 3 December Haitian police, the coast guard and the government drone task force, with Salvadoran troops landing by sea, secured the power plant and the Amiral Killick coast guard base in Carrefour, a suburb on the main road south that a gang led by Krisla has held for more than two years, and the army said it had retaken the National Penitentiary. It is the first big gain for the roughly 2,500 troops El Salvador sent after four Salvadoran personnel went missing in October, many of them operating outside the UN-backed Gang Suppression Force. Prime Minister Alix Didier Fils-Aimé called it a new phase and said the task now is to hold the ground; elections remain postponed to July 2027.
-  update_date: 2026-12-04
+    The UN says at least 297 people were killed in the Carrefour operation between 2 and 10 December
+    and wants an independent investigation, and three Salvadoran soldiers were killed in clashes
+    with gangs on 15 December. On 2 and 3 December Haitian police, the coast guard and the
+    government drone task force, with Salvadoran troops landing by sea, secured the power plant and
+    the Amiral Killick coast guard base in Carrefour, a suburb on the main road south that a gang
+    led by Krisla has held for more than two years, and the army said it had retaken the National
+    Penitentiary. It is the first big gain for the roughly 2,500 troops El Salvador sent after four
+    Salvadoran personnel went missing in October, many of them operating outside the UN-backed Gang
+    Suppression Force. Prime Minister Alix Didier Fils-Aimé called it a new phase and said the task
+    now is to hold the ground; elections remain postponed to July 2027.
+  update_date: "2026-12-16"
   sources_extra:
+    - {label: "Al Jazeera (AFP, Reuters): Three Salvadoran soldiers killed in Haiti amid anti-gang offensive", url: "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"}
+    - {label: "The Guardian: Security operation against Haitian gangs kills hundreds in Carrefour", url: "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"}
     - {label: "Al Jazeera: 'One less gang leader', Haiti's prime minister celebrates police operation", url: "https://www.aljazeera.com/news/2026/11/7/one-less-gang-leader-haitis-prime-minister-celebrates-police-operation"}
     - {label: "ABC News (AP): Haiti's prime minister Fils-Aimé speaks on concerns over El Salvador troops", url: "https://abcnews.com/International/wireStory/haitis-prime-minister-fils-aim-speaks-concerns-el-137821853"}
     - {label: "UN News: Haiti update, November 2026", url: "https://news.un.org/en/story/2026/11/1168728"}

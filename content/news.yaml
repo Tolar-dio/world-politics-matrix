@@ -1,5 +1,212 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-16'
+  countries: [UKR, RUS, BLR, USA]
+  category: humanitarian
+  conflict: russia-ukraine-war
+  headline: "Russia and Ukraine each free 500 prisoners, and the second stage of the war's largest exchange is under way in Belarus"
+  summary: "The first 500 from each side crossed at Novaya Huta on 15 December, both governments confirmed. Buses and planes were moving for the second stage on 16 December, with US envoys Steve Witkoff and Jared Kushner in Gomel to watch. Trump has said 1,702 people from each side will go home in all; completion had not been confirmed when this was written. The swap was agreed at US-mediated talks in Abu Dhabi in November and is the most concrete result of the peace effort so far."
+  sources:
+  - {label: "Anadolu: Russia-Ukraine prisoner exchange enters 2nd day in Belarus", url: "https://mobile.aa.com.tr/en/russia-ukraine-war/russia-ukraine-prisoner-exchange-enters-2nd-day-in-belarus/4160954"}
+  - {label: "CTV News (AP): Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange", url: "https://www.ctvnews.ca/world/russia-ukraine-war/article/trump-envoys-go-to-belarus-to-see-major-russia-ukraine-prisoner-exchange/"}
+  - {label: "Meduza: Russia and Ukraine each free 500 POWs in first stage of what could become war's largest prisoner swap", url: "https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap"}
+  confidence: confirmed
+  thread: ukraine-talks
+  good: true
+- date: '2026-12-15'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian ballistic missiles kill seven in Kyiv on the first day of the prisoner exchange"
+  summary: "Missiles hit the capital on the evening of 15 December. Mayor Vitali Klitschko put the toll at seven dead and 12 injured, four of them children, and said damage to infrastructure had cut heating in two districts. A 37-year-old woman was killed in the city of Dnipro in a separate strike, the regional governor said. Zelensky said the attack showed Moscow working against peace. It came nine days before the first of three agreed holiday truces."
+  sources:
+  - {label: "Kyiv Independent: Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway", url: "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"}
+  - {label: "Kyiv Post: Ballistic missiles hit Kyiv, Dnipro, killing at least 7, hours after POW exchange", url: "https://www.kyivpost.com/post/93060"}
+  - {label: "Foreign Exchanges: World roundup, December 15 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"}
+  confidence: confirmed
+- date: '2026-12-15'
+  countries: [UKR, RUS]
+  category: political
+  conflict: russia-ukraine-war
+  headline: "Zelensky tells Reuters he is ready to leave office if the war ends"
+  summary: "In an interview published on 15 December, Zelensky said he would step aside and not seek re-election if Russia stops the war and Ukraine has security guarantees. Putin has argued that Ukraine lacks a legitimate leadership to sign a deal, so the offer tests that objection, but it leaves territory and guarantees unresolved."
+  sources:
+  - {label: "Reuters: Zelenskiy says he is ready to step aside if Russia stops war", url: "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"}
+  - {label: "Foreign Exchanges: World roundup, December 15 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"}
+  confidence: confirmed
+  thread: ukraine-talks
+- date: '2026-12-15'
+  countries: [UKR, RUS]
+  category: humanitarian
+  conflict: russia-ukraine-war
+  headline: "UN inquiry says Russia has indoctrinated hundreds of thousands of Ukrainian children in occupied areas"
+  summary: "The UN Commission of Inquiry on Ukraine said Russian-run schools in occupied territory have exposed children to political indoctrination since 2022, including weapons training, with threats against families who refuse. It said this violates international law. The findings add to the record that any peace deal or later prosecution would have to deal with."
+  sources:
+  - {label: "Reuters: Russian indoctrination of Ukrainian children violates international law, UN probe says", url: "https://www.reuters.com/world/russian-indoctrination-ukrainian-children-violates-international-law-un-probe-2026-12-15/"}
+  - {label: "Foreign Exchanges: World roundup, December 15 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"}
+  confidence: confirmed
+- date: '2026-12-15'
+  countries: [USA, BRA, RUS, CHN]
+  category: diplomatic
+  headline: "G20 summit ends with a Doral Declaration that Brazil refuses to back and that names neither Ukraine nor climate change"
+  summary: "The White House published the text on 15 December with 19 members and 17 guest countries listed as endorsing it. It affirms each member's right to choose its energy mix, leaves technology rules to national governments, calls for safe passage through Hormuz, the Bab al-Mandab and the Black Sea, and welcomes more than $2.5 billion in pledges against Ebola. Brazil withheld its support, with Lula saying the summit ignored climate change. South Africa was not invited. Britain takes over the presidency for 2027."
+  sources:
+  - {label: "The White House: Doral Declaration", url: "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"}
+  - {label: "IANS: G20 leaders 'applaud' US for 'making the G20 great again' in Doral Declaration", url: "https://ianslive.in/g20-leaders-applaud-us-for-making-the-g20-great-again-in-doral-declaration--20261216040603"}
+  - {label: "CBS News Miami: G20 summit concludes with Trump announcing \"Doral Declaration\" amid divisions", url: "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"}
+  - {label: "JBizNews: G20 leaders agree to Doral Declaration (citing Agência Brasil on Brazil's refusal)", url: "https://jbiznews.com/g20-leaders-agree-doral-declaration-energy-shipping-ai-safety/"}
+  confidence: confirmed
+- date: '2026-12-15'
+  countries: [TUR, USA]
+  category: military
+  headline: "Trump says Turkey now fully qualifies for F-35 jets after giving up its Russian air defences"
+  summary: "After meeting President Erdoğan at the G20, Trump said Erdoğan 'took care of' the S-400 issue that got it expelled from the F-35 programme. A sale still needs Secretary of State Marco Rubio to certify to Congress that Turkey no longer has the Russian system. It would close a seven-year dispute inside NATO and change the air balance in the eastern Mediterranean."
+  sources:
+  - {label: "Reuters: Trump tells Erdogan F-35s are set to go to Turkey", url: "https://www.reuters.com/world/middle-east/trump-tells-erdogan-f-35s-are-set-go-turkey-2026-12-15/"}
+  - {label: "Foreign Exchanges: World roundup, December 15 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [SDN]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "Sudanese army drones kill at least 160 at an RSF training camp near Nyala, officials on both sides tell AP"
+  summary: "A Sudanese commander and an official allied with the Rapid Support Forces told the Associated Press that at least 160 people were killed and about 200 wounded when drones hit fighters gathered for roll call. The RSF-allied official said some civilians nearby also died. An army source gave Al Jazeera a figure of at least 150 fighters and said they were being trained for Kordofan and Blue Nile. The toll has not been independently verified, and the RSF had not commented publicly."
+  sources:
+  - {label: "AP: Sudan military drone strikes hit paramilitary camp in Darfur", url: "https://apnews.com/article/sudan-military-drone-strikes-paramilitary-camp-darfur-c1a1013a6eb0f48e6e70d7c9fe85d3e2"}
+  - {label: "Al Jazeera: Sudan's army bombs RSF paramilitary headquarters in Nyala", url: "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"}
+  confidence: reported
+- date: '2026-12-15'
+  countries: [IRQ, IRN]
+  category: military
+  conflict: iraq-militias-us-isis
+  headline: "Iraq's prime minister orders three Kataib Hezbollah brigades disbanded after the group ignores a deadline to leave its stronghold"
+  summary: "Ali al-Zaidi ordered the three brigades in the state-backed Popular Mobilisation Forces dissolved and their weapons, vehicles and buildings handed over. Security officials told Reuters that at least 2,000 fighters were still in the Jurf al-Sakhar area when the 15 December deadline passed. The force has 72 hours to set up camps where the fighters must register or face arrest. It is Baghdad's most direct challenge yet to an Iran-backed militia."
+  sources:
+  - {label: "Al-Monitor (Reuters): Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades", url: "https://www.al-monitor.com/originals/2026/12/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades"}
+  - {label: "Xinhua: Houthis claim six attacks across Saudi Arabia", url: "https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html"}
+  confidence: confirmed
+- date: '2026-12-15'
+  countries: [SAU, YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthis claim six attacks across Saudi Arabia, including a Riyadh refinery and Jeddah port"
+  summary: "Houthi spokesman Yahya Saree said on 15 December that the group hit Al Faisaliah Tower, a refinery and a power station in Riyadh, Jeddah port, a petrochemical plant in Jubail and a base in Jizan. Saudi Arabia did not confirm any hits; it said it shot down a ballistic missile and six drones that day, and a cruise missile heading for Riyadh on 16 December. Houthi-run health authorities said an air strike in Taiz province killed three children and a man."
+  sources:
+  - {label: "ISW and Critical Threats: Iran Update, December 15, 2026", url: "https://understandingwar.org/research/middle-east/iran-update-december-15-2026"}
+  - {label: "Xinhua: Houthis claim six attacks across Saudi Arabia", url: "https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html"}
+  - {label: "Iran International: Saudi-led coalition says Houthi cruise missile intercepted en route to Riyadh", url: "https://www.iranintl.com/en/202612161678"}
+  - {label: "Just Security (citing AP): Early Edition, December 15, 2026", url: "https://www.justsecurity.org/178846/early-edition-december-15-2026/"}
+  confidence: disputed
+  thread: gulf-realignment
+- date: '2026-12-15'
+  countries: [ISR, PSE]
+  category: diplomatic
+  headline: "EU foreign policy chief Kallas visits Israel to reset ties with Eisenkot's new government"
+  summary: "Kaja Kallas met Foreign Minister Yair Lapid in Jerusalem on 15 December and said the new government wants a change in relations. She also went to Ramallah, where she warned that delaying Palestinian elections would affect future EU aid. The EU is Israel's largest trading partner and the Palestinian Authority's biggest donor, so both messages carry weight."
+  sources:
+  - {label: "Al Jazeera: EU and Israel to reset ties, Kallas says new government wants change", url: "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change"}
+  - {label: "Times of Israel: Visiting Ramallah, EU top diplomat warns delay in Palestinian election will impact future aid", url: "https://www.timesofisrael.com/liveblog-december-15-2026/"}
+  confidence: confirmed
+  thread: israel-after-netanyahu
+  good: true
+- date: '2026-12-15'
+  countries: [HTI, SLV]
+  category: military
+  conflict: haiti-gang-war
+  headline: "Three Salvadoran soldiers are killed in Haiti, as the UN counts 297 dead in the Carrefour offensive"
+  summary: "El Salvador's military said three soldiers were killed in clashes with gangs on 15 December, and Reuters reported two wounded. The same day UN human rights chief Volker Türk said at least 297 people were killed and 150 injured between 2 and 10 December in the Haitian and Salvadoran operation to retake Carrefour, and about 16,000 fled. He said the toll 'raises questions' about how the operation was run and called for an independent investigation."
+  sources:
+  - {label: "Al Jazeera (AFP, Reuters): Three Salvadoran soldiers killed in Haiti amid anti-gang offensive", url: "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"}
+  - {label: "The Guardian: Security operation against Haitian gangs kills hundreds in Carrefour", url: "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"}
+  - {label: "Nacionale: What happened in Carrefour, Haiti? The UN says 297 people were killed in a nine-day anti-gang operation", url: "https://www.nacionale.com/en/articles/what-happened-carrefour-haiti-un-297-killed-anti-gang-operation-turk"}
+  confidence: confirmed
+- date: '2026-12-15'
+  countries: [PAK]
+  category: military
+  conflict: pakistan-insurgencies
+  headline: "Separatists kill 10 civilians on Balochistan's coastal highway near Pasni"
+  summary: "Pakistan's military said gunmen attacked traffic on the coastal highway in Gwadar district on 15 December, killing 10 civilians and injuring three. A soldier and six attackers died in the operation that followed. The Balochistan Liberation Front carried out the attack, according to reports. Islamabad blames India, which denies backing Baloch groups. The road links Karachi to Gwadar, the port at the heart of China's investment in Pakistan."
+  sources:
+  - {label: "Express Tribune: Soldier and 10 civilians martyred, 6 terrorists killed in Pasni clearance operation, ISPR", url: "https://tribune.com.pk/story/2645739/soldier-and-10-civilians-martyred-6-terrorists-killed-in-pasni-clearance-operation-ispr"}
+  - {label: "Al Jazeera: Separatists attack highway in Pakistan's Balochistan, killing 10 civilians", url: "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"}
+  confidence: confirmed
+  thread: pakistan-two-fronts
+- date: '2026-12-15'
+  countries: [TUN]
+  category: political
+  headline: "Tunisian appeals court upholds opposition leader Rached Ghannouchi's life sentence and adds 30 years"
+  summary: "The ruling on 15 December came in the 'secret apparatus' case against the Ennahdha party. The court also raised former prime minister Ali Laarayedh's sentence from 42 to 47 years. Ghannouchi, a former speaker of parliament, was taken to hospital from prison in April. His lawyer called the rulings political. They leave the main figures of Tunisia's post-2011 democracy facing the rest of their lives in jail."
+  sources:
+  - {label: "Al Jazeera: Tunisia's court upholds life sentence for Rached Ghannouchi", url: "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi"}
+  - {label: "Drop Site News: Daily brief, 15 December 2026", url: "https://www.dropsitenews.com/p/israeli-strikes-lebanon-supreme-court-ten-commandments-schools-sudan-strike-rapid-support-forces"}
+  confidence: confirmed
+- date: '2026-12-15'
+  countries: [PRK, JPN]
+  category: military
+  conflict: korean-peninsula
+  headline: "North Korea says it will revise its nuclear buildup goals and names Japan as an important target"
+  summary: "State news agency KCNA quoted ruling party official Kim Jong Sik on 15 December as saying extra measures will go to a year-end party meeting, after Kim Jong Un visited a nuclear weapons base. Japan's chief cabinet secretary called the North's weapons programme 'absolutely unacceptable'. The statement follows Japan's record defence plan and its long-range missile deployments."
+  sources:
+  - {label: "The Star (Reuters): North Korea to revise nuclear buildup plans, names Japan as target", url: "https://www.thestar.com.my/news/world/2026/12/15/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target"}
+  confidence: confirmed
+- date: '2026-12-16'
+  countries: [IND, BEL]
+  category: economic
+  headline: "Modi arrives in Brussels to sign the EU-India free trade agreement after nearly two decades of talks"
+  summary: "Prime Minister Narendra Modi landed in Brussels on 16 December for the signing with European Council President António Costa and Commission President Ursula von der Leyen, followed by dinner with the 27 EU leaders. The deal covers a market of about two billion people and would remove some 4 billion euros in tariffs for European exporters. It still needs the European Parliament's approval. India is also due to join the Horizon Europe research programme."
+  sources:
+  - {label: "The National: Indian Prime Minister Modi arrives in Brussels to sign trade deal", url: "https://www.thenationalnews.com/news/europe/2026/12/16/indian-prime-minister-modi-arrives-in-brussels-to-sign-trade-deal/"}
+  - {label: "Deccan Herald: PM Modi in Brussels to sign historic India-EU free trade pact", url: "https://www.deccanherald.com/india/pm-modi-in-brussels-to-sign-historic-india-eu-free-trade-pact-4256318"}
+  confidence: confirmed
+  good: true
+- date: '2026-12-16'
+  countries: [FRA]
+  category: political
+  headline: "Lecornu survives another no-confidence vote over the 2027 budgets, with more to come"
+  summary: "The first of four motions debated on 16 December, filed by the Communists, France Unbowed and the Greens against the spending part of the social security budget, won 145 votes, far short of the 288 needed. The National Rally had said it would not back any of them. The prime minister has now survived every vote since he began forcing the budgets through without a vote on 8 December. Further motions are expected on 18 December."
+  sources:
+  - {label: "Ouest-France: Budget 2027, la motion de censure déposée par les communistes, les insoumis et les écologistes est rejetée", url: "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-la-motion-de-censure-deposee-par-les-communistes-les-insoumis-et-les-ecologistes-est-rejetee-216683b4-b696-4ce9-a63a-5e3e639aa2a6"}
+  - {label: "Echos Plus: Budget 2027, Sébastien Lecornu face à quatre nouvelles motions de censure", url: "https://echosplus.com/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure/"}
+  confidence: confirmed
+  thread: europe-incumbents
+- date: '2026-12-14'
+  countries: [COL]
+  category: military
+  conflict: colombia-armed-conflict
+  headline: "Gunmen kill at least 13 people at a house in Cauca, Colombia"
+  summary: "President Abelardo de la Espriella said at least 13 people were killed and seven injured when gunmen in two trucks opened fire on a crowd in Yarumales, a village in Padilla municipality, early on 14 December. The attackers have not been identified; several armed groups operate in the area. With the six soldiers killed in Catatumbo that weekend, it adds to doubts about whether the government's military offensive is making civilians safer."
+  sources:
+  - {label: "Al Jazeera: Thirteen killed in Colombia's Cauca region amid wave of attacks", url: "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"}
+  - {label: "Colombia Reports: At least 13 killed in southwest Colombia massacre", url: "https://colombiareports.com/at-least-13-killed-in-southwest-colombia-massacre/"}
+  confidence: confirmed
+- date: '2026-12-14'
+  countries: [CHN]
+  category: humanitarian
+  headline: "Earthquake in Gansu, northwest China, kills at least 62"
+  summary: "The magnitude 5.8 quake struck Huining county at 5:13 am on 14 December, when most people were asleep, killing at least 60 in Gansu and two in neighbouring Ningxia and injuring 147. More than 6,300 houses were damaged or destroyed in Gansu and more than 7,500 people were moved, with snow and landslides slowing relief. Xi Jinping, at the G20 in Florida, ordered an all-out rescue effort."
+  sources:
+  - {label: "GV Wire (Reuters): Earthquake in northwest China kills at least 62, damages thousands of houses", url: "https://gvwire.com/2026/12/14/earthquake-in-northwest-china-kills-at-least-62-damages-thousands-of-houses/"}
+  confidence: confirmed
+- date: '2026-12-13'
+  countries: [IND]
+  category: humanitarian
+  headline: "About 50 miners are trapped after an explosion at a coal mine in West Bengal, India"
+  summary: "The blast hit the Chinakuri colliery near Asansol on the evening of 13 December. Officials gave differing figures: one or two dead, and between 42 and 57 missing. High levels of carbon monoxide and methane held back rescuers, and a Coal India safety official said survival chances were very slim. The state-owned mine was run by a private contractor, two of whose employees were arrested. An explosion at the same mine killed at least 175 people in 1958."
+  sources:
+  - {label: "Open (Reuters, ANI): Asansol coal mine blast, toxic gases hamper rescue as around 50 workers remain trapped", url: "https://openthemagazine.com/world/asansol-coal-mine-blast-toxic-gases-hamper-rescue-as-around-50-workers-remain-trapped"}
+  - {label: "Dhaka Tribune (AFP): Rescuers battle toxic gas to reach 57 feared trapped by India mine blast", url: "https://www.dhakatribune.com/world/south-asia/427527/rescuers-battle-toxic-gas-to-reach-48-feared"}
+  confidence: confirmed
+- date: '2026-12-12'
+  countries: [THA, KHM]
+  category: diplomatic
+  conflict: thailand-cambodia-border-conflict
+  headline: "Thailand and Cambodia agree to resume direct talks on their maritime dispute"
+  summary: "Thai prime minister Anutin Charnvirakul said on 12 December that the two sides will negotiate directly, without the compulsory arbitration Cambodia had sought, after he met Hun Manet in Hanoi. He said land border demarcation is 60 to 70% complete, though reopening crossings and restoring ambassadors are still a long way off. It is the clearest sign of a thaw since last December's ceasefire."
+  sources:
+  - {label: "Thai PBS World: Thailand and Cambodia agree to resume bilateral talks without compulsory arbitration", url: "https://www.thaipbsworld.com/world/574130"}
+  - {label: "CambodiaHelp: Cambodia, Thailand agree to resume maritime talks without arbitration", url: "https://cambodiahelp.com/news/2026-12-cambodia-thailand-maritime-talks-no-arbitration/"}
+  confidence: confirmed
+  good: true
 - date: '2026-12-15'
   countries: [UKR, RUS, BLR]
   category: humanitarian
@@ -6891,12 +7098,15 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-18'
+  countries: [IRQ]
+  event: "End of the 72-hour window for the Popular Mobilisation Forces to set up camps where Kataib Hezbollah fighters must register"
 - date: '2026-12-16'
   countries: [FJI]
   event: "Fiji's parliament debates the revised Constitution (Amendment) Bill, with the third-reading vote due by 18 December and 36 votes needed"
-- date: '2026-12-16'
+- date: '2026-12-18'
   countries: [FRA]
-  event: "National Assembly due to vote on new no-confidence motions after Lecornu forced through the spending parts of the 2027 budgets"
+  event: "Further no-confidence motions expected as Lecornu pushes the 2027 budgets towards final adoption"
 - date: '2026-12-17'
   countries: [GBR]
   event: "Andy Burnham due to publish his 10-year 'Plan for Britain'"

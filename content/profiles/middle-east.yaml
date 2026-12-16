@@ -79,6 +79,7 @@ IRQ:
     parliament approved in May 2026, with most remaining posts, including defence and interior,
     filled on 15 October.
   sources_extra:
+    - {label: "Al-Monitor (Reuters): Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades", url: "https://www.al-monitor.com/originals/2026/12/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades"}
     - {label: "Al Jazeera: parliament approves al-Zaidi government", url: "https://www.aljazeera.com/news/2026/5/14/iraqs-parliament-approves-new-ali-al-zaidi-government"}
     - {label: "Al Jazeera: al-Zaidi's cabinet completed", url: "https://www.aljazeera.com/news/2026/10/16/iraq-parliament-approves-al-zaidis-cabinet-amid-growing-economic-concerns"}
     - {label: "Al Jazeera: Why has Iraq devalued its currency?", url: "https://www.aljazeera.com/economy/2026/10/8/why-has-iraq-devalued-its-currency-and-why-are-some-mps-against-it"}
@@ -91,8 +92,29 @@ IRQ:
     - {label: "Anadolu: Iraq to hold national dialogue on constitutional dispute with Kurdish Regional Government", url: "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066"}
     - {label: "Al-Monitor (Reuters): Reformist Iraqi leader gains support of followers of influential cleric", url: "https://www.al-monitor.com/originals/2026/12/reformist-iraqi-leader-gains-support-followers-influential-cleric"}
   update: >-
-    US forces completed their withdrawal from Iraq on 30 September, and the government has given Iran-backed armed factions until mid-2027 to hand their weapons to the state. On 7 October the central bank devalued the dinar. On 17 October an explosion hit a Popular Mobilisation Forces base in Baghdad where Chinese-made air-defence missiles were stored. Iraqi sources blamed Israel, and Israeli media appeared to confirm a strike. On 26 October al-Zaidi dismissed intelligence chief Hamid al-Shatri, his chief of staff and 69 advisers in a shake-up of his team, as a dispute over the closure of the al-Sheeb crossing with Iran stirred protest in Maysan. On 20 November army and police units entered Kataib Hezbollah's stronghold of Jurf al-Sakhar for the first time in more than a decade, after al-Zaidi accused the militia of smuggling state oil; under a deal its brigades are to leave within a month, and the first battalion began withdrawing on 21 November. On 24 November al-Zaidi ordered federal authorities to take over all border crossings in the Kurdistan Region and the federal Oil Ministry to run oil fields under Kurdish security control in Kirkuk, Nineveh, Salahuddin and Diyala, after an oil smuggling inquiry. The Kurdistan Regional Government called the orders unconstitutional, but on 25 November the Federal Supreme Court ruled that Baghdad may deploy forces on all borders, including in the Kurdish region, and the country's top leaders called a national dialogue for 1 December. On 4 December tens of thousands of followers of cleric Moqtada al-Sadr filled Baghdad's Tahrir Square for prayers backing al-Zaidi's drive against corruption and oil smuggling and his push to disarm Iran-backed factions, and al-Zaidi said in a televised address that chaos would not overpower the state.
-  update_date: 2026-12-04
+    On 15 December Prime Minister Ali al-Zaidi ordered three Kataib Hezbollah brigades in the
+    Popular Mobilisation Forces disbanded after the group ignored a deadline to leave its stronghold
+    of Jurf al-Sakhar, his most direct challenge yet to an Iran-backed militia. US forces completed
+    their withdrawal from Iraq on 30 September, and the government has given Iran-backed armed
+    factions until mid-2027 to hand their weapons to the state. On 7 October the central bank
+    devalued the dinar. On 17 October an explosion hit a Popular Mobilisation Forces base in Baghdad
+    where Chinese-made air-defence missiles were stored. Iraqi sources blamed Israel, and Israeli
+    media appeared to confirm a strike. On 26 October al-Zaidi dismissed intelligence chief Hamid
+    al-Shatri, his chief of staff and 69 advisers in a shake-up of his team, as a dispute over the
+    closure of the al-Sheeb crossing with Iran stirred protest in Maysan. On 20 November army and
+    police units entered Kataib Hezbollah's stronghold of Jurf al-Sakhar for the first time in more
+    than a decade, after al-Zaidi accused the militia of smuggling state oil; under a deal its
+    brigades are to leave within a month, and the first battalion began withdrawing on 21 November.
+    On 24 November al-Zaidi ordered federal authorities to take over all border crossings in the
+    Kurdistan Region and the federal Oil Ministry to run oil fields under Kurdish security control
+    in Kirkuk, Nineveh, Salahuddin and Diyala, after an oil smuggling inquiry. The Kurdistan
+    Regional Government called the orders unconstitutional, but on 25 November the Federal Supreme
+    Court ruled that Baghdad may deploy forces on all borders, including in the Kurdish region, and
+    the country's top leaders called a national dialogue for 1 December. On 4 December tens of
+    thousands of followers of cleric Moqtada al-Sadr filled Baghdad's Tahrir Square for prayers
+    backing al-Zaidi's drive against corruption and oil smuggling and his push to disarm Iran-backed
+    factions, and al-Zaidi said in a televised address that chaos would not overpower the state.
+  update_date: "2026-12-16"
 
 ISR:
   pop: 10.0
@@ -367,17 +389,21 @@ TUR:
   society: >-
     Turkey is a major manufacturing and tourism economy and hosts the world's largest refugee population, mostly Syrians. High inflation since 2021 hit living standards. The PKK announced its dissolution in 2025 after a 40-year insurgency. Erdoğan's power has grown since a 2016 coup attempt, after which tens of thousands were purged.
   update: >-
-    Jailed Istanbul mayor Ekrem İmamoğlu was sentenced in September to two years in prison in a separate
-    insult case that carries a political ban. On 12 November the court in his main corruption trial,
-    which now has 436 defendants, freed eight of them, including his lawyer Mehmet Pehlivan, but kept
-    İmamoğlu and 37 others in custody; the next hearing is on 4 January 2027. In mid-November police
-    raided Sözcü TV and the authorities put it under a government-appointed trustee, the third such
-    takeover of an opposition broadcaster in a year, and on 22 November thousands marched in Istanbul
-    against the crackdown at a rally called by the opposition Yeni Parti. On 25 November Erdoğan
-    received Khalifa Haftar, the eastern Libyan commander Turkey fought against in 2019 and 2020, on
-    his first official visit to Turkey.
-  update_date: 2026-11-26
+    At the G20 on 15 December Trump said Turkey now fully qualifies to buy F-35 jets because it has
+    dealt with its Russian S-400 missiles; Washington must still certify that to Congress before any
+    sale. Jailed Istanbul mayor Ekrem İmamoğlu was sentenced in September to two years in prison in
+    a separate insult case that carries a political ban. On 12 November the court in his main
+    corruption trial, which now has 436 defendants, freed eight of them, including his lawyer Mehmet
+    Pehlivan, but kept İmamoğlu and 37 others in custody; the next hearing is on 4 January 2027. In
+    mid-November police raided Sözcü TV and the authorities put it under a government-appointed
+    trustee, the third such takeover of an opposition broadcaster in a year, and on 22 November
+    thousands marched in Istanbul against the crackdown at a rally called by the opposition Yeni
+    Parti. On 25 November Erdoğan received Khalifa Haftar, the eastern Libyan commander Turkey
+    fought against in 2019 and 2020, on his first official visit to Turkey.
+  update_date: "2026-12-16"
   sources_extra:
+    - {label: "Reuters: Trump tells Erdogan F-35s are set to go to Turkey", url: "https://www.reuters.com/world/middle-east/trump-tells-erdogan-f-35s-are-set-go-turkey-2026-12-15/"}
+    - {label: "Foreign Exchanges: World roundup, December 15 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"}
     - {label: "France 24 (AFP): Thousands rally in Istanbul against Turkey's crackdown on opposition and media", url: "https://www.france24.com/en/asia-pacific/20261123-istanbul-turkey-crackdown-opposition-media-turkey"}
     - {label: "Arab News (AFP): Eastern Libya leader Haftar visits Erdogan in Turkiye as ties thaw", url: "https://www.arabnews.com/middle-east/eastern-libya-leader-haftar-visits-erdogan-in-turkiye-as-ties-thaw-3014006"}
     - {label: "Turkish Minute: Turkish court frees Istanbul mayor's lawyer, 7 others in corruption trial", url: "https://turkishminute.com/2026/11/13/turkish-court-frees-istanbul-mayors-lawyer-7-others-in-corruption-trial/"}

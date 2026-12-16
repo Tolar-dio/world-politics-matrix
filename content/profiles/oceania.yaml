@@ -267,13 +267,19 @@ TON:
   society: >-
     Remittances from Tongans abroad provide a large share of income. The 2022 Hunga Tonga eruption, the most powerful in a century, and tsunami cut the country off for weeks. Nine of parliament's seats are reserved for nobles. Debt to China for reconstruction loans is a concern.
   baseline: >-
-    After the November 2025 election, the Legislative Assembly chose Lord Fakafānua, a noble and former speaker, as prime minister in December 2025, replacing ʻAisake Eke.
+    After the November 2025 election, the Legislative Assembly chose Lord Fakafānua, a noble and
+    former speaker, as prime minister in December 2025, replacing ʻAisake Eke. In December 2026 the
+    country is under a state of emergency over a drought linked to El Niño: the government is
+    shipping food and water to the outer islands and requires permits for large gatherings to save
+    supplies.
   leaders: {state: "King Tupou VI, since 2012", gov: "Prime Minister Lord Fakafānua, since December 2025"}
   power: >-
     A constitutional monarchy. The Legislative Assembly, with 17 seats elected by commoners and 9 by
     nobles, elects the prime minister; the king keeps significant powers.
   story: steady
   sources:
+    - {label: "Matangi Tonga: Government restricts mass celebrations as prolonged drought worsens", url: "https://matangitonga.to/2026/12/14/gov-t-restricts-mass-celebrations-prolonged-drought-impacts-food-and-water-security"}
+    - {label: "Tonga Independent: PM clears minister (11 December press conference on the state of emergency)", url: "https://tongaindependent.com/pm-clears-minister-but-questions-over-drivers-allowance-remain/"}
     - {label: "Wikipedia: Prime Minister of Tonga", url: "https://en.wikipedia.org/wiki/Prime_Minister_of_Tonga"}
 
 TUV:

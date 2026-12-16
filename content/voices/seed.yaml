@@ -181,3 +181,19 @@ GEO:
     - {date: "2026-12-14", who: "OC Media", text: "Reported the collapse of the opposition alliance after little more than nine months, following internal disputes and under growing pressure from the state.", source: "OC Media", url: "https://oc-media.org/georgian-opposition-alliance-collapses-amid-government-bid-to-ban-opposition-parties/"}
   abroad:
     - {date: "2026-11-29", who: "RFE/RL", text: "Led with tens of thousands marching in Tbilisi on the second anniversary of the protests, under the threat of a ban on the opposition.", source: "RFE/RL", url: "https://www.rferl.org/a/georgia-tbilisi-pro-eu-rally-opposition-ban/33907919.html"}
+
+TUN:
+  press:
+    - {date: "2026-12-15", who: "Mounia Bouali, lawyer for Rached Ghannouchi", text: "Said the rulings “add to the rest of the sentences aimed at persecuting the opposition”.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi"}
+  abroad:
+    - {date: "2026-12-12", who: "Al Jazeera", text: "Covered marches in four regions that revived the slogans of the 2010-11 revolution.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue"}
+
+KEN:
+  leader:
+    - {date: "2026-12-11", who: "William Ruto, president, campaigning in Kiambu", text: "“Mr Rigathi Gachagua, I am not your enemy. Your enemy is in the mirror.”", source: "The Star (Kenya)", url: "https://www.the-star.co.ke/news/2026-12-12-ruto-fights-for-mt-kenya-pie-as-uhuru-gachagua-reunite"}
+  press:
+    - {date: "2026-12-12", who: "The Star", text: "Led with Ruto's battle to win back Mount Kenya as Uhuru Kenyatta and Gachagua close ranks.", source: "The Star (Kenya)", url: "https://www.the-star.co.ke/news/2026-12-12-ruto-fights-for-mt-kenya-pie-as-uhuru-gachagua-reunite"}
+
+LKA:
+  press:
+    - {date: "2026-12-16", who: "The Island", text: "Reported ITAK's “collective decision” to vote against the 2027 budget, its first vote against an NPP budget at third reading, over unfulfilled promises to Tamils.", source: "The Island", url: "https://island.lk/cabinet-spokesman-denies-reaching-understanding-with-archchunas-successor/"}

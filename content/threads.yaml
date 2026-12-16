@@ -61,9 +61,10 @@ threads:
       refineries and Baltic ports. Every strike is also a message to the negotiators, and the talks now reach into
       US-China-Russia summitry.
     watch: >-
-      Whether the 15 to 16 December prisoner exchange is completed, whether the three holiday truces (24
-      to 26 December, 31 December to 2 January, 6 to 8 January) hold and can be extended, and whether
-      Putin's new conditions sink Washington's hope of a deal by early January.
+      Whether the second stage of the prisoner exchange completes all 1,702 from each side, whether
+      the three holiday truces (24 to 26 December, 31 December to 2 January, 6 to 8 January) hold
+      and can be extended, and whether Putin's demands over Kyiv's legitimacy ease after Zelensky's
+      offer to step aside.
     links:
       - {from: USA, to: RUS, label: "Witkoff and Kushner carry US proposals to Putin"}
       - {from: USA, to: UKR, label: "US mediates and sells Patriot missiles to Kyiv"}
@@ -87,6 +88,7 @@ threads:
       - {date: "2026-11-20", text: "European security advisers weigh Putin's invitation to Moscow as the Kremlin restates its prewar demands on NATO.", news: "2026-11-20 European security advisers weigh"}
       - {date: "2026-12-11", text: "Trump says Putin has agreed to holiday truces and a 3,404-person prisoner swap is set, as Russian strikes on Zaporizhzhia buses kill 25.", news: "2026-12-11 Trump says Putin has agreed"}
       - {date: "2026-12-14", text: "Russia adds a Christmas truce, making three holiday ceasefires both sides say they will observe.", news: "2026-12-14 Russia adds a Christmas truce"}
+      - {date: "2026-12-15", text: "Zelensky says he would step aside if the war ends, as the war's largest prisoner swap begins and missiles kill seven in Kyiv.", news: "2026-12-15 Zelensky tells Reuters he is ready"}
 
   - id: gulf-realignment
     title: "The Gulf rearms and realigns"
@@ -98,8 +100,9 @@ threads:
       Pakistan and Turkey, Egyptian promises of support and British jets. These deals tie Pakistan's army and
       Turkey's arms industry to Gulf wars, and they could outlast this crisis.
     watch: >-
-      Whether the Houthis carry out their threat to hit Jeddah and other Saudi Red Sea ports after the coalition's
-      strike on Hodeidah, whether their offensive through Lahj reaches Aden, and whether Pakistan or Egypt send forces.
+      Whether Saudi Arabia confirms damage from the Houthi strikes claimed on Riyadh and Jeddah
+      port, whether the Houthi offensive through Lahj reaches Aden, and whether Pakistan or Egypt
+      send forces.
     links:
       - {from: YEM, to: SAU, label: "Houthi missiles and drones on Saudi cities; Saudi air strikes on Yemen"}
       - {from: SAU, to: PAK, label: "Mecca defence pact"}

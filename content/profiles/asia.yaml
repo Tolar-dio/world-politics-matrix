@@ -109,6 +109,16 @@ KHM:
     Angkor Wat, the largest religious monument in the world, appears on the flag and anchors Khmer identity. Apsara dance, nearly wiped out under the Khmer Rouge, was rebuilt by surviving dancers. Water festivals and Pchum Ben, when families honour ancestors at pagodas, are central to the year. Cambodian rock of the 1960s is rediscovered by new generations.
   society: >-
     The Khmer Rouge killed about a quarter of the population between 1975 and 1979, and its legacy still shapes society. Garment exports, tourism and Chinese investment drive growth. Online scam compounds, many tied to Chinese crime groups and holding trafficked workers, became a major industry and a diplomatic liability. The opposition has been dissolved and critics jailed.
+  update: >-
+    Cambodia and Thailand have agreed to resume direct talks on their maritime dispute without the
+    compulsory arbitration Phnom Penh had sought, Thailand's prime minister said on 12 December
+    after meeting Hun Manet in Hanoi. Border crossings remain largely closed and ambassadors have
+    not returned. Hun Manet says a crackdown has broken up the big scam compounds, though he admits
+    smaller operations survive.
+  update_date: "2026-12-16"
+  sources_extra:
+    - {label: "Thai PBS World: Thailand and Cambodia agree to resume bilateral talks without compulsory arbitration", url: "https://www.thaipbsworld.com/world/574130"}
+    - {label: "Cambodianess: PM urges South Korea to lift travel advisories after online scam crackdown", url: "https://cambodianess.com/article/pm-urges-south-korea-to-lift-travel-advisories-for-cambodia-after-online-scam-crackdown"}
 
 CHN:
   pop: 1416
@@ -404,9 +414,17 @@ PRK:
   society: >-
     North Korea is one of the world's most closed and repressive states, with political prison camps holding tens of thousands. Chronic food shortages persist. Its nuclear and missile programmes have advanced despite sanctions. Thousands of soldiers fought for Russia in Kursk, and the alliance has brought oil, food and technology.
   update: >-
-    Kim Jong Un left Pyongyang by armoured train on 30 November and arrived in Beijing on 1 December for his first state visit to China, at Xi Jinping's invitation, accompanied by his wife Ri Sol Ju, Foreign Minister Choe Son Hui and aide Jo Yong Won; he is expected to stay until 3 December. Kim and Xi have held seven summits since 2018. The trip follows a burst of weapons tests in October and November and comes as Donald Trump seeks a meeting Kim has not taken up and as Pyongyang deepens military ties with Russia.
-  update_date: 2026-12-01
+    On 15 December state media said the North will revise its nuclear buildup goals at a year-end
+    party meeting and named Japan as an important target. Kim Jong Un left Pyongyang by armoured
+    train on 30 November and arrived in Beijing on 1 December for his first state visit to China, at
+    Xi Jinping's invitation, accompanied by his wife Ri Sol Ju, Foreign Minister Choe Son Hui and
+    aide Jo Yong Won; he is expected to stay until 3 December. Kim and Xi have held seven summits
+    since 2018. The trip follows a burst of weapons tests in October and November and comes as
+    Donald Trump seeks a meeting Kim has not taken up and as Pyongyang deepens military ties with
+    Russia.
+  update_date: "2026-12-16"
   sources_extra:
+    - {label: "The Star (Reuters): North Korea to revise nuclear buildup plans, names Japan as target", url: "https://www.thestar.com.my/news/world/2026/12/15/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target"}
     - {label: "The Guardian: Kim Jong-un arrives in Beijing on armoured train for first state visit to China", url: "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"}
     - {label: "NPR (AP): China's Xi Jinping to host North Korea's Kim Jong Un in state visit", url: "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"}
     - {label: "Reuters: North Korea's Kim to make state visit to China as ties deepen", url: "https://www.reuters.com/world/china/north-koreas-kim-jong-un-visit-china-xis-invitation-2026-11-30/"}
@@ -524,6 +542,15 @@ LKA:
     Sri Lanka's Sinhalese Buddhist majority and Tamil Hindu minority have rich, distinct traditions. Kandy's Esala Perahera, a procession of elephants carrying the Buddha's tooth relic, is one of Asia's great festivals. Cricket is a passion, especially since the 1996 World Cup win. Rice and curry, hoppers and Ceylon tea are daily staples.
   society: >-
     A 26-year civil war with Tamil Tiger separatists ended in 2009 with mass civilian deaths. In 2022 an economic collapse and shortages brought down President Gotabaya Rajapaksa. Anura Kumara Dissanayake's leftist National People's Power won the presidency and a large parliamentary majority in 2024, promising to end corruption.
+  update: >-
+    Parliament passed the 2027 budget on 14 December by 160 votes to 61, the third budget of
+    President Anura Kumara Dissanayake's National People's Power government. The main Tamil party,
+    ITAK, voted against an NPP budget at its final reading for the first time, citing unfulfilled
+    promises to Tamils, and its supporters have protested against a planned anti-terrorism law.
+  update_date: "2026-12-16"
+  sources_extra:
+    - {label: "Newswire: Speaker endorses 2027 budget, making it law", url: "https://www.newswire.lk/2026/12/14/speaker-endorses-2027-budget-making-it-law"}
+    - {label: "The Island: ITAK explains why it voted against NPP's 2027 budget", url: "https://island.lk/cabinet-spokesman-denies-reaching-understanding-with-archchunas-successor/"}
 
 TWN:
   pop: 23.3

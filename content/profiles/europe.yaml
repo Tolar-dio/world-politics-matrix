@@ -1150,18 +1150,23 @@ UKR:
   society: >-
     Russia's full-scale invasion has killed tens of thousands of civilians and soldiers, displaced millions and occupied about a fifth of the country. Ukraine has become a world leader in drone warfare. The economy depends on Western aid. Corruption scandals, including one in the energy sector in 2025, remain sensitive.
   update: >-
-    Ukraine and Russia both say they will observe three holiday truces, from 24 to 26 December, 31
-    December to 2 January and 6 to 8 January, and the war's largest prisoner exchange, 1,702 from each
-    side according to Trump, is due in Belarus on 15 and 16 December. US-mediated talks in Abu Dhabi in
-    November produced a large prisoner exchange but no ceasefire, and Putin rejected an energy and Black
-    Sea truce after Ukrainian strikes on 17 and 19 November destroyed a section of the Crimean Bridge.
-    On 29 November Zelensky told Al Jazeera Ukraine is ready for a ceasefire on the current front line,
-    calling it 'a very big compromise'; Moscow still demands the rest of Donbas first. Both sides are
-    escalating long-range strikes, with Russia hitting the power grid as winter starts. On 28 November
-    Zelensky ordered a ban on reporting infrastructure damage and repairs, and Ukrainska Pravda accused
-    his ally Davyd Arakhamia and the SBU of pressuring its journalists.
-  update_date: "2026-12-15"
+    Russia and Ukraine each freed 500 prisoners in Belarus on 15 December in the first stage of the
+    war's largest exchange, meant to cover 1,702 from each side, while Russian missiles killed seven
+    people in Kyiv that evening. Zelensky told Reuters the same day he would step aside and not seek
+    re-election if the war ends with security guarantees. Both countries say they will observe three
+    holiday truces, from 24 to 26 December, 31 December to 2 January and 6 to 8 January. US-mediated
+    talks in Abu Dhabi in November agreed the exchange but no ceasefire, and Putin rejected an
+    energy and Black Sea truce after Ukrainian strikes on 17 and 19 November destroyed a section of
+    the Crimean Bridge. On 29 November Zelensky told Al Jazeera Ukraine is ready for a ceasefire on
+    the current front line, calling it 'a very big compromise'; Moscow still demands the rest of
+    Donbas first. Russia is hitting the power grid as winter starts. On 28 November Zelensky ordered
+    a ban on reporting infrastructure damage and repairs, and Ukrainska Pravda accused his ally
+    Davyd Arakhamia and the SBU of pressuring its journalists.
+  update_date: "2026-12-16"
   sources_extra:
+    - {label: "Anadolu: Russia-Ukraine prisoner exchange enters 2nd day in Belarus", url: "https://mobile.aa.com.tr/en/russia-ukraine-war/russia-ukraine-prisoner-exchange-enters-2nd-day-in-belarus/4160954"}
+    - {label: "Reuters: Zelenskiy says he is ready to step aside if Russia stops war", url: "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"}
+    - {label: "Kyiv Independent: Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway", url: "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"}
     - {label: "Kyiv Independent: Ukraine ready for ceasefire along current front line, Zelensky says", url: "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"}
     - {label: "France 24 (AP): Russia continues to hammer Ukraine with deadly strikes", url: "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"}
     - {label: "Kyiv Independent: Leading Ukrainian media outlet accuses top Zelensky ally, security service of pressure", url: "https://kyivindependent.com/leading-ukrainian-media-outlet-accuses-top-zelensky-ally-security-service-of-pressure/"}
