@@ -30,24 +30,18 @@ FJI:
   system: parliamentary
   story: unrest
   snapshot: >-
-    Sitiveni Rabuka's bid to replace the 2013 constitution split his coalition and forced him to drop
-    immunity for coup makers before a final vote, with an election due by February 2027.
+    Parliament passed Sitiveni Rabuka's bill to rewrite the 2013 constitution by the bare minimum of votes, and voters will decide on it in Fiji's first national referendum, planned for election day by February 2027.
   tags: [Former coup leader, Indigenous and Indo-Fijian, Rugby sevens, Tourism]
   culture: >-
     Fiji's iTaukei Indigenous majority and Indo-Fijian community, descended from indentured sugar workers, each keep distinct traditions, from kava ceremonies to Diwali. Rugby sevens is a national obsession; Fiji's Olympic golds in 2016 and 2020 were the country's first medals. Village life, chiefly systems and church on Sunday shape society.
   society: >-
     Tourism and sugar drive the economy. Tensions between iTaukei and Indo-Fijians led to four coups between 1987 and 2006, the first led by Rabuka himself. Climate change has forced several villages to relocate. Drug trafficking through the Pacific has fuelled a surge in methamphetamine use and HIV.
   update: >-
-    On 14 December Prime Minister Sitiveni Rabuka tabled a revised version of the bill that would
-    replace most of the 2013 constitution. It drops the proposed immunity provisions for past coup
-    makers and adds safeguards against overthrowing an elected government. SODELPA, a coalition partner
-    that had objected, now backs it; the National Federation Party still opposes it. The bill needs 36
-    votes at its third reading during the sitting of 14 to 18 December. If it passes it goes to Fiji's
-    first national referendum, which Rabuka has said would be held with the general election, due by 6
-    February 2027. If it fails it dies with this parliament. Military commander Jone Kalouniwai had told
-    parliament the armed forces do not want immunity.
-  update_date: "2026-12-15"
+    On 17 December parliament passed the bill that would replace most of the 2013 constitution by 35 votes to 17, exactly two-thirds of the 52 members present. Two members of the National Federation Party, which opposed the bill, voted for it. The final text drops immunity for past coup makers and says no immunity can be granted for overthrowing a government. It now goes to Fiji's first national referendum, which needs more than half of those voting, and which Prime Minister Sitiveni Rabuka has said will be held on the same day as the general election, due by 6 February 2027.
+  update_date: "2026-12-17"
   sources_extra:
+    - {label: "FBC News: Constitution Bill passes as Fiji moves towards referendum", url: "https://www.fbcnews.com.fj/news/constitution-bill-passes-as-fiji-moves-towards-referendum/"}
+    - {label: "Fijivillage: Parliament passes Constitution Bill after support from Tikoduadua and Kiran", url: "https://www.fijivillage.com/feature/parliament-passes-constitution-bill-after-support-from-tikoduadua-and-kiran-36e013"}
     - {label: "RNZ (via Scoop): Fiji PM Rabuka delays vote on Constitution Bill after mounting pressure", url: "https://www.scoop.co.nz/stories/WO2611/S00009/fiji-pm-rabuka-delays-vote-on-constitution-bill-after-mounting-pressure.htm"}
     - {label: "Fiji Sun: Constitution Bill report delayed, vote set for December", url: "https://fijisun.com.fj/news/nation/constitution-bill-report-delayed-vote-set-for-december"}
     - {label: "RNZ (via Scoop): Fiji military chief urges accountability to the people amid coup immunity debate", url: "https://www.scoop.co.nz/stories/WO2611/S00015/fiji-military-chief-urges-accountability-to-the-people-amid-coup-immunity-debate.htm"}
@@ -151,9 +145,10 @@ NZL:
   society: >-
     Dairy, meat and wine exports and tourism drive the economy. The Treaty of Waitangi, signed in 1840 between the Crown and Māori chiefs, shapes law and politics; a 2024 bill to redefine it sparked a huge hīkoi protest march. Housing is expensive, and many young people move to Australia.
   update: >-
-    Official results released on 27 November erased the coalition's majority: National won 40 seats (two fewer than on election night), ACT 13 and New Zealand First 12, a total of 65 in a 130-seat parliament, one short of the 66 needed. Labour has 36, the Greens 17, Te Pāti Māori 5 and the new centrist Opportunity Party, led by Qiulae Wong, 7, so a left-wing government is impossible even with Opportunity. Luxon, who ruled out Opportunity before the vote, now says he is confident of a deal and that talks could take time; Wong says she will talk to National first, has five policy bottom lines including tougher competition law, lobbying limits and an end to bottom trawling, and refuses to serve in a government with Winston Peters as foreign minister. If no agreement is reached, a fresh election is possible. Recount applications are due within three working days. On 6 December Luxon, now caretaker prime minister, said he would also be acting finance minister from 9 December while coalition talks continue, and that he would 'love to have a deal done by Christmas', though 'it takes four to tango'.
-  update_date: "2026-12-07"
+    Official results released on 27 November erased the coalition's majority: National won 40 seats (two fewer than on election night), ACT 13 and New Zealand First 12, a total of 65 in a 130-seat parliament, one short of the 66 needed. Labour has 36, the Greens 17, Te Pāti Māori 5 and the new centrist Opportunity Party, led by Qiulae Wong, 7, so a left-wing government is impossible even with Opportunity. Luxon, who ruled out Opportunity before the vote, now says he is confident of a deal and that talks could take time; Wong says she will talk to National first, has five policy bottom lines including tougher competition law, lobbying limits and an end to bottom trawling, and refuses to serve in a government with Winston Peters as foreign minister. If no agreement is reached, a fresh election is possible. On 6 December Luxon, now caretaker prime minister, said he would also be acting finance minister from 9 December while coalition talks continue, and that he would 'love to have a deal done by Christmas', though 'it takes four to tango'. By 16 December National was still negotiating separate deals with the three parties, and Wong said she had not yet spoken to New Zealand First.
+  update_date: "2026-12-17"
   sources_extra:
+    - {label: "1News: 'No, we haven't', Opportunity yet to talk to NZ First in coalition talks", url: "https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/"}
     - {label: "Reuters: New Zealand acting Prime Minister Luxon to be acting finance minister (6 Dec 2026)", url: "https://www.reuters.com/world/asia-pacific/new-zealand-acting-prime-minister-luxon-be-acting-finance-minister-2026-12-06/"}
     - {label: "interest.co.nz: Luxon wants a deal done by Christmas", url: "https://www.interest.co.nz/public-policy/141414/christopher-luxon-says-he-would-love-have-deal-done-christmas-appoints-himself"}
     - {label: "Electoral Commission: 2026 General Election official results", url: "https://elections.nz/media-and-news/2026/2026-general-election-official-results"}

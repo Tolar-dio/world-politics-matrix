@@ -195,7 +195,7 @@ PSE:
 PHL:
   eat: ["Adobo, meat braised in vinegar and soy", "Sinigang, sour tamarind soup", "Lechon, whole roast pig, for fiestas"]
   listen: ["OPM, Original Pilipino Music", "Karaoke, everywhere", "P-pop groups like SB19"]
-  argue: ["The Marcos-Duterte feud and Sara Duterte's trial", "Flood-control corruption", "China in the South China Sea"]
+  argue: ["The Marcos-Duterte feud and Sara Duterte's removal from office", "Flood-control corruption", "China in the South China Sea"]
   say: {lang: fil, name: Filipino, phrases: [["Kumusta?", "How are you?", "koo-MOOS-ta"], ["Salamat", "Thank you", "sa-LA-mat"]]}
 
 QAT:

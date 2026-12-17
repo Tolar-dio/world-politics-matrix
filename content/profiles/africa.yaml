@@ -47,14 +47,7 @@ AGO:
   society: >-
     Oil makes up most exports, but wealth has been concentrated in a small elite; the daughter of former president José Eduardo dos Santos was once Africa's richest woman. Around half the population is under 16. Many Luandans live in informal settlements without reliable water. The US-backed Lobito rail corridor to the Congo and Zambia copper belt is the government's big bet on diversification.
   baseline: >-
-    João Lourenço, president since 2017, won a second term in 2022 in the closest election in
-    Angola's history, with the opposition UNITA taking the capital. Fuel subsidy cuts in July 2025
-    set off deadly protests and riots in Luanda. With Lourenço barred from running again in 2027,
-    2026 has been dominated by the MPLA's succession question: the president has dropped hints
-    without naming an heir, and critics accuse the courts of sidelining would-be rivals. He is the
-    only candidate to stay MPLA leader at the party congress on 9 and 10 December, which leaves the
-    choice of its 2027 presidential candidate open. The US-
-    backed Lobito rail corridor to the Congo and Zambia copper belt is his flagship project.
+    João Lourenço, president since 2017, won a second term in 2022 in the closest election in Angola's history, with the opposition UNITA taking the capital. Fuel subsidy cuts in July 2025 set off deadly protests and riots in Luanda. He cannot run again in 2027. On 10 December 2026 an MPLA congress re-elected him as party leader and named Interior Minister Manuel Homem, seen as his protégé, as its candidate for the election due by August 2027. The US-backed Lobito rail corridor to the Congo and Zambia copper belt is his flagship project.
   leaders: {state: "President João Lourenço, since 2017", gov: "The president heads the government"}
   power: >-
     A presidential republic in which the head of the winning party list in the National Assembly
@@ -62,6 +55,7 @@ AGO:
     The MPLA has ruled since independence in 1975.
   story: steady
   sources:
+    - {label: "Business Day (Reuters): Angola's ruling MPLA selects interior minister for 2027 presidential election", url: "https://www.businessday.co.za/world/africa/2026-12-10-angolas-ruling-mpla-selects-interior-minister-for-2027-presidential-election/"}
     - {label: "Africa Monitoring: Angola's Lourenço set to retain MPLA leadership unopposed (12 Nov 2026)", url: "https://africamonitoring.com/news/politics/991"}
     - {label: "Africa.com: Lourenço teases succession plans", url: "https://africa.com/top-10-news/angolas-president-teases-succession-plans-ahead-of-2027-exit"}
     - {label: "The EastAfrican: succession debate", url: "https://www.theeastafrican.co.ke/tea/news/southern-africa/angola-louren%C3%A7o-keeps-people-guessing-succession-debate-5152698"}
@@ -156,8 +150,8 @@ BDI:
     lakeside city of Uvira in December 2025, hundreds of Burundian soldiers were reported captured
     and refugees crossed the border. Burundi accuses Rwanda of planning to attack it; Rwanda denies
     it. Ndayishimiye is running for a second term in the presidential election set for 3 May 2027,
-    and on 27 November 2026 the electoral commission rejected the candidacy of his main rival,
-    Agathon Rwasa.
+    and his main rival, Agathon Rwasa, is off the ballot: the electoral commission rejected him on
+    27 November 2026 and the Constitutional Court turned down his appeal on 1 December.
   leaders: {state: "President Évariste Ndayishimiye, since 2020", gov: "Prime Minister Nestor Ntahontuye, since August 2025"}
   power: >-
     A presidential republic. The president is directly elected for seven years and appoints a prime
@@ -165,6 +159,7 @@ BDI:
     the army.
   story: war
   sources:
+    - {label: "The Rio Times: Burundi court bars opposition veteran", url: "https://www.riotimesonline.com/burundi-constitutional-court-rejects-rwasa-appeal"}
     - {label: "Bloomberg: Burundi blocks election bid by incumbent president's main rival (27 Nov 2026)", url: "https://www.bloomberg.com/news/articles/2026-11-27/burundi-blocks-election-bid-by-incumbent-president-s-main-rival"}
     - {label: "Anadolu: Burundi's president seeks nomination ahead of 2027 election (13 Nov 2026)", url: "https://www.aa.com.tr/en/africa/burundi-s-president-seeks-nomination-ahead-of-2027-election/4124678"}
     - {label: "The EastAfrican: M23's capture of Uvira", url: "https://theeastafrican.co.ke/tea/news/east-africa/regional-conflict-m23-s-capture-of-uvira-makes-burundi-fidget-5296732"}

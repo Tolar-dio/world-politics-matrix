@@ -1,5 +1,199 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-17'
+  countries: [PHL]
+  category: political
+  headline: "Philippine Senate convicts Vice President Sara Duterte, removing her from office and barring her from public office for life"
+  summary: "Fifteen of the 20 eligible senators voted on 17 December to convict Duterte over unexplained wealth and false asset declarations, one more than the 14 needed; four voted to acquit and Alan Peter Cayetano called for a mistrial. She had announced a run for president in 2028. President Ferdinand Marcos Jr. said he would nominate a successor from Congress within days, and both chambers must approve the choice. It is the first conviction of a Philippine vice president, and it is not a criminal verdict."
+  sources:
+  - {label: "Philstar: Sara Duterte convicted, removed from office in historic impeachment vote", url: "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"}
+  - {label: "Cebu Daily News (Inquirer): Sara Duterte convicted, 15 senator-judges vote 'guilty' in impeachment trial", url: "https://cebudailynews.inquirer.net/795187/sara-duterte-convicted-15-senator-judges-vote-guilty-in-impeachment-trial"}
+  - {label: "Inquirer: Marcos welcomes Duterte conviction, to name successor soon", url: "https://newsinfo.inquirer.net/2359594/marcos-welcomes-duterte-conviction-to-name-successor-soon"}
+  confidence: confirmed
+- date: '2026-12-17'
+  countries: [FJI]
+  category: political
+  headline: "Fiji's parliament passes a bill to rewrite the constitution, sending it to the country's first national referendum"
+  summary: "The bill passed its third reading on 17 December by 35 votes to 17, exactly the two-thirds needed of the 52 members present. Two National Federation Party members broke ranks to back it. MPs also agreed without opposition to a clause ruling out immunity for coups. Prime Minister Sitiveni Rabuka has said the referendum will be held on the same day as the general election, due by early February. Opposition MPs walked out earlier over the Speaker's handling of the debate, then returned to vote against."
+  sources:
+  - {label: "FBC News: Constitution Bill passes as Fiji moves towards referendum", url: "https://www.fbcnews.com.fj/news/constitution-bill-passes-as-fiji-moves-towards-referendum/"}
+  - {label: "Fijivillage: Parliament passes Constitution Bill after support from Tikoduadua and Kiran", url: "https://www.fijivillage.com/feature/parliament-passes-constitution-bill-after-support-from-tikoduadua-and-kiran-36e013"}
+  confidence: confirmed
+- date: '2026-12-17'
+  countries: [GBR]
+  category: political
+  headline: "Burnham publishes a 10-year plan to reshape Britain with a bigger role for the state"
+  summary: "Prime Minister Andy Burnham set out his 'Plan for Britain' on 17 December, promising affordable housing and more power for local communities. He compared its ambition to the creation of the welfare state and to Margaret Thatcher's free-market reforms. Burnham took over from Keir Starmer in July without a general election, so the plan depends on Labour winning the next one, due by mid-2029."
+  sources:
+  - {label: "Sowetan (Reuters): UK's Burnham unveils 10-year plan to reshape Britain, bring back 'hope'", url: "https://www.sowetan.co.za/news/world/2026-12-17-uks-burnham-unveils-10-year-plan-to-reshape-britain-bring-back-hope/"}
+  confidence: confirmed
+- date: '2026-12-16'
+  countries: [UKR, RUS, BLR, USA]
+  category: humanitarian
+  conflict: russia-ukraine-war
+  headline: "Russia and Ukraine complete the largest prisoner exchange of the war, with 1,002 freed on each side, and plan another"
+  summary: "Each side released 502 people in Belarus on 16 December after 500 the day before, Russia's Defence Ministry and Ukrainian negotiator Davyd Arakhamia said. That narrowly beats the previous record of 1,000 each in May 2025, but is short of the 1,702 each that Trump had announced. Arakhamia said the sides had provisionally agreed to swap about 700 more each before the end of the year, which would make up the difference."
+  sources:
+  - {label: "Meduza: Russia and Ukraine complete largest prisoner exchange of the war", url: "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war"}
+  - {label: "Yahoo News (Ukrainska Pravda): Second stage of prisoner swap nearing completion, third expected by end of year", url: "https://www.yahoo.com/news/world/articles/second-stage-prisoner-swap-nearing-124900088.html"}
+  confidence: confirmed
+  thread: ukraine-talks
+  good: true
+- date: '2026-12-16'
+  countries: [ISR, SYR, NPL]
+  category: military
+  conflict: israel-syria-southern-zone
+  headline: "Israeli artillery shell kills four Nepalese UN peacekeepers in southern Syria, in what Israel calls a mistake"
+  summary: "The shell hit a position of the UN observer force UNDOF near Mount Hermon on 16 December, killing four and wounding at least 10. Israel's army said a reserve battery's shell strayed from its target, apologised and opened an inquiry, and Prime Minister Gadi Eisenkot expressed deep regret. Nepal called it a 'heinous attack' and Syria demanded that Israel withdraw from the zone it has held since December 2024. It is an early test of the new government's effort to repair relations abroad."
+  sources:
+  - {label: "Al-Monitor: Israeli shelling kills 4 UN peacekeepers in Syria, wounds 10", url: "https://www.al-monitor.com/originals/2026/12/israeli-shelling-kills-4-un-peacekeepers-syria-wounds-10"}
+  - {label: "Jerusalem Post: IDF shell mistakenly strikes UN outpost on Mount Hermon in Syria, killing four", url: "https://www.jpost.com/middle-east/article-918425"}
+  - {label: "The Business Standard: Four Nepalese UN peacekeepers killed in Israeli artillery strike in Syria", url: "https://www.tbsnews.net/worldbiz/middle-east/four-nepalese-un-peacekeepers-killed-israeli-artillery-strike-syria-1635486"}
+  confidence: confirmed
+  thread: israel-after-netanyahu
+- date: '2026-12-16'
+  countries: [IRN, IRQ, SAU, ARE, USA]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Attacks on tankers spread from Hormuz to the northern Gulf and the Fujairah anchorage as Iran declares a 'new phase' of control"
+  summary: "On 16 December the British maritime agency UKMTO reported a tanker set on fire by a projectile 96 nautical miles east of Ras Al Khafji, Saudi Arabia, and debris from projectiles landing on ships at anchor off Fujairah. Two more tankers were attacked near Basra in Iraq. Iran's Revolutionary Guards said four tankers were ablaze in the strait, two after hitting mines, which Reuters could not verify. The Financial Times counted at least nine ships attacked in four days, and Brent crude closed 3.6% higher at $86.18."
+  sources:
+  - {label: "Straits Times (Reuters): Iran says oil tankers on fire in Hormuz, announces new 'phase of management'", url: "https://www.straitstimes.com/world/middle-east/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management"}
+  - {label: "Arab News: Vessels at UAE's Fujairah anchorage hit by falling debris, UK military reports", url: "https://www.arabnews.com/middle-east/vessels-at-uaes-fujairah-anchorage-hit-by-falling-debris-uk-military-reports-3016743"}
+  - {label: "UKMTO: Warning 248-26, attack east of Ras Al Khafji", url: "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_248_26-1.pdf?rev=c83dd6f856234a1f8f9a69aed9786dc9"}
+  - {label: "Seoul Economic Daily (citing the Financial Times): Iran steps up Hormuz attacks, hitting at least 9 ships in four days", url: "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"}
+  confidence: confirmed
+  thread: hormuz-shock
+- date: '2026-12-16'
+  countries: [DJI, YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "A tanker is sunk by a projectile off Djibouti, with crew missing and the Houthis suspected"
+  summary: "The Dominica-flagged tanker Lilac went down about 33 nautical miles northeast of Djibouti on 16 December, UKMTO said, reporting multiple casualties. A passing yacht picked up 19 people. Djibouti's presidency counted 26 people aboard, which leaves seven missing; the security firm Vanguard Tech counted four missing crew and called the Houthis the likely attackers. No one has claimed it. Lloyd's List linked the ship's operator to Saudi Arabia's Bakri Group. The site lies near the Bab al-Mandab strait, the other end of the Red Sea route that Gulf oil uses to avoid Hormuz."
+  sources:
+  - {label: "Free Malaysia Today (AFP): Tanker sinks off Djibouti in 'likely' Houthi attack", url: "https://www.freemalaysiatoday.com/category/world/2026/12/17/tanker-sinks-off-djibouti-in-likely-houthi-attack"}
+  - {label: "Baird Maritime: Tanker sinks with multiple casualties after projectile strike off Djibouti", url: "https://www.bairdmaritime.com/security/incidents/acts-of-war/lilac-tanker-sinks-off-djibouti"}
+  - {label: "gCaptain: Tanker sinks after attack off Djibouti, multiple casualties reported", url: "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"}
+  confidence: confirmed
+  thread: gulf-realignment
+- date: '2026-12-16'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Air strike on Bedouin tents in Yemen's Ibb province kills at least 13, Houthi-run health authorities say"
+  summary: "The Houthi-run health department blamed Saudi Arabia for the strike at Bayt al-Haydari on 16 December and said eight children were among the 13 dead; it later raised the toll to 15. A Yemeni military source told Xinhua that air strikes had hit Houthi sites in Ibb and that displaced families were also affected. Saudi Arabia had not responded. The toll has not been independently verified."
+  sources:
+  - {label: "Xinhua: Death toll from reported airstrike on central Yemen rises to 13", url: "https://english.news.cn/20261216/b69587b655044c6fa549adec88242a6c/c.html"}
+  - {label: "Yemen Press Agency (Houthi-run): Dozens killed, injured in Saudi airstrikes across Ibb, Taiz, Saada", url: "https://en.ypagency.net/413996"}
+  confidence: reported
+- date: '2026-12-16'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian strikes kill three in Kharkiv, a day after attacks killed 15 across Ukraine, as a gunpowder plant is reported hit in Perm"
+  summary: "Missiles and drones struck Kharkiv through the day on 16 December; a third body was pulled from the rubble the next morning, and a man was found alive after 21 hours. In the day before that, officials had counted 15 dead and 58 injured nationwide, including the seven killed in Kyiv and three members of one family in Kropyvnytskyi. Ukrainian missiles set fire to the Perm gunpowder plant, according to monitoring channels; the regional governor confirmed damage to an industrial site and five people needing medical help."
+  sources:
+  - {label: "Kyiv Post: Kharkiv strike kills 3 as rescuers pull man alive from rubble after 21 hours", url: "https://www.kyivpost.com/post/93212"}
+  - {label: "Kyiv Independent: Russian attacks kill 15, injure 58 across Ukraine over past day", url: "https://kyivindependent.com/russian-attacks-kill-15-injure-58-across-ukraine-over-past-day-as-entire-family-killed-in-kirovohrad-oblast-strike/"}
+  - {label: "RBC-Ukraine: Massive Ukrainian drone attack targets 10 Russian regions overnight", url: "https://newsukraine.rbc.ua/news/massive-ukrainian-drone-attack-targets-10-1797407146.html"}
+  confidence: confirmed
+- date: '2026-12-16'
+  countries: [UKR, BEL, CZE, SVK, HUN]
+  category: diplomatic
+  conflict: russia-ukraine-war
+  headline: "EU leaders renew support for Ukraine in a one-evening summit but put off a decision on its 2027 funding"
+  summary: "All 27 leaders agreed conclusions on 16 December, after Zelensky joined them in Brussels, backing more air defence and the 22nd sanctions package. They left Ukraine's financing needs for their next meeting. The Commission has proposed a 45 billion euro loan for 2027, which Slovakia, Hungary and the Czech Republic say they will opt out of."
+  sources:
+  - {label: "European Council conclusions, 16 December 2026", url: "https://aeur.eu/f/p1o"}
+  - {label: "Euronews: EU summit, Zelenskyy joins leaders after Trump's G20 snub", url: "http://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"}
+  confidence: confirmed
+  thread: ukraine-talks
+- date: '2026-12-16'
+  countries: [ESP, DEU, FRA]
+  category: economic
+  headline: "EU leaders appoint Spain's Pablo Hernández de Cos as the next head of the European Central Bank"
+  summary: "The former Bank of Spain governor, who now runs the Bank for International Settlements, will take over when Christine Lagarde steps down early on 7 February. He will be the first Spaniard in the job. Reuters said the choice suggests continuity in interest rate policy for the euro area. France's Laurence Boone and Germany's Markus Brunnermeier will join the bank's executive board."
+  sources:
+  - {label: "Reuters (via Euronext): EU leaders appoint De Cos as next ECB head", url: "https://live.euronext.com/en/financial-news/eu-leaders-appoint-cos-next-ecb-head"}
+  - {label: "RTVE: Los líderes de la UE eligen a De Cos como presidente del BCE", url: "https://www.rtve.es/noticias/20261216/union-europea-hernandez-cos-presidente-banco-central-europeo/17361448.shtml"}
+  confidence: confirmed
+- date: '2026-12-16'
+  countries: [IND, BEL]
+  category: economic
+  headline: "The EU and India sign their free trade agreement"
+  summary: "Trade chiefs Maroš Šefčovič and Piyush Goyal signed the deal in Brussels on 16 December with Prime Minister Narendra Modi present. It cuts or removes tariffs on 96.6% of EU goods exports to India, and the Commission expects those exports to grow 54% by 2037. The European Parliament still has to consent, and its president's office says it aims to do so by May."
+  sources:
+  - {label: "European Commission: EU and India sign landmark Free Trade Agreement", url: "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"}
+  - {label: "Euronews: EU summit, Zelenskyy joins leaders after Trump's G20 snub", url: "http://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"}
+  confidence: confirmed
+  good: true
+- date: '2026-12-16'
+  countries: [DMA]
+  category: political
+  headline: "Skerrit wins Dominica's snap election, extending his 22 years in power as the opposition returns to parliament"
+  summary: "Prime Minister Roosevelt Skerrit's Labour Party won 16 of 21 seats on 16 December, down from 19 in 2022. The United Workers Party, which boycotted the last vote over electoral rules, took four seats, including one for its leader Thomson Fontaine, and an independent won the last. Preliminary figures gave Labour 58.2% of the vote to the opposition's 32.3%. It is Labour's seventh election win in a row."
+  sources:
+  - {label: "Dominica News Online: Dominica Labour Party wins general election, UWP returns to parliament with four seats", url: "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-labour-party-wins-general-election-uwp-returns-to-parliament-with-four-seats/"}
+  - {label: "The Daily Herald: Dominica's Roosevelt Skerrit wins re-election, extending 22-year rule", url: "https://www.thedailyherald.sx/regional/dominica-s-roosevelt-skerrit-wins-re-election-extending-22-year-rule"}
+  - {label: "Demerara Waves (CMC): Skerrit guides ruling party to victory in general election in Dominica", url: "https://demerarawaves.com/2026/12/16/skerrit-guides-ruling-party-to-victory-in-general-election-in-dominica/"}
+  confidence: confirmed
+- date: '2026-12-16'
+  countries: [SDN, ETH]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "Drones attack Sudan's eastern city of Gedaref as G7 countries warn of a build-up on the Ethiopian border"
+  summary: "The governor said air defences shot down Rapid Support Forces drones on 16 December with no casualties, and accused the group of launching them from Ethiopia; residents told Radio Dabanga that a military intelligence officer was killed. Neither the RSF nor Ethiopia immediately responded to Reuters. The G7, the EU and Sweden urged restraint over reports of fighters and weapons gathering along the border. Gedaref had been largely untouched by the war."
+  sources:
+  - {label: "Akhbar (Asharq Al-Awsat, AFP): RSF drones target Sudan city near Ethiopia", url: "https://akhbar.com/en/news/rsf-drones-target-sudan-city-near-ethiopia/"}
+  - {label: "Antigua News (citing Reuters and Radio Dabanga): Sudan governor says drones targeting Gedaref came from Ethiopia", url: "https://antigua.news/2026/12/16/g7-eu-sweden-sudan-ethiopia-border-deescalation"}
+  confidence: confirmed
+  thread: horn-of-africa
+- date: '2026-12-16'
+  countries: [IRQ, IRN]
+  category: military
+  conflict: iraq-militias-us-isis
+  headline: "Iraq orders an armoured division towards Kataib Hezbollah's stronghold, as state media report a Friday deadline to leave"
+  summary: "Prime Minister Ali al-Zaidi ordered the army's 9th Armoured Division to move towards Jurf al-Sakhar on 16 December, a security source told the state news agency, and supporters of the militia gathered near a closed entrance to the area. Unnamed sources told the agency on 17 December that the militia has until Friday 18 December to leave, which the government has not confirmed. Some fighters from the three dissolved brigades have begun registering at new posts, an official said. The militia called the dissolution 'impulsive' and told its fighters to show restraint."
+  sources:
+  - {label: "964media: Kataib Hezbollah has until Friday to leave Jurf al-Sakhar, sources tell INA", url: "https://en.964media.com/57385/"}
+  - {label: "Al Jazeera: Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband", url: "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"}
+  confidence: confirmed
+- date: '2026-12-16'
+  countries: [CUB, USA]
+  category: diplomatic
+  headline: "Cuba says it is not in talks with Washington and takes the threat of invasion seriously"
+  summary: "Deputy Foreign Minister Carlos Fernández de Cossío said on 16 December that there was 'no specific dialogue' with the United States, contradicting Trump, who said this month that Cuba was talking to him. He said Havana was open to talks but not to changing its political system. NBC News had reported increased military activity around the US base at Guantánamo. The US has cut off the island's fuel supply this year and is pressing its leaders to leave."
+  sources:
+  - {label: "US News (Reuters): Cuba says no talks happening with US even as Trump administration ramps up pressure", url: "https://www.usnews.com/news/world/articles/2026-12-16/cuba-says-no-talks-happening-with-us-even-as-trump-administration-ramps-up-pressure"}
+  - {label: "Antigua News: Cuba denies talks with US after Trump's comments on political change", url: "https://antigua.news/2026/12/08/trump-cuba-talks-political-change-two-years-kennedy-center-honors"}
+  confidence: confirmed
+  thread: americas-campaign
+- date: '2026-12-16'
+  countries: [CRI, ARE, ARG]
+  category: diplomatic
+  headline: "The UN Security Council fails for the 11th time to agree on the next secretary-general"
+  summary: "In the straw poll on 16 December Costa Rica's Rebeca Grynspan had 10 votes in favour but two vetoes, and the UAE's Lana Nusseibeh eight with one veto, and Argentina's Rafael Grossi eight with three; a winner needs nine and no veto. António Guterres's term ends on 31 December, so the UN could start 2027 without a chosen successor."
+  sources:
+  - {label: "AP: With time running out, UN fails to agree on a successor to Guterres for the 11th time", url: "https://apnews.com/article/un-secretary-general-guterres-us-russia-china-c99b2dee827c08803284a4cc6e8f31fc"}
+  - {label: "Foreign Exchanges: World roundup, December 16 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-16-2026"}
+  confidence: confirmed
+- date: '2026-12-13'
+  countries: [MDA, RUS]
+  category: political
+  headline: "Transnistria picks Vitalie Neagu as its new leader in a vote Moldova calls a farce"
+  summary: "The breakaway region's election commission gave Neagu, its deputy prime minister, 72.8% on a turnout of about 50% on 13 December. He replaces Vadim Krasnoselsky, who had served two terms, and promises to keep the pro-Russian course. Moldova and the EU do not recognise the vote, but Chisinau says its talks with Tiraspol will go on. Russian troops remain in the region, which borders Ukraine."
+  sources:
+  - {label: "Moldpres: Deputy Prime Minister for Reintegration describes so-called elections in Transnistrian region as 'electoral farce'", url: "https://www.moldpres.md/eng/politics/deputy-prime-minister-for-reintegration-calls-so-called-elections-in-transnistrian-region-electoral-farce"}
+  - {label: "RFI: La région séparatiste de Transnistrie élit Vitali Neagu président", url: "https://www.rfi.fr/fr/europe/20261214-la-r%C3%A9gion-s%C3%A9paratiste-de-transnistrie-%C3%A9lit-vitali-neagu-pr%C3%A9sident-et-poursuit-son-positionnement-prorusse"}
+  confidence: confirmed
+- date: '2026-12-10'
+  countries: [AGO]
+  category: political
+  headline: "Angola's ruling MPLA picks Interior Minister Manuel Homem as its candidate to succeed Lourenço"
+  summary: "The party that has governed since 1975 named Homem at its congress on 10 December and re-elected President João Lourenço as party leader. Lourenço cannot run again in 2027 because of the two-term limit. An analyst told Reuters that Homem is his protégé and unlikely to go against his interests, so Lourenço may keep much of his influence. The election is due by August 2027."
+  sources:
+  - {label: "Business Day (Reuters): Angola's ruling MPLA selects interior minister for 2027 presidential election", url: "https://www.businessday.co.za/world/africa/2026-12-10-angolas-ruling-mpla-selects-interior-minister-for-2027-presidential-election/"}
+  confidence: confirmed
 - date: '2026-12-16'
   countries: [UKR, RUS, BLR, USA]
   category: humanitarian
@@ -18,7 +212,7 @@ news:
   category: military
   conflict: russia-ukraine-strike-war
   headline: "Russian ballistic missiles kill seven in Kyiv on the first day of the prisoner exchange"
-  summary: "Missiles hit the capital on the evening of 15 December. Mayor Vitali Klitschko put the toll at seven dead and 12 injured, four of them children, and said damage to infrastructure had cut heating in two districts. A 37-year-old woman was killed in the city of Dnipro in a separate strike, the regional governor said. Zelensky said the attack showed Moscow working against peace. It came nine days before the first of three agreed holiday truces."
+  summary: "Missiles hit the capital on the evening of 15 December. Mayor Vitali Klitschko put the toll at seven dead and 20 injured, four of them children, and said damage to infrastructure had cut heating in two districts. A 37-year-old woman was killed in the city of Dnipro in a separate strike, the regional governor said. Zelensky said the attack showed Moscow working against peace. It came nine days before the first of three agreed holiday truces."
   sources:
   - {label: "Kyiv Independent: Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway", url: "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"}
   - {label: "Kyiv Post: Ballistic missiles hit Kyiv, Dnipro, killing at least 7, hours after POW exchange", url: "https://www.kyivpost.com/post/93060"}
@@ -191,9 +385,10 @@ news:
   countries: [IND]
   category: humanitarian
   headline: "About 50 miners are trapped after an explosion at a coal mine in West Bengal, India"
-  summary: "The blast hit the Chinakuri colliery near Asansol on the evening of 13 December. Officials gave differing figures: one or two dead, and between 42 and 57 missing. High levels of carbon monoxide and methane held back rescuers, and a Coal India safety official said survival chances were very slim. The state-owned mine was run by a private contractor, two of whose employees were arrested. An explosion at the same mine killed at least 175 people in 1958."
+  summary: "The blast hit the Chinakuri colliery near Asansol on the evening of 13 December. Officials gave differing figures: one or two dead, and between 42 and 57 missing. High levels of carbon monoxide and methane held back rescuers, and a Coal India safety official said survival chances were very slim. The state-owned mine was run by a private contractor, two of whose employees were arrested. An explosion at the same mine killed at least 175 people in 1958. Update, 16 December: the confirmed dead rose to 18 after rescuers recovered ten bodies from the mine."
   sources:
   - {label: "Open (Reuters, ANI): Asansol coal mine blast, toxic gases hamper rescue as around 50 workers remain trapped", url: "https://openthemagazine.com/world/asansol-coal-mine-blast-toxic-gases-hamper-rescue-as-around-50-workers-remain-trapped"}
+  - {label: "The Hindu: West Bengal coal mine explosion live updates, December 16 2026", url: "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"}
   - {label: "Dhaka Tribune (AFP): Rescuers battle toxic gas to reach 57 feared trapped by India mine blast", url: "https://www.dhakatribune.com/world/south-asia/427527/rescuers-battle-toxic-gas-to-reach-48-feared"}
   confidence: confirmed
 - date: '2026-12-12'
@@ -7098,9 +7293,24 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: "2026-12-17"
+  countries: [LBN, COD, SOM]
+  event: "UN Security Council votes expected on winding down its Lebanon force UNIFIL and renewing the missions in Congo and Somalia"
+- date: "2026-12-19"
+  countries: [ALB]
+  event: "Next nationwide protest in Albania calling for Prime Minister Edi Rama to resign"
+- date: "2026-12-31"
+  countries: [UKR, RUS]
+  event: "Target date for a further exchange of about 700 prisoners on each side, provisionally agreed on 16 December"
+- date: "2027-02-08"
+  countries: [ESP, DEU, FRA]
+  event: "Pablo Hernández de Cos takes over from Christine Lagarde as president of the European Central Bank"
+- date: "2027-02-06"
+  countries: [FJI]
+  event: "Latest date for Fiji's general election, with a referendum on the new constitution planned for the same day"
 - date: '2026-12-18'
   countries: [IRQ]
-  event: "End of the 72-hour window for the Popular Mobilisation Forces to set up camps where Kataib Hezbollah fighters must register"
+  event: "End of the 72-hour window for Kataib Hezbollah fighters to register at new camps, and the reported deadline for the group to leave Jurf al-Sakhar"
 - date: '2026-12-16'
   countries: [FJI]
   event: "Fiji's parliament debates the revised Constitution (Amendment) Bill, with the third-reading vote due by 18 December and 36 votes needed"

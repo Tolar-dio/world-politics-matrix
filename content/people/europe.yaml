@@ -243,7 +243,7 @@ SVN:
 ESP:
   eat: ["Tortilla de patatas", "Paella from Valencia", "Tapas and late dinners after 9pm"]
   listen: ["Flamenco", "Rosalía and Bad Gyal", "Reggaetón"]
-  argue: ["Housing and rents", "Sánchez's coalition and amnesty for Catalan separatists", "Overtourism"]
+  argue: ["Housing and rents", "Letting the far-right Vox into government", "Overtourism"]
   say: {lang: es-ES, name: Spanish, phrases: [["Hola", "Hello", "OH-la"], ["Gracias", "Thank you", "GRAH-thyas"]]}
 
 SWE:

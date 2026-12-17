@@ -122,6 +122,7 @@ NZL:
   leader:
     - {date: "2026-11-27", who: "Christopher Luxon, prime minister, after the final count", text: "“New Zealanders need a government that is stable, that works together and will last for the full term.”", source: "CNA (Reuters)", url: "https://www.channelnewsasia.com/world/new-zealand-ruling-coalition-majority-elections-6586571"}
   press:
+    - {date: "2026-12-16", who: "1News, on the coalition talks", text: "Reported that Opportunity had still not spoken to New Zealand First, with its leader Qiulae Wong saying: “Obviously, we would love to do something by Christmas, but we also can't rush it.”", source: "1News", url: "https://www.1news.co.nz/2026/12/16/no-we-havent-opportunity-yet-to-talk-to-nz-first-in-coalition-talks/"}
     - {date: "2026-11-27", who: "RNZ", text: "Led with the final count erasing the coalition's majority, leaving Luxon reliant on the Opportunity Party to avoid a return to the polls, while Labour still has no path to power.", source: "RNZ", url: "https://www.rnz.co.nz/news/politics_election-2026/2820329/election-2026-final-results-coalition-loses-majority-another-election-possible"}
   abroad:
     - {date: "2026-11-27", who: "Al Jazeera", text: "Framed the result as setting up tricky talks for the conservative incumbent, with Opportunity's seven seats positioned as kingmaker.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/27/new-zealand-election-results-set-up-tricky-talks-for-conservative-incumbent"}
@@ -170,6 +171,7 @@ FJI:
   leader:
     - {date: "2026-12-14", who: "Sitiveni Rabuka, prime minister", text: "On his revised constitution bill: “I think when people hear what it’s all about, what the changes are for, why the changes differ from their submissions, they should be able to accept it.”", source: "Fiji Sun", url: "https://fijisun.com.fj/news/politics/rabuka-confident-of-numbers-to-pass-bill-32"}
   press:
+    - {date: "2026-12-17", who: "FBC News, the national broadcaster", text: "Led with the bill clearing the two-thirds threshold exactly, 35 votes to 17, after opposition MPs returned from a walkout.", source: "FBC News", url: "https://www.fbcnews.com.fj/news/constitution-bill-passes-as-fiji-moves-towards-referendum/"}
     - {date: "2026-12-15", who: "Fijivillage", text: "Reported that SODELPA will back the bill citing progress on eight issues it had raised, including direct mineral rights for landowners.", source: "Fijivillage", url: "https://www.fijivillage.com/news/sodelpa-confirms-support-for-constitution-bill-9a8c05/"}
   abroad:
     - {date: "2026-12-15", who: "RNZ, New Zealand's public broadcaster", text: "Described the dropping of immunity for coup makers and other changes as major concessions by Rabuka.", source: "RNZ via Scoop", url: "https://www.scoop.co.nz/stories/WO2612/S00132/fijian-pm-makes-major-concessions-in-revised-constitution-bill.htm"}
@@ -197,3 +199,15 @@ KEN:
 LKA:
   press:
     - {date: "2026-12-16", who: "The Island", text: "Reported ITAK's “collective decision” to vote against the 2027 budget, its first vote against an NPP budget at third reading, over unfulfilled promises to Tamils.", source: "The Island", url: "https://island.lk/cabinet-spokesman-denies-reaching-understanding-with-archchunas-successor/"}
+
+PHL:
+  leader:
+    - {date: "2026-12-17", who: "Ferdinand Marcos Jr., president, after the Senate convicted Vice President Sara Duterte", text: "“Our democracy is alive. Our Constitution has triumphed. Our institutions have prevailed, all in the service for the Filipino people.”", source: "Inquirer", url: "https://newsinfo.inquirer.net/2359594/marcos-welcomes-duterte-conviction-to-name-successor-soon"}
+  press:
+    - {date: "2026-12-17", who: "Philstar", text: "Led with the conviction as the end of a trial of more than five months, with senators voting mostly along bloc lines and Pia Cayetano the surprise vote to convict.", source: "Philstar", url: "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"}
+
+DMA:
+  leader:
+    - {date: "2026-12-16", who: "Roosevelt Skerrit, prime minister, on state radio after his election win", text: "“I thank the people for their confidence and trust in me and I give them the commitment that I won’t change, continue to be where I’ve been and where I have fallen short, improve and make amends.”", source: "Demerara Waves (CMC)", url: "https://demerarawaves.com/2026/12/16/skerrit-guides-ruling-party-to-victory-in-general-election-in-dominica/"}
+  press:
+    - {date: "2026-12-16", who: "Dominica News Online", text: "Led with Labour's win and the United Workers Party's return to parliament with four seats after boycotting the 2022 vote.", source: "Dominica News Online", url: "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-labour-party-wins-general-election-uwp-returns-to-parliament-with-four-seats/"}

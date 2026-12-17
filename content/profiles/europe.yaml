@@ -18,14 +18,15 @@ ALB:
     against a luxury coastal development backed by Jared Kushner gave way in October to student-led
     demonstrations over corruption, jobs and schools, in which government buildings and banks were
     set on fire and hundreds of people were charged. Rama refused to resign, calling the protests a
-    threat to EU membership rather than to his government. The protests go on: on Independence Day,
-    28 November, demonstrators threw stones and petrol bombs at police in Tirana.
+    threat to EU membership rather than to his government. The protests go on daily in Tirana, with stones and
+    petrol bombs thrown at police on 28 November and the next national rally called for 19 December.
   leaders: {state: "President Bajram Begaj, since 2022", gov: "Prime Minister Edi Rama, since 2013"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 140-seat Assembly; the
     president is elected by parliament and largely ceremonial.
   story: unrest
   sources:
+    - {label: "OCNAL: Albania anti-government protests, day 199", url: "https://www.ocnal.com/2026/12/albania-anti-government-protests-day.html"}
     - {label: "Reuters: Student-led protest against government turns violent in Albania (28 Nov 2026)", url: "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/"}
     - {label: "Reuters via The Star: Rama on the protests", url: "https://www.thestar.com.my/news/world/2026/10/18/albanian-pm-says-mass-protests-a-threat-to-eu-membership-not-government"}
     - {label: "Brussels Signal: government refuses to resign", url: "https://brusselssignal.eu/2026/10/albanian-government-refuses-to-resign-and-says-eu-accession-depends-on-it/"}
@@ -726,11 +727,11 @@ MDA:
   society: >-
     Moldova is one of Europe's poorest countries, and a quarter of its people have emigrated. Transnistria, a breakaway strip with Russian troops, has been outside government control since 1992. Russia-linked networks have been accused of vote-buying in referendums and elections, and Sandu's party won a majority again in 2025.
   update: >-
-    Prime Minister Alexandru Munteanu resigned on 3 July 2026, bringing down his government. Parliament
-    approved investor Vasile Tofan as prime minister on 21 July, and his cabinet has kept EU accession
-    by 2028 as its central goal.
-  update_date: 2026-10-31
+    The breakaway, Russian-backed region of Transnistria held a leadership vote on 13 December that Moldova and the EU do not recognise. Its election commission declared Deputy Prime Minister Vitalie Neagu the winner with 72.8%; he replaces Vadim Krasnoselsky and promises continuity, and Chisinau says talks with Tiraspol will go on. In Chisinau, Prime Minister Vasile Tofan, an investor approved by parliament on 21 July 2026 after Alexandru Munteanu resigned, has kept EU accession by 2028 as his government's central goal.
+  update_date: "2026-12-17"
   sources_extra:
+    - {label: "Moldpres: Deputy Prime Minister for Reintegration describes so-called elections in Transnistrian region as 'electoral farce'", url: "https://www.moldpres.md/eng/politics/deputy-prime-minister-for-reintegration-calls-so-called-elections-in-transnistrian-region-electoral-farce"}
+    - {label: "RFI: La région séparatiste de Transnistrie élit Vitali Neagu président", url: "https://www.rfi.fr/fr/europe/20261214-la-r%C3%A9gion-s%C3%A9paratiste-de-transnistrie-%C3%A9lit-vitali-neagu-pr%C3%A9sident-et-poursuit-son-positionnement-prorusse"}
     - {label: "Al Jazeera: Moldova's prime minister quits, triggering government's resignation", url: "https://www.aljazeera.com/news/2026/7/3/moldovas-prime-minister-quits-triggering-governments-resignation"}
     - {label: "Internazionale (Reuters): Moldova approves new government led by Vasile Tofan", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/07/21/moldova-approves-new-government-led-by-vasile-tofan"}
     - {label: "WTOP (AP): Moldova's parliament elects investor Vasile Tofan as prime minister", url: "https://wtop.com/europe/2026/07/moldovas-parliament-elects-investor-vasile-tofan-as-prime-minister-to-push-eu-membership-bid/"}
@@ -1054,9 +1055,12 @@ ESP:
     requests in a list of 93 handover demands from the PP, which asked for no pardons and no
     non-routine appointments. Parliament convenes on 23
     December, after which King Felipe VI is expected to ask Feijóo to form a government, which would
-    bring the far right into central government for the first time since Franco.
-  update_date: 2026-12-07
+    bring the far right into central government for the first time since Franco. By 16 December the
+    two parties had agreed more than half of a programme, and Vox said it would decide whether to take
+    cabinet posts only once that deal is closed.
+  update_date: "2026-12-17"
   sources_extra:
+    - {label: "Qué!: Vox no decidirá su entrada en el Gobierno hasta cerrar el pacto de investidura", url: "https://www.que.es/2026/12/16/pacto-pp-vox-investidura-2"}
     - {label: "Straits Times (Reuters): Spanish caretaker government rejects election winners' demands", url: "https://www.straitstimes.com/world/europe/spanish-caretaker-government-rejects-election-winners-demands"}
     - {label: "AP: Spanish Prime Minister Sánchez resigns as leader of Socialist Party", url: "https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3"}
     - {label: "AP: Conservative and far-right parties secure victory in Spain's national election", url: "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"}

@@ -26,9 +26,10 @@ threads:
       tanker crews off Oman, fuel prices in Pakistan and Kenya, gas supplies in Japan and Korea, Qatar's role as
       mediator and Trump's political fortunes at home.
     watch: >-
-      Whether Iran acts on its order to strike US warships enforcing the blockade, whether more Qatari
-      gas carriers are hit, and whether Qatar's mediation produces a reopening deal. Iran says the
-      strait stays shut until its seven conditions are met.
+      Whether attacks keep spreading across the northern Gulf and push up the oil price, whether
+      Iran acts on its order to strike US warships enforcing the blockade, and whether Qatar's
+      mediation produces a reopening deal. Iran says the strait stays shut until its seven conditions
+      are met.
     links:
       - {from: IRN, to: USA, label: "At war since February 2026; US blockade of Iranian ports"}
       - {from: IRN, to: OMN, label: "Mines and attacks on tankers off Oman"}
@@ -49,6 +50,7 @@ threads:
       - {date: "2026-11-09", text: "Trump calls the war 'effectively over' militarily but keeps the blockade.", news: "2026-11-09 Trump calls the Iran war"}
       - {date: "2026-11-11", text: "Iran says Hormuz stays shut until its conditions are met.", news: "2026-11-11 Iran rejects moving"}
       - {date: "2026-12-14", text: "Iran says its forces have a first order to strike US warships that come too close, to break the blockade.", news: "2026-12-14 Iran says its forces have orders"}
+      - {date: "2026-12-16", text: "Tankers are attacked near Basra and in the northern Gulf as Iran declares a new phase of control over the strait.", news: "2026-12-16 Attacks on tankers spread from Hormuz"}
 
   - id: ukraine-talks
     title: "Talking while fighting in Ukraine"
@@ -61,7 +63,7 @@ threads:
       refineries and Baltic ports. Every strike is also a message to the negotiators, and the talks now reach into
       US-China-Russia summitry.
     watch: >-
-      Whether the second stage of the prisoner exchange completes all 1,702 from each side, whether
+      Whether a further exchange of about 700 prisoners each happens by the end of the year, whether
       the three holiday truces (24 to 26 December, 31 December to 2 January, 6 to 8 January) hold
       and can be extended, and whether Putin's demands over Kyiv's legitimacy ease after Zelensky's
       offer to step aside.
@@ -89,6 +91,7 @@ threads:
       - {date: "2026-12-11", text: "Trump says Putin has agreed to holiday truces and a 3,404-person prisoner swap is set, as Russian strikes on Zaporizhzhia buses kill 25.", news: "2026-12-11 Trump says Putin has agreed"}
       - {date: "2026-12-14", text: "Russia adds a Christmas truce, making three holiday ceasefires both sides say they will observe.", news: "2026-12-14 Russia adds a Christmas truce"}
       - {date: "2026-12-15", text: "Zelensky says he would step aside if the war ends, as the war's largest prisoner swap begins and missiles kill seven in Kyiv.", news: "2026-12-15 Zelensky tells Reuters he is ready"}
+      - {date: "2026-12-16", text: "The largest prisoner exchange of the war ends with 1,002 freed on each side.", news: "2026-12-16 Russia and Ukraine complete the largest prisoner exchange"}
 
   - id: gulf-realignment
     title: "The Gulf rearms and realigns"
@@ -122,6 +125,7 @@ threads:
       - {date: "2026-11-12", text: "Houthis open an offensive in Lahj aimed at the Mokha-Aden road.", news: "2026-11-12 Houthis open an offensive"}
       - {date: "2026-11-15", text: "Government forces pull back from Dhubab and the Bab al-Mandeb area to defend Aden.", news: "2026-11-15 Yemen's southern government forces pull back"}
       - {date: "2026-11-20", text: "The coalition strikes Hodeidah port and the Houthis declare Saudi airspace unsafe and fire at Jazan and Riyadh.", news: "2026-11-20 The Saudi-led coalition strikes Hodeidah"}
+      - {date: "2026-12-16", text: "A tanker is sunk off Djibouti near Bab al-Mandab, with the Houthis suspected.", news: "2026-12-16 A tanker is sunk by a projectile off Djibouti"}
 
   - id: horn-of-africa
     title: "The Horn of Africa's linked wars"
@@ -155,6 +159,7 @@ threads:
       - {date: "2026-11-04", text: "Ethiopia and Sudan expel each other's consular staff.", news: "2026-11-04 Ethiopia and Sudan expel"}
       - {date: "2026-11-13", text: "Sudan's army retakes Al-Khuwei, its first major gain in West Kordofan.", news: "2026-11-13 Sudan's army and allied Darfur forces"}
       - {date: "2026-12-14", text: "Sudan asks the African Union and UN to stop what it calls an RSF build-up in Ethiopia, and the next day eight countries urge restraint.", news: "2026-12-14 Drones kill a woman in Khartoum"}
+      - {date: "2026-12-16", text: "Drones attack Gedaref, until now largely untouched by the war, and the G7 warns of a build-up on the Ethiopian border.", news: "2026-12-16 Drones attack Sudan's eastern city of Gedaref"}
 
   - id: sahel-new-order
     title: "The Sahel's new order"
@@ -302,6 +307,7 @@ threads:
       - {date: "2026-12-10", text: "Eisenkot wins the confidence vote 58 to 50 and is sworn in as prime minister, ending Netanyahu's time in office.", news: "2026-12-10 Gadi Eisenkot wins the Knesset"}
       - {date: "2026-12-13", text: "Eisenkot moves to set up the state commission of inquiry into 7 October that Netanyahu refused for three years.", news: "2026-12-13 Eisenkot says his cabinet"}
       - {date: "2026-12-14", text: "Israel's cabinet votes for the 7 October inquiry.", news: "2026-12-14 Israel's cabinet votes unanimously"}
+      - {date: "2026-12-16", text: "An Israeli shell kills four Nepalese UN peacekeepers in southern Syria, testing the new government's diplomatic reset.", news: "2026-12-16 Israeli artillery shell kills four Nepalese"}
 
   - id: trump-after-midterms
     title: "Trump after the midterms"
