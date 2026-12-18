@@ -1,6 +1,105 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
 - date: '2026-12-17'
+  countries: [IRN, IRQ, ARE, USA]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Iran hits at least eight oil tankers in a day, the most of the war, from Basra to Fujairah, sources tell Reuters"
+  summary: "Reuters, citing sources, counted at least eight tankers struck in the 24 hours to 17 December, six of them carrying crude, the highest one-day total since the war began in February. Drones hit two tankers near Iraq's Basra port, setting one on fire, two were damaged off Fujairah during ship-to-ship transfers, and an unknown projectile hit a tanker in the strait early on 17 December. The Revolutionary Guards said ships breaking their new rules could be pursued and prosecuted even after leaving the strait, and army general Ahmadreza Pourdastan said Iran might strike US ships pre-emptively if the blockade continues."
+  sources:
+  - {label: "Reuters: Iran hits at least eight oil tankers in a day, sources say", url: "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"}
+  - {label: "Modern Diplomacy (with information from Reuters): Iran strikes eight oil tankers in a single day", url: "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/"}
+  - {label: "The Defense Post: Iran's Guards declare new phase of control over Hormuz shipping", url: "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz/"}
+  confidence: confirmed
+  thread: hormuz-shock
+- date: '2026-12-17'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Ukraine says its drones knocked out the two main crude units at the Ryazan refinery and halted Iskander propellant output near St Petersburg"
+  summary: "Ukraine's General Staff said strikes overnight into 17 December damaged and set fire to the AVT-1 and AVT-4 distillation units at the Ryazan refinery, which has a design capacity of 17.1 million tonnes a year, stopping the stages that depend on them. Ryazan's governor Pavel Malkov reported a 'massive drone attack' that damaged a residential building and injured five people. The General Staff also said a 1 December strike on the Morozov plant in Leningrad region, which makes explosives and solid propellant for Iskander-M missiles, has halted production for about four months. The damage claims have not been independently verified."
+  sources:
+  - {label: "Kyiv Independent: Ukraine disrupts production of 250 Russian Iskander missiles, all planned Yars missiles, General Staff says", url: "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"}
+  confidence: reported
+- date: '2026-12-17'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian strikes kill at least eight in Kharkiv and Zaporizhzhia regions as winter truces near"
+  summary: "Russian missiles and drones killed at least eight people and injured more than 20 in Kharkiv and Zaporizhzhia regions overnight into 17 December, Reuters reported. In Zaporizhzhia five rescue workers were hurt when a drone hit the same site twice, the emergency service said, and the Kyiv Independent counted 12 killed, including a child, and 73 injured across Ukraine over the day. Fighting around Kramatorsk and Sloviansk in Donetsk region drove about 10,000 people to leave last month alone, France 24 reported."
+  sources:
+  - {label: "Reuters: More than 20 injured as Russian strikes batter southeastern Ukraine", url: "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/"}
+  - {label: "Kyiv Independent: Ukraine war latest, 17 December 2026", url: "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"}
+  - {label: "France 24: Fighting in the Donbas drives a wave of evacuations", url: "https://www.france24.com/en/europe/20261217-ukraine-fighting-donbas-wave-evacuations"}
+  - {label: "Foreign Exchanges: World roundup, December 17 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-17-2026"}
+  confidence: confirmed
+- date: '2026-12-17'
+  countries: [RUS, UKR]
+  category: diplomatic
+  conflict: russia-ukraine-war
+  headline: "Kremlin says the holiday truces will cover the Black Sea, as long as Ukraine holds fire there"
+  summary: "Kremlin spokesman Dmitry Peskov first said on 17 December that the Christmas and New Year truces would not apply at sea, then said within hours that the Black Sea would be included 'on the condition that Ukraine doesn't conduct any strikes there'. He said Russia is not holding specific talks with the US or the EU on the safety of Black Sea shipping. Zelensky has said Ukraine is ready for a full ceasefire on the agreed dates. Both sides have hit ships in the Black Sea this autumn, so a pause at sea would matter for Odesa's ports."
+  sources:
+  - {label: "Kyiv Independent: Ukraine war latest, 17 December 2026", url: "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"}
+  confidence: confirmed
+  thread: ukraine-talks
+- date: '2026-12-17'
+  countries: [IRQ]
+  category: political
+  conflict: iraq-militias-us-isis
+  headline: "Dozens of Kataib Hezbollah fighters leave Jurf al-Sakhar ahead of the government's Friday deadline"
+  summary: "About 80 fighters have answered the government's order to disband Kataib Hezbollah's three brigades and take new posts in the Popular Mobilisation Forces, and many have left the group's Jurf al-Sakhar stronghold, Al Jazeera reported on 17 December. Prime Minister Ali al-Zaidi has given the brigades until Friday 18 December to hand over their weapons. The group says it rejects the order but has not told its fighters to resist, which makes a peaceful handover more likely than a clash."
+  sources:
+  - {label: "Al Jazeera: Dozens of Kataib Hezbollah fighters leave Iraq stronghold", url: "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold"}
+  - {label: "Foreign Exchanges: World roundup, December 17 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-17-2026"}
+  confidence: reported
+- date: '2026-12-17'
+  countries: [PSE, EGY, USA]
+  category: diplomatic
+  conflict: israel-hamas-gaza
+  headline: "The US-led Board of Peace signs an agreement with Egypt to train a new Gaza police force"
+  summary: "The Board of Peace announced on 17 December that Egypt will train a new police force for Gaza, Reuters reported. The board says thousands have applied and that the force would answer to the technocratic committee meant to run the territory. A local police force is one of the pieces the post-war plan needs before day-to-day security can pass from Hamas and the Israeli army to a new authority."
+  sources:
+  - {label: "Reuters: Trump's Board of Peace signs agreement with Egypt to train new Gaza police force", url: "https://www.reuters.com/world/trumps-board-peace-signs-agreement-with-egypt-train-new-gaza-police-force-2026-12-17/"}
+  - {label: "Foreign Exchanges: World roundup, December 17 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-17-2026"}
+  confidence: confirmed
+- date: '2026-12-17'
+  countries: [VEN]
+  category: political
+  headline: "ICC issues arrest warrants for two former Venezuelan military counterintelligence chiefs over the torture of prisoners"
+  summary: "The International Criminal Court issued warrants on 17 December for Iván Hernández Dala, former head of the military counterintelligence directorate, and Alexander Granko, former head of its special affairs division, AP reported. They are accused of torturing and mistreating political prisoners between 2017 and 2020. Venezuela withdrew from the court earlier this year, but a withdrawal does not cancel the court's jurisdiction over crimes committed while a country was a member."
+  sources:
+  - {label: "AP: ICC issues arrest warrants for Venezuelan officials", url: "https://apnews.com/article/venezuela-icc-court-arrest-warrants-1dea8c8d98ff689f354f8aa738a90ef7"}
+  - {label: "Foreign Exchanges: World roundup, December 17 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-17-2026"}
+  confidence: confirmed
+- date: '2026-12-17'
+  countries: [CUB, USA]
+  category: political
+  headline: "A US official says members of Cuba's government have asked Washington for help leaving the country"
+  summary: "A US official told AFP on 17 December that some members of the Cuban government had approached the United States for help with safe passage out of Cuba, without naming them. The New York Times reported last week that the administration had pressed several senior Cuban leaders to go into exile in Turkey. A day earlier Havana's deputy foreign minister said there was no specific dialogue with Washington. The claim has not been confirmed by Cuba."
+  sources:
+  - {label: "France 24 (AFP): Members of Cuba government seek US help to leave country, official says", url: "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says"}
+  - {label: "Foreign Exchanges: World roundup, December 17 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-17-2026"}
+  confidence: reported
+- date: '2026-12-17'
+  countries: [TUN]
+  category: political
+  headline: "Thousands march in Tunis against President Saied on the anniversary of the 2010 uprising"
+  summary: "Protesters marched in the capital on 17 December, 16 years after the revolt that began in Sidi Bouzid and toppled Zine El Abidine Ben Ali, chanting against President Kais Saied, Al Jazeera reported. The march came two days after an appeals court upheld opposition leader Rached Ghannouchi's life sentence. Saied has concentrated power in his own hands since suspending parliament in 2021."
+  sources:
+  - {label: "Al Jazeera: 'We want life': Tunisians rally against Saied on uprising anniversary", url: "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary"}
+  - {label: "Foreign Exchanges: World roundup, December 17 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-17-2026"}
+  confidence: confirmed
+- date: '2026-12-17'
+  countries: [CHN, USA]
+  category: economic
+  headline: "China says it is working with the US to extend their tariff truce, which runs out on 10 January"
+  summary: "China's Commerce Ministry said on 17 December that it was working with the United States on extending the trade truce, AP reported. If the truce lapses without a deal, the higher tariffs it suspended could return."
+  sources:
+  - {label: "AP: China says it is working with US on extending trade truce", url: "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936"}
+  - {label: "Foreign Exchanges: World roundup, December 17 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-17-2026"}
+  confidence: confirmed
+- date: '2026-12-17'
   countries: [PHL]
   category: political
   headline: "Philippine Senate convicts Vice President Sara Duterte, removing her from office and barring her from public office for life"
@@ -7293,6 +7392,12 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-18'
+  countries: [LBN]
+  event: "UN Security Council due to vote on France's draft resolution for an orderly drawdown of the UNIFIL force from 31 December; diplomats say adoption is not certain"
+- date: '2027-01-10'
+  countries: [CHN, USA]
+  event: "The US-China tariff truce expires unless the two sides agree to extend it"
 - date: "2026-12-17"
   countries: [LBN, COD, SOM]
   event: "UN Security Council votes expected on winding down its Lebanon force UNIFIL and renewing the missions in Congo and Somalia"
