@@ -308,6 +308,7 @@ threads:
       - {date: "2026-12-13", text: "Eisenkot moves to set up the state commission of inquiry into 7 October that Netanyahu refused for three years.", news: "2026-12-13 Eisenkot says his cabinet"}
       - {date: "2026-12-14", text: "Israel's cabinet votes for the 7 October inquiry.", news: "2026-12-14 Israel's cabinet votes unanimously"}
       - {date: "2026-12-16", text: "An Israeli shell kills four Nepalese UN peacekeepers in southern Syria, testing the new government's diplomatic reset.", news: "2026-12-16 Israeli artillery shell kills four Nepalese"}
+      - {date: "2026-12-18", text: "The UN Security Council votes to wind down UNIFIL through 2027, leaving Israel and the Lebanese army to manage the south.", news: "2026-12-18 UN Security Council votes to wind down"}
 
   - id: trump-after-midterms
     title: "Trump after the midterms"

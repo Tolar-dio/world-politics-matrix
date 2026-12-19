@@ -1,5 +1,65 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-18'
+  countries: [LBN, ISR, FRA]
+  category: diplomatic
+  conflict: israel-hezbollah-lebanon
+  headline: "UN Security Council votes to wind down its Lebanon force through 2027, dropping a call for Israel to withdraw"
+  summary: "The Council adopted France's resolution 2844 on 18 December by 13 votes to none, with Russia and China abstaining. UNIFIL's mandate still ends on 31 December, but during a phased withdrawal through 2027 the force may escort aid convoys, help the Lebanese army clear mines and unexploded ordnance and support the Lebanese navy. The final text dropped a call on Israel to pull its forces back north of the Blue Line, and the Council said it would decide by 31 March what UN support Lebanon gets next. Lebanese Prime Minister Nawaf Salam said it did not achieve everything Lebanon hoped for, Israel's envoy Danny Danon said UNIFIL had failed for two decades, and Hezbollah called the vote 'an extremely dangerous turning point'."
+  sources:
+  - {label: "Anadolu: UN Security Council adopts resolution on gradual UNIFIL withdrawal from Lebanon", url: "https://www.aa.com.tr/en/world/un-security-council-adopts-resolution-on-gradual-unifil-withdrawal-from-lebanon/4164140"}
+  - {label: "Times of Israel: UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force", url: "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"}
+  - {label: "Al-Monitor: UNSC approves France's resolution for gradual UNIFIL withdrawal from Lebanon", url: "https://www.al-monitor.com/originals/2026/12/unsc-approves-frances-resolution-gradual-unifil-withdrawal-lebanon-what-know"}
+  confidence: confirmed
+- date: '2026-12-18'
+  countries: [IRQ]
+  category: political
+  conflict: iraq-militias-us-isis
+  headline: "Iraqi forces take over Kataib Hezbollah's Jurf al-Sakhar stronghold as the deadline passes, with no clashes reported"
+  summary: "The Defense Post, citing The National, reported on 18 December that police, army and Popular Mobilisation Forces units had taken control of Jurf al-Sakhar, south of Baghdad, which Kataib Hezbollah has held for about 12 years. An Interior Ministry spokesman said the handover went 'smoothly and without any violations', though Reuters said earlier in the day that it could not yet confirm the fighters had left. Fighters of the three dissolved brigades are being sent to camps in Salaheddin, Diyala and Karbala, and Alhurra, citing unnamed sources, reported a deal that gives a committee until 30 June 2027 to bring all weapons under state control. It is the biggest step yet in Prime Minister Ali al-Zaidi's push to disarm Iran-backed militias."
+  sources:
+  - {label: "The Defense Post: Iraq takes control of Kataib Hezbollah stronghold south of Baghdad", url: "https://thedefensepost.com/2026/12/18/iraq-control-kataib-hezbollah-stronghold/"}
+  - {label: "Jerusalem Post (Reuters): Iraqi security forces deploy at Kataib Hezbollah bastion ahead of deadline to disarm", url: "https://www.jpost.com/middle-east/article-918646"}
+  - {label: "Alhurra: Iraq deal pulls Kataib Hezbollah out of Jurf al-Sakhar, sets 2027 weapons deadline", url: "https://alhurra.com/en/62771"}
+  confidence: reported
+- date: '2026-12-18'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Ukraine attacks the Crimean Bridge again, halting traffic and Kerch-Taman trains"
+  summary: "Crimea's Russian-installed head Sergei Aksyonov said traffic on the bridge was suspended during an attack on 18 December, commuter trains between Kerch and Taman were halted and Sevastopol stopped buses heading for the crossing. ISW described a multi-axis strike that caused limited damage to the rail section; the road span has been down since mid-November. Overnight Russia launched 192 drones at Ukraine, 153 of which the air force said it downed or suppressed, and a drone injured at least three people in Dnipro on the evening of 17 December. The strikes come six days before the first agreed holiday truce."
+  sources:
+  - {label: "The Moscow Times (with Reuters and AFP): Ukraine attacks Crimean Bridge, halting traffic", url: "https://www.themoscowtimes.com/2026/12/18/ukraine-attacks-crimean-bridge-halting-traffic-a812561"}
+  - {label: "Kyiv Post (ISW): Russian Offensive Campaign Assessment, December 18, 2026", url: "https://www.kyivpost.com/post/93412"}
+  - {label: "Ukraine desk note, 18 December 2026", url: "https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-18-december-2026"}
+  confidence: confirmed
+- date: '2026-12-18'
+  countries: [JPN, CHN]
+  category: political
+  headline: "Japan's cabinet adopts new security strategy with a 66.3 trillion yen five-year defence plan and a 2027 decision on nuclear submarines"
+  summary: "Prime Minister Sanae Takaichi's cabinet approved revised versions of the National Security Strategy, National Defense Strategy and Defense Buildup Program on 18 December, the first rewrite since 2022, Seoul Economic Daily and China's People's Daily reported. Defence spending for fiscal 2027 to 2031 is set at about 66.3 trillion yen, roughly 1.5 times the current plan, and the government will decide in fiscal 2027 whether to acquire nuclear-powered submarines, Kyodo reported. The three non-nuclear principles are kept. The strategy calls China Japan's greatest strategic challenge, and Beijing has condemned the revision as 'neo-militarism'."
+  sources:
+  - {label: "Seoul Economic Daily: Japan approves security papers, eyes nuclear subs and 3% of GDP", url: "https://en.sedaily.com/world/2026/12/18/japan-approves-security-papers-eyes-nuclear-subs-and-3"}
+  - {label: "The Defense Post (Kyodo): Japan's ruling parties back security overhaul with 2027 nuclear sub deadline", url: "https://thedefensepost.com/2026/12/17/japan-security-overhaul/"}
+  - {label: "Morning Star: World in brief, December 18, 2026", url: "https://morningstaronline.co.uk/article/world-brief-december-18"}
+  - {label: "People's Daily: Japan approves updated key security documents eyeing further military buildup", url: "http://en.people.cn/n3/2026/1218/c90000-20531059.html"}
+- date: '2026-12-18'
+  countries: [ITA, LBY]
+  category: humanitarian
+  headline: "At least 15 people, seven of them children, die when a migrant dinghy hits rocks off Lampedusa"
+  summary: "A dinghy carrying about 49 people struck rocks off the Italian island at about 1am on 18 December, and the Italian coastguard said at least 15 died and 32 survived, Morning Star reported; two people were still missing. Survivors said the boat had left Zuwara in Libya on Wednesday. Rescue groups Sea-Watch, SOS Humanity and Sea-Eye said a day earlier that more than 1,180 people had died or gone missing on the central Mediterranean route this year."
+  sources:
+  - {label: "Morning Star: At least 15 dead in refugee shipwreck off Italian island", url: "https://morningstaronline.co.uk/article/least-15-dead-refugee-shipwreck-italian-island-adding-1180-deaths-central-mediterranean"}
+  confidence: reported
+- date: '2026-12-16'
+  countries: [ARG]
+  category: political
+  headline: "Argentina suspends the 2027 primaries and loosens campaign funding rules, a win for Milei before his reelection bid"
+  summary: "The Chamber of Deputies passed Javier Milei's electoral reform into law by 139 votes to 113, Al Jazeera (Reuters and AP) and MercoPress reported, after the Senate approved it in November. It cancels the open primaries for 2027 only, scraps the mandatory first-round presidential debate, raises the cap on private donations from 2% to 35% of a party's spending and bars candidates whose convictions have been upheld on appeal. Opposition deputies called it regressive and said it was aimed at weakening Peronism, which relies on primaries to settle its divisions."
+  sources:
+  - {label: "Al Jazeera (Reuters, AP): Argentina suspends 2027 primaries, boosting Milei's re-election prospects", url: "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects"}
+  - {label: "MercoPress: Argentina suspends 2027 primaries and expands private campaign funding", url: "https://en.mercopress.com/2026/12/17/argentina-suspends-2027-primaries-and-expands-private-campaign-funding"}
+  confidence: confirmed
 - date: '2026-12-17'
   countries: [IRN, IRQ, ARE, USA]
   category: military
@@ -7392,6 +7452,9 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2027-03-31'
+  countries: [LBN]
+  event: "Date by which the UN Security Council says it will decide on future UN support for Lebanon after UNIFIL"
 - date: '2026-12-18'
   countries: [LBN]
   event: "UN Security Council due to vote on France's draft resolution for an orderly drawdown of the UNIFIL force from 31 December; diplomats say adoption is not certain"

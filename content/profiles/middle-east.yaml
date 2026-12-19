@@ -79,6 +79,7 @@ IRQ:
     parliament approved in May 2026, with most remaining posts, including defence and interior,
     filled on 15 October.
   sources_extra:
+    - {label: "The Defense Post: Iraq takes control of Kataib Hezbollah stronghold south of Baghdad", url: "https://thedefensepost.com/2026/12/18/iraq-control-kataib-hezbollah-stronghold/"}
     - {label: "Al-Monitor (Reuters): Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades", url: "https://www.al-monitor.com/originals/2026/12/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades"}
     - {label: "Al Jazeera: parliament approves al-Zaidi government", url: "https://www.aljazeera.com/news/2026/5/14/iraqs-parliament-approves-new-ali-al-zaidi-government"}
     - {label: "Al Jazeera: al-Zaidi's cabinet completed", url: "https://www.aljazeera.com/news/2026/10/16/iraq-parliament-approves-al-zaidis-cabinet-amid-growing-economic-concerns"}
@@ -92,6 +93,7 @@ IRQ:
     - {label: "Anadolu: Iraq to hold national dialogue on constitutional dispute with Kurdish Regional Government", url: "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066"}
     - {label: "Al-Monitor (Reuters): Reformist Iraqi leader gains support of followers of influential cleric", url: "https://www.al-monitor.com/originals/2026/12/reformist-iraqi-leader-gains-support-followers-influential-cleric"}
   update: >-
+    On 18 December, as the deadline expired, Iraqi forces were reported to have taken control of Jurf al-Sakhar without clashes, and the fighters of Kataib Hezbollah's dissolved brigades were sent to camps in Salaheddin, Diyala and Karbala.
     On 15 December Prime Minister Ali al-Zaidi ordered three Kataib Hezbollah brigades in the
     Popular Mobilisation Forces disbanded after the group ignored a deadline to leave its stronghold
     of Jurf al-Sakhar, his most direct challenge yet to an Iran-backed militia. US forces completed
@@ -114,7 +116,7 @@ IRQ:
     thousands of followers of cleric Moqtada al-Sadr filled Baghdad's Tahrir Square for prayers
     backing al-Zaidi's drive against corruption and oil smuggling and his push to disarm Iran-backed
     factions, and al-Zaidi said in a televised address that chaos would not overpower the state.
-  update_date: "2026-12-16"
+  update_date: "2026-12-19"
 
 ISR:
   pop: 10.0
@@ -240,9 +242,10 @@ LBN:
     Beirut has long been the Arab world's publishing, nightlife and fashion capital, and Lebanese cuisine, from mezze to manakish, is loved worldwide. Fairuz's songs play every morning across the region. The country's 18 recognised religious sects shape marriage, schooling and politics. The Lebanese diaspora, larger than the population at home, is a lifeline.
   society: >-
     A 2019 financial collapse wiped out savings and pushed most people into poverty, and the 2020 Beirut port explosion killed over 200 people. The state shares power by sect: the president is Maronite Christian, the prime minister Sunni and the speaker Shia. Lebanon hosts more than a million Syrian refugees.
-  update: "Large-scale fighting has largely paused since June under a US-brokered framework, but Israeli troops remain in the south and Israeli strikes continue. Hezbollah's leader Naim Qassem rejects disarmament. On 1 December the cabinet referred the October seizure of half a tonne of Hezbollah explosives to the Judicial Council, the court for crimes against state security, setting off daily protests by Hezbollah supporters, who have blocked the airport road and thrown fireworks, Molotov cocktails and grenades at troops guarding the Grand Serail; officials say more than 115 soldiers and police have been injured. Qassem has vowed open-ended protests, Prime Minister Nawaf Salam refuses to back down, and the Amal movement has stayed off the streets. On 8 December President Joseph Aoun signed the decree formalising the referral, and on 9 December supporters answered calls for a general strike by blocking roads and clashing with the army in several areas, the first coordinated action across the country."
-  update_date: "2026-12-09"
+  update: "On 18 December the UN Security Council voted 13 to 0, with Russia and China abstaining, for UNIFIL to withdraw in phases through 2027 after its mandate ends on 31 December; Prime Minister Nawaf Salam said it met some of Lebanon's demands, and Hezbollah called it a dangerous turning point. Large-scale fighting has largely paused since June under a US-brokered framework, but Israeli troops remain in the south and Israeli strikes continue. Hezbollah's leader Naim Qassem rejects disarmament. On 1 December the cabinet referred the October seizure of half a tonne of Hezbollah explosives to the Judicial Council, the court for crimes against state security, setting off daily protests by Hezbollah supporters, who have blocked the airport road and thrown fireworks, Molotov cocktails and grenades at troops guarding the Grand Serail; officials say more than 115 soldiers and police have been injured. Qassem has vowed open-ended protests, Prime Minister Nawaf Salam refuses to back down, and the Amal movement has stayed off the streets. On 8 December President Joseph Aoun signed the decree formalising the referral, and on 9 December supporters answered calls for a general strike by blocking roads and clashing with the army in several areas, the first coordinated action across the country."
+  update_date: "2026-12-19"
   sources_extra:
+    - {label: "Times of Israel: UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force", url: "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"}
     - {label: "Dawn (AFP): Hezbollah calls for strike, protests across Lebanon", url: "https://www.dawn.com/news/2050040/hezbollah-calls-for-strike-protests-across-lebanon"}
     - {label: "Times of Israel (AFP): Pro-Hezbollah protesters riot, block roads, as clashes with troops escalate across Lebanon", url: "https://www.timesofisrael.com/pro-hezbollah-protesters-riot-block-roads-as-clashes-with-troops-escalate-across-lebanon/"}
     - {label: "Al-Monitor (AFP): Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares", url: "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares"}
