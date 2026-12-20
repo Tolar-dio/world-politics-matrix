@@ -1,5 +1,82 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-19'
+  countries: [SDN]
+  category: humanitarian
+  conflict: sudan-saf-rsf
+  headline: "Drone strike on a football pitch at a displacement camp in Nyala kills at least nine, including children"
+  summary: "A drone struck a football pitch at a camp for displaced people near RSF-held Nyala, South Darfur, on the evening of 19 December while children were playing, a camp leader told AFP; Emergency Lawyers placed it in the city's Dreij neighbourhood. The rights group Emergency Lawyers said 13 people were killed, four of them children, and blamed an army drone; an eyewitness and a medical source told AFP nine were killed, including three children, and six were wounded. The army had not commented. It shows how the drone war over Darfur keeps killing civilians in RSF-held areas."
+  sources:
+  - {label: "The New Arab (AFP): Sudan army drone strike on displacement camp kills 13", url: "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13"}
+  confidence: reported
+- date: '2026-12-19'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian missiles and drones kill four across Ukraine overnight as Ukraine hits the Ilsky refinery again"
+  summary: "Russia launched three ballistic missiles and 155 drones overnight into 19 December, and the air force said 126 drones were downed or suppressed. A man was killed in Cherkasy, a man died when an airstrike hit an apartment block in Zaporizhzhia and a guided bomb killed two people in Sumy region, with dozens wounded across eight regions. Ukraine's General Staff said it struck the Ilsky refinery in Krasnodar Krai, where local authorities reported a fire and damaged power lines, and a Shahed drone site at Primorsko-Akhtarsk. The strikes go on days before the first of the holiday truces Russia has pledged, due to start on 24 December."
+  sources:
+  - {label: "ISW / Critical Threats: Russian Offensive Campaign Assessment, December 19, 2026", url: "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026"}
+  - {label: "Ukraine Daily, December 19, 2026: Four killed in documented attacks", url: "https://thechrissampson.substack.com/p/ukraine-daily-december-19-2026-four"}
+  - {label: "Ukraine desk note, 19 December 2026", url: "https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-19-december-2026"}
+  confidence: confirmed
+- date: '2026-12-19'
+  countries: [IRN, OMN, ARE, USA]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Iran's Revolutionary Guards say four more tankers blew up around Hormuz in a day; none named and the US has rejected earlier mine claims"
+  summary: "The IRGC said two tankers hit mines from the early hours of 19 December, one north of Ghanam Island and one in the eastern strait, and that two more exploded during ship-to-ship crude transfers east of the strait, after Iran's navy said two tankers caught fire on mines the night before. The Guards named no vessels and reported no casualties, and none of the claims has been independently confirmed; US Central Command has said no ships have hit mines in the recognised traffic lanes. Iran also suspended traffic through the strait overnight citing bad weather. The claims follow the Guards' declaration of a new phase of control over Hormuz shipping and their warnings to tankers using unauthorised routes."
+  sources:
+  - {label: "The Defense Post: Iran's Guards say four more tankers exploded in Hormuz in one day", url: "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"}
+  - {label: "Tasnim: Two tankers catch fire in Strait of Hormuz", url: "https://www.tasnimnews.ir/en/news/2026/12/19/3776298/two-tankers-catch-fire-in-strait-of-hormuz"}
+  confidence: disputed
+- date: '2026-12-19'
+  countries: [PSE, ISR, EGY]
+  category: military
+  conflict: israel-hamas-gaza
+  headline: "Israeli strike in Gaza kills a woman and a girl as Eisenkot rules out leaving the Yellow Line any time soon"
+  summary: "An Israeli strike on Maghazi refugee camp early on 19 December killed a woman and a 15-year-old girl, health officials said; the army said it targeted a Hamas militant. Gaza's Health Ministry says 39 people have been killed since Prime Minister Gadi Eisenkot's government took office and at least 1,788 since the October 2025 ceasefire. Eisenkot approved training Palestinian police in Egypt but ruled out a withdrawal from the Yellow Line 'in the foreseeable future', Asharq Al-Awsat reported. It means the ceasefire's second phase is still stuck on the question of who holds Gaza."
+  sources:
+  - {label: "Asharq Al-Awsat: Israeli strike in Gaza kills 2", url: "https://english.aawsat.com/arab-world/5354481-israeli-strike-gaza-kills-2"}
+  - {label: "Asharq Al-Awsat: Eisenkot casts doubt on Gaza police force, rules out imminent Israeli withdrawal", url: "https://english.aawsat.com/arab-world/5354459-eisenkot-casts-doubt-gaza-police-force-rules-out-imminent-israeli-withdrawal"}
+  confidence: reported
+- date: '2026-12-18'
+  countries: [ROU, UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Drones hit three more merchant ships off Romania's Sulina Canal, leaving a tanker ablaze and its captain missing"
+  summary: "The Panama-flagged tanker Oris Sofi was hit 13 nautical miles south of Sulina, just outside Romanian waters, and caught fire; its captain is missing and one of 13 rescued crew was injured, Deputy Interior Minister Raed Arafat said. The Togo-flagged cargo ship GMA Sultan and the Cyprus-flagged container ship Queen B II were hit later on 18 December, and Romania scrambled six fighter jets as drones crossed its airspace. Reuters counts 18 ships struck since October, most of them near or heading to the canal, now Ukraine's main export route; Russia denies targeting Ukraine's neighbours. The attacks bring the war ever closer to a NATO member's coast."
+  sources:
+  - {label: "Reuters via Al-Monitor: Three Black Sea ships struck by drones, Romania says", url: "https://www.al-monitor.com/originals/2026/12/three-black-sea-ships-struck-drones-romania-says"}
+  - {label: "Reuters via The Star: Three Black Sea ships struck by drones, Romania says", url: "https://www.thestar.com.my/news/world/2026/12/19/three-black-sea-ships-struck-by-drones-romania-says"}
+  confidence: confirmed
+- date: '2026-12-18'
+  countries: [COD, FRA]
+  category: diplomatic
+  conflict: eastern-drc-m23-war
+  headline: "UN Security Council renews its Congo mission for a year and lets it return gradually to South Kivu"
+  summary: "The Council unanimously adopted France's resolution 2845 on 18 December, extending MONUSCO until 20 December 2027, two days before its mandate would have lapsed. The mission may gradually expand back into South Kivu, which it left in June 2024, if security conditions allow, and will support the regional ceasefire verification mechanism and Kinshasa's programme to disarm the FDLR. China and Russia voted in favour but questioned expanding the mission before an effective ceasefire. France said it still backs the Washington and Doha peace processes, and the renewal keeps UN troops in the east while fighting with M23 goes on."
+  sources:
+  - {label: "Xtrafrica: UN renews MONUSCO mandate, allows conditional return to South Kivu", url: "https://www.xtrafrica.com/news/drc-un-monusco-mandate-renewal-resolution-2845"}
+  - {label: "TAFS (Anadolu): UN Security Council extends MONUSCO mandate until December 20, 2027", url: "https://tafs.uz/en/2026/12/19/un-security-council-extends-monusco-peacekeeping-mission-mandate-in-drc-until-december-20-2027"}
+  confidence: confirmed
+- date: '2026-12-18'
+  countries: [FRA]
+  category: political
+  headline: "France's 2027 budget is finally adopted as Lecornu's government survives four last no-confidence motions"
+  summary: "Prime Minister Sebastien Lecornu's government survived four final no-confidence motions on 18 December, so all parts of the 2027 budget are now approved, Reuters reported. It aims to cut the deficit from a projected 5.4% of output this year to 5.0% in 2027, and needed costly concessions to the National Rally to get through. It is the last budget of Emmanuel Macron's presidency before the April 2027 election, and it was passed only after the government used its constitutional powers to force it through."
+  sources:
+  - {label: "Reuters via The Star: French government passes budget after surviving all no-confidence votes", url: "https://www.thestar.com.my/news/world/2026/12/19/french-government-passes-budget-after-surviving-all-no-confidence-votes"}
+  confidence: confirmed
+- date: '2026-12-18'
+  countries: [USA, KOR, PRK]
+  category: diplomatic
+  headline: "Trump tells South Korea's Lee that US troops could leave unless Seoul cuts the trade gap and pays more"
+  summary: "At their fourth summit, at Mar-a-Lago on 18 December, Donald Trump cited a 90 billion dollar trade deficit and said of the troops based in South Korea: 'Hopefully we can work something out. And if we can't, we'll have to leave.' He put the troops at about 45,000; the Korea Herald noted the real figure is about 28,500. Lee Jae Myung said Seoul would raise defence spending towards 3.5% of GDP, and Trump said he expected a meeting with Kim Jong Un to be scheduled next year. It reopens the question of the US commitment on the Korean peninsula."
+  sources:
+  - {label: "Korea Herald: Trump said he expected to meet North Korea's Kim Jong-un next year", url: "https://www.koreaherald.com/article/10974551"}
+  - {label: "Herald Business: Lee holds fourth summit with Trump at Mar-a-Lago", url: "https://biz.heraldcorp.com/article/10974548"}
+  confidence: confirmed
 - date: '2026-12-18'
   countries: [LBN, ISR, FRA]
   category: diplomatic
@@ -51,6 +128,24 @@ news:
   sources:
   - {label: "Morning Star: At least 15 dead in refugee shipwreck off Italian island", url: "https://morningstaronline.co.uk/article/least-15-dead-refugee-shipwreck-italian-island-adding-1180-deaths-central-mediterranean"}
   confidence: reported
+- date: '2026-12-17'
+  countries: [SDN]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "Sudanese civilian groups meeting in Kigali call for an immediate humanitarian truce"
+  summary: "After two days of talks convened in Kigali by the Quintet of the African Union, IGAD, the Arab League, the EU and the UN, parties and civil groups including the Forces for Freedom and Change, Somoud, the Umma Party and the Popular Congress Party called for 'an immediate humanitarian truce' and agreed to form a preparatory committee of up to 40 members for a political process, Asharq Al-Awsat reported. The army and the RSF were not among the participants, Somoud appealed to both to heed the call, and the RSF-linked Tasis coalition stayed away. It is a step towards a civilian track, but the warring sides still have to agree."
+  sources:
+  - {label: "Asharq Al-Awsat: Sudanese groups agree in Kigali on immediate humanitarian truce", url: "https://english.aawsat.com/arab-world/5354083-sudanese-groups-agree-kigali-immediate-humanitarian-truce"}
+  confidence: reported
+- date: '2026-12-16'
+  countries: [HRV]
+  category: political
+  headline: "Croatia's ruling coalition breaks up as the nationalist Homeland Movement quits Plenković's government"
+  summary: "Prime Minister Andrej Plenković sacked Agriculture Minister David Vlajčić of the Homeland Movement, who had refused consent for a memorial park to Aleksandra Zec, a 12-year-old Serb girl killed by Croatian reserve police in 1991. Party leader Ivan Penava then told all its officials to leave the government, taking its eight seats and leaving Plenković short of the 76 needed for a majority in the 151-seat parliament, Reuters reported. Plenković said 'we will try to secure a parliamentary majority' by the next session in January, while the Social Democrats and Možemo! called for early elections. The government does not fall unless it loses a no-confidence vote, but a snap election in 2027 is now possible."
+  sources:
+  - {label: "Reuters via The Star: Croatia's ruling coalition breaks up after junior partner quits", url: "https://www.thestar.com.my/news/world/2026/12/17/croatia039s-ruling-coalition-breaks-up-after-junior-partner-quits"}
+  - {label: "RFE/RL: Raspad koalicije u Hrvatskoj zbog inicijative za spomen-park porodici Zec", url: "https://www.slobodnaevropa.org/a/hrvatska-raspad-vladajuce-koalicije/33922167.html"}
+  confidence: confirmed
 - date: '2026-12-16'
   countries: [ARG]
   category: political
@@ -7452,6 +7547,9 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2027-01-15'
+  countries: [HRV]
+  event: "Croatia's parliament due back from winter recess (Reuters gives 15 January, the deputy prime minister 18 January), where Plenković must show he still has a majority after the Homeland Movement quit his coalition"
 - date: '2027-03-31'
   countries: [LBN]
   event: "Date by which the UN Security Council says it will decide on future UN support for Lebanon after UNIFIL"

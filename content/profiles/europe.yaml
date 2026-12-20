@@ -241,20 +241,23 @@ HRV:
   religion: Catholic about 79%, Orthodox about 3%
   system: parliamentary
   snapshot: >-
-    A tourism-driven euro member where the conservative HDZ governs with nationalist partners, while the president, Zoran Milanović, plays a combative opposition role.
+    A tourism-driven euro member where Andrej Plenković's HDZ lost its majority in December 2026 when its nationalist partner quit, while President Zoran Milanović plays a combative opposition role.
   tags: [Adriatic tourism, Euro and Schengen member, Emigration, Football]
   culture: >-
     Croatia's Adriatic coast, Dubrovnik's walls and Split's Roman palace draw millions of visitors. Catholicism and the memory of the 1991 to 1995 independence war shape national identity. The national football team's run to the 2018 World Cup final and third place in 2022 are huge sources of pride. Klapa a cappella singing is UNESCO-listed.
   society: >-
     Tourism is about a fifth of the economy. Croatia joined the euro and Schengen in 2023. Emigration of young people to Germany and Ireland has shrunk the population, and labour shortages are filled by workers from Asia. Debates over the legacy of the Ustaša wartime regime still flare.
   baseline: >-
-    Andrej Plenković's HDZ formed a coalition with the nationalist Homeland Movement after the 2024 election. Zoran Milanović, a former Social Democrat prime minister, won re-election as president in January 2025 by a landslide and has clashed with the government over Ukraine and NATO.
+    Andrej Plenković's HDZ governed with the nationalist Homeland Movement after the 2024 election until December 2026, when Plenković sacked its agriculture minister for refusing consent for a memorial park to Aleksandra Zec, a Serb girl killed by Croatian reserve police in 1991. On 16 December the party said it was leaving the government, leaving Plenković short of the 76 votes needed for a majority in the 151-seat Sabor; he says he will seek a new majority before parliament returns in January, while the Social Democrats and Možemo! want early elections. Zoran Milanović, a former Social Democrat prime minister, won re-election as president in January 2025 by a landslide and clashes often with the government.
   leaders: {state: "President Zoran Milanović, since 2020", gov: "Prime Minister Andrej Plenković, since 2016"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 151-seat Sabor; the
     directly elected president commands the armed forces and shares responsibility for foreign
     policy.
-  story: steady
+  story: unrest
+  sources:
+    - {label: "Reuters via The Star: Croatia's ruling coalition breaks up after junior partner quits", url: "https://www.thestar.com.my/news/world/2026/12/17/croatia039s-ruling-coalition-breaks-up-after-junior-partner-quits"}
+    - {label: "RFE/RL: Raspad koalicije u Hrvatskoj zbog inicijative za spomen-park porodici Zec", url: "https://www.slobodnaevropa.org/a/hrvatska-raspad-vladajuce-koalicije/33922167.html"}
 
 CYP:
   pop: 1.4
@@ -388,16 +391,16 @@ FRA:
   system: semi-presidential
   story: unrest
   snapshot: >-
-    Weeks of student-led protests over schools and living costs turned to riots in October, and the
-    National Assembly unanimously rejected Sébastien Lecornu's 2027 budget.
+    Sébastien Lecornu's government survived repeated no-confidence votes to get the 2027 budget adopted in December, Macron's last before the 2027 presidential election.
   tags: [Hung parliament, 2027 race, Far-right rise, Nuclear power, Laïcité]
   culture: >-
     France has long been a global reference for food, wine, fashion, philosophy and cinema, and it is the world's most visited country. Laïcité, a strict separation of religion and state, shapes debates over headscarves in schools. The Tour de France, Cannes and the restored Notre-Dame, reopened in 2024, are national rituals.
   society: >-
     France has a large welfare state funded by Europe's highest tax burden, and a deficit and debt that markets watch nervously. Pension reform triggered huge protests in 2023. Tensions over immigration, Islam and the banlieues fuel support for the National Rally. It is the EU's only nuclear-armed state and gets most of its power from nuclear reactors.
-  update: "On 11 December the National Assembly rejected two left-wing no-confidence motions against Prime Minister Sébastien Lecornu, with 125 and 172 votes against the 288 needed, after he used Article 49.3 on 8 December to force part of the 2027 social security budget through without a vote; he invoked it again straight away on the next part of the bill, opening the way to new motions, and is expected to keep using it to pass the state and social security budgets by the end of the year. Marine Le Pen's National Rally, the largest party in the Assembly, has not backed the motions, so it decides whether Lecornu survives to the 2027 presidential election. The budget fight follows autumn protests over schools and living costs that turned to riots in October."
-  update_date: "2026-12-12"
+  update: "On 18 December Prime Minister Sébastien Lecornu's government survived four final no-confidence motions, so all parts of the 2027 budget are now adopted, Reuters reported; it aims to cut the deficit from a projected 5.4% of output this year to 5.0% in 2027 and needed costly concessions to the National Rally. It is the last budget of Emmanuel Macron's presidency before the April 2027 election."
+  update_date: "2026-12-20"
   sources_extra:
+    - {label: "Reuters via The Star: French government passes budget after surviving all no-confidence votes", url: "https://www.thestar.com.my/news/world/2026/12/19/french-government-passes-budget-after-surviving-all-no-confidence-votes"}
     - {label: "France 24 (AFP, Reuters): French PM forces social security bill through parliament without vote", url: "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote"}
     - {label: "Le Monde: Article 49.3, how France's government can pass a budget without a vote", url: "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/09/article-49-3-how-france-s-government-can-pass-a-budget-without-a-vote_6749616_9.html"}
     - {label: "Politico Europe: French National Assembly unanimously rejects budget bill", url: "https://www.politico.eu/article/french-national-assembly-unanimously-rejects-budget-bill/"}

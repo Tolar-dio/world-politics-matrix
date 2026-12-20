@@ -211,3 +211,13 @@ DMA:
     - {date: "2026-12-16", who: "Roosevelt Skerrit, prime minister, on state radio after his election win", text: "“I thank the people for their confidence and trust in me and I give them the commitment that I won’t change, continue to be where I’ve been and where I have fallen short, improve and make amends.”", source: "Demerara Waves (CMC)", url: "https://demerarawaves.com/2026/12/16/skerrit-guides-ruling-party-to-victory-in-general-election-in-dominica/"}
   press:
     - {date: "2026-12-16", who: "Dominica News Online", text: "Led with Labour's win and the United Workers Party's return to parliament with four seats after boycotting the 2022 vote.", source: "Dominica News Online", url: "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-labour-party-wins-general-election-uwp-returns-to-parliament-with-four-seats/"}
+
+HRV:
+  leader:
+    - {date: "2026-12-15", who: "Andrej Plenković, prime minister, after sacking the Homeland Movement's agriculture minister", text: "“By the next session of parliament we will try to secure a parliamentary majority. We are open to all options.”", source: "Reuters via The Star", url: "https://www.thestar.com.my/news/world/2026/12/17/croatia039s-ruling-coalition-breaks-up-after-junior-partner-quits"}
+  abroad:
+    - {date: "2026-12-16", who: "Radio Free Europe/Radio Liberty, Balkan service", text: "Traced the break-up to a row over a memorial park for Aleksandra Zec, a Serb girl killed in 1991, and reported that the Social Democrats and Možemo! called for early elections.", source: "RFE/RL", url: "https://www.slobodnaevropa.org/a/hrvatska-raspad-vladajuce-koalicije/33922167.html"}
+
+KOR:
+  press:
+    - {date: "2026-12-19", who: "The Korea Herald", text: "Led with Trump's warning at Mar-a-Lago that US troops could leave unless Seoul cuts the trade gap, and pointed out that he overstated the number of US troops in the country by more than half.", source: "The Korea Herald", url: "https://www.koreaherald.com/article/10974551"}
