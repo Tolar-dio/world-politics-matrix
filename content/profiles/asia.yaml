@@ -670,6 +670,11 @@ UZB:
   system: presidential
   system_note: A dominant executive.
   story: shock
+  update: >-
+    On 4 December Saida Mirziyoyeva, the president's daughter and his chief of staff, was elected leader of the governing Liberal Democratic Party, which renamed itself the New Uzbekistan Party the same day, on the proposal of Prime Minister Abdulla Aripov. It puts her at the head of the ruling party as well as the presidential administration, fuelling talk of a family succession.
+  update_date: "2026-12-21"
+  sources_extra:
+    - {label: "Al Jazeera: Daughter of Uzbekistan's president elected governing party leader", url: "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader"}
   snapshot: >-
     A Taliban-built canal set to divert up to a fifth of the Amu Darya's flow threatens Uzbekistan's cotton and wheat fields, testing Mirziyoyev's engagement with Kabul.
   tags: [Reforming autocracy, Silk Road cities, Water stress, Young population]

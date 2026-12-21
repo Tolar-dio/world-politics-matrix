@@ -19,13 +19,15 @@ ALB:
     demonstrations over corruption, jobs and schools, in which government buildings and banks were
     set on fire and hundreds of people were charged. Rama refused to resign, calling the protests a
     threat to EU membership rather than to his government. The protests go on daily in Tirana, with stones and
-    petrol bombs thrown at police on 28 November and the next national rally called for 19 December.
+    petrol bombs thrown at police on 28 November, and at the national rally on 19 December masked protesters
+    threw Molotov cocktails at the Socialist Party headquarters, setting fire to its entrance.
   leaders: {state: "President Bajram Begaj, since 2022", gov: "Prime Minister Edi Rama, since 2013"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 140-seat Assembly; the
     president is elected by parliament and largely ceremonial.
   story: unrest
   sources:
+    - {label: "Euronews: Violence erupts in Tirana as anti-government protesters target ruling party headquarters (19 Dec 2026)", url: "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters"}
     - {label: "OCNAL: Albania anti-government protests, day 199", url: "https://www.ocnal.com/2026/12/albania-anti-government-protests-day.html"}
     - {label: "Reuters: Student-led protest against government turns violent in Albania (28 Nov 2026)", url: "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/"}
     - {label: "Reuters via The Star: Rama on the protests", url: "https://www.thestar.com.my/news/world/2026/10/18/albanian-pm-says-mass-protests-a-threat-to-eu-membership-not-government"}
@@ -596,6 +598,14 @@ XKX:
   religion: Sunni Islam about 95%, Serbian Orthodox and Catholic minorities
   system: parliamentary
   story: election
+  holders: >-
+    President Justina Shiroka Pula, since 7 October 2026; Prime Minister Albin Kurti (Vetëvendosje), since 2021, re-elected 13 September 2026.
+  update: >-
+    Parliament re-elected Albin Kurti as prime minister on 13 September 2026 with 62 of 120 votes after a second snap election in June, and on 7 October elected Justina Shiroka Pula as president with 81 votes, one more than needed, avoiding yet another early election.
+  update_date: "2026-12-21"
+  sources_extra:
+    - {label: "Reuters via The Star: Kosovo parliament elects new president, avoiding snap election", url: "https://www.thestar.com.my/news/world/2026/10/07/kosovo-parliament-elects-new-president-avoiding-snap-election"}
+    - {label: "Al Jazeera: Kosovo approves new government after months of political deadlock", url: "https://www.aljazeera.com/news/2026/9/13/kosovo-approves-new-government-after-months-of-political-deadlock"}
   snapshot: >-
     After repeated elections and deadlock, Kosovo finally chose a president in October 2026, weeks after a court convicted its wartime leader Hashim Thaçi.
   tags: [Partially recognised, Serbia dispute, Very young population, Political deadlock]

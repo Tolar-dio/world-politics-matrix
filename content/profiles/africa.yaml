@@ -1349,6 +1349,12 @@ UGA:
   religion: Christian about 84%, Muslim about 14%
   system: presidential
   story: election
+  update: >-
+    On 13 December army chief Muhoozi Kainerugaba, the president's son, ordered the arrest of opposition leader Mugisha Muntu of the Alliance for National Transformation, saying he should be shot if he resisted; Muhoozi briefly backed down and then repeated the order on 15 December. The army said it was holding Muntu over alleged subversive activities, with a court martial charge expected. Muhoozi has said he will run for president in 2031.
+  update_date: "2026-12-21"
+  sources_extra:
+    - {label: "AllAfrica: Uganda army confirms custody of opposition leader Mugisha Muntu", url: "https://allafrica.com/stories/202612160119.html"}
+    - {label: "Africanews: Uganda president's son Muhoozi announces 2031 presidential bid", url: "https://www.africanews.com/2026/08/26/uganda-presidents-son-muhoozi-announces-2031-presidential-bid/"}
   snapshot: >-
     Yoweri Museveni, in power since 1986, won a seventh term in January 2026 against Bobi Wine, with his son and army chief positioned as heir.
   tags: [Museveni since 1986, Very young population, Oil coming, Refugee host]

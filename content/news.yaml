@@ -1,5 +1,99 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-21'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian strikes keep pounding Zaporizhzhia, where 142 wounded are in hospital, as Ukraine sends drones at Nevinnomyssk and Mozdok"
+  summary: "Local authorities said Russian attacks killed six people and injured 17 in Zaporizhzhia region over the day to 21 December, and Governor Mykhailo Semikin said 142 wounded, 13 of them children, were being treated in local hospitals. On 20 December two people were killed in a moving car in Zaporizhzhia city, and President Volodymyr Zelensky said a strike on a substation had left more than 40,000 families without power. Overnight into 21 December Russia launched 126 drones, 113 of them jet-powered, and the air force said 101 were downed or suppressed, while Russian officials reported Ukrainian drone attacks on Nevinnomyssk, home to a chemical plant, and on Mozdok in North Ossetia. The strikes go on three days before the first agreed holiday truce."
+  sources:
+  - {label: "Kyiv Independent: Russian attacks kill 6, injure 26 across Ukraine over past day as Moscow continues devastating strikes on Zaporizhzhia", url: "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/"}
+  - {label: "Kyiv Post: Russian attack on Zaporizhzhia kills 2 in moving car", url: "https://www.kyivpost.com/post/93491"}
+  - {label: "Interfax-Ukraine: Ukraine downs 101 of 126 drones, 10 sites hit", url: "https://en.interfax.com.ua/news/general/1255387.html"}
+  - {label: "Politico via Yahoo: Ukrainian drones hit Russian chemical plant and military arsenal", url: "https://www.yahoo.com/news/world/articles/ukrainian-drones-hit-russian-chemical-105135791.html"}
+  confidence: confirmed
+- date: '2026-12-20'
+  countries: [JOR]
+  category: political
+  headline: "Jordan hangs nine men convicted of terrorism, including three over the October attack on a church in Hamoud"
+  summary: "Government spokesman Mohammad al-Momani said nine death sentences were carried out at Swaqa prison at dawn on 20 December, Jordan's largest mass execution since 15 people were hanged in March 2017, Asharq Al-Awsat reported. Three of those hanged were convicted over the 23 October attack on St George's church in Hamoud, which killed 10 people; the others included a man who stabbed a police officer to death outside the Sri Lankan embassy and men convicted over earlier ISIS-linked attacks. More than 100 people remain on Jordan's death row. Latin Times, citing Gulf News, reported that the EU called the hangings deeply regrettable and urged Amman to restore its moratorium."
+  sources:
+  - {label: "Asharq Al-Awsat: Jordan hangs nine convicted of terrorism offenses", url: "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"}
+  - {label: "Al Arabiya: Jordan executes nine convicted of terrorism, including three over church attack", url: "https://english.alarabiya.net/News/middle-east/2026/12/20/jordan-executes-nine-convicted-of-terrorism-including-three-over-church-attack"}
+  - {label: "Latin Times: Jordan hangs nine men in biggest mass execution since 2017", url: "https://www.latintimes.com/jordan-executes-nine-men-terrorism-convictions-603147"}
+  confidence: confirmed
+- date: '2026-12-20'
+  countries: [SAU, YEM, PHL]
+  category: military
+  conflict: yemen-civil-war
+  headline: "A projectile kills a Filipino worker at Jazan port, and the coalition says the Houthis sent drones at a Jeddah gas depot"
+  summary: "An official at Saudi Arabia's Energy Ministry said a 'hostile projectile' hit part of the marine pier at Jazan's industrial port on 20 December, killing a Filipino worker, injuring two others and starting a small fire that did not affect operations, the Saudi Press Agency reported. The same day coalition spokesman Turki al-Maliki said the Houthis had launched a drone attack on a gas storage facility in Jeddah and promised a 'firm response'. It follows Houthi threats against Saudi Red Sea ports and shows the war now reaching energy sites along the whole Saudi coast."
+  sources:
+  - {label: "Saudi Press Agency: Jazan port pier targeted by hostile projectile, killing one worker and injuring two", url: "https://www.spa.gov.sa/en/N2761481"}
+  - {label: "Euronews (AFP): Saudi strikes kill 10 in Sanaa, Yemen's Houthis say", url: "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say"}
+  confidence: confirmed
+- date: '2026-12-20'
+  countries: [PSE, ISR]
+  category: military
+  conflict: israel-hamas-gaza
+  headline: "Israeli tanks push into eastern Deir el-Balah, killing at least four, after at least 11 are killed across Gaza a day earlier"
+  summary: "Israeli tanks advanced into the southeast of Deir el-Balah on 20 December and fired on people in the area, killing at least four, Al Jazeera reported, after at least 11 Palestinians were killed across Gaza on 19 December. Al Jazeera put the toll since the October 2025 ceasefire at 1,805. Hamas official Bassem Naim accused Prime Minister Gadi Eisenkot of disregarding what had been agreed with the Board of Peace, after Eisenkot was reported to have given Hamas four months to disarm. It shows the ceasefire eroding under Israel's new government."
+  sources:
+  - {label: "Al Jazeera: Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu's policies", url: "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"}
+  confidence: reported
+- date: '2026-12-20'
+  countries: [IRN]
+  category: military
+  headline: "Car bomb west of Tehran kills a technology company manager and his driver in what Iranian media call an assassination"
+  summary: "A car exploded in Malard county, west of Tehran, on 20 December, killing at least two people, the manager of a private 'knowledge-based' technology company and his driver, Iran's state broadcaster PressTV reported. PressTV called it a targeted assassination, though the cause had not been determined and Iran had not blamed anyone. It recalls the covert killings of Iranian scientists and specialists in earlier years, at a time of open conflict with the US and its partners around Hormuz."
+  sources:
+  - {label: "Antiwar.com (citing PressTV): Two people killed in suspected assassination in Iran", url: "https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/"}
+  confidence: reported
+- date: '2026-12-19'
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthis say Saudi strikes on a gas station north of Sanaa kill 10, and tell people to leave Saudi Red Sea ports"
+  summary: "The Houthi-run health ministry said Saudi air strikes on a main road and a gas station north of Sanaa on 19 December killed 10 people and wounded 33, raising an earlier toll of seven, AFP reported; the figures cannot be verified. Houthi spokesman Yahya Saree said the group hit three power stations in Saudi Arabia's Jazan region, causing outages, and called for the 'immediate evacuation' of all Saudi Red Sea ports. The coalition did not mention Sanaa but said it struck Houthi storage facilities at Ras Isa port and acted against three vessels it accused of smuggling, and late that day said it intercepted a cruise missile fired towards Riyadh."
+  sources:
+  - {label: "The New Arab (AFP): Yemen's Houthis say Saudi strikes kill 10 in Sanaa", url: "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa"}
+  - {label: "Al Jazeera: Houthis claim strikes on Saudi power stations, urge port evacuations", url: "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"}
+  - {label: "ABC News (AP, Reuters): Houthis and Saudi-led coalition exchange strikes in Yemen conflict", url: "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660"}
+  confidence: reported
+- date: '2026-12-19'
+  countries: [FRA]
+  category: political
+  headline: "France deploys 70,000 police for cost-of-living protests, and 662 people are arrested"
+  summary: "About 73,000 people joined protests across France on 19 December, 5,500 of them in Paris, according to the Interior Ministry, after the gilets jaunes called a day of action they named the 'Noël du peuple'. A court banned marches in Paris and protests were banned in central Bordeaux and Marseille, the CGT union called off its Paris march, and police used tear gas on about 1,000 demonstrators in Marseille. Interior Minister Laurent Nuñez said 662 people were arrested and declared 'mission accomplished'. The protests, which began with students in September and grew over the cost of living, are the biggest test of public order since the riots of 17 October."
+  sources:
+  - {label: "Al Jazeera (Reuters): French police arrest hundreds as cost-of-living protests sweep country", url: "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"}
+  - {label: "The Connexion: France December 19 protests, 73,000 take to streets amid 70,000 police deployment", url: "https://www.connexionfrance.com/news/france-december-19-protests-73000-take-to-streets-amid-70000-police-deployment/836881"}
+  confidence: confirmed
+- date: '2026-12-19'
+  countries: [ALB]
+  category: political
+  headline: "Protesters throw petrol bombs at the Socialist Party headquarters in Tirana as they demand Rama's resignation"
+  summary: "Masked protesters threw Molotov cocktails at the ruling Socialist Party's headquarters in Tirana on 19 December, setting fire to its entrance, and police answered with tear gas and water cannon, Euronews reported. Stones were thrown near the Bank of Albania and a Christmas light tunnel in Skanderbeg Square was pulled down, Albanian Daily News reported, as crowds chanted for Prime Minister Edi Rama to resign. The protests began in May against a luxury hotel project in a coastal nature reserve and have grown into a broader movement against Rama's government."
+  sources:
+  - {label: "Euronews: Violence erupts in Tirana as anti-government protesters target ruling party headquarters", url: "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters"}
+  - {label: "Albanian Daily News: Violence erupts during anti-government protest as demonstrators attack Socialist Party headquarters", url: "https://albaniandailynews.com/news/violence-erupts-during-anti-government-protest-as-demonstrators-attack-socialist-party-headquarters"}
+  confidence: confirmed
+- date: '2026-12-19'
+  countries: [PAK, IRN]
+  category: military
+  headline: "Four Pakistanis are killed and two badly injured in an attack in Iran's Sistan-Baluchestan province"
+  summary: "Pakistan's Foreign Ministry said on 20 December that four Pakistani nationals had been killed and two seriously injured in an attack in Iran's Sistan-Baluchestan province, which Dawn reported took place on 19 December, and it strongly condemned the attack. No group had claimed it and Iran had not commented. Baloch separatists killed eight Pakistani workers in the same province in April 2025, and attacks on both sides of the border strain ties between Islamabad and Tehran."
+  sources:
+  - {label: "Khaama Press: Four Pakistanis killed, two seriously injured in attack in Iran", url: "https://www.khaama.com/four-pakistanis-killed-attack-iran-sistan-baluchestan/"}
+  confidence: confirmed
+- date: '2026-12-17'
+  countries: [PHL]
+  category: political
+  headline: "Philippine government and former rebels of KAPATIRAN sign a deal to finish carrying out their 2000 peace agreement"
+  summary: "The government and KAPATIRAN, formerly the RPM-P/RPA/ABB-TPG, signed an agreement in Pasig City on 17 December setting the final steps to complete their 2000 peace deal, the peace adviser's office announced on 20 December, Manila Bulletin reported. All 727 members were decommissioned in 2019 and 100 villages have received livelihood grants, while 484 amnesty applications are still under review. Presidential Peace Adviser Mel Senen Sarmiento called it the 'best Christmas gift ever'. It closes out one of the country's oldest peace processes with a former armed group."
+  sources:
+  - {label: "Manila Bulletin: GPH, ex-rebel group KAPATIRAN set final steps to fulfill 26-year-old agreement", url: "https://mb.com.ph/2026/12/20/peace-milestone-gph-ex-rebel-group-kapatiran-set-final-steps-to-fulfill-26-year-old-agreement"}
+  good: true
 - date: '2026-12-19'
   countries: [SDN]
   category: humanitarian

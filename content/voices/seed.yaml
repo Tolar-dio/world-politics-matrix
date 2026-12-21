@@ -221,3 +221,17 @@ HRV:
 KOR:
   press:
     - {date: "2026-12-19", who: "The Korea Herald", text: "Led with Trump's warning at Mar-a-Lago that US troops could leave unless Seoul cuts the trade gap, and pointed out that he overstated the number of US troops in the country by more than half.", source: "The Korea Herald", url: "https://www.koreaherald.com/article/10974551"}
+
+FRA:
+  leader:
+    - {date: "2026-12-19", who: "Laurent Nuñez, interior minister, after nationwide cost-of-living protests and 662 arrests", text: "“Mission accomplished.”", source: "Al Jazeera (Reuters)", url: "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"}
+  press:
+    - {date: "2026-12-19", who: "The Connexion", text: "Reported Interior Ministry figures of about 73,000 protesters nationwide, 5,500 of them in Paris, and the gilets jaunes' refusal to accept a static rally in place of a march.", source: "The Connexion", url: "https://www.connexionfrance.com/news/france-december-19-protests-73000-take-to-streets-amid-70000-police-deployment/836881"}
+
+UZB:
+  abroad:
+    - {date: "2026-12-04", who: "Al Jazeera", text: "Reported that Saida Mirziyoyeva, the president's daughter and chief of staff, was elected leader of the governing party, renamed the New Uzbekistan Party the same day.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader"}
+
+ALB:
+  press:
+    - {date: "2026-12-19", who: "Albanian Daily News", text: "Reported masked protesters throwing Molotov cocktails towards the Socialist Party headquarters and crowds chanting for Rama's resignation as a Christmas light tunnel in Skanderbeg Square was pulled down.", source: "Albanian Daily News", url: "https://albaniandailynews.com/news/violence-erupts-during-anti-government-protest-as-demonstrators-attack-socialist-party-headquarters"}
