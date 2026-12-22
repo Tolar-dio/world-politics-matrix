@@ -5,21 +5,17 @@ AUS:
   religion: Christian about 44%, no religion about 39%
   system: const-monarchy
   story: steady
-  snapshot: >-
-    Pauline Hanson's One Nation overtook the Liberals in the polls in 2026, cracking Australia's two-party system even as Labor kept its lead head to head.
+  snapshot: "Pauline Hanson's One Nation overtook the Liberals in the polls in 2026, cracking Australia's two-party system, and by December Labor's primary vote had fallen to a record low."
   tags: [One Nation surge, Mining and China trade, AUKUS, Compulsory voting, Multicultural]
   culture: >-
     Aboriginal and Torres Strait Islander peoples have the world's oldest continuous cultures, stretching back more than 60,000 years. Modern Australia is highly multicultural, with nearly a third of residents born overseas. Beach life, barbecues, Aussie rules football, cricket and rugby league are national pastimes. Larrikin humour and egalitarian "mateship" are prized.
   society: >-
     Iron ore, coal and gas exports, much of them to China, power the economy, which avoided recession for nearly three decades. Housing has become among the world's least affordable. A 2023 referendum to create an Indigenous Voice to Parliament was defeated. The AUKUS pact will give Australia nuclear-powered submarines.
-  update: >-
-    On 25 November Albanese and Solomon Islands Prime Minister Matthew Wale signed a treaty in
-    Canberra that makes Australia the islands' main security partner, after Honiara told Beijing it
-    would let its 2022 security pact with China lapse. At home a Newspoll published on 22 November
-    put Albanese's net approval at a record low of minus 31, with Liberal leader Angus Taylor now
-    preferred prime minister.
-  update_date: 2026-11-25
+  update: "A Newspoll published on 14 December put Labor's primary vote at a record low of 25 percent, behind both the Coalition and One Nation on 26, with Liberal leader Angus Taylor preferred prime minister over Anthony Albanese by 44 to 39 and Albanese's net approval at minus 31; Roy Morgan has the Coalition ahead 54 to 46 after preferences. On 25 November Albanese and Solomon Islands Prime Minister Matthew Wale signed a treaty in Canberra that makes Australia the islands' main security partner, after Honiara told Beijing it would let its 2022 security pact with China lapse."
+  update_date: "2026-12-14"
   sources_extra:
+    - {label: "The Conversation: Newspoll has Labor at lowest ever primary vote as Coalition surges (Dec 2026)", url: "https://theconversation.com/newspoll-has-labor-at-lowest-ever-primary-vote-as-coalition-surges-299068"}
+    - {label: "InDaily: Labor hits historic Newspoll low as Coalition rallies (14 Dec 2026)", url: "https://www.indailysa.com.au/news/just-in/2026/12/14/labor-hits-historic-newspoll-low-as-coalition-rallies"}
     - {label: "Prime Minister of Australia: Signing of the Australia-Solomon Islands Treaty", url: "https://www.pm.gov.au/media/signing-australia-solomon-islands-treaty"}
     - {label: "news.com.au: Anthony Albanese hits new low with voters, according to latest Newspoll", url: "https://www.news.com.au/finance/culture/inside-parliament/anthony-albanese-hits-new-low-with-voters-according-to-latest-newspoll/news-story/8312a4c34adb965a6e2ebc92c6724a5e"}
     - {label: "The Star (Bloomberg): Australian far-right party regains poll lead as government slips", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/02/australian-far-right-party-regains-poll-lead-as-government-slips"}
@@ -122,10 +118,11 @@ NRU:
     Nauru's 12 clans and Nauruan language anchor identity. Fishing for frigate birds and noddies was a traditional pastime. Australian rules football is the national sport. The island is only 21 square kilometres.
   society: >-
     Phosphate mining made Nauru briefly one of the richest countries per head in the 1970s, but left most of the island a moonscape, and the money was lost to bad investments. Australia's regional processing centre for asylum seekers is a major source of income. Obesity and diabetes rates are among the world's highest.
-  baseline: >-
-    David Adeang was elected president in 2023. Nauru switched recognition from Taiwan to China in January 2024 and signed a security and banking treaty with Australia in 2024 that gives Canberra a say over its security deals. In November 2026 Adeang said every opposition MP had joined his government, leaving the 19-seat parliament with no opposition for the first time since independence in 1968; all of Nauru's news outlets are government-owned.
+  baseline: "David Adeang was elected president in 2023 and re-elected unopposed by parliament in October 2025. In 2026 the country formally renamed itself the Republic of Naoero. Nauru switched recognition from Taiwan to China in January 2024 and signed a security and banking treaty with Australia in 2024 that gives Canberra a say over its security deals. In November 2026 Adeang said every opposition MP had joined his government, leaving the 19-seat parliament with no opposition for the first time since independence in 1968; all of Nauru's news outlets are government-owned."
   leaders: {state: "President David Adeang, since 2023", gov: "The president heads the government"}
   sources:
+    - {label: "Al Jazeera: Pacific island nation Nauru officially changes name to Naoero (31 Jul 2026)", url: "https://www.aljazeera.com/news/2026/7/31/pacific-island-nation-nauru-officially-changes-name-to-naoero"}
+    - {label: "RNZ: David Adeang re-elected as president unopposed (Oct 2025)", url: "https://www.rnz.co.nz/international/pacific-news/575881/david-adeang-re-elected-as-president-unopposed"}
     - {label: "AP via ABC News: Nauru's president has no political opponents after lawmakers joined government", url: "https://abcnews.com/International/wireStory/naurus-president-political-opponents-after-lawmakers-joined-government-138102578"}
   power: >-
     A parliamentary republic. The 19-member parliament elects the president, who heads both state

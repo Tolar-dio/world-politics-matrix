@@ -35,7 +35,7 @@ BGD:
   pop: 175.7
   religion: Sunni Islam about 91%, Hindu about 8%
   system: parliamentary
-  story: election
+  story: "unrest"
   snapshot: >-
     The February 2026 election, the first since the student uprising that toppled Sheikh Hasina, gave Tarique Rahman's BNP a landslide and ended Muhammad Yunus's interim rule.
   tags: [Post-uprising transition, Garment exports, Climate vulnerability, Very dense population]
@@ -43,15 +43,11 @@ BGD:
     Bangladesh was born from the Bengali language movement: on 21 February 1952 students died defending Bangla against Urdu, a day now marked worldwide as International Mother Language Day. Rabindranath Tagore wrote its national anthem. Pohela Boishakh, the Bengali new year, is a huge secular festival, and Dhaka's rickshaw art is a vivid folk tradition.
   society: >-
     Bangladesh is the world's second-largest garment exporter, and millions of women work in its factories. Microcredit and NGOs helped cut poverty sharply. It is one of the most densely populated countries on Earth and among the most exposed to floods, cyclones and sea-level rise. It hosts about a million Rohingya refugees from Myanmar.
-  update: >-
-    Sheikh Hasina, sentenced to death in absentia, said on 1 December she would not return from
-    India on 16 December as announced but would come back before 31 December. The government of
-    Prime Minister Tarique Rahman says she will be arrested on arrival and has asked India to
-    extradite her. Police say they arrested 11,772 Awami League members in November, bomb blasts and
-    arson blamed on her banned party have hit many districts, and paramilitary troops have been
-    deployed nationwide since 18 November.
-  update_date: "2026-12-03"
+  update: "On 19 December supporters of Sheikh Hasina's banned Awami League blocked highways in Gopalganj and Madaripur and security forces opened fire; police put the toll at eight dead and more than 50 injured, and Border Guard Bangladesh deployed thousands of personnel the next day. Al Jazeera says protests since Hasina announced her return in November have killed nearly 20 people. Hasina, sentenced to death in absentia, did not return from India on 16 December as first announced and says she will come back by 31 December, without giving a date or route. The government of Prime Minister Tarique Rahman says she will be arrested on arrival and has asked India to extradite her; police say they arrested 11,772 Awami League members in November."
+  update_date: "2026-12-20"
   sources_extra:
+    - {label: "Al Jazeera: Seven killed as Hasina's supporters clash with Bangladeshi security forces (19 Dec 2026)", url: "https://aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"}
+    - {label: "The Star (AFP): Bangladesh deploys security personnel after protest death toll hits eight (20 Dec 2026)", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/mayhem-in-dhaka-bangladesh-deploys-security-personnel-after-protest-death-toll-hits-eight"}
     - {label: "Hindustan Times: Sheikh Hasina defers Bangladesh return", url: "https://www.hindustantimes.com/world-news/bangladesh-sheikh-hasina-return-december-date-awami-league-india-execution-death-sentence-latest-news-101796264990359.html"}
     - {label: "AP: Bangladesh's ousted leader Sheikh Hasina plans to return from exile", url: "https://apnews.com/article/bangladesh-sheikh-hasina-exile-india-1c668d190907b8ff9c041427fd25c8cb"}
     - {label: "Reuters: Bangladesh vows to arrest Hasina if she returns from India", url: "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/bangladesh-vows-arrest-hasina-if-she-returns-india-2026-11-23/"}
@@ -286,17 +282,19 @@ MYS:
   religion: Sunni Islam about 64%, Buddhist about 19%, Christian about 9%, Hindu about 6%
   system: const-monarchy
   system_note: A federal monarchy whose king rotates among nine state rulers.
-  story: steady
-  snapshot: >-
-    Anwar Ibrahim's unity government faces corruption rows, ethnic tension and heavy state-election losses ahead of a general election due by early 2028.
+  story: "election"
+  snapshot: "Anwar Ibrahim lost the backing of Barisan Nasional in December 2026 and now governs with a slimmer majority, facing calls for an early election due by February 2028."
   tags: [Rotating monarchy, Multi-ethnic, Semiconductors, Palm oil]
   culture: >-
     Malaysia's Malay, Chinese and Indian communities each keep their own festivals, cuisines and languages, and "open house" visits during Hari Raya, Chinese New Year and Deepavali bring them together. Hawker food, from nasi lemak to char kway teow, is a shared passion. Its king is chosen every five years from nine hereditary sultans.
   society: >-
     Malaysia is a major hub for chip packaging and testing, and exports palm oil and gas. Policies favouring ethnic Malays, known as bumiputera, have shaped politics since 1971. The 1MDB scandal, in which billions were looted from a state fund, sent former prime minister Najib Razak to prison.
-  update: "Barisan Nasional won 21 of 28 seats in the Melaka state election on 14 November, Perikatan Nasional 3 and Anwar Ibrahim's Pakatan Harapan only 4, all DAP seats. BN is a partner in Anwar's federal unity government but fought PH in Melaka, and the result follows BN's 48-seat landslide in Johor in July. On 10 November former prime minister Najib Razak moved from prison to house arrest under the king's conditional pardon, and DAP leader Anthony Loke quit as transport minister in protest; Anwar has asked him to return. The lower house passed Anwar's 459.8 billion ringgit 2027 budget on 26 November, a key test amid calls for an early election, and on 30 November Anwar postponed a visit to Bangladesh because of political violence there. On 26 November Anwar said the next general election could be held around National Day in August 2027, and it must take place by February 2028."
-  update_date: "2026-12-12"
+  update: "On 21 December Barisan Nasional chairman and UMNO president Ahmad Zahid Hamidi said the coalition no longer supports Anwar Ibrahim's unity government and that its ministers and deputy ministers would resign, citing UMNO's demand for parliament to be dissolved. Anwar said the government 'continues to command a comfortable majority', backed by MPs from the peninsula, Sabah and Sarawak, named UMNO's Mohamed Khaled Nordin deputy prime minister in Zahid's place, took the home ministry himself and named Johan Mahmood Merican finance minister; the Sarawak Tribune reported that the king had consented to keeping existing ministers, including BN's, so it is unclear how many will leave. Without BN he no longer has the two-thirds majority needed for constitutional amendments, and an early election before the February 2028 deadline is more likely. Earlier, BN won 21 of 28 seats in the Melaka state election on 14 November, leaving Anwar's Pakatan Harapan with 4. DAP leader Anthony Loke quit as transport minister after former prime minister Najib Razak moved to house arrest on 10 November, but returned to the post on 9 December after the king decreed he should, and parliament passed the 2027 budget on 26 November."
+  update_date: "2026-12-21"
   sources_extra:
+    - {label: "Al Jazeera: Malaysian PM Anwar Ibrahim says government still has 'comfortable majority' (21 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"}
+    - {label: "Sarawak Tribune: Anwar unveils Cabinet reshuffle following BN's withdrawal of support (21 Dec 2026)", url: "https://www.sarawaktribune.com/anwar-unveils-cabinet-reshuffle-following-bns-withdrawal-of-support/"}
+    - {label: "The Star: Loke resumes duties as transport minister (9 Dec 2026)", url: "https://www.thestar.com.my/news/nation/2026/12/09/loke-resumes-duties-as-transport-minister-prioritises-ecrl-rts-link"}
     - {label: "Bloomberg: Malaysia's Anwar clears key test as $112 billion budget gets nod (26 Nov 2026)", url: "https://www.bloomberg.com/news/articles/2026-11-26/malaysia-s-anwar-clears-key-test-as-112-billion-budget-gets-nod"}
     - {label: "CNA: Anwar urges Anthony Loke to resume duties as transport minister (29 Nov 2026)", url: "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-transport-minister-anthony-loke-6590351"}
     - {label: "Malay Mail: We still have until February 2028, Pakatan sec-gen says as GE16 chatter grows", url: "https://www.malaymail.com/amp/news/malaysia/2026/09/12/we-still-have-until-february-2028-pakatan-sec-gen-says-as-ge16-chatter-grows/234955"}

@@ -649,6 +649,7 @@ conflicts:
       - {label: "Critical Threats: Africa File (6 Aug 2026)", url: "https://www.criticalthreats.org/analysis/ethiopia-tplf-drc-fdlr-rwanda-red-sea-saudi-houthi-somalia-fgs-us-aussom-africa-file-august-6-2026"}
 
   - id: libya-militia-conflict
+    updated: "2026-12-22"
     name: "Libya: western militia clashes and east-west rivalry"
     type: civil-war
     intensity: low
@@ -664,12 +665,12 @@ conflicts:
       - name: "Libyan National Army (east and south)"
         members: ["Libyan National Army (LNA)", "Subul al-Salam Brigade (Kufra)"]
         backers: ["Russia (Africa Corps presence and high-level ties; Putin met Saddam Haftar on 21 Aug 2026)", "United States (engagement on unification talks)"]
-        leaders: ["Khalifa Haftar (LNA commander)", "Saddam Haftar (LNA chief of staff and apparent heir)"]
+        leaders: ["Saddam Haftar (LNA commander-in-chief from 21 Dec 2026)", "Khalifa Haftar (LNA commander until 21 Dec 2026)"]
         strength: "Not public."
     summary: "Libya remains split between the Tripoli-based government and the Haftar family's Libyan National Army. Violence in 2026 has been mostly militia fighting in the west, including a May battle at Zawiya that shut the country's largest working refinery, alongside targeted killings in the east."
     background: "Since the 2020 ceasefire Libya has had rival governments in Tripoli and the east. In the west, armed groups funded by the state compete for territory, smuggling routes and access to oil infrastructure; in the east, Khalifa Haftar's LNA controls Cyrenaica and much of the south and has grown close to Russia.\n\nThis matters for the wider region because southeastern Libya is a reported supply route for Sudan's RSF, and because Russia's position in Libya supports its operations across the Sahel."
     year: "Saif al-Islam Gaddafi was shot dead in Zintan on 3 February 2026. In late February dozens of soldiers were killed on the Niger and Chad borders in an LNA-affiliated operation. On 5 to 10 May rival Zawiya militias fought around the refinery: the security directorate announced a campaign against criminal groups, mortars and artillery hit the refinery and nearby homes, and one side used improvised one-way attack drones on a scale not seen before in Libyan urban fighting. The refinery shut for two days. On 10 and 11 August drones struck the refinery three times in two days, and on 12 August an attack on a substation knocked out over 700 MW. The same day as the first drone attack, the LNA's intelligence chief Fawzi al-Mansouri was killed by a car bomb in Benghazi. On 21 August Putin met Saddam Haftar, and on 25 August the rival governments reached an initial agreement on overhauling the electoral system."
-    situation: "As of October 2026 western Libya remains a patchwork of militias, with Zawiya the most volatile flashpoint near Tripoli. US-led unification talks have reportedly considered elevating Saddam Haftar, which the International Crisis Group warned could provoke resistance in the west."
+    situation: "As of 22 December 2026 the eastern camp has completed a generational handover: on 21 December the House of Representatives unanimously named Lt Gen Saddam Haftar commander-in-chief of the Libyan National Army in place of his 83-year-old father, Field Marshal Khalifa Haftar, abolishing the deputy post Saddam had held since August 2025; he is due to be sworn in on 28 December and US envoy Massad Boulos welcomed the move (AFP via Arab News, The National, Al Jazeera). Earlier picture: As of October 2026 western Libya remains a patchwork of militias, with Zawiya the most volatile flashpoint near Tripoli. US-led unification talks have reportedly considered elevating Saddam Haftar, which the International Crisis Group warned could provoke resistance in the west."
     technical:
       - "Zawiya, May 2026: mortars, artillery and improvised one-way attack drones; aviation kerosene tank No. 501 hit twice and No. 502 by gunfire; GECOL power plant damaged."
       - "Casualties at Zawiya in May: 3 civilians killed and 9 injured (NIHRL); at least 10 militia fighters killed and 20 injured (local sources)."
@@ -691,8 +692,11 @@ conflicts:
       - {date: "2026-08-10", event: "LNA intelligence chief Fawzi al-Mansouri killed by a car bomb in Benghazi; first of three drone attacks on the Zawiya refinery."}
       - {date: "2026-08-21", event: "Putin meets Saddam Haftar in Moscow."}
       - {date: "2026-08-25", event: "Rival governments reach an initial agreement on electoral reform."}
+      - {date: "2026-12-21", event: "House of Representatives names Saddam Haftar LNA commander-in-chief, replacing his father Khalifa; swearing-in expected on 28 December (AFP via Arab News)."}
     outlook: "Watch Zawiya and Tripoli militia rivalries, any deal that elevates Saddam Haftar, and Russia's response to US-led unification efforts."
     sources:
+      - {label: "Arab News (AFP): Saddam Haftar replaces father as commander-in-chief of eastern Libya's army (21 Dec 2026)", url: "https://www.arabnews.com/middle-east/saddam-haftar-replaces-father-as-commander-in-chief-of-eastern-libyas-army-3017274"}
+      - {label: "The National: Saddam Haftar replaces father as eastern Libya's army chief (21 Dec 2026)", url: "https://www.thenationalnews.com/news/mena/2026/12/21/saddam-haftar-replaces-father-as-eastern-libyas-army-chief/"}
       - {label: "Libya Analysis: Heavy fighting in Zawiyya (13 May 2026)", url: "https://libyaanalysis.substack.com/p/13-may-2026-heavy-fighting-between"}
       - {label: "Libya Security Monitor: Zawiyya refinery damaged and closed for two days", url: "https://libyasecuritymonitor.com/zawiyya-refinery-damaged-closed-for-two-days-amid-heavy-fighting/"}
       - {label: "Arab News (Reuters/AFP): Large-scale crackdown on crime in Libyan city (8 May 2026)", url: "https://www.arabnews.com/node/2642827/middle-east"}

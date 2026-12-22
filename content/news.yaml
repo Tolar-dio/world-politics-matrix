@@ -1,5 +1,99 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: '2026-12-22'
+  countries: [IRN, KWT, USA]
+  category: military
+  conflict: iran-war-2026
+  headline: "Iran's Revolutionary Guards say they fired missiles at a US Patriot site in Kuwait after a 'failed' US attack near Jask"
+  summary: "The IRGC said its Aerospace Force fired surface-to-surface missiles at a US Patriot air defence system at Ali Al Salem Air Base in Kuwait, in retaliation for what it called a violation of Iranian airspace and a failed US incursion near Jask in Hormozgan province, Reuters reported. Kuwait's army said its air defences were responding to hostile drone and missile threats and sirens sounded nationwide, but it did not name the source or report damage or casualties, and Al Jazeera reported that Kuwait condemned the attacks. US Central Command did not immediately comment. Al Jazeera counted it as the fourth attack on Kuwait since mid-November, and it widens the tit-for-tat between Iran and US forces around the Gulf."
+  sources:
+  - {label: "Korea Times (Reuters): Iran's Revolutionary Guards say they struck US Patriot system at Kuwait airbase", url: "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-says-they-struck-us-patriot-system-at-kuwait-airbase"}
+  - {label: "Al Jazeera via Yahoo: Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site", url: "https://www.yahoo.com/news/world/articles/iran-irgc-says-hits-us-081420891.html"}
+  - {label: "The National: Kuwait says air defences responding to hostile missile and drone threats", url: "https://thenationalnews.com/news/gulf/2026/12/22/kuwait-attack-iran-drones"}
+  - {label: "Gulf News: Iran claims missile strike on US Patriot system in Kuwait after alleged Jask attack", url: "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"}
+  confidence: confirmed
+- date: '2026-12-22'
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian strikes kill six in Donetsk region, three of them municipal workers in Sloviansk, as the Kremlin says it knows of no request to extend the holiday truces"
+  summary: "Governor Vadym Filashkin said Russian attacks killed three people in Sloviansk, two in Bilenke and one in Yasnohirka, and the National Police said the three killed in Sloviansk were municipal workers, and Vadym Liakh, head of Sloviansk's military administration, urged families with children to prepare to evacuate on 24 December. The Kyiv Independent tallied at least seven killed and 71 injured across Ukraine over the day to 22 December, 36 of the injured in Zaporizhzhia region, where officials counted 756 Russian attacks, and a 16-year-old boy was killed in Zhmerynka, Vinnytsia region, on 21 December. Russia launched 154 drones overnight, 114 of which the air force said were downed. Kremlin spokesman Dmitry Peskov said Moscow knew of no Ukrainian request to extend the three agreed holiday truces."
+  sources:
+  - {label: "Kyiv Independent: Russian attacks kill 7, injure 71 across Ukraine over past day", url: "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast/"}
+  - {label: "LB.ua: Russian attacks kill six in Donetsk region", url: "https://en.lb.ua/news/2026/12/22/55700_russian_attacks_kill_six_donetsk.html"}
+  - {label: "Anadolu: Morning briefing, 22 December 2026", url: "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"}
+  confidence: confirmed
+- date: '2026-12-22'
+  countries: [SRB]
+  category: political
+  headline: "Belgrade mayor Aleksandar Šapić is reported detained over illegal construction, a day after former prime minister Miloš Vučević is arrested in Novi Sad"
+  summary: "Serbian police detained former prime minister Miloš Vučević and eight others on 21 December on suspicion of abuse of office, money laundering and tax evasion; prosecutors say that as mayor of Novi Sad he helped a private company win inflated compensation for land expropriated for a road that was never built, Babel reported, citing Reuters. Former president Aleksandar Vučić confirmed the detention, and Anadolu reported that he called it politically motivated. On 22 December the public broadcaster RTS, citing unofficial sources, reported that Belgrade mayor Aleksandar Šapić had been detained after questioning in a case involving illegal construction; the authorities had not confirmed it. The arrests of two senior Progressive Party figures come days before the 27 December presidential election and after the party lost its parliamentary majority to the student movement in October."
+  sources:
+  - {label: "Babel (citing Reuters): Former Serbian Prime Minister Vučević detained on suspicion of corruption", url: "https://babel.ua/en/news/132668-former-serbian-prime-minister-vucevic-detained-on-suspicion-of-corruption"}
+  - {label: "APA: Former Serbian Prime Minister Miloš Vučević detained in corruption case", url: "https://en.apa.az/europe/former-serbian-prime-minister-milos-vucevic-detained-in-corruption-case-543428"}
+  - {label: "B92: Media: Aleksandar Šapić arrested", url: "https://www.b92.net/english/society/295709/aleksandar-sapic-arrested/vest"}
+  - {label: "UA.NEWS (Anadolu): Serbian broadcaster reports Belgrade mayor detained in illegal construction case", url: "https://ua.news/en/dovkolo-svitu/serbskii-movnik-povidomiv-pro-zatrimannia-mera-belgrada-u-spravi-pro-nezakonne-budivnitstvo-anadolu"}
+  confidence: reported
+- date: '2026-12-22'
+  countries: [PSE, ISR, EGY]
+  category: humanitarian
+  conflict: israel-hamas-gaza
+  headline: "Gaza's health ministry puts the war's death toll at 74,956 as Sisi presses Eisenkot to carry out the ceasefire plan"
+  summary: "Gaza's health ministry said nine more Palestinians were killed and 32 injured in the 24 hours to 22 December, bringing the toll since October 2023 to 74,956 and the number killed since the October 2025 ceasefire to 1,817, Anadolu reported. An Anadolu tally counted 55 Palestinians killed, eight of them children, in 216 Israeli ceasefire violations in the first 10 days of Prime Minister Gadi Eisenkot's government. Egyptian President Abdel Fattah al-Sisi called for full implementation of Trump's Gaza plan in his first phone call with Eisenkot since the new government took office. The figures show the truce wearing thin under the new Israeli government."
+  sources:
+  - {label: "Anadolu: Gaza death toll from Israeli war nears 75,000 as 9 more Palestinians killed", url: "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"}
+  - {label: "Anadolu: Morning briefing, 22 December 2026", url: "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"}
+  confidence: reported
+- date: '2026-12-21'
+  countries: [IRQ, USA, IRN]
+  category: military
+  conflict: iraq-militias-us-isis
+  headline: "Strike on a vehicle in Iraq's Dhi Qar province kills four, three of them Iranians, and a US official says US forces carried it out"
+  summary: "A vehicle travelling from Karbala to Basra caught fire on the highway in the Al-Batha area of Dhi Qar province on the evening of 21 December, killing four people, and a Dhi Qar council spokesman told AFP it was targeted by a drone. Iran's consul general in Basra said three Iranian nationals died, and a US official told Al-Arabiya English that a US strike killed four people, including a Kataib Hezbollah commander. The Iraqi government condemned the strike as a violation of Iraq's sovereignty and Prime Minister Ali al-Zaidi ordered an investigation. It brings the US-Iran confrontation back onto Iraqi soil."
+  sources:
+  - {label: "Arab News (AFP): Iraq investigates car fire that killed 4 amid reports of drone strike", url: "https://www.arabnews.com/middle-east/iraq-investigates-car-fire-that-killed-4-amid-reports-of-drone-strike-3017316"}
+  - {label: "Iran International: Three Iranians killed in reported US strike on vehicle in southern Iraq", url: "https://www.iranintl.com/en/202612211687"}
+  confidence: reported
+- date: '2026-12-21'
+  countries: [IRQ]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Tanker hit by two projectiles off Iraq's Al-Faw, the latest in a string of attacks on shipping near Basra"
+  summary: "UKMTO said it received a delayed report that a tanker was struck on its starboard side by two unidentified projectiles 32 nautical miles southeast of Al-Faw on 21 December, with no casualties or pollution reported, Anadolu reported; the ship and attacker were not named. A day earlier a drone hit the funnel of the Marshall Islands-flagged tanker SHT2 in a ship-to-ship transfer area in Iraqi waters, Iraq's security media cell said, and AFP called it the third such attack in less than a week. The attacks bring the Gulf shipping war to Iraq's main oil export route."
+  sources:
+  - {label: "Anadolu: Tanker struck by 2 unidentified projectiles off Iraq's coast, UK maritime agency", url: "https://www.aa.com.tr/en/middle-east/tanker-struck-by-2-unidentified-projectiles-off-iraq-s-coast-uk-maritime-agency/4166768"}
+  - {label: "Citizen Digital (AFP): Drone hits oil tanker off Iraq, authorities say", url: "https://citizen.digital/article/drone-hits-oil-tanker-off-iraq-authorities-n395925"}
+  confidence: confirmed
+- date: '2026-12-21'
+  countries: [LBY]
+  category: political
+  conflict: libya-militia-conflict
+  headline: "Libya's eastern parliament names Saddam Haftar army commander-in-chief in place of his father Khalifa"
+  summary: "The House of Representatives unanimously appointed Lt Gen Saddam Haftar commander-in-chief of the eastern-based Libyan National Army on 21 December, replacing his 83-year-old father, Field Marshal Khalifa Haftar, and abolishing the post of deputy commander that Saddam had held since August 2025, AFP reported. No reason was given, and a parliamentary source said he will be sworn in on 28 December. US envoy Massad Boulos welcomed the appointment. It completes a dynastic handover of eastern Libya's most powerful institution while the country stays split between rival governments."
+  sources:
+  - {label: "Arab News (AFP): Saddam Haftar replaces father as commander-in-chief of eastern Libya's army", url: "https://www.arabnews.com/middle-east/saddam-haftar-replaces-father-as-commander-in-chief-of-eastern-libyas-army-3017274"}
+  - {label: "The National: Saddam Haftar replaces father as eastern Libya's army chief", url: "https://www.thenationalnews.com/news/mena/2026/12/21/saddam-haftar-replaces-father-as-eastern-libyas-army-chief/"}
+  - {label: "Al Jazeera: Who is Saddam Haftar, eastern Libya's new military commander?", url: "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya"}
+  confidence: confirmed
+- date: '2026-12-21'
+  countries: [MYS]
+  category: political
+  headline: "Barisan Nasional pulls its support from Anwar's government, and Anwar names a new deputy prime minister and says he still has a comfortable majority"
+  summary: "Barisan Nasional chairman Ahmad Zahid Hamidi, who is also UMNO president and deputy prime minister, said on 21 December that the coalition no longer supports Prime Minister Anwar Ibrahim's unity government and that its ministers and deputy ministers would resign, citing UMNO's call for parliament to be dissolved for a fresh mandate. Anwar said the government 'continues to command a comfortable majority', named UMNO's Mohamed Khaled Nordin deputy prime minister in Zahid's place, took the home affairs portfolio himself and named Johan Mahmood Merican finance minister; the Sarawak Tribune reported that the king had also consented to keeping existing ministers, including those from BN, so it is unclear how many will leave. Without BN Anwar loses the two-thirds majority needed to amend the constitution, and the split raises the chance of an early election before the February 2028 deadline."
+  sources:
+  - {label: "Al Jazeera: Malaysian PM Anwar Ibrahim says government still has 'comfortable majority'", url: "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"}
+  - {label: "Sarawak Tribune: Anwar unveils Cabinet reshuffle following BN's withdrawal of support", url: "https://www.sarawaktribune.com/anwar-unveils-cabinet-reshuffle-following-bns-withdrawal-of-support/"}
+  confidence: confirmed
+- date: '2026-12-21'
+  countries: [GUY]
+  category: diplomatic
+  headline: "UN Security Council recommends Catherine Pollard as caretaker secretary-general after failing to agree on Guterres's successor"
+  summary: "The Security Council adopted by acclamation a resolution recommending that the General Assembly appoint Catherine Pollard, a Guyanese UN under-secretary-general for management strategy, policy and compliance, as caretaker secretary-general for the first two months of 2027, Anadolu reported, after diplomats agreed the step on 18 December, AP reported. Eleven straw polls since July failed to produce a candidate acceptable to all five permanent members, with Costa Rica's Rebeca Grynspan, the UAE's Lana Nusseibeh and Argentina's Rafael Grossi among the seven contenders. The stopgap could be extended if the deadlock persists after Guterres's term ends on 31 December."
+  sources:
+  - {label: "KTAR (AP): UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader", url: "https://ktar.com/national-news/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader"}
+  - {label: "Anadolu: Morning briefing, 22 December 2026", url: "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"}
+  - {label: "Al Jazeera: UN set for caretaker leader, here's what we know", url: "https://aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know"}
+  confidence: confirmed
 - date: '2026-12-21'
   countries: [UKR, RUS]
   category: military
@@ -7641,6 +7735,12 @@ news:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 upcoming:
+- date: '2026-12-28'
+  countries: [LBY]
+  event: "Saddam Haftar due to be sworn in as commander-in-chief of the eastern-based Libyan National Army, a parliamentary source says"
+- date: '2027-01-06'
+  countries: [BEL]
+  event: "First Chamber committee meeting on a declaration opening the constitution to revision, the route De Wever favours to dissolve parliament for early elections"
 - date: '2027-01-15'
   countries: [HRV]
   event: "Croatia's parliament due back from winter recess (Reuters gives 15 January, the deputy prime minister 18 January), where Plenković must show he still has a majority after the Homeland Movement quit his coalition"

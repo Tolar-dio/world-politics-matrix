@@ -161,8 +161,10 @@ BEL:
 
 MYS:
   leader:
+    - {date: "2026-12-21", who: "Anwar Ibrahim, prime minister, after Barisan Nasional withdrew its support", text: "Said his government “continues to command a comfortable majority”.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"}
     - {date: "2026-11-26", who: "Anwar Ibrahim, prime minister, launching the National Security Policy 2026-2030", text: "On the South China Sea: “The security of this country must be safeguarded through good relations. That is the first priority.”", source: "Bernama", url: "https://www.bernama.com/en/general/news.php?id=2639838"}
   press:
+    - {date: "2026-12-21", who: "Sarawak Tribune", text: "Led with Anwar's cabinet reshuffle after Barisan Nasional withdrew its support.", source: "Sarawak Tribune", url: "https://www.sarawaktribune.com/anwar-unveils-cabinet-reshuffle-following-bns-withdrawal-of-support/"}
     - {date: "2026-11-27", who: "Bernama, the national news agency", text: "Reported the 2027 budget clearing the Dewan Rakyat after 14 days of committee debate, with drug smuggling through air force bases among the issues that dominated.", source: "Bernama", url: "https://web26.bernama.com/en/region/news.php?id=2640159"}
   abroad:
     - {date: "2026-11-26", who: "Bloomberg", text: "Called the budget vote a key victory for Anwar amid calls for an early election.", source: "Bloomberg", url: "https://www.bloomberg.com/news/articles/2026-11-26/malaysia-s-anwar-clears-key-test-as-112-billion-budget-gets-nod"}
@@ -235,3 +237,13 @@ UZB:
 ALB:
   press:
     - {date: "2026-12-19", who: "Albanian Daily News", text: "Reported masked protesters throwing Molotov cocktails towards the Socialist Party headquarters and crowds chanting for Rama's resignation as a Christmas light tunnel in Skanderbeg Square was pulled down.", source: "Albanian Daily News", url: "https://albaniandailynews.com/news/violence-erupts-during-anti-government-protest-as-demonstrators-attack-socialist-party-headquarters"}
+
+BGD:
+  press:
+    - {date: "2026-12-19", who: "Prothom Alo, as cited by Al Jazeera", text: "Reported at least seven dead and dozens injured in the clashes between Awami League supporters and security forces in Gopalganj.", source: "Al Jazeera", url: "https://aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"}
+  abroad:
+    - {date: "2026-12-19", who: "Al Jazeera", text: "Reported that protests since Sheikh Hasina announced her return have killed nearly 20 people.", source: "Al Jazeera", url: "https://aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"}
+
+AUS:
+  press:
+    - {date: "2026-12-14", who: "InDaily", text: "Led with Labor hitting a historic Newspoll low as the Coalition rallies.", source: "InDaily", url: "https://www.indailysa.com.au/news/just-in/2026/12/14/labor-hits-historic-newspoll-low-as-coalition-rallies"}
