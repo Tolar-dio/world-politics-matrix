@@ -366,6 +366,11 @@ CIV:
     Abidjan is French-speaking West Africa's cultural capital, where coupé-décalé dance music was born in the diaspora clubs of Paris and exported back home. Zouglou, a student-born style, voices social complaint with humour. Nouchi, a street slang mixing French with local languages, is the city's lingua franca. The national football team, the Elephants, won the Africa Cup of Nations as host in 2024.
   society: >-
     Côte d'Ivoire grows around 40 percent of the world's cocoa, much of it on small farms where child labour remains a concern. The economy has been one of Africa's fastest-growing since the 2010 to 2011 post-election war ended. The divide between a mainly Muslim north and Christian south, and disputes over who counts as "truly Ivorian", fuelled past conflicts.
+  update: "On 16 December the government adopted a bill for a new electoral code under which the administration would organise elections and a commission led by judges would tally the votes. Lawmakers also ratified May's dissolution of the Independent Electoral Commission. Opposition groups, including those of Simone Ehivet Gbagbo and Pascal Affi N'Guessan, rejected the bill on 22 December as a democratic step backward."
+  update_date: "2026-12-23"
+  sources_extra:
+    - {label: "Agence Ecofin: réorganisation de la gestion électorale", url: "https://www.agenceecofin.com/actualites/1812-144592-cote-d-ivoire-le-gouvernement-reorganise-le-dispositif-de-gestion-du-processus-electoral"}
+    - {label: "Yeclo: l'opposition rejette le projet de code électoral", url: "https://www.yeclo.com/code-electoral-ivoirien-lopposition-rejette-le-projet-du-gouvernement/"}
 
 DJI:
   pop: 1.2
@@ -1011,12 +1016,7 @@ RWA:
     Rwanda's people share one language, Kinyarwanda, and the government has erased official ethnic labels since the 1994 genocide, in which some 800,000 Tutsi and moderate Hutu were killed in 100 days. Remembrance, kwibuka, is observed each April. Umuganda, a monthly morning of compulsory community work, reflects a strongly organised society. Intore warrior dances are a national art.
   society: >-
     Kigali is famously clean and orderly, and the government has invested in conference tourism, gorilla trekking and sponsorship of football clubs like Arsenal and PSG. Growth has been strong and health outcomes have improved sharply. But critics are jailed or killed abroad, and the press is tightly controlled.
-  baseline: >-
-    Paul Kagame, effectively in charge since 1994, won a fourth term in 2024 with 99 percent. UN
-    experts say Rwandan troops fight alongside M23 in eastern Congo; Rwanda says it acts against
-    Hutu militias tied to the genocide. A US-brokered peace deal with Congo was signed in 2025, but
-    in early 2026 Washington sanctioned Rwanda's military and senior officials for violating it.
-    Kagame called the sanctions insults and accused the US of bias toward Kinshasa.
+  baseline: "Paul Kagame, effectively in charge since 1994, won a fourth term in 2024 with 99 percent. UN experts say Rwandan troops fight alongside M23 in eastern Congo; Rwanda denies backing the rebels. Despite a US-brokered peace deal with Congo signed in December 2025, Washington sanctioned Rwanda's army in March 2026 and its Defence Ministry and a military savings bank in October. The EU sanctioned mining chief Alice Uwase over minerals smuggled from rebel areas, and on 14 December Kagame made her head of a new minerals ministry."
   leaders: {state: "President Paul Kagame, since 2000", gov: "Prime Minister Justin Nsengiyumva, since July 2025"}
   power: >-
     A presidential republic dominated by the Rwandan Patriotic Front. The president is directly
@@ -1026,6 +1026,8 @@ RWA:
   sources:
     - {label: "Africanews: Kagame blasts US sanctions", url: "https://www.africanews.com/2026/04/03/rwandas-kagame-blasts-us-sanctions-cites-bias-toward-dr-congo/"}
     - {label: "The Standard: US sanctions Rwanda's military", url: "https://www.thestandard.ke/business/amp/africa/article/2001542117/us-slaps-sanctions-on-rwanda-military-over-dr-congo-violation"}
+    - {label: "US Treasury: sanctions on Rwandan Ministry of Defence", url: "https://home.treasury.gov/news/press-releases/sb0668"}
+    - {label: "ClickOnDetroit (AP): Kagame promotes mining chief despite EU sanctions", url: "https://www.clickondetroit.com/business/2026/12/15/kagame-promotes-rwandas-mining-chief-to-cabinet-despite-eu-sanctions/"}
 
 STP:
   pop: 0.24
@@ -1040,14 +1042,7 @@ STP:
     The uninhabited islands were settled by the Portuguese with enslaved Africans to grow sugar, and later cocoa on vast plantations called roças, many now crumbling or turned into hotels. Forro and other creoles are spoken alongside Portuguese. The Tchiloli, a 16th-century European drama performed in masks and costume, has become a uniquely São Toméan art form.
   society: >-
     Cocoa remains the main export, and tourism is growing slowly. The state relies heavily on foreign aid. Hopes of offshore oil have repeatedly faded. Political rivalry is intense: President Carlos Vila Nova sacked Prime Minister Patrice Trovoada in January 2025.
-  baseline: >-
-    After President Carlos Vila Nova dismissed Prime Minister Patrice Trovoada in January 2025, he
-    appointed Américo Ramos. Vila Nova won re-election in July 2026. In the 27 September
-    parliamentary election the MLSTP came first with 24 of 55 seats, short of a majority. Ramos's
-    ADI (23 seats) then signed a pact with the MCI-PS/PUN coalition (6) for a 29-seat majority, and
-    on 12 November Vila Nova reappointed Ramos as prime minister. A cabinet of 11 ministers was
-    sworn in on 19 November. The MLSTP has challenged the arrangement in the Constitutional Court, arguing that the party that won should govern. A 2022 attack on the
-    army headquarters still shapes politics.
+  baseline: "After President Carlos Vila Nova dismissed Prime Minister Patrice Trovoada in January 2025, he appointed Américo Ramos. Vila Nova won re-election in July 2026. In the 27 September parliamentary election the MLSTP came first with 24 of 55 seats, short of a majority. Ramos's ADI (23 seats) then signed a pact with the MCI-PS/PUN coalition (6) for a 29-seat majority, and on 12 November Vila Nova reappointed Ramos as prime minister. A cabinet of 11 ministers was sworn in on 19 November. The MLSTP has asked the Constitutional Court to rule, arguing that the winning party should govern; the case is pending, and on 17 December the majority defeated its motion to reject the government's programme."
   leaders: {state: "President Carlos Vila Nova, re-elected July 2026", gov: "Prime Minister Américo Ramos, reappointed 12 November 2026"}
   power: >-
     A semi-presidential republic. The president is directly elected for five years and appoints the
@@ -1062,6 +1057,8 @@ STP:
     - {label: "Africa24: MLSTP leads with 24 of 55 seats", url: "https://africa24tv.com/sao-tome-and-principe-mlstp-leads-parliamentary-elections-with-24-of-55-seats/"}
     - {label: "Noticias ao Minuto (Lusa): Américo Ramos nomeado primeiro-ministro de São Tomé após acordo", url: "https://www.noticiasaominuto.com/mundo/3083401/americo-ramos-nomeado-primeiro-ministro-de-sao-tome-apos-acordo"}
     - {label: "Jornal Económico: Américo Ramos nomeado primeiro-ministro, com contestação do MLSTP", url: "https://jornaleconomico.sapo.pt/noticias/americo-ramos-nomeado-primeiro-ministro-com-contestacao-do-mlstp/"}
+    - {label: "Téla Nón: Tribunal Constitucional dentro do prazo", url: "https://www.telanon.info/politica/2026/12/16/55244/tribunal-constitucional-assegura-estar-dentro-do-prazo-para-decidir-pedido-do-mlstp/"}
+    - {label: "Executive Digest: Parlamento chumba moção de rejeição", url: "https://executivedigest.sapo.pt/parlamento-sao-tomense-chumba-mocao-de-rejeicao-e-viabiliza-programa-do-governo/"}
 
 SEN:
   pop: 18.9
@@ -1202,17 +1199,8 @@ SSD:
     South Sudan has more than 60 ethnic groups, the largest being the Dinka and Nuer, whose cattle-herding cultures place cows at the centre of wealth, marriage and poetry. Young men compose songs for their favourite oxen. Juba Arabic is the street language, English the official one.
   society: >-
     South Sudan split from Sudan in 2011, and a civil war between forces loyal to Kiir and Machar killed some 400,000 people from 2013 to 2018. Oil is almost the only export, and it flows through a pipeline across war-torn Sudan. Most of the population needs humanitarian aid, and floods and refugees from Sudan add to the strain.
-  update: >-
-    On 14 November the National Elections Commission moved general elections, never held since
-    independence, from 22 December to 11 February 2027 and opened voter registration from 14 to 28
-    November; Radio Tamazuj noted the new date falls outside the December timeline in the amended
-    elections law and only 11 days before the transitional period ends on 22 February 2027. Two weeks
-    earlier President Salva Kiir had said the December vote would go ahead 'by all means'. First Vice
-    President Riek Machar remains on trial over the March 2025 Nasir attack, and the acting leader of
-    his SPLM/A-IO faction, Oyet Nathaniel Pierino, vowed on 2 November to keep fighting. On 19 October
-    drone strikes on the Amiet market in Abyei killed at least 30 people by the UN's count and 153 or
-    more according to local officials; Juba blamed the Sudanese army.
-  update_date: 2026-11-14
+  update: "On 14 November the National Elections Commission moved general elections, never held since independence, from 22 December to 11 February 2027 and opened voter registration from 14 to 28 November; Radio Tamazuj noted the new date falls outside the December timeline in the amended elections law and only 11 days before the transitional period ends on 22 February 2027. Two weeks earlier President Salva Kiir had said the December vote would go ahead 'by all means'. First Vice President Riek Machar remains on trial over the March 2025 Nasir attack, and the acting leader of his SPLM/A-IO faction, Oyet Nathaniel Pierino, vowed on 2 November to keep fighting. On 19 October drone strikes on the Amiet market in Abyei killed at least 30 people by the UN's count and 153 or more according to local officials; Juba blamed the Sudanese army. On 22 December the Supreme Court agreed to hear a challenge to the postponement, rejecting the government's preliminary objections; it has not ruled on whether the delay was legal."
+  update_date: "2026-12-23"
   sources_extra:
     - {label: "Radio Tamazuj: NEC pushes elections beyond December deadline set in law", url: "https://www.radiotamazuj.org/en/news/article/nec-pushes-elections-beyond-december-deadline-set-in-law"}
     - {label: "ThePrint (Reuters): South Sudan delays election to February 11 2027", url: "https://theprint.in/world/south-sudan-delays-election-to-february-11-2027/3098660/"}
@@ -1221,6 +1209,7 @@ SSD:
     - {label: "UN News: Abyei, deadly drone strikes mark 'new and concerning' threat", url: "https://news.un.org/en/story/2026/11/1168749"}
     - {label: "AP: Drone strike on a market in Abyei kills at least 153", url: "https://www.news4jax.com/news/world/2026/10/20/drone-strike-on-a-market-in-disputed-african-region-of-abyei-kills-at-least-153/"}
     - {label: "Sudans Post: Abyei drone attack death toll reaches 220", url: "https://www.sudanspost.com/abyei-drone-attack-death-toll-reaches-220/"}
+    - {label: "Radio Tamazuj: Supreme Court allows challenge to February election date", url: "https://radiotamazuj.org/en/news/article/supreme-court-allows-challenge-to-february-election-date-to-proceed"}
 
 SDN:
   pop: 51.7

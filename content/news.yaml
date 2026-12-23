@@ -1,5 +1,184 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: "2026-12-23"
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian missiles kill at least 10 in Kyiv, Zaporizhzhia and Dnipropetrovsk hours before the Christmas truce"
+  summary: "Ukrainian authorities said Russian strikes killed at least 10 people: seven in Zaporizhzhia, including a mother and her daughters aged 11 and 13, two in Kyiv, where 20 were wounded, and one in Dnipropetrovsk region, AP reported. The Moscow Times later counted at least 14 as the toll rose. President Volodymyr Zelensky condemned the attack, Russia's Defence Ministry said it had hit defence plants, energy, transport and port targets, and it reported downing 852 Ukrainian drones. The strikes came just before a 48-hour truce was due to start."
+  sources:
+  - {label: "AP via Beaumont Enterprise: Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire", url: "https://www.beaumontenterprise.com/news/world/article/russian-missile-barrages-kill-civilians-in-22594802.php"}
+  - {label: "The Moscow Times: Drones hit Russia, missiles pummel Ukraine ahead of holiday truce", url: "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602"}
+- date: "2026-12-23"
+  countries: [AFG, PAK]
+  category: military
+  conflict: pakistan-afghanistan-war
+  headline: "Pakistan bombs Paktika province, saying it killed 19 militants, as Kabul reports 12 civilians dead"
+  summary: "A Taliban government spokesman said overnight strikes on homes in Barmal district killed 12 people, mostly women and children, and wounded about 20. Pakistan's information minister said two Pakistani Taliban sites were hit, 19 fighters were killed and care was taken to avoid civilian harm. AFP reported that the UN mission in Afghanistan counted at least eight civilians killed and 19 injured. The raids end any lull in a war with no talks under way."
+  sources:
+  - {label: "Al Jazeera: Pakistan launches deadly air raids on Afghanistan", url: "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"}
+  - {label: "BSS (AFP): Multiple deaths after Pakistan strikes two Afghan sites", url: "https://www.bssnews.net/international/459721"}
+  confidence: reported
+- date: "2026-12-22"
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthis say a Saudi strike on a camp for poor families near Sanaa killed at least 19"
+  summary: "A Houthi spokesman said the strike on the Ahfad Bilal camp killed 19 civilians, including 12 children, and wounded 35, the Guardian reported; the Houthi-run health ministry had earlier counted 17 dead. Yemen's internationally recognised government blamed a Houthi ballistic missile that fell in the area, and Reuters said it could not verify the origin of the attack. The Houthis said they answered with strikes on Saudi energy sites, which were not confirmed."
+  sources:
+  - {label: "The Guardian: Yemen's Houthis say Saudi strike kills at least 19 at civilian camp", url: "https://www.theguardian.com/world/2026/dec/23/yemens-houthis-blame-saudi-strike-oil-prices-rise"}
+  - {label: "Al-Monitor (Reuters): Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame", url: "https://www.al-monitor.com/originals/2026/12/attack-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame"}
+  confidence: disputed
+- date: "2026-12-22"
+  countries: [ARE, IRQ, QAT, IRN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Projectiles and drones hit ships off the UAE and Iraq, and Qatar's Nakilat reports a damaged LNG carrier"
+  summary: "The UK Maritime Trade Operations agency said unknown projectiles hit a gas carrier, starting a fire, and a cargo ship off Khor Fakkan, with crews safe, Kurdistan24 reported, citing AFP. Iraqi officials told of drone hits on the tankers Ophelia1 and Trident 9, with one source saying the drones came from the Iranian side. Nakilat said its LNG carrier Al Shamal was damaged by an unidentified object in the Arabian Gulf with no crew hurt; it gave no precise location and blamed no one."
+  sources:
+  - {label: "Kurdistan24: Four ships attacked off UAE and Iraq as maritime confrontation grows", url: "https://www.kurdistan24.net/en/story/962053"}
+  - {label: "Nakilat: Al Shamal vessel incident in the Arabian Gulf", url: "https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/"}
+  confidence: reported
+- date: "2026-12-22"
+  countries: [USA, IRN, OMN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "US aircraft disables a cargo ship that Central Command says tried to run the blockade of Iran"
+  summary: "US Central Command said a military aircraft struck the stern of the Panama-flagged Ken G in the Gulf of Oman, disabling its propulsion without harming the crew, after it left Bandar Abbas and tried to evade US forces. The command said it has now disabled eight commercial vessels and redirected 175 since July. The blockade is one of the main pressures in the standoff with Iran."
+  sources:
+  - {label: "gCaptain: U.S. forces disable Panama-flagged ship in eighth blockade enforcement strike since July", url: "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"}
+  - {label: "Gulf News: US disables ship accused of trying to breach Iran ports blockade", url: "https://gulfnews.com/world/mena/us-disables-ship-accused-of-trying-to-breach-iran-ports-blockade-1.500793226"}
+- date: "2026-12-22"
+  countries: [USA, ISR, IRN, SYR]
+  category: diplomatic
+  headline: "Trump says he has no immediate plan to act against Iran as he hosts Eisenkot, and Israel agrees to talk with Syria"
+  summary: "At their first meeting, at Mar-a-Lago, President Donald Trump said there was 'no immediate plan' for action against Iran and backed Israel on Hamas if it does not disarm, Al Jazeera reported. Prime Minister Gadi Eisenkot said the two agreed to pursue dialogue on Syria, but that Israel will not withdraw troops before satisfactory security arrangements. The meeting sets the tone for Israel's new government on three fronts."
+  sources:
+  - {label: "Brussels Signal: Trump expects Israel to hand occupied territory back to Syria", url: "https://brusselssignal.eu/2026/12/trump-expects-israel-to-hand-occupied-territory-back-to-syria/"}
+  - {label: "Al Jazeera: Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran", url: "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"}
+  - {label: "Modern Diplomacy: Israel agrees to Syria dialogue as Trump seeks to revive regional diplomacy", url: "https://moderndiplomacy.eu/2026/12/23/israel-agrees-to-syria-dialogue-as-trump-seeks-to-revive-regional-diplomacy/"}
+- date: "2026-12-23"
+  countries: [LBN]
+  category: political
+  conflict: israel-hezbollah-lebanon
+  headline: "Hezbollah supporters block the Beirut airport road in their widest mobilisation in three weeks of protests"
+  summary: "Supporters blocked roads in and around Beirut, including routes to the airport, over government decisions against Hezbollah's military activities and the referral of an explosives seizure to the country's top security court. Security sources told Reuters it was the widest mobilisation of the protests so far. Lebanese Forces leader Samir Geagea called the closures unacceptable and urged the army to act. The standoff tests the government's effort to assert control over arms."
+  sources:
+  - {label: "Reuters via Yahoo: Hezbollah steps up anti-government protests in Lebanon", url: "https://www.yahoo.com/news/articles/hezbollah-steps-anti-government-protests-064528398.html"}
+  - {label: "France 24: Hezbollah supporters block roads in escalated anti-government protests in Beirut", url: "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"}
+- date: "2026-12-22"
+  countries: [IRN, IRQ, USA]
+  category: diplomatic
+  conflict: iraq-militias-us-isis
+  headline: "Iran's Revolutionary Guards vow a harsh response to the Dhi Qar strike as Iraq protests to the US envoy"
+  summary: "The Revolutionary Guards threatened a 'decisive and harsh response' and said those killed were Iranian pilgrims, while regional officials told Reuters that three of the dead were Quds Force commanders sent to help Kataib Hezbollah. Iraqi Prime Minister Ali al-Zaidi told the US charge d'affaires that Iraq would not tolerate violations of its sovereignty. The United States has not officially acknowledged the strike, and the identities of the dead are disputed."
+  sources:
+  - {label: "Iran International: Iraq PM warns US envoy after strike kills three IRGC commanders", url: "https://iranintl.com/en/202612231428"}
+  - {label: "Arab Times: Iran vows 'harsh response' to US over deadly Iraq strike", url: "https://www.arabtimesonline.com/news/iran-vows-harsh-response-to-us-over-deadly-iraq-strike-irgc-disputes-victims-identities/"}
+  confidence: reported
+- date: "2026-12-20"
+  countries: [COD, RWA]
+  category: military
+  conflict: eastern-drc-m23-war
+  headline: "Rebels are reported to have taken Sange on the road to Uvira, which provincial officials deny"
+  summary: "A local administrator told AP that government troops fled Sange, about 35 km north of Uvira, after six hours of fighting, and a resident said he saw M23 fighters in the town. The South Kivu governor's spokesman denied that it had fallen. Congo's army spokesman then accused Rwanda of backing the advance with special forces and foreign mercenaries. Uvira is the government's main remaining city in the south of the province."
+  sources:
+  - {label: "CBS17 (AP): Rebels seize town of Sange in eastern Congo, a local official and residents say", url: "https://www.cbs17.com/news/ap-rebels-seize-town-of-sange-in-eastern-congo-in-latest-advance-a-local-official-and-residents-say/"}
+  - {label: "Africanews (AFP): Kinshasa accuses Rwanda of using mercenaries as rebels approach key city", url: "https://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/"}
+  confidence: disputed
+- date: "2026-12-23"
+  countries: [MMR]
+  category: military
+  conflict: myanmar-civil-war
+  headline: "Myanmar's military-backed leader says offensive operations will stop for two days over Christmas"
+  summary: "Min Aung Hlaing said all offensive operations would halt for two days from 24 December, Reuters reported. The Irrawaddy reported a day earlier that air strikes from 19 to 22 December had killed 24 people and wounded 45 in Karenni, Rakhine, Chin and Magwe. No response from the Arakan Army or other armed groups had been reported."
+  sources:
+  - {label: "MarketScreener (Reuters): Myanmar military to stop offensive for two days for Christmas", url: "https://www.marketscreener.com/news/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says-ce7959dadc8df327"}
+  - {label: "The Irrawaddy: Myanmar regime bombs kill 24 as coup leader preaches Christmas peace", url: "https://www.irrawaddy.com/news/burma/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace.html"}
+- date: "2026-12-21"
+  countries: [NGA, NER, TCD]
+  category: political
+  headline: "Nigeria closes some border crossings as Mahamid Arab nomads expelled from Niger stream in"
+  summary: "Interior Minister Olubunmi Tunji-Ojo said President Bola Tinubu had ordered selected crossings closed and that more than 20,000 people had been documented in Yobe and Borno states, up from 13,000 a week earlier; AFP gave a lower figure of nearly 15,000 who fled to Nigeria and Chad. He said armed groups were trying to exploit the influx. Human Rights Watch urged Niger, which accuses members of the community of crimes, to stop the expulsions."
+  sources:
+  - {label: "Yahoo News (Reuters): Nigeria shuts some Niger border crossings over refugee influx", url: "https://sg.news.yahoo.com/nigeria-shuts-niger-border-crossings-064258646.html"}
+  - {label: "Africanews (AFP): Nigeria partially shuts border with Niger as expelled nomads stream in", url: "https://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/"}
+- date: "2026-12-22"
+  countries: [SRB]
+  category: political
+  headline: "A Serbian court holds ex-prime minister Vučević for up to 30 days, and Belgrade's mayor is detained over undeclared assets"
+  summary: "Vučević's lawyer told N1 that the Higher Court in Novi Sad ordered him held for up to 30 days, citing the risk he could influence witnesses; Vučević denies wrongdoing. Police held Belgrade Mayor Aleksandar Šapić for up to 48 hours on a prosecutor's order, on suspicion of failing to declare all his assets to the anti-corruption agency, Vreme reported. Former president Aleksandar Vučić has called Vučević's detention politically motivated. They come days before the 27 December presidential election."
+  sources:
+  - {label: "N1: Court orders 30 day detention for former PM Vucevic", url: "https://n1info.rs/english/news/court-orders-30-day-detention-for-former-pm-vucevic"}
+  - {label: "Vreme: The opposition demands the dismissal of the arrested Šapić", url: "https://vreme.com/en/vesti/aleksandar-sapic-smena-ostavka-izbori-beograd/"}
+- date: "2026-12-22"
+  countries: [SRB]
+  category: political
+  headline: "Serbia's student movement picks former central bank governor Dejan Šoškić for prime minister"
+  summary: "Student activists and Student List candidates chose Šoškić, an economics professor and MP, in an internal vote, Balkan Insight and the BBC reported. His name goes to the speaker and acting president, Aleksandar Čupić, who is expected to nominate him to parliament. The list holds a majority, and a government must be elected by 15 February 2027."
+  sources:
+  - {label: "Balkan Insight: Serbia's Student List nominates ex-central bank governor for PM", url: "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/"}
+  - {label: "BBC: Serbia's student movement finally names PM choice Šoškić", url: "https://www.bbc.com/news/articles/cm4ggdqgv0e1o"}
+- date: "2026-12-22"
+  countries: [SRB, RUS]
+  category: military
+  headline: "Serbia's arms plant blast toll rises to 20 as Western officials are reported to suspect Russian drones"
+  summary: "Caretaker Interior Minister Ivica Dačić said the death toll from the 12 December explosions at the Prva Iskra plant in Barič had risen to 20. The New York Times reported, citing Western officials, that drones sent on Russian orders appear to have set off the blasts, on evidence still described as preliminary. Kremlin spokesman Dmitry Peskov denied any involvement, and Serbian authorities have not announced a cause."
+  sources:
+  - {label: "AFP: Serbia factory blast toll rises as Russia denies role", url: "https://www.afp.com/en/serbia-factory-blast-toll-rises-russia-denies-role"}
+  - {label: "RFE/RL: Russian drone suspected as cause of devastating Serbian arms plant blast", url: "https://www.rferl.org/a/33926004.html"}
+  confidence: reported
+- date: "2026-12-21"
+  countries: [USA, CUB, MEX]
+  category: military
+  headline: "US is reported to be sending several hundred Marines to Guantánamo as pressure on Cuba grows"
+  summary: "ABC News reported that several hundred Marines will go to Guantánamo Bay for exercises that one source described as part of the pressure campaign against Cuba's leaders. A Southern Command spokesperson said the training covers maritime interdiction and personnel recovery, and one official cautioned that recent planning was not a sign of imminent action. Mexico's President Claudia Sheinbaum warned against intervention."
+  sources:
+  - {label: "ABC News: Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign", url: "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652"}
+  confidence: reported
+  thread: americas-campaign
+- date: "2026-12-22"
+  countries: [BRA, USA]
+  category: diplomatic
+  headline: "The United States and Brazil settle their ambassador standoff"
+  summary: "Secretary of State Marco Rubio and Foreign Minister Mauro Vieira agreed by phone that Brazil will accept the US nominee, Daniel Perez, and Washington will restore the visa of Brazil's ambassador, Maria Luiza Viotti, which it revoked in August, the State Department said. They also agreed to work on trade and against transnational crime. It eases one of the sharpest rows between the two largest countries in the Americas."
+  sources:
+  - {label: "AP via ABC News: US and Brazil recognize each other's ambassadors, easing recent tensions", url: "https://abcnews.com/US/wireStory/us-brazil-recognize-ambassadors-easing-recent-tensions-139133265"}
+  - {label: "Anadolu: US, Brazil agree to restore diplomatic visa arrangements for their ambassadors", url: "https://www.aa.com.tr/en/americas/us-brazil-agree-to-restore-diplomatic-visa-arrangements-for-their-ambassadors/4167954"}
+  good: true
+- date: "2026-12-22"
+  countries: [USA]
+  category: military
+  conflict: us-caribbean-narco-campaign
+  headline: "US strike on a boat in the Caribbean kills two, taking the campaign's toll to at least 259"
+  summary: "US Southern Command said it struck a vessel on a drug trafficking route, killing two people it called narco-terrorists, without publishing evidence. AP put the toll since September 2025 at at least 259, and Al Jazeera called it the fourth strike in less than a week."
+  sources:
+  - {label: "AP: US military kills 2 in strike on alleged drug boat in Caribbean", url: "https://apnews.com/article/boat-strike-drugs-pacific-ocean-trump-b6e7b963d696fb0104123cc40d60741d"}
+  - {label: "Al Jazeera: US military kills two people in strike on alleged drug boat in Caribbean", url: "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean"}
+- date: "2026-12-22"
+  countries: [HRV]
+  category: political
+  headline: "Croatia's Plenković says he has rebuilt a majority of 77 after the Homeland Movement split"
+  summary: "Prime Minister Andrej Plenković said three former Homeland Movement MPs and three independents give his government 77 seats in the 151-seat Sabor. He said the matter is settled, while the opposition criticised the new majority. It makes an early election much less likely for now."
+  sources:
+  - {label: "HRT: Plenković secures new parliamentary majority of 77 MPs", url: "https://glashrvatske.hrt.hr/en/politics/plenkovic-secures-new-parliamentary-majority-of-77-mps-13074655"}
+  - {label: "BGNES: Andrej Plenkovic unveils Croatia's new governing majority", url: "https://bgnes.com/politics/andrej-plenkovic-unveils-croatia-s-new-governing-majority"}
+- date: "2026-12-23"
+  countries: [KEN]
+  category: humanitarian
+  headline: "Kenya declares its Ebola outbreak over after 42 days without a new case"
+  summary: "Kenya's health ministry declared the end of the Bundibugyo outbreak, which caused nine confirmed cases and two deaths after the first case on 6 October; all 135 contacts were traced and enhanced surveillance continues for 90 days. The far larger epidemic in neighbouring Congo continues, with 13,566 cases and at least 6,800 deaths according to AFP."
+  sources:
+  - {label: "Khaleej Times (AFP): Kenya officially declared Ebola-free 42 days after last case", url: "http://www.khaleejtimes.com/world/africa/kenya-officially-declared-ebola-free"}
+  good: true
+- date: "2026-12-23"
+  countries: [CHN, JPN]
+  category: economic
+  headline: "China fines two Japanese-owned firms about 77 million dollars over gallium exports"
+  summary: "China's commerce ministry said Shin-Etsu (Changting) Technology and Ganzhou Santoku Rare Earth Industries shipped gallium without permits and fined them about 445 million yuan and 73.6 million yuan. It said the cases were specific to the companies and would not affect normal trade with Japan. Gallium is used in chips and military technology, and the fines come during a tense spell between the two countries."
+  sources:
+  - {label: "Asahi (Reuters): China fines two Japanese firms over gallium exports", url: "https://www.asahi.com/ajw/articles/17157674"}
+  - {label: "Yahoo (AP): China fines Japanese companies over exports of a critical mineral", url: "https://www.yahoo.com/news/world/articles/china-fines-japanese-companies-over-085036876.html"}
 - date: '2026-12-22'
   countries: [IRN, KWT, USA]
   category: military
@@ -26,8 +205,8 @@ news:
 - date: '2026-12-22'
   countries: [SRB]
   category: political
-  headline: "Belgrade mayor Aleksandar Šapić is reported detained over illegal construction, a day after former prime minister Miloš Vučević is arrested in Novi Sad"
-  summary: "Serbian police detained former prime minister Miloš Vučević and eight others on 21 December on suspicion of abuse of office, money laundering and tax evasion; prosecutors say that as mayor of Novi Sad he helped a private company win inflated compensation for land expropriated for a road that was never built, Babel reported, citing Reuters. Former president Aleksandar Vučić confirmed the detention, and Anadolu reported that he called it politically motivated. On 22 December the public broadcaster RTS, citing unofficial sources, reported that Belgrade mayor Aleksandar Šapić had been detained after questioning in a case involving illegal construction; the authorities had not confirmed it. The arrests of two senior Progressive Party figures come days before the 27 December presidential election and after the party lost its parliamentary majority to the student movement in October."
+  headline: "Belgrade mayor Aleksandar Šapić is reported detained, a day after former prime minister Miloš Vučević is arrested in Novi Sad"
+  summary: "Serbian police detained former prime minister Miloš Vučević and eight others on 21 December on suspicion of abuse of office, money laundering and tax evasion; prosecutors say that as mayor of Novi Sad he helped a private company win inflated compensation for land expropriated for a road that was never built, Babel reported, citing Reuters. Former president Aleksandar Vučić confirmed the detention, and Anadolu reported that he called it politically motivated. On 22 December the public broadcaster RTS, citing unofficial sources, reported that Belgrade mayor Aleksandar Šapić had been detained; an earlier version of this item said the case concerned illegal construction, but it concerns suspected failure to declare assets. The arrests of two senior Progressive Party figures come days before the 27 December presidential election and after the party lost its parliamentary majority to the student movement in October."
   sources:
   - {label: "Babel (citing Reuters): Former Serbian Prime Minister Vučević detained on suspicion of corruption", url: "https://babel.ua/en/news/132668-former-serbian-prime-minister-vucevic-detained-on-suspicion-of-corruption"}
   - {label: "APA: Former Serbian Prime Minister Miloš Vučević detained in corruption case", url: "https://en.apa.az/europe/former-serbian-prime-minister-milos-vucevic-detained-in-corruption-case-543428"}
@@ -7743,7 +7922,7 @@ upcoming:
   event: "First Chamber committee meeting on a declaration opening the constitution to revision, the route De Wever favours to dissolve parliament for early elections"
 - date: '2027-01-15'
   countries: [HRV]
-  event: "Croatia's parliament due back from winter recess (Reuters gives 15 January, the deputy prime minister 18 January), where Plenković must show he still has a majority after the Homeland Movement quit his coalition"
+  event: "Croatia's parliament due back from winter recess (Reuters gives 15 January, the deputy prime minister 18 January), after Plenković said on 22 December he had rebuilt a majority of 77 following the Homeland Movement's exit"
 - date: '2027-03-31'
   countries: [LBN]
   event: "Date by which the UN Security Council says it will decide on future UN support for Lebanon after UNIFIL"
@@ -8136,3 +8315,18 @@ upcoming:
 - date: '2027-07-18'
   countries: [HTI]
   event: Haiti presidential and parliamentary election, first round (moved from 13 December 2026; runoff and local polls 4 October 2027)
+- date: "2026-12-25"
+  countries: [JPN]
+  event: "Japan's cabinet due to approve a record 151.7 trillion yen draft budget"
+- date: "2026-12-25"
+  countries: [BGD]
+  event: "Start of the 25 to 27 December window in which Sheikh Hasina now says she will return to Bangladesh"
+- date: "2027-01-04"
+  countries: [TUR]
+  event: "Final defences due to begin in the trial of Istanbul Mayor Ekrem Imamoglu"
+- date: "2027-02-11"
+  countries: [SSD]
+  event: "South Sudan's postponed general election"
+- date: "2027-02-15"
+  countries: [SRB]
+  event: "Deadline for Serbia's parliament to elect a government"

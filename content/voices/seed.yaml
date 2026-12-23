@@ -76,6 +76,7 @@ IRN:
 
 CHN:
   leader:
+    - {date: "2026-12-21", who: "Guo Jiakun, Foreign Ministry spokesperson", text: "Said the US should ‘immediately stop threatening Cuba with force’.", source: "Newsweek via Yahoo", url: "https://www.yahoo.com/news/world/articles/china-warns-us-necessary-measures-173841120.html"}
     - {date: "2026-10-30", who: "Communist Party Central Committee, plenum communiqué", text: "“Stronger measures will be taken to improve the framework of Party regulations and institutions.”", source: "China Daily", url: "https://www.chinadailyhk.com/article/641958"}
   press:
     - {date: "2026-11-09", who: "Global Times, a party-run paper", text: "Reported China extending its pause on extra tariffs and ‘unreliable entity’ measures against certain US firms.", source: "Global Times", url: "https://www.globaltimes.cn/page/202611/1373982.shtml"}
@@ -247,3 +248,7 @@ BGD:
 AUS:
   press:
     - {date: "2026-12-14", who: "InDaily", text: "Led with Labor hitting a historic Newspoll low as the Coalition rallies.", source: "InDaily", url: "https://www.indailysa.com.au/news/just-in/2026/12/14/labor-hits-historic-newspoll-low-as-coalition-rallies"}
+
+CUB:
+  leader:
+    - {date: "2026-12-19", who: "Miguel Díaz-Canel, president", text: "Warned that an attack would mean ‘hell on earth for any invader’.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"}

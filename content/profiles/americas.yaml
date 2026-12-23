@@ -132,13 +132,14 @@ BOL:
     Bolivia has the largest Indigenous share of any South American country, with Quechua and Aymara the biggest groups, and 37 official languages. Cholitas, Aymara women in bowler hats and layered skirts, have reclaimed a once-derided style and even appear as wrestlers in El Alto. The Oruro Carnival and its Diablada devil dance are UNESCO-listed.
   society: >-
     Under Evo Morales, the first Indigenous president, gas revenues cut poverty sharply. As gas output fell, dollars ran out, fuel imports dried up and inflation rose. Bolivia holds some of the world's largest lithium deposits. Coca leaf, chewed and drunk as tea, is legal and culturally central.
-  update: >-
-    An indefinite national transport strike began on 30 November after the market-linked diesel price, freed from subsidy in September, rose to 20.57 bolivianos a litre. About 1,300 troops were deployed under the state of exception in force since June to help clear roadblocks, and the ombudsman counted at least 45 arrests in the first two days. The government cut the reference period of its price formula to seven days, which brought the price down to 18.55 bolivianos by 4 December, but refused drivers' demand to scrap the decree, and talks continued as the strike lost strength.
-  update_date: 2026-12-04
+  update: "An indefinite national transport strike began on 30 November after the market-linked diesel price, freed from subsidy in September, rose to 20.57 bolivianos a litre. About 1,300 troops were deployed under the state of exception in force since June to help clear roadblocks, and the ombudsman counted at least 45 arrests in the first two days. The government cut the reference period of its price formula to seven days, which brought the price down to 18.55 bolivianos by 4 December, but refused drivers' demand to scrap the decree, and talks continued as the strike lost strength. Unions ended the strike after an early December deal that set diesel at 17.90 bolivianos for three months and promised changes to the decree, without restoring the subsidy. On 17 December drivers said the new decree had not appeared and threatened to strike again, the same day the 180-day state of exception ran out."
+  update_date: "2026-12-23"
   sources_extra:
     - {label: "Al Jazeera (AP, Reuters): Bolivia deploys army nationwide amid strike over diesel price hike", url: "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"}
     - {label: "Andina (AFP): Bolivia: huelga de transportistas por el alza del diésel deja al menos 45 detenidos", url: "https://andina.pe/agencia/noticia-bolivia-huelga-transportistas-por-alza-del-diesel-deja-al-menos-45-detenidos-1102192.aspx"}
     - {label: "Infobae: Quinto día de paro en Bolivia", url: "https://www.infobae.com/america/america-latina/2026/12/04/quinto-dia-de-paro-en-bolivia-choferes-se-reunen-con-el-gobierno-tras-una-nueva-baja-en-el-precio-del-diesel"}
+    - {label: "Radio Paulina: Choferes amenazan con volver al paro", url: "https://radiopaulina.cl/2026/12/17/choferes-de-bolivia-acuerdo-diesel-amenaza-paro-bloqueos"}
+    - {label: "Visión 360: Bolivia cierra 180 días de estado de excepción", url: "https://www.vision360.bo/noticias/2026/12/17/82180-bolivia-cierra-180-dias-de-estado-de-excepcion-en-paz-social-con-paz-confiado-en-que-no-volvera-a-ser-necesario"}
 
 BRA:
   pop: 212
@@ -187,23 +188,17 @@ CAN:
     Canada defines itself by its bilingualism, with French-speaking Quebec a distinct nation within it, and by an official multiculturalism; more than a fifth of residents were born abroad. Hockey is the national passion. First Nations, Inuit and Métis cultures have gained recognition after a reckoning with residential schools. Toronto and Montreal are major hubs for film, music and AI research.
   society: >-
     Canada exports oil, minerals, timber and cars, three-quarters of them to the United States, which makes the trade war an existential threat. Housing costs have soared, especially in Toronto and Vancouver. Public healthcare is a point of national pride, though waiting times are long. Immigration targets were cut in 2024 after a population surge.
-  update: >-
-    On 19 October Albertans voted by about three to one to stay in Canada in a provincial referendum, a result
-    Prime Minister Mark Carney hailed as a choice for unity. On 23 October Trump said he would lift some of his
-    50 percent tariffs on Canadian goods while adding new tariffs on dozens of other products, and on 26 October
-    Carney said trade talks had picked up because Washington was moving toward Canada's position. On 17
-    November Carney met Xi Jinping in Shenzhen and agreed further tariff relief for Canadian farm and
-    seafood exports. On 23 November a Pentagon fact sheet accused Canada of falling short as a partner in
-    defending North America; Carney replied that Trump had not raised the issue and that Canada is on
-    track for NATO's spending target. His bill to fast-track major projects, C-39, cleared committee
-    that week over protests from environmental, labour and Indigenous groups.
-  update_date: 2026-11-26
+  update: "On 19 October Albertans voted by about three to one to stay in Canada in a provincial referendum, a result Prime Minister Mark Carney hailed as a choice for unity. On 23 October Trump said he would lift some of his 50 percent tariffs on Canadian goods while adding new tariffs on dozens of other products, and on 26 October Carney said trade talks had picked up because Washington was moving toward Canada's position. On 17 November Carney met Xi Jinping in Shenzhen and agreed further tariff relief for Canadian farm and seafood exports. On 23 November a Pentagon fact sheet accused Canada of falling short as a partner in defending North America; Carney replied that Trump had not raised the issue and that Canada is on track for NATO's spending target. His bill to fast-track major projects, C-39, received royal assent on 16 December over objections from environmental, labour and Indigenous groups, and in an interview aired on 18 December Carney said a US tariff deal was almost there but not yet done."
+  update_date: "2026-12-23"
   sources_extra:
     - {label: "US News (AP): Carney says Trump hasn't raised concerns about Canada's military in the wake of Pentagon rebuke", url: "https://www.usnews.com/news/us/articles/2026-11-25/carney-says-trump-hasnt-raised-concerns-about-canadas-military-in-the-wake-of-pentagon-rebuke"}
     - {label: "Prime Minister of Canada: Carney advances Canada's strategic partnership with China", url: "https://www.pm.gc.ca/en/news/news-releases/2026/11/17/prime-minister-carney-advances-canadas-strategic-partnership-china"}
     - {label: "Canada's National Observer: Carney's bill to fast-track industrial development leaps closer to law", url: "https://www.nationalobserver.com/2026/11/24/news/carney-fast-track-law-c-39-final-stages"}
     - {label: "PBS (AP): Alberta voters reject independence from Canada", url: "https://www.pbs.org/newshour/world/alberta-voters-reject-independence-from-canada-in-victory-for-carney"}
     - {label: "ABC News (AP): Carney says Trump moving closer to Canada's trade demands", url: "https://abcnews.com/Business/wireStory/carney-trump-moving-closer-canadas-trade-demands-midterms-137585685"}
+    - {label: "McMillan: Bill C-39 receives royal assent", url: "https://mcmillan.ca/insights/publications/topping-off-bill-c-39-the-building-canada-strong-act-receives-royal-assent/"}
+    - {label: "CP24: Carney insists Canadians support C-39", url: "https://www.cp24.com/news/canada/2026/12/20/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/"}
+    - {label: "Yahoo Finance: Carney says a tariff deal is near", url: "https://finance.yahoo.com/economy/policy/articles/carney-says-tariff-deal-near-063919524.html"}
 
 CHL:
   pop: 19.9
@@ -217,6 +212,11 @@ CHL:
     Chile stretches 4,300 kilometres from the Atacama, the world's driest desert, to Patagonian glaciers. It produced two Nobel poets, Gabriela Mistral and Pablo Neruda, and the protest songs of Víctor Jara, killed after the 1973 coup. The cueca is the national dance, and Chilean wine is exported worldwide.
   society: >-
     Chile is the world's top copper producer and a lithium giant, and was long held up as Latin America's economic model. Huge 2019 protests over inequality led to two failed attempts to replace Augusto Pinochet's constitution. Rising crime and migration from Venezuela have dominated recent politics.
+  update: "On 18 December President Kast made his fourth cabinet change since March, replacing the labour minister and moving Ximena Rincón to the economy ministry, and announced up to 550 billion pesos more for his jobs agenda. The central bank expects the economy to shrink 0.5 percent in 2026, unemployment has reached 10 percent, and his approval in the Cadem poll has fallen to 22 percent."
+  update_date: "2026-12-23"
+  sources_extra:
+    - {label: "La Nación (AFP): Kast ejecuta su cuarto cambio de gabinete", url: "https://www.nacion.com/el-mundo/kast-ejecuta-su-cuarto-cambio-de-gabinete-en-chile/LXJ4GDKJY5BVBL5PMKEQETI5HA/story/"}
+    - {label: "Cooperativa: Kast anunció agenda laboral y social", url: "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/kast-anuncio-agenda-laboral-y-social-para-enfrentar-la-recesion-y-el/2026-12-18/085058.html"}
 
 COL:
   pop: 53.4
@@ -265,12 +265,12 @@ CRI:
     "Pura vida" is Costa Rica's greeting, farewell and philosophy. The country abolished its army in 1948 and spent the money on schools and hospitals, which it celebrates every December. A quarter of its land is protected, and eco-tourism is central to national identity. Gallo pinto, rice and beans, starts the day.
   society: >-
     Costa Rica has one of Latin America's highest life expectancies and nearly all its electricity comes from renewables. Medical device factories and tourism drive the economy. But homicides have hit record highs as Caribbean ports became transit points for cocaine, unsettling a country used to being the region's safe haven.
-  update: >-
-    On 29 November President Laura Fernández's own Pueblo Soberano lawmakers voted down her 2027 budget, 38 to 15, after the Constitutional Court ordered that cuts to university funding and spending rules imposed on the judiciary be removed. On 2 December the party used its majority, 29 to 21, to declare in force the version passed at first reading on 5 November, which keeps those cuts, against the advice of the Assembly's own legal services; the opposition accused it of defying the court and said it would take legal action.
-  update_date: 2026-12-02
+  update: "On 29 November President Laura Fernández's own Pueblo Soberano lawmakers voted down her 2027 budget, 38 to 15, after the Constitutional Court ordered that cuts to university funding and spending rules imposed on the judiciary be removed. On 2 December the party used its majority, 29 to 21, to declare in force the version passed at first reading on 5 November, which keeps those cuts, against the advice of the Assembly's own legal services; the opposition accused it of defying the court and said it would take legal action. The budget law was published on 4 December, and the opposition PLN filed a criminal complaint against the Assembly president."
+  update_date: "2026-12-23"
   sources_extra:
     - {label: "Infobae: Partido de Laura Fernández rechaza su propio presupuesto para 2027", url: "https://www.infobae.com/costa-rica/2026/11/30/partido-de-laura-fernandez-rechaza-su-propio-presupuesto-para-2027-y-deja-a-costa-rica-ante-una-incertidumbre-constitucional"}
     - {label: "Teletica: Pueblo Soberano da por aprobado presupuesto 2027 sin correcciones ordenadas por Sala IV", url: "https://www.teletica.com/politica/pueblo-soberano-da-por-aprobado-presupuesto-2027-sin-correcciones-ordenadas-por-sala-iv_422273"}
+    - {label: "Tico Times: 2027 budget becomes law", url: "https://ticotimes.net/2026/12/05/costa-rica-2027-budget-law-sala-iv-clauses"}
 
 CUB:
   pop: 10.9
@@ -284,25 +284,17 @@ CUB:
     Cuban music, from son and rumba to the Buena Vista Social Club and reggaeton, has shaped Latin sound worldwide. Santería blends Yoruba gods with Catholic saints. Baseball, classic American cars, cigars, and the faded colonial grandeur of Old Havana are global symbols of the island. Its ballet and medical schools are internationally respected.
   society: >-
     The 1959 revolution built free healthcare and education, but the economy has collapsed since the pandemic, with food, medicine and fuel shortages. More than a tenth of the population has emigrated since 2021. Cuba depended on Venezuelan oil, so the US move against Caracas hit it hard. Small private businesses have been allowed since 2021.
-  update: >-
-    On 19 October Florida charged former leader Raúl Castro, 95, with conspiracy to commit murder over
-    the 1996 shootdown of exile planes, adding to a federal indictment from May; President Díaz-Canel
-    called it a 'circus'. On 5 November the US imposed new sanctions on a crude oil shipping network,
-    state firms and China-based suppliers, and opened the way to sanctions on whole sectors of the Cuban
-    economy. On 12 November Trump said in a radio interview that he wants to 'get Cuba done' before he
-    leaves office and did not rule out military force, and on 13 November Díaz-Canel said Cuba was
-    preparing to repel any attempt at foreign military aggression. On 11 December the New York Times
-    reported that the US had offered between three and six Cuban leaders, including Díaz-Canel and Raúl
-    Castro, exile in Turkey and signalled it could repeat the operation that captured Maduro; the White
-    House declined to comment and Cuba's deputy foreign minister dismissed reports that officials were
-    willing to leave as 'tall tales'.
-  update_date: "2026-12-14"
+  update: "On 19 October Florida charged former leader Raúl Castro, 95, with conspiracy to commit murder over the 1996 shootdown of exile planes, adding to a federal indictment from May; President Díaz-Canel called it a 'circus'. On 5 November the US imposed new sanctions on a crude oil shipping network, state firms and China-based suppliers, and opened the way to sanctions on whole sectors of the Cuban economy. On 12 November Trump said in a radio interview that he wants to 'get Cuba done' before he leaves office and did not rule out military force, and on 13 November Díaz-Canel said Cuba was preparing to repel any attempt at foreign military aggression. On 11 December the New York Times reported that the US had offered between three and six Cuban leaders, including Díaz-Canel and Raúl Castro, exile in Turkey and signalled it could repeat the operation that captured Maduro; the White House declined to comment and Cuba's deputy foreign minister dismissed reports that officials were willing to leave as 'tall tales'. On 18 December the US sanctioned more people and firms, and Trump suggested change in Cuba could come soon. Díaz-Canel warned on 19 December that an attack would mean 'hell on earth for any invader' while saying he was willing to talk, China told the US on 21 December to stop threatening Cuba with force, and ABC News reported that several hundred US Marines were being sent to Guantánamo."
+  update_date: "2026-12-23"
   sources_extra:
     - {label: "US News (AP): Florida brings more charges against former Cuba president Raul Castro", url: "http://www.usnews.com/news/us/articles/2026-10-19/florida-brings-more-charges-against-former-cuba-president-raul-castro"}
     - {label: "Reuters: US issues new Cuba sanctions, takes aim at sectors of Cuban economy", url: "https://www.reuters.com/world/americas/us-issues-new-cuba-sanctions-takes-aim-sectors-cuban-economy-2026-11-05"}
     - {label: "Yahoo (dpa): Cuba preparing for possible US military attack, president says", url: "https://www.yahoo.com/news/world/articles/cuba-preparing-possible-us-military-040338599.html"}
     - {label: "Spectrum News: Trump says he might use military force in Cuba before he leaves office", url: "https://spectrumlocalnews.com/us/snplus/politics/2026/11/13/trump-cuba-military-force"}
     - {label: "Philadelphia Inquirer (New York Times): U.S. escalates pressure on Cuban leadership, accept exile or risk invasion", url: "https://www.inquirer.com/news/nation-world/trump-cuba-leaders-exile-20261211.html"}
+    - {label: "Al Jazeera: Cuba warns against US invasion", url: "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"}
+    - {label: "Yahoo (Newsweek): China warns US over Cuba", url: "https://www.yahoo.com/news/world/articles/china-warns-us-necessary-measures-173841120.html"}
+    - {label: "ABC News: Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign", url: "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652"}
 
 DMA:
   pop: 0.066
@@ -364,9 +356,8 @@ ECU:
     Ecuador spans Pacific beaches, Andean highlands, the Amazon and the Galápagos Islands, where Darwin observed finches. Quito's colonial centre was among the first UNESCO World Heritage sites. Kichwa communities keep strong Andean traditions, and the Panama hat is actually made in Ecuador, woven from toquilla straw.
   society: >-
     Ecuador uses the US dollar and is the world's largest banana exporter. In a few years, drug gangs turned it from one of the region's safest countries into one of its most violent, with prisons run by cartels. Noboa declared an "internal armed conflict" in 2024. Indigenous movements have led powerful protests against fuel price rises.
-  update: >-
-    In the 29 November local elections, the first contested by Noboa's ADN, it won 7 of 23 provincial prefectures, including Guayas, but only 24 of 222 mayoralties, and narrowly led in Guayaquil. Candidates aligned with Rafael Correa's movement, running on other parties' tickets because their own party was suspended, won 43 mayoralties, including Quito, where Pabel Muñoz was re-elected, and Cuenca. Results become official by February 2027. Earlier, on 22 October police arrested Luisa González, the Citizen Revolution candidate who came second to Noboa in 2023 and 2025, in a money laundering investigation into alleged undeclared funding for her 2023 campaign, and a judge ordered her held before trial. Her party, led by exiled former president Rafael Correa, calls it political persecution; Correa says Ecuador is living under a dictatorship. An electoral court had already barred her from the 29 November local elections. On 1 November Noboa imposed the year's fourth night curfew, in five provinces. On 10 November the National Assembly granted Noboa 14 days' leave to campaign in the local elections, in two blocks from 12 to 18 and 20 to 26 November, and Vice President María José Pinto is acting president while he is away.
-  update_date: "2026-12-02"
+  update: "Heavy El Niño rains have killed dozens of people, 86 by the government risk agency's latest count reported on 22 December. On 14 December Noboa declared a new 60-day state of emergency over crime in seven provinces. On 7 December the government said it had broken up a ring hiding cocaine in shipments by four banana exporters, including Noboa Trading, which belongs to the president's family; Noboa denies any illegal link. In the 29 November local elections, the first contested by Noboa's ADN, it won 7 of 23 provincial prefectures, including Guayas, but only 24 of 222 mayoralties, and narrowly led in Guayaquil. Candidates aligned with Rafael Correa's movement, running on other parties' tickets because their own party was suspended, won 43 mayoralties, including Quito, where Pabel Muñoz was re-elected, and Cuenca. Results become official by February 2027. Earlier, on 22 October police arrested Luisa González, the Citizen Revolution candidate who came second to Noboa in 2023 and 2025, in a money laundering investigation into alleged undeclared funding for her 2023 campaign, and a judge ordered her held before trial. Her party, led by exiled former president Rafael Correa, calls it political persecution; Correa says Ecuador is living under a dictatorship. An electoral court had already barred her from the 29 November local elections. On 1 November Noboa imposed the year's fourth night curfew, in five provinces. Noboa took 14 days' leave in November to campaign, with Vice President María José Pinto standing in."
+  update_date: "2026-12-23"
   sources_extra:
     - {label: "Al Jazeera (Reuters): Ecuador opposition leader Luisa Gonzalez arrested in campaign finance probe", url: "https://www.aljazeera.com/news/2026/10/22/ecuador-opposition-leader-luisa-gonzalez-arrested-in-campaign-finance-probe"}
     - {label: "Bloomberg: Ecuador arrests Noboa opponent Luisa Gonzalez in money laundering probe", url: "https://www.bloomberg.com/news/articles/2026-10-22/ecuador-arrests-noboa-opponent-luisa-gonzalez-in-money-laundering-probe"}
@@ -376,6 +367,10 @@ ECU:
     - {label: "Primicias: Daniel Noboa estará ausente de la Presidencia por 14 días", url: "https://www.primicias.ec/politica/asamblea-licencia-daniel-noboa-campana-politica-elecciones-seccionales-136810/"}
     - {label: "El País: El resultado de las elecciones regionales pone límites al poder de Daniel Noboa en Ecuador", url: "https://elpais.com/america/2026-12-01/el-resultado-de-las-elecciones-regionales-pone-limites-al-poder-de-daniel-noboa-en-ecuador.html"}
     - {label: "Primicias: La alianza correísta consiguió 43 alcaldías y ADN se quedó con 24", url: "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/resultados-cne-alcaldias-cantones-correismo-adn-quito-guayaqui-138416"}
+    - {label: "Primicias: El Niño deja 86 muertos", url: "https://www.primicias.ec/sociedad/fenomeno-elnino-muertos-desaparecidos-lluvias-inundaciones-140023/"}
+    - {label: "Extra: Noboa declara estado de excepción en siete provincias", url: "https://www.extra.ec/noticia/ecuador/noboa-declara-excepcion-siete-provincias-ecuador-170827.html"}
+    - {label: "La Nación (AFP): Red narco introdujo droga en cargas de banano", url: "https://www.nacion.com/el-mundo/red-narco-introdujo-droga-en-cargas-de-banano-de/2UKQLZLCFBFE7H7HI5OAD3GLFY/story/"}
+    - {label: "KWCH (AP): Lluvias por El Niño en Ecuador y Perú", url: "https://www.kwch.com/2026/12/21/lluvias-por-el-nio-dejan-casi-un-centenar-de-muertos-en-ecuador-y-per/"}
 
 SLV:
   pop: 6.4
@@ -725,12 +720,7 @@ SUR:
     Suriname is one of the world's most ethnically diverse countries, with Hindustani, Creole, Maroon, Javanese, Indigenous, Chinese and Dutch communities. Dutch is official, but Sranan Tongo is the common street language. A mosque and synagogue stand side by side in Paramaribo, whose wooden colonial centre is UNESCO-listed.
   society: >-
     More than 90 percent of the country is covered in rainforest. Gold and oil drive exports, and TotalEnergies' offshore field is due to start producing in 2028. The country went through a debt default and high inflation earlier this decade.
-  baseline: >-
-    Jennifer Geerlings-Simons, a doctor and long-time speaker of parliament from the National
-    Democratic Party founded by the late dictator Dési Bouterse, was elected president by parliament
-    in July 2025 after her party narrowly won the May election. Production from TotalEnergies'
-    offshore field is due in 2028, and her government is preparing for a sudden flood of revenue in
-    one of South America's poorer countries.
+  baseline: "Jennifer Geerlings-Simons, a doctor and long-time speaker of parliament from the National Democratic Party founded by the late dictator Dési Bouterse, was elected president by parliament in July 2025 after her party narrowly won the May election. Production from TotalEnergies' offshore field is due in 2028, and her government is preparing for a sudden flood of revenue in one of South America's poorer countries. On 14 December it formally protested to Guyana over reports that President Irfaan Ali had visited the disputed Tigri area, which Guyana has held since 1969."
   leaders: {state: "President Jennifer Geerlings-Simons, since July 2025", gov: "The president heads the government"}
   power: >-
     An executive presidency chosen by parliament: the 51-seat National Assembly elects the
@@ -738,6 +728,7 @@ SUR:
   story: steady
   sources:
     - {label: "Americas Quarterly: preparing for an oil boom", url: "https://www.americasquarterly.org/article/surinames-president-prepares-for-an-oil-boom/"}
+    - {label: "Suriname Herald: formeel protest over Tigri", url: "https://www.srherald.com/suriname/2026/12/14/suriname-tekent-formeel-protest-aan-bij-guyana-over-tigri-en-eist-demilitarisering/"}
 
 TTO:
   pop: 1.5

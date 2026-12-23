@@ -243,6 +243,7 @@ threads:
       - {date: "2026-11-12", text: "Trump says he wants to 'get Cuba done' and would consider force.", news: "2026-11-12 Trump says he wants to 'get Cuba done'"}
       - {date: "2026-12-11", text: "The New York Times reports the US is pressing Cuba's leaders to accept exile in Turkey or risk invasion.", news: "2026-12-11 US presses Cuba's leaders"}
       - {date: "2026-12-14", text: "Colombia breaks off relations with Cuba and Nicaragua.", news: "2026-12-14 Colombia breaks off relations"}
+      - {date: "2026-12-21", text: "The US is reported to be sending several hundred Marines to Guantánamo as pressure on Cuba grows.", news: "2026-12-21 US is reported to be sending several hundred Marines"}
 
   - id: europe-incumbents
     title: "Europe's incumbents under pressure"

@@ -145,6 +145,11 @@ BLR:
     Belarusian culture has long been overshadowed by Russian, and most people speak Russian day to day, though the white-red-white flag and the Belarusian language became symbols of the 2020 protest movement. The country lost about a quarter of its population in the Second World War, which remains central to state identity. Ice hockey is the president's favourite sport and a national passion.
   society: >-
     Lukashenko crushed the 2020 protests after a stolen election, and hundreds of thousands left. More than a thousand political prisoners remained in 2025, though releases have since continued in deals with Washington. The economy relies heavily on Russian subsidies and markets. Belarus served as a launchpad for Russia's 2022 invasion of Ukraine.
+  update: "Lukashenko said on 17 December that there was no point in meeting until open points in their agreement with the US were settled, stalling further prisoner releases. The rights group Viasna counted 886 political prisoners in October, down from 1,131 in December 2025."
+  update_date: "2026-12-23"
+  sources_extra:
+    - {label: "Yahoo (IntelliNews): Lukashenko says Belarus will halt prisoner releases", url: "https://www.yahoo.com/news/politics/articles/lukashenko-says-belarus-halt-prisoner-095127487.html"}
+    - {label: "Euronews: Belarus is releasing political prisoners", url: "https://www.euronews.com/2026/12/10/belarus-is-releasing-political-prisoners-but-does-that-mean-its-human-rights-are-getting-b"}
 
 BEL:
   pop: 11.8
@@ -238,24 +243,24 @@ HRV:
   pop: 3.8
   religion: Catholic about 79%, Orthodox about 3%
   system: parliamentary
-  snapshot: >-
-    A tourism-driven euro member where Andrej Plenković's HDZ lost its majority in December 2026 when its nationalist partner quit, while President Zoran Milanović plays a combative opposition role.
+  snapshot: "A tourism-driven euro member where Andrej Plenković's HDZ lost its nationalist partner in December 2026 and says it has rebuilt a narrow majority, while President Zoran Milanović plays a combative opposition role."
   tags: [Adriatic tourism, Euro and Schengen member, Emigration, Football]
   culture: >-
     Croatia's Adriatic coast, Dubrovnik's walls and Split's Roman palace draw millions of visitors. Catholicism and the memory of the 1991 to 1995 independence war shape national identity. The national football team's run to the 2018 World Cup final and third place in 2022 are huge sources of pride. Klapa a cappella singing is UNESCO-listed.
   society: >-
     Tourism is about a fifth of the economy. Croatia joined the euro and Schengen in 2023. Emigration of young people to Germany and Ireland has shrunk the population, and labour shortages are filled by workers from Asia. Debates over the legacy of the Ustaša wartime regime still flare.
-  baseline: >-
-    Andrej Plenković's HDZ governed with the nationalist Homeland Movement after the 2024 election until December 2026, when Plenković sacked its agriculture minister for refusing consent for a memorial park to Aleksandra Zec, a Serb girl killed by Croatian reserve police in 1991. On 16 December the party said it was leaving the government, leaving Plenković short of the 76 votes needed for a majority in the 151-seat Sabor; he says he will seek a new majority before parliament returns in January, while the Social Democrats and Možemo! want early elections. Zoran Milanović, a former Social Democrat prime minister, won re-election as president in January 2025 by a landslide and clashes often with the government.
+  baseline: "Andrej Plenković's HDZ governed with the nationalist Homeland Movement after the 2024 election until December 2026, when Plenković sacked its agriculture minister for refusing consent for a memorial park to Aleksandra Zec, a Serb girl killed by Croatian reserve police in 1991. On 16 December the party said it was leaving the government, leaving Plenković short of the 76 votes needed for a majority in the 151-seat Sabor. On 22 December Plenković said three former Homeland Movement MPs and three independents had given him 77 seats; the Social Democrats and Možemo! had called for early elections. Zoran Milanović, a former Social Democrat prime minister, won re-election as president in January 2025 by a landslide and clashes often with the government."
   leaders: {state: "President Zoran Milanović, since 2020", gov: "Prime Minister Andrej Plenković, since 2016"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 151-seat Sabor; the
     directly elected president commands the armed forces and shares responsibility for foreign
     policy.
-  story: unrest
+  story: "steady"
   sources:
     - {label: "Reuters via The Star: Croatia's ruling coalition breaks up after junior partner quits", url: "https://www.thestar.com.my/news/world/2026/12/17/croatia039s-ruling-coalition-breaks-up-after-junior-partner-quits"}
     - {label: "RFE/RL: Raspad koalicije u Hrvatskoj zbog inicijative za spomen-park porodici Zec", url: "https://www.slobodnaevropa.org/a/hrvatska-raspad-vladajuce-koalicije/33922167.html"}
+    - {label: "HRT: Plenković secures new parliamentary majority of 77 MPs", url: "https://glashrvatske.hrt.hr/en/politics/plenkovic-secures-new-parliamentary-majority-of-77-mps-13074655"}
+    - {label: "BGNES: Andrej Plenkovic unveils Croatia's new governing majority", url: "https://bgnes.com/politics/andrej-plenkovic-unveils-croatia-s-new-governing-majority"}
 
 CYP:
   pop: 1.4
@@ -956,11 +961,12 @@ SMR:
     San Marino claims to be the world's oldest surviving republic, founded in 301. Its three towers on Monte Titano are UNESCO-listed. Every six months, on 1 April and 1 October, two Captains Regent are installed as joint heads of state in medieval ceremony.
   society: >-
     San Marino is surrounded by Italy and uses the euro. Tourism, banking and light industry support a high standard of living. Many Sammarinese work across the border. An association agreement with the EU was concluded to deepen access to the single market.
-  baseline: >-
-    San Marino is governed by a coalition led by the Christian Democrats. The Great and General Council elects the two Captains Regent every six months; Gerardo Giovagnoli and William Casali took office on 1 October 2026.
+  baseline: "San Marino is governed by a coalition led by the Christian Democrats. The Great and General Council elects the two Captains Regent every six months; Gerardo Giovagnoli and William Casali took office on 1 October 2026. It signed the EU agreement on 19 October 2026 and parliament ratified it on 25 November by 46 votes to none; a citizens' committee is seeking a referendum."
   leaders: {state: "Captains Regent Gerardo Giovagnoli and William Casali, 1 October 2026 to 1 April 2027", gov: "Secretary of State for Foreign Affairs Luca Beccari"}
   sources:
     - {label: "San Marino RTV: Gerardo Giovagnoli e William Casali sono i nuovi Capitani Reggenti", url: "https://www.sanmarinortv.sm/news/politica-c2/gerardo-giovagnoli-e-william-casali-sono-i-nuovi-capitani-reggenti-a296659"}
+    - {label: "Insider.sm: San Marino ratifies EU association agreement", url: "https://insider.sm/en/san-marino-ratifies-eu-association-agreement-2/"}
+    - {label: "Brussels Signal: San Marino seals EU deal", url: "https://brusselssignal.eu/2026/12/san-marino-seals-eu-deal-without-a-vote-as-referendum-bid-awaits-ruling/"}
   power: >-
     A parliamentary republic. The 60-member Great and General Council elects the government, the
     Congress of State, and every six months two Captains Regent who serve jointly as heads of state.
@@ -979,12 +985,9 @@ SRB:
     Serbian Orthodox monasteries, the Cyrillic and Latin alphabets used side by side, and slava, the family patron saint's day, define Serbian tradition. Belgrade's nightlife is famous, as are its kafanas, taverns with live folk music. Novak Đoković is a national hero. Guča's trumpet festival draws hundreds of thousands.
   society: >-
     Serbia balances between the EU, which it hopes to join, and Russia and China, which back it on Kosovo and invest in its economy. The 2024 collapse of a railway station canopy in Novi Sad, which killed 16 people, set off the biggest protest movement in decades, led by students. Media freedom has declined under Vučić.
-  update: "On 21 December police detained former prime minister Miloš Vučević, a senior Progressive Party figure, and eight others in a corruption investigation into land expropriation while he was mayor of Novi Sad; former president Aleksandar Vučić confirmed the detention. On 22 December the public broadcaster RTS, citing unofficial sources, reported that Belgrade mayor Aleksandar Šapić had been detained over illegal construction, which the authorities had not confirmed. The Student List won the 25 October early election with 140 of 250 seats, ending 14 years of Progressive Party rule, and on 19 November parliament elected Student List MP Aleksandar Čupić as speaker, which makes him acting president. Three candidates are on the ballot for the 27 December presidential election, with a possible runoff on 10 January: the student movement's Radomir Saičić, the Socialists' Ivica Dačić and businessman Bogoljub Karić. On 12 December explosions at the Prva Iskra explosives plant in Barič near Belgrade killed at least 11 people. The Student List has not yet named a prime minister; a government must be formed by 15 February 2027."
-  update_date: "2026-12-22"
-  holders: >-
-    Acting President Aleksandar Čupić, speaker of parliament, since 19 November 2026; a caretaker
-    government serves until the Student List, which won 140 of 250 seats, forms one. It has not yet
-    named its candidate for prime minister.
+  update: "On 21 December police detained former prime minister Miloš Vučević, a senior Progressive Party figure, and eight others in a corruption investigation into land expropriation while he was mayor of Novi Sad; former president Aleksandar Vučić confirmed the detention. A Novi Sad court ordered Vučević held for up to 30 days, and on 22 December Belgrade mayor Aleksandar Šapić was detained for up to 48 hours on suspicion of failing to declare all his assets. The Student List won the 25 October early election with 140 of 250 seats, ending 14 years of Progressive Party rule, and on 19 November parliament elected Student List MP Aleksandar Čupić as speaker, which makes him acting president. Three candidates are on the ballot for the 27 December presidential election, with a possible runoff on 10 January: the student movement's Radomir Saičić, the Socialists' Ivica Dačić and businessman Bogoljub Karić. On 12 December explosions at the Prva Iskra explosives plant in Barič near Belgrade killed 20 people by the interior minister's latest count; Serbia has not announced a cause. On 22 December the student movement chose former central bank governor Dejan Šoškić as its candidate for prime minister; a government must be formed by 15 February 2027."
+  update_date: "2026-12-23"
+  holders: "Acting President Aleksandar Čupić, speaker of parliament, since 19 November 2026; a caretaker government serves until the Student List, which won 140 of 250 seats, forms one. Its candidate for prime minister is Dejan Šoškić."
   sources_extra:
     - {label: "Babel (citing Reuters): Former Serbian Prime Minister Vučević detained on suspicion of corruption (21 Dec 2026)", url: "https://babel.ua/en/news/132668-former-serbian-prime-minister-vucevic-detained-on-suspicion-of-corruption"}
     - {label: "B92: Media: Aleksandar Šapić arrested (22 Dec 2026)", url: "https://www.b92.net/english/society/295709/aleksandar-sapic-arrested/vest"}
@@ -1003,6 +1006,11 @@ SRB:
     - {label: "Vreme: REC determined the order of candidates in the presidential elections", url: "https://vreme.com/en/vesti/rik-zreb-redosled-kandidata-predsednicki-izbori-srbija/"}
     - {label: "TASS: Three candidates enter Serbia's presidential race", url: "https://tass.com/world/2233975"}
     - {label: "DW: Serbia explosives blast kills several, injures hundreds", url: "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839"}
+    - {label: "N1: Court orders 30 day detention for former PM Vucevic", url: "https://n1info.rs/english/news/court-orders-30-day-detention-for-former-pm-vucevic"}
+    - {label: "Vreme: The opposition demands the dismissal of the arrested Šapić", url: "https://vreme.com/en/vesti/aleksandar-sapic-smena-ostavka-izbori-beograd/"}
+    - {label: "Balkan Insight: Serbia's Student List nominates ex-central bank governor for PM", url: "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/"}
+    - {label: "BBC: Serbia's student movement finally names PM choice Šoškić", url: "https://www.bbc.com/news/articles/cm4ggdqgv0e1o"}
+    - {label: "AFP: Serbia factory blast toll rises as Russia denies role", url: "https://www.afp.com/en/serbia-factory-blast-toll-rises-russia-denies-role"}
 
 SVK:
   pop: 5.4

@@ -11,6 +11,14 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-23"
+    where: {type: country, id: SRB}
+    what: "The reason given for the detention of Belgrade's mayor was wrong"
+    was: "A 22 December news item and the Serbia profile said Aleksandar Šapić was reported detained over illegal construction."
+    now: "He was detained on suspicion of failing to declare all his assets."
+    why: "The first report relied on a public broadcaster citing unofficial sources, before the grounds were known."
+    sources:
+      - {label: "Vreme: The opposition demands the dismissal of the arrested Šapić", url: "https://vreme.com/en/vesti/aleksandar-sapic-smena-ostavka-izbori-beograd/"}
   - date: "2026-12-15"
     where: {type: country, id: GNB}
     what: "Guinea-Bissau profile implied its new constitution was already in force"
