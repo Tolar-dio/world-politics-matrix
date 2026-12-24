@@ -293,6 +293,19 @@ def fmt_pop(millions) -> str | None:
     return f"About {round(millions * 1000):,} thousand" if millions * 1000 >= 10 else f"About {round(millions * 1e6):,}"
 
 
+def break_up(value, longest=520):
+    """Split a long single-paragraph update at sentence ends, so a phone shows two or three short ones."""
+    value = re.sub(r"[ \t]*\n[ \t]*(?!\n)", " ", str(value).strip()) if "\n\n" not in str(value) else str(value)
+    if "\n\n" in value or len(value) <= longest:
+        return value
+    parts, target = [""], len(value) / (-(-len(value) // longest))
+    for sentence in re.split(r"(?<=[.!?])\s+(?=[A-Z])", value):
+        if parts[-1] and len(parts[-1]) + len(sentence) / 2 > target:
+            parts.append("")
+        parts[-1] = f"{parts[-1]} {sentence}".strip()
+    return "\n\n".join(parts)
+
+
 def paras(text: str | None) -> list[str]:
     if not text:
         return []
@@ -434,7 +447,8 @@ def main() -> None:
                      or (paras(prof.get("power")) or [None])[0],
             "holders": (paras(prof.get("holders")) or [None])[0] or (nar["holders"] if nar else None),
             "leaders": None if nar or prof.get("holders") else prof.get("leaders"),
-            "update": {"date": pretty_date(str(prof["update_date"])), "html": paras(prof["update"])[0]}
+            "as_of": str(nar["as_of"]) if nar else None,
+            "update": {"date": pretty_date(str(prof["update_date"])), "iso": str(prof["update_date"]), "html": "</p><p>".join(paras(break_up(prof["update"])))}
                       if prof.get("update") else None,
             "sources": merge_sources(prof.get("sources_extra"), nar["sources"] if nar else [], prof.get("sources")),
             "conflicts": mil["by_country"].get(cid, []),

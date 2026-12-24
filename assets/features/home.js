@@ -113,6 +113,37 @@
     return `<section><h2>In the news</h2><ul class="news-mini">${items.slice(0, 5).map(G.row).join('')}</ul>${items.length > 5 ? `<details class="log"><summary>Older stories <span>${items.length - 5}</span></summary><ul class="news-mini">${items.slice(5, 45).map(G.row).join('')}</ul></details>` : ''}</section>`;
   });
 
+  /* ---------- say so when the news has run ahead of the text ---------- */
+  W.ext.afterProfile.push((d) => {
+    const el = $('#behind');
+    const asOf = d.update ? d.update.iso : d.as_of;
+    if (!el || !asOf) return;
+    const newer = W.news.items.filter((n) => n.date > asOf && n.countries[0] === d.id).length;
+    if (newer < 4) return;
+    el.innerHTML = `This was written on ${esc(W.fmtDate(asOf))}. ${newer} stories about ${esc(d.name)} have come in since. <button type="button" class="linkish">See them</button>`;
+    el.hidden = false;
+    $('button', el).addEventListener('click', () => {
+      const h = [...document.querySelectorAll('#profile section h2')].find((x) => x.textContent === 'In the news');
+      if (h) h.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* ---------- wars that rarely lead the news, three a day in turn ---------- */
+  function renderQuiet() {
+    const el = $('#home-quiet');
+    const cut = local(new Date(Date.now() - 14 * 864e5)), n = new Map();
+    for (const x of W.news.items) if (x.conflict && x.date >= cut) n.set(x.conflict, (n.get(x.conflict) || 0) + 1);
+    const led = new Set(G.leads().map((x) => x.conflict).filter(Boolean));
+    const list = W.mil.conflicts.filter((c) => c.status === 'active' && c.intensity !== 'low' && c.now && !led.has(c.id) && (n.get(c.id) || 0) <= 2)
+      .sort((a, b) => a.id.localeCompare(b.id));
+    if (!list.length) { el.innerHTML = ''; return; }
+    const start = Math.floor(Date.parse(today) / 864e5) * 3;
+    const pick = [...new Set([0, 1, 2].map((i) => list[(start + i) % list.length]))];
+    el.innerHTML = `<h2 class="intro-h">Wars that rarely lead the news</h2><ul class="follow-list">${pick.map((c) => `<li>
+      <a class="follow-c" href="#c/${esc(c.id)}">${G.flags(c.countries, 2)} ${esc(c.name)}</a>
+      <p class="quiet-now">${esc(c.now)}</p></li>`).join('')}</ul>`;
+  }
+
   /* ---------- further down ---------- */
   function renderNext() {
     const up = W.news.upcoming.filter((u) => u.date >= today).slice(0, 6);
@@ -124,5 +155,5 @@
     $('#home-good').innerHTML = list.length ? `<h2 class="intro-h">Going right</h2><ul class="news-mini">${list.map(G.row).join('')}</ul>` : '';
   }
 
-  W.on('ready', () => { renderLead(); renderFollow(); renderNext(); renderGood(); renderTours(); renderSince(); });
+  W.on('ready', () => { renderLead(); renderFollow(); renderNext(); renderGood(); renderQuiet(); renderTours(); renderSince(); });
 })();

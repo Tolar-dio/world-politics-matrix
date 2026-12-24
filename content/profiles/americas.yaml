@@ -37,18 +37,6 @@ ARG:
     Argentina is football: Maradona is close to a saint, and Messi's 2022 World Cup brought millions onto the streets. Tango was born in Buenos Aires' port neighbourhoods in the late 1800s. Sunday asado, mate passed around a circle, and Italian and Spanish immigrant roots shape daily life. Borges and Cortázar gave Argentina a towering literary tradition.
   society: >-
     A century ago one of the world's richest countries, Argentina has since defaulted nine times. Poverty rose above 50 percent in early 2024 before falling as inflation eased. Peronism, the movement founded by Juan Perón, still shapes unions and politics. The pampas make it a farm superpower in beef, soy and wheat, and Vaca Muerta shale is a new oil frontier.
-  update: >-
-    On 26 November Congress made law a new central bank charter that sets preserving the peso's value as
-    the bank's main mission and bars it from financing the Treasury or lending to any level of
-    government (Chamber of Deputies vote 141 to 0, with 99 abstentions). The same day the Senate passed
-    Milei's electoral reform 43 to 29, suspending the PASO primaries for the 2027 elections and adding
-    'Ficha Limpia' rules against candidates with corruption convictions; it now needs the lower house,
-    and Peronist governor Axel Kicillof accused Milei of changing the rules to help his reelection.
-    Monthly data released on 24 November imply the economy shrank about 1.8 percent in the third
-    quarter, a second straight fall that economists call a technical recession (official figures are due
-    on 16 December), and the lower house has passed the 2027 budget by 136 votes to 112, sending it to
-    the Senate.
-  update_date: "2026-12-15"
   sources_extra:
     - {label: "ABC News (AP): Argentina bans its central bank from printing money for the government", url: "https://abcnews.com/International/wireStory/argentina-bans-central-bank-printing-money-government-138472438"}
     - {label: "Buenos Aires Herald: Senate approves Milei's political reform bill postponing primaries for 2027", url: "https://buenosairesherald.com/politics/senate-approves-mileis-political-reform-bill-postponing-primaries-for-2027"}
@@ -57,6 +45,8 @@ ARG:
     - {label: "La Nueva: Milei viaja a Paraguay para reunirse con el nuevo presidente Pedro Alliana", url: "https://www.lanueva.com/nota/2026-11-25-7-8-0-milei-viaja-a-paraguay-para-reunirse-con-el-nuevo-presidente-pedro-alliana"}
     - {label: "Boston Globe: Pope Leo urges Argentina to protect the vulnerable from Milei's austerity", url: "https://www.bostonglobe.com/2026/11/09/world/pope-leo-urges-argentina-protect-vulnerable-mileis-austerity-measures/"}
     - {label: "Ámbito: Presupuesto 2027, Súper RIGI, ley de Soberanía y más", url: "https://www.ambito.com/politica/presupuesto-2027-super-rigi-ley-soberania-y-mas-uno-uno-los-proyectos-que-debatira-el-congreso-sesiones-extraordinarias-n6351102"}
+  update: "Javier Milei is rewriting the rules ahead of his bid for reelection in 2027. On 16 December the lower house passed his electoral reform into law by 139 votes to 113; it cancels the open primaries for 2027 and loosens limits on campaign money. Peronist governor Axel Kicillof accuses him of changing the rules to help himself. In November Congress also passed a new charter for the central bank that makes protecting the peso its main mission and bars it from financing the government. The economy is his weak point: monthly data imply it shrank about 1.8 percent in the third quarter, a second fall in a row. The 2027 budget has passed the lower house and gone to the Senate."
+  update_date: "2026-12-24"
 
 BHS:
   pop: 0.40
@@ -350,7 +340,7 @@ ECU:
   system: presidential
   story: war
   snapshot: >-
-    Daniel Noboa's war on gangs has brought joint operations with the US and a fourth curfew this year,
+    Daniel Noboa's war on gangs has brought joint operations with the US, now paused, and repeated states of emergency,
     while the arrest of his twice-defeated rival Luisa González has critics warning of one-party rule.
   tags: [War on gangs, Galápagos, Dollarised economy, Banana exports]
   culture: >-
@@ -358,7 +348,7 @@ ECU:
   society: >-
     Ecuador uses the US dollar and is the world's largest banana exporter. In a few years, drug gangs turned it from one of the region's safest countries into one of its most violent, with prisons run by cartels. Noboa declared an "internal armed conflict" in 2024. Indigenous movements have led powerful protests against fuel price rises.
   update: >-
-    Heavy El Niño rains have killed 86 people by the risk agency's count reported on 22 December. On 14 December President Daniel Noboa declared a new 60-day state of emergency over crime in seven provinces. A week earlier the government said it had broken up a ring hiding cocaine in shipments by four banana exporters, including Noboa Trading, which belongs to the president's family; Noboa denies any illegal link. In the 29 November local elections his party won 7 of 23 prefectures but only 24 of 222 mayoralties, while candidates aligned with exiled ex-president Rafael Correa, running on other parties' tickets because their own was suspended, won 43, including Quito and Cuenca. Noboa's twice-defeated rival Luisa González has been in custody since October in a campaign money laundering case that her party calls political persecution.
+    Heavy El Niño rains have killed 86 people by the risk agency's count reported on 22 December. On 14 December President Daniel Noboa declared a new 60-day state of emergency over crime in seven provinces, while the US has paused joint military operations with Ecuador to investigate a deadly raid in September. A week earlier the government said it had broken up a ring hiding cocaine in shipments by four banana exporters, including Noboa Trading, which belongs to the president's family; Noboa denies any illegal link. In the 29 November local elections his party won 7 of 23 prefectures but only 24 of 222 mayoralties, while allies of exiled ex-president Rafael Correa won 43, including Quito and Cuenca. Noboa's twice-defeated rival Luisa González has been in custody since October in a campaign money laundering case that her party calls political persecution.
   update_date: "2026-12-23"
   sources_extra:
     - {label: "Al Jazeera (Reuters): Ecuador opposition leader Luisa Gonzalez arrested in campaign finance probe", url: "https://www.aljazeera.com/news/2026/10/22/ecuador-opposition-leader-luisa-gonzalez-arrested-in-campaign-finance-probe"}
@@ -524,6 +514,14 @@ HND:
     Honduras is home to the Maya ruins of Copán, famous for their carved stelae, and to Garifuna and Miskito communities on the Caribbean coast. Baleadas, flour tortillas with beans and cream, are the national street food. Football is followed passionately; a 1969 match helped spark a short war with El Salvador.
   society: >-
     Honduras has struggled with some of the world's highest murder rates, driven by gangs and drug trafficking, though they have fallen. Remittances from the US are about a quarter of GDP. Garment factories and coffee are key exports. Former president Juan Orlando Hernández was convicted of drug trafficking in New York in 2024 and pardoned by Trump in 2025.
+  update: "President Nasry Asfura is ending his first year close to Washington and under pressure at home. The US has picked Honduras for a new aid compact worth about 300 million dollars, and Congress says it would back him if he restores ties with Taiwan, which his predecessor cut in favour of China. Congress passed electoral reforms on 15 December that critics call too thin, since they leave out a presidential runoff. Teachers paused their protests over unpaid December wages and bonuses. At least 75 municipalities will stay under a drought emergency until the end of June 2027."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "Diario Nacional de Honduras: EE. UU. anuncia inversión de 300 millones de la Cuenta del Milenio", url: "https://dnh.gob.hn/diario/ee-uu-destaca-reformas-del-gobierno-del-presidente-asfura-y-anuncia-inversion-estimada-de-300-millones-de-dolares-de-la-cuenta-del-milenio"}
+    - {label: "El Heraldo: Diputados apoyarán decisión de Asfura sobre Taiwán", url: "https://www.elheraldo.hn/honduras/poder-legislativo-apoyara-decision-asfura-sobre-regreso-de-relaciones-con-taiwan-OB33014921"}
+    - {label: "Proceso Digital: Sociedad civil cuestiona alcance de las reformas electorales", url: "https://proceso.hn/sociedad-civil-y-expertos-cuestionan-alcance-de-las-reformas-electorales"}
+    - {label: "El Mundo: Magisterio pausa protestas", url: "https://elmundo.hn/magisterio-pausa-protestas-y-busca-dialogo-con-asfura"}
+    - {label: "Diario Nacional de Honduras: Emergencia por sequía hasta junio de 2027", url: "https://dnh.gob.hn/diario/consejo-de-ministro-amplia-emergencia-por-sequia-hasta-junio-de-2027"}
 
 JAM:
   pop: 2.8
@@ -579,6 +577,8 @@ NIC:
     Nicaragua calls itself the land of poets, and Rubén Darío, father of Spanish-language modernism, is a national hero. Its Caribbean coast is home to Miskito, Creole and Garifuna communities with their own languages and autonomy. The Masaya volcano, Granada's colonial streets and surf beaches draw visitors.
   society: >-
     Since 2018 protests in which some 300 people died, the government has closed thousands of NGOs, seized universities, expelled priests and stripped hundreds of critics of citizenship. Hundreds of thousands have emigrated. The economy relies on remittances, gold, coffee and trade with the US under a free trade agreement.
+  update: "Colombia broke off relations with Nicaragua and Cuba on 14 December and gave their diplomats 24 hours to leave, adding to the isolation of the government run by Daniel Ortega and his wife, Rosario Murillo."
+  update_date: "2026-12-24"
 
 PAN:
   pop: 4.6
@@ -651,6 +651,13 @@ PER:
     Peru was the heart of the Inca empire, and Quechua and Aymara are still widely spoken. Machu Picchu and Cusco draw visitors from around the world. Lima is a world food capital, with ceviche and a Japanese-Peruvian fusion called Nikkei. Mario Vargas Llosa, who died in 2025, won the Nobel Prize in Literature.
   society: >-
     Peru has had seven presidents since 2016, several of them jailed. Mining of copper, gold and silver drives the economy, and the central bank has kept inflation low despite the chaos. Informal work dominates. Deadly protests after the ouster of Pedro Castillo in 2022 exposed deep divides between Lima and the southern Andes.
+  update: "Keiko Fujimori's honeymoon is over. Ipsos has her approval down from 57 percent in August to 33 percent in December, and the main reason is crime, the issue she ran on: November saw more than 200 murders, and extortion of bus drivers, shops and schools goes on. The state of emergency in Lima and Callao, which puts soldiers behind the police, has been extended for 60 days from 27 December. She has a cooperative Congress, which gave her 90 days of power to legislate by decree on security and El Niño, and growth reached 3.3 percent in the third quarter. Opposition lawmakers want an inquiry into the role of the Argentine consultant Fernando Cerimedo in her campaign; observers from the Organization of American States found no irregularities that changed the result."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "RPP: Alonso Cárdenas, Poder sin resultados (23 Dec 2026)", url: "https://rpp.pe/columnistas/alonso_cardenas/alonso-cardenas-poder-sin-resultados-noticia-1724103"}
+    - {label: "Radio Nacional: Estado de emergencia en Lima y Callao, 60 días más", url: "https://www.radionacional.gob.pe/noticias/politica/gobierno-prorroga-estado-de-emergencia-en-lima-y-callao-por-60-dias-para-luchar-contra-el-crimen"}
+    - {label: "Americas Quarterly: Fujimori's early victories mask growing challenges", url: "https://www.americasquarterly.org/article/fujimoris-early-victories-mask-growing-challenges"}
+    - {label: "Expreso: Cinco meses del gobierno de Keiko Fujimori", url: "https://www.expreso.com.pe/politica/el-equilibrio-fragil-cinco-meses-del-gobierno-de-keiko-fujimori-noticia/1341664"}
 
 KNA:
   pop: 0.047
@@ -770,15 +777,6 @@ USA:
   snapshot: >-
     Democrats won both the House and the Senate in the 3 November 2026 midterms, ending unified Republican control two years into Trump's second term.
   tags: [Midterms 2026, Divided government, Trump second term, Tariffs, Iran war]
-  update: >-
-    Democrats won control of both chambers of Congress in the 3 November midterms, according to
-    projections by the AP and CBS News, flipping Republican-held Senate seats including Maine, Ohio,
-    North Carolina, Iowa and Kansas; Hakeem Jeffries is in line to become House speaker when the new
-    Congress meets in January. Trump first said he accepted the results, but on 9 November questioned
-    whether the election was 'honest' and alleged fraud without evidence. Divided government gives
-    Democrats power over legislation, budgets and investigations, including funding for the Iran war,
-    for the rest of Trump's term.
-  update_date: 2026-11-10
   sources_extra:
     - {label: "CBS News: Live election results for 2026 midterms as Democrats decisively win control of House and Senate", url: "https://www.cbsnews.com/live-updates/election-day-2026-midterms/"}
     - {label: "Forbes: Midterm election results, Democrats sweep House and Senate in stunning rout", url: "https://www.forbes.com/sites/saradorn/2026/11/04/midterm-election-results-live-updates-democrats-sweep-house-and-senate-in-stunning-rout/"}
@@ -787,6 +785,8 @@ USA:
     American culture is the world's most widely exported, from Hollywood and hip-hop to the NFL, NBA and fast food. Its universities and tech companies attract talent worldwide. The country is shaped by waves of immigration, from Europe, Africa through slavery, Latin America and Asia, and by a strong religious tradition, especially evangelical Protestantism in the South.
   society: >-
     The US is the world's largest economy and military power. Politics is sharply polarised between Republicans and Democrats, and between cities and rural areas. Healthcare is the most expensive in the world, gun violence is high, and debates over immigration, abortion and the limits of presidential power dominate. The 250th anniversary of independence falls on 4 July 2026.
+  update: "Donald Trump goes into 2027 with a hostile Congress and several wars unresolved. Democrats won the House and the Senate on 3 November and take over in January, with Hakeem Jeffries in line to be speaker. Until then Congress has kept the government open: a stopgap passed on 11 December funds most agencies until 19 March. Abroad, the blockade of Iran goes on, though Trump said on 22 December that he had no immediate plan for new strikes. He brokered three holiday truces in Ukraine and extended the trade truce with China to July. In the Americas he is turning the pressure up: Marines are being sent to Guantánamo, the New York Times reports that planning for possible strikes on Cuba has quickened, and attacks on suspected drug boats have killed at least 259 people."
+  update_date: "2026-12-24"
 
 URY:
   pop: 3.4

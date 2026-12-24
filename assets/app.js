@@ -761,7 +761,7 @@
         ${fact('Who holds power', holders, true)}
       </dl>
       ${d.tags && d.tags.length ? `<ul class="tags" aria-label="Descriptors">${d.tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
-      ${sec('Where things stand', update + (d.update && d.depth === 'full' ? `<h3 class="num-h">The story up to ${esc(d.current_to)}</h3>` : '') + paras(d.situation))}
+      ${sec('Where things stand', `${update}<p class="behind" id="behind" hidden></p>${d.update && d.depth === 'full' && d.situation.length ? `<details class="log full-story"><summary>The full story, up to ${esc(d.current_to)}</summary>${paras(d.situation)}</details>` : paras(d.situation)}`)}
       ${d.conflicts && d.conflicts.length ? sec('Armed conflicts', `<ul class="war-rows">${d.conflicts.map((c) => `<li><button type="button" class="war-row" data-conflict="${c.id}"><span class="swatch" style="background:${WAR_FILL[{ high: 3, medium: 2, low: 1 }[c.intensity]]}"></span><span class="war-name">${esc(c.name)}<small>${esc(INTENSITY_LABEL[c.intensity])}</small></span></button></li>`).join('')}</ul>`) : ''}
       ${d.power ? sec('How power works', `<p class="power">${d.power}</p>`) : ''}
       ${sec('Culture', paras(d.culture))}

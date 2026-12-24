@@ -33,6 +33,18 @@ class BuildError(Exception):
     pass
 
 
+def opening(situation, limit=230):
+    """The first sentence or two of a situation, as plain text, for the front page."""
+    para = re.sub(r"\s+", " ", re.split(r"\n\s*\n", str(situation or "").strip())[0])
+    out = ""
+    for sentence in re.split(r"(?<=[.!?])\s+(?=[A-Z'])", para):
+        # a very short opener needs its second sentence, even a long one
+        if out and len(out) + len(sentence) > (limit if len(out) > 110 else limit + 110):
+            break
+        out = f"{out} {sentence}".strip()
+    return out
+
+
 def _need(obj: dict, keys: list[str], where: str) -> None:
     missing = [k for k in keys if obj.get(k) in (None, "", [])]
     if missing:
@@ -198,7 +210,7 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
         light_conflicts.append({
             "id": cid, "name": str(c["name"]), "type": c["type"], "intensity": c["intensity"],
             "status": c["status"], "started": _iso(c.get("started")), "countries": c["countries"],
-            "summary": text(c["summary"]), "zones": zones, "lines": lines,
+            "summary": text(c["summary"]), "now": opening(c["situation"]), "zones": zones, "lines": lines,
             "battles": len(my_battles), "updated": _iso(c.get("updated")) or None,
         })
         sides = []

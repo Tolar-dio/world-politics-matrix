@@ -34,6 +34,12 @@ Search for the day's significant developments worldwide. Look for:
 
 Good sources: Reuters, AP, AFP, BBC, Al Jazeera, the ISW and Critical Threats daily updates, Crisis Group, Long War Journal, ACLED and UN OCHA updates, plus major regional outlets. Wikipedia's current-events portal is a useful index, but cite the underlying reporting rather than Wikipedia where you can.
 
+Headline searches return the same few wars every day. After the general sweep, search each of these by name: West Africa and the Sahel, East Africa and the Horn, Central and Southern Africa, Latin America and the Caribbean, South Asia, Southeast Asia and the Pacific, Central Asia and the Caucasus. Then see which regions came out thin and look again there:
+
+```bash
+python3 scripts/rotation.py regions 7
+```
+
 Add between 5 and 20 items to the top of `news:` in `content/news.yaml`:
 
 ```yaml
@@ -74,6 +80,7 @@ Conflict data lives in `content/military/*.yaml`, one file per region: `europe-r
 For every conflict that today's news touches:
 
 - Rewrite `situation` so it describes the state of play now, in one to three short paragraphs separated by blank lines. The limit is 1,800 characters. Lead with what is happening, not with "As of". If the text you replace holds sourced facts that appear nowhere else, move it to the top of `log:` (`- text: "..."`), which the page shows folded. Never write "Earlier picture:".
+- Read `summary` and `outlook` too. The summary is the first thing on the page, and it goes stale quietly: no "by late October", no dates that have passed.
 - Append a dated line to `timeline`.
 - Update `casualties` or `displaced` only when a named, credible source publishes a new figure, and say who and when.
 - If territory changed hands, update `zones` and any `frontline` points, and set its `as_of` date. Lines are approximations drawn from written reporting; never copy map geometry from DeepStateMap, ISW or Liveuamap. Read their descriptions and place points from known town coordinates.
@@ -102,6 +109,15 @@ For each country where today's news changes who holds power, the government, or 
 - Update `snapshot:` and the `story:` tag (`war`, `election`, `unrest`, `shock`, `steady`) if they no longer fit.
 - If the top leader changed, update the country in `content/tenure.yaml` (`leader`, `since`).
 - Mark the country as checked: `python3 scripts/rotation.py mark ISO3`.
+
+Then find the pages the news has overtaken, and the ones still waiting for a day that has passed:
+
+```bash
+python3 scripts/rotation.py behind 8     # rewrite update: for the top three, every run
+python3 scripts/rotation.py overdue      # check each line; fix the ones that are out of date
+```
+
+A country in the news every day is the easiest to miss, because each story looks too small to change the page. Russia went ten weeks without an update that way.
 
 ## 4. Rotation
 

@@ -6,10 +6,15 @@
   python3 scripts/rotation.py status         summary of how stale the profiles and conflicts are
   python3 scripts/rotation.py conflicts 4    print the 4 least recently checked conflicts
   python3 scripts/rotation.py mark-conflict sudan-saf-rsf ...   mark conflicts as checked today
+  python3 scripts/rotation.py behind 8       countries whose text the news has most overtaken
+  python3 scripts/rotation.py overdue        text that still treats a past date as the future
+  python3 scripts/rotation.py regions 7      stories per region over the last 7 days
 """
+import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
+from functools import lru_cache
 from pathlib import Path
 
 import yaml
@@ -56,6 +61,80 @@ def mark_conflicts(names):
     print(f"marked {len(names)} conflicts as checked on {today}")
 
 
+FAST = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
+@lru_cache(None)
+def news():
+    return (yaml.load((ROOT / "content" / "news.yaml").read_text(), FAST) or {}).get("news") or []
+
+
+def profiles():
+    """{ISO3: profile}, from every region file."""
+    out = {}
+    for path in sorted((ROOT / "content" / "profiles").glob("*.yaml")):
+        out.update(yaml.load(path.read_text(), FAST) or {})
+    return out
+
+
+def behind(n):
+    """Stories where the country is named first, published after its text was last written."""
+    full = "2026-10-12"  # when the long accounts were written
+    checked, rows = load(), []
+    for cid, p in profiles().items():
+        at = str(p.get("update_date") or (max(full, checked.get(cid, full)) if p.get("baseline") else full))
+        newer = [x for x in news() if x["countries"][0] == cid and str(x["date"]) > at]
+        if len(newer) >= 3:
+            rows.append((len(newer), cid, at))
+    for count, cid, at in sorted(rows, key=lambda r: (-r[0], r[1]))[:n]:
+        print(f"{cid}  {count} newer stories; text dates from {at}")
+    if not rows:
+        print("no country is behind the news")
+
+
+MONTHS = "January February March April May June July August September October November December".split()
+AHEAD = re.compile(r"\b(due|scheduled|planned|set (?:for|to)|will|expected|ahead of|before the|upcoming|watch|deadline)\b", re.I)
+
+
+def overdue():
+    """Sentences that look ahead to a day that has passed. A prompt to look, not proof of an error."""
+    today = date.today()
+    texts = [(f"conflict {c['id']}", f, c.get(f)) for path in sorted((ROOT / "content" / "military").glob("*.yaml"))
+             for c in yaml.safe_load(path.read_text()).get("conflicts") or [] for f in ("summary", "situation", "outlook")]
+    texts += [(f"country {cid}", f, p.get(f)) for cid, p in profiles().items() for f in ("snapshot", "update", "baseline", "watch")]
+    found = 0
+    for where, field, value in texts:
+        value = " ".join(value) if isinstance(value, list) else str(value or "")
+        for sentence in re.split(r"(?<=[.!?;])\s+", value):
+            for hit in re.finditer(rf"\b(\d{{1,2}}) ({'|'.join(MONTHS)})(?: (\d{{4}}))?", sentence):
+                if not AHEAD.search(sentence[max(0, hit.start() - 70):hit.start()]):
+                    continue
+                d, m, y = hit.groups()
+                try:
+                    day = date(int(y or today.year), MONTHS.index(m) + 1, int(d))
+                except ValueError:
+                    continue
+                # an undated day long past is probably next year's; a dated one is not
+                if day < today and (y or (today - day).days < 60) and (today - day).days < 120:
+                    print(f"{where} ({field}): {sentence.strip()[:220]}")
+                    found += 1
+                    break
+    print(f"{found} to check")
+
+
+def regions(days):
+    """How many stories each region got, so a thin one stands out."""
+    index = {e["id"]: e for e in json.loads((ROOT / "data" / "index.json").read_text())["entities"]}
+    cut = (date.today() - timedelta(days=days)).isoformat()
+    count = dict.fromkeys(sorted({e["region"] for e in index.values() if e.get("region")}), 0)
+    for x in news():
+        if str(x["date"]) >= cut:
+            for r in {index[c]["region"] for c in x["countries"] if c in index}:
+                count[r] += 1
+    for r, k in sorted(count.items(), key=lambda kv: kv[1]):
+        print(f"{k:4}  {r}")
+
+
 def main():
     if len(sys.argv) < 2:
         print(__doc__)
@@ -80,6 +159,12 @@ def main():
             print(cid, d, path.name)
     elif cmd == "mark-conflict":
         mark_conflicts(sys.argv[2:])
+    elif cmd == "behind":
+        behind(int(sys.argv[2]) if len(sys.argv) > 2 else 8)
+    elif cmd == "overdue":
+        overdue()
+    elif cmd == "regions":
+        regions(int(sys.argv[2]) if len(sys.argv) > 2 else 7)
     elif cmd == "status":
         today = date.today()
         ages = sorted((today - date.fromisoformat(d)).days for d in data.values())

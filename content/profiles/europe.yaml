@@ -868,20 +868,13 @@ POL:
     Poland's Catholicism, anchored by John Paul II, the first Polish pope, and the shrine at Częstochowa, is woven into national identity. Chopin, Marie Curie and the Solidarity movement are national icons. The memory of partition, Nazi occupation and communism shapes politics. Pierogi, the Christmas Eve Wigilia supper and a booming video game industry, from The Witcher, are national pride.
   society: >-
     Poland has been one of Europe's fastest-growing economies since 1989 and now spends more on defence, as a share of GDP, than any other NATO member. It took in millions of Ukrainian refugees in 2022. Society is divided between a liberal, urban west and a conservative, Catholic east, mirrored in the Tusk versus Law and Justice rivalry.
-  update: >-
-    The fight over the courts has become an open confrontation. On 30 October the Constitutional
-    Tribunal announced the suspension of its president, Bogdan Swieczkowski, whom the government accuses
-    of blocking judges elected by the current parliament, and Anna Korwin-Piotrowska took charge. That
-    night President Nawrocki flew back from a trip to Senegal and said he helped Swieczkowski back into
-    the building; he then called talks with parliamentary parties, which Tusk's camp boycotted. Tusk
-    vowed no compromise on the rule of law as PiS supporters protested outside the court, and a European
-    Commission spokesperson said appointing tribunal judges lies within the Sejm's power.
-  update_date: 2026-11-01
   sources_extra:
     - {label: "AP via ABC News: Tusk defends suspension of tribunal president", url: "https://abcnews.com/Business/wireStory/tusk-defends-suspension-polands-constitutional-tribunal-president-protesters-137738900"}
     - {label: "Euronews: EU Commission on Sejm's right to appoint judges", url: "https://www.euronews.com/2026/11/01/eu-commission-polish-parliament-has-right-to-appoint-judges-to-the-constitutional-court"}
     - {label: "Al Jazeera: Polish police deployed to top court after head judge suspended", url: "https://www.aljazeera.com/news/2026/10/30/polish-police-deployed-to-top-court-after-head-judge-suspended"}
     - {label: "France 24 (AFP): Polish riot police deployed as deposed court chief sets off crisis", url: "https://www.france24.com/en/live-news/20261030-polish-riot-police-deployed-after-court-chief-suspended"}
+  update: "Donald Tusk's government and President Karol Nawrocki are fighting over who controls the courts. On 30 October the Constitutional Tribunal announced the suspension of its president, Bogdan Swieczkowski, whom the government accuses of blocking judges elected by parliament. Nawrocki helped him back into the building that night, and Tusk's camp boycotted the talks the president then called. On 7 November a gunman with far-right views killed six people in Krakow's main square. The border with Russia and Belarus stays tense: a Russian drone crossed into Poland on the night of 23 November, and Warsaw said it was deliberate. Poland says the Pentagon backs a permanent US base, with the final word left to Trump."
+  update_date: "2026-12-24"
 
 PRT:
   pop: 10.7
@@ -945,6 +938,14 @@ RUS:
     Russia's literature, from Pushkin, Tolstoy and Dostoevsky to Chekhov, and its music and ballet, from Tchaikovsky to the Bolshoi, are among the world's most influential. The Orthodox Church has regained a central role since communism fell. Victory Day on 9 May, marking the Soviet defeat of Nazi Germany, is the most important civic holiday.
   society: >-
     Russia's economy runs on oil, gas and, since 2022, a huge expansion of military spending, which has driven inflation and labour shortages. Hundreds of thousands of men have left the country. Opposition leader Alexei Navalny died in an Arctic prison in 2024. Independent media and protest are effectively banned.
+  update: "A Christmas truce with Ukraine took effect on the night of 23 December, the first of three agreed holiday pauses, and each side freed 1,002 prisoners a week earlier. Putin still demands the rest of Donbas before any lasting ceasefire. At home the war is showing up at the petrol pump. Ukrainian drones have hit so many refineries that major fuel companies are limiting sales, the government is importing petrol into January, and fuel prices are up about 18 percent this year. Inflation has climbed to nearly 8 percent, above every official forecast, and on 18 December the central bank held its rate at 14 percent and signalled it could rise. At his year-end press conference Putin put growth at about 1 percent and called the economy stable. The EU adopted its 22nd sanctions package on 17 December. On 23 December the Duma passed a bill letting Putin restrict the internet and phone networks on his own authority, the Moscow Times reported."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "Bank of Russia: Key rate kept at 14.00% (18 Dec 2026)", url: "https://cbr.ru/eng/press/pr?file=18122026_133000key_e.htm"}
+    - {label: "Xinhua: Highlights from Putin's 2026 year-end press conference", url: "https://english.news.cn/20261211/dcc8368ed7f54510a5d51c84bd1dd69f/c.html"}
+    - {label: "tks.ru (Interfax, Rosstat): Inflation beats forecasts (24 Dec 2026)", url: "https://www.tks.ru/politics/2026/12/24/0002/inflyatsiya-v-rossii-prevyisila-prognozyi-i-oslozhnila-perspektivyi-snizheniya-klyuchevoj-stavki"}
+    - {label: "Delphi Global Research Center: The past month in Russia, December 2026", url: "https://delphigrc.org/research/glavnoe-the-past-month-in-russia-december-2026"}
+    - {label: "PromPolit (Moscow Times): Duma expands Putin's powers to restrict the internet", url: "https://prompolit.info/en/2026/12/24/state-duma-of-the-rf-expands-vladimir-putin-s-powers-to-restrict-internet-and-telecommunications"}
 
 SMR:
   pop: 0.034
@@ -1064,18 +1065,6 @@ ESP:
   snapshot: >-
     Alberto Núñez Feijóo's People's Party and the far-right Vox won an absolute majority in the 29 November snap election, ending eight years of Pedro Sánchez's Socialist government.
   tags: [Right-wing majority, Housing crisis, Fast growth, Regional nationalism]
-  update: >-
-    The People's Party and Vox won an absolute majority in the 29 November snap election: Reuters gives
-    Alberto Núñez Feijóo's PP 134 of 350 seats and Santiago Abascal's Vox 52, against 116 for the
-    Socialists, and Pedro Sánchez quit as Socialist leader the next day. Sánchez's government stays on
-    as caretaker. On 7 December it said it would not carry out 'illegal or insidious'
-    requests in a list of 93 handover demands from the PP, which asked for no pardons and no
-    non-routine appointments. Parliament convenes on 23
-    December, after which King Felipe VI is expected to ask Feijóo to form a government, which would
-    bring the far right into central government for the first time since Franco. By 16 December the
-    two parties had agreed more than half of a programme, and Vox said it would decide whether to take
-    cabinet posts only once that deal is closed.
-  update_date: "2026-12-17"
   sources_extra:
     - {label: "Qué!: Vox no decidirá su entrada en el Gobierno hasta cerrar el pacto de investidura", url: "https://www.que.es/2026/12/16/pacto-pp-vox-investidura-2"}
     - {label: "Straits Times (Reuters): Spanish caretaker government rejects election winners' demands", url: "https://www.straitstimes.com/world/europe/spanish-caretaker-government-rejects-election-winners-demands"}
@@ -1091,6 +1080,8 @@ ESP:
     Spain's regions have strong identities and languages, including Catalan, Basque and Galician. Flamenco, the Running of the Bulls, Semana Santa and late dinners shape the world's image of it, along with Picasso, Goya and Gaudí. Football rivalries between Real Madrid and Barcelona are fierce, and the national team won Euro 2024 and the 2026 World Cup.
   society: >-
     Spain has been the EU's fastest-growing large economy, driven by tourism, immigration and renewable energy. But rents have soared, especially in Madrid, Barcelona and the islands, and youth unemployment is high. Catalonia's 2017 independence push still shapes politics, and Sánchez depends on Catalan and Basque parties.
+  update: "Spain is between governments after a swing to the right. In the 29 November snap election the People's Party of Alberto Núñez Feijóo won 134 of 350 seats and Vox, led by Santiago Abascal, won 52, enough together for a majority, against 116 for the Socialists. Pedro Sánchez quit as Socialist leader the next day and stays on as caretaker, which has already pushed EU budget talks into January. The new parliament was due to convene on 23 December, and King Felipe VI is then expected to ask Feijóo to form a government. That would bring the far right into central government for the first time since Franco. By 16 December the two parties had agreed more than half of a programme, and Vox says it will decide on cabinet posts once the deal is closed."
+  update_date: "2026-12-24"
 
 SWE:
   pop: 10.6

@@ -12,6 +12,22 @@
 
 corrections:
   - date: "2026-12-24"
+    where: {type: conflict, id: ecuador-gang-war}
+    what: "The Ecuador conflict page said joint military operations with the US were continuing"
+    was: "Joint operations with the US continue under the 'armed conflict' framework"
+    now: "The US has paused joint military operations with Ecuador while it investigates a raid on 23 September, the New York Times reported on 24 November."
+    why: "The page had not been checked since October."
+    sources:
+      - {label: "US News (Reuters): Trump administration pauses joint military operations with Ecuador, NYT says", url: "https://usnews.com/news/world/articles/2026-11-24/trump-administration-pauses-joint-military-operations-with-ecuador-nyt-says"}
+  - date: "2026-12-24"
+    where: {type: conflict, id: south-sudan-civil-conflict}
+    what: "The South Sudan conflict page still gave 22 December 2026 as election day"
+    was: "Elections are scheduled for 22 December 2026"
+    now: "The vote was moved to 11 February 2027 on 14 November, and the new date is being challenged in the Supreme Court."
+    why: "The country page was updated in November but the conflict page was not."
+    sources:
+      - {label: "Radio Tamazuj: Supreme Court allows challenge to February election date to proceed", url: "https://www.radiotamazuj.org/en/news/article/supreme-court-allows-challenge-to-february-election-date-to-proceed"}
+  - date: "2026-12-24"
     where: {type: news, id: ""}
     what: "A 12 October item called a set of EU sanctions listings the bloc's 22nd sanctions package"
     was: "EU adopts 22nd sanctions package against Russia (12 October)"

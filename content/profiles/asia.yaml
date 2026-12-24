@@ -147,15 +147,6 @@ IND:
   snapshot: >-
     Modi's BJP finally captured West Bengal in 2026, while a film star's new party broke Tamil Nadu's 50-year duopoly, redrawing India's federal map.
   tags: [World's largest population, Hindu nationalism, Fast growth, Cricket, Bollywood]
-  update: >-
-    On 1 December the Lok Sabha passed the Constitution (132nd Amendment) Bill by 363 votes to 166,
-    the two-thirds majority the April version missed. It would raise each state's seats by half, cap
-    the house at 850, bring in the one-third quota for women and freeze the balance between states
-    until 2051. The Rajya Sabha approved the three-bill package on 3 December, Reuters reported, so the
-    bills become law, though the seat expansion still needs ratification by half the state
-    legislatures, seen as a formality. Congress says the BJP is using the women's quota to redraw
-    constituencies in its favour, which the government denies.
-  update_date: "2026-12-11"
   sources_extra:
     - {label: "Kuwait Times (Reuters): India's parliament approves bills to expand legislatures", url: "https://kuwaittimes.com/article/54892/world/subcontinent/india-parliament-approves-bills-to-expand-legislatures/"}
     - {label: "The Star (Reuters): Analysis, Modi charts path to 2029 vote with sweeping electoral overhaul in India", url: "https://www.thestar.com.my/news/world/2026/12/02/analysis-modi-charts-path-to-2029-vote-with-sweeping-electoral-overhaul-in-india"}
@@ -165,6 +156,8 @@ IND:
     India has 22 official languages and hundreds of others. Bollywood and the southern film industries in Tamil, Telugu and Malayalam reach billions, and cricket is close to a religion. Festivals like Diwali, Holi and Eid fill the calendar. Classical music and dance, yoga and a cuisine that changes every few hundred kilometres are global exports.
   society: >-
     India overtook China as the most populous country in 2023 and is the fastest-growing large economy, with a booming services and tech sector. Yet hundreds of millions still farm small plots, and female workforce participation is low. Caste still shapes marriage, politics and opportunity. Critics warn of pressure on Muslims, the press and the courts under the BJP.
+  update: "Narendra Modi is closing trade deals while redrawing the map of Indian democracy. On 16 December he was in Brussels for the signing of a free trade agreement with the EU after nearly two decades of talks, four days after concluding one with Canada, and India and the US have announced the outline of an interim deal. At home, parliament passed a constitutional change in early December that raises each state's seats by half, caps the lower house at 850 and brings in a one-third quota for women; it still needs half the state legislatures. Congress says the BJP is using the quota to redraw constituencies in its favour, which the government denies. With Pakistan the calm is thin: Indian guards shot dead a Pakistani man on the border on 17 December, and each side summoned the other's diplomats."
+  update_date: "2026-12-24"
 
 IDN:
   pop: 285.7
@@ -208,6 +201,11 @@ JPN:
     Japan blends deep tradition, from tea ceremony and Shinto shrines to the imperial line, the world's oldest monarchy, with global pop culture: anime, manga, video games and J-pop. Seasonal rituals like cherry blossom viewing are national events. Baseball and sumo are the top sports, and Shohei Ohtani is a national hero.
   society: >-
     Japan has the world's oldest population; nearly 30 percent are over 65, and the population is shrinking. A weak yen has fuelled record tourism. Long working hours, low birth rates and a gender gap in pay and leadership are persistent issues. Immigration is rising slowly, a politically sensitive change.
+  update: "Prime Minister Sanae Takaichi is remaking Japan as a military and spending power. On 18 December her cabinet approved the first new security strategy since 2022, with about 66.3 trillion yen for defence over five years and a decision on nuclear submarines due in the 2027 fiscal year. On 23 December she announced a record budget of 151.7 trillion yen, up from 122.3 trillion, which the cabinet is due to approve on 25 December. Voters are staying with her: polls in December put cabinet approval between 50 and 58 percent. Relations with China remain cold. Beijing condemned Japan's long-range missiles, fined two Japanese-owned firms about 77 million dollars over gallium exports, and launched a coast guard operation east of Taiwan in protest at Japan's boundary talks with the Philippines."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "The Straits Times (Reuters): Japan budget, new debt capped at 39.5 trillion yen", url: "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge"}
+    - {label: "The Japan Times: Support for Takaichi holds steady, polls show (21 Dec 2026)", url: "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/cabinet-support-rate-december"}
 
 KAZ:
   pop: 20.8
@@ -406,6 +404,11 @@ NPL:
     Nepal is home to eight of the world's ten highest mountains, including Everest, and the Sherpa people are famed as climbers. Kathmandu valley's Hindu and Buddhist temples sit side by side, and the Kumari, a young girl worshipped as a living goddess, is a unique tradition. Dashain and Tihar are the biggest festivals. Lumbini is the birthplace of the Buddha.
   society: >-
     Nepal abolished its monarchy in 2008 after a Maoist insurgency. Remittances from millions working in the Gulf, Malaysia and India make up about a quarter of GDP. Old party leaders rotated in power for years, fuelling the anger that exploded in September 2025 after a social media ban.
+  update: "Prime Minister Balendra Shah is falling out with his own party. On 22 December he called in its parliamentary leaders and complained that the Rastriya Swatantra Party, chaired by Rabi Lamichhane, was spreading dissatisfaction instead of explaining the government's work. The opposition has its own line of attack: Shah made a state visit to India in November and came home with eight agreements, but the joint statement did not mention the disputed border areas of Kalapani, Lipulekh and Limpiyadhura, and opposition parties want a debate in parliament. On 16 December an Israeli shell killed four Nepalese UN peacekeepers in southern Syria. Israel called it a mistake; Nepal called it a 'heinous attack'."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "Peoples' Review: Balen voices dissatisfaction with party", url: "https://peoplesreview.com.np/2026/12/23/balen-voices-dissatisfaction-with-party-before-parajuli-burlakoti"}
+    - {label: "Hindusthan Samachar: Nepal opposition moves proposal on Kalapani, Lipulekh and Limpiyadhura", url: "https://english.hindusthansamachar.in/Encyc/2026/12/23/NEPAL-KALAPANI-ARMY-BACK-.php"}
 
 PRK:
   pop: 26.6
@@ -419,16 +422,6 @@ PRK:
     North Korean culture is built around devotion to the Kim family; portraits of Kim Il Sung and Kim Jong Il hang in every home. Mass games, with tens of thousands of performers forming images in unison, display collective discipline. Foreign media, especially South Korean dramas, are banned, and possessing them can bring severe punishment.
   society: >-
     North Korea is one of the world's most closed and repressive states, with political prison camps holding tens of thousands. Chronic food shortages persist. Its nuclear and missile programmes have advanced despite sanctions. Thousands of soldiers fought for Russia in Kursk, and the alliance has brought oil, food and technology.
-  update: >-
-    On 15 December state media said the North will revise its nuclear buildup goals at a year-end
-    party meeting and named Japan as an important target. Kim Jong Un left Pyongyang by armoured
-    train on 30 November and arrived in Beijing on 1 December for his first state visit to China, at
-    Xi Jinping's invitation, accompanied by his wife Ri Sol Ju, Foreign Minister Choe Son Hui and
-    aide Jo Yong Won; he is expected to stay until 3 December. Kim and Xi have held seven summits
-    since 2018. The trip follows a burst of weapons tests in October and November and comes as
-    Donald Trump seeks a meeting Kim has not taken up and as Pyongyang deepens military ties with
-    Russia.
-  update_date: "2026-12-16"
   sources_extra:
     - {label: "The Star (Reuters): North Korea to revise nuclear buildup plans, names Japan as target", url: "https://www.thestar.com.my/news/world/2026/12/15/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target"}
     - {label: "The Guardian: Kim Jong-un arrives in Beijing on armoured train for first state visit to China", url: "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"}
@@ -438,6 +431,8 @@ PRK:
     - {label: "Yonhap: N. Korea fires unidentified projectile toward East Sea (4 November)", url: "https://en.yna.co.kr/view/AEN20261029008100315"}
     - {label: "NK News: North Korea fires 'several missiles' east into the sea", url: "https://www.nknews.org/?p=981710"}
     - {label: "Yonhap: N. Korea tests cluster bomb mountable on tactical ballistic missiles", url: "https://en.yna.co.kr/view/AEN20261101000451315"}
+  update: "Kim Jong Un made his first state visit to China at the start of December, invited by Xi Jinping, and days later his army fired ballistic missiles on two days running. State media said on 15 December that North Korea will revise its nuclear buildup goals at a party meeting at the end of the year, and named Japan as an important target. Pyongyang is deepening its military ties with Russia at the same time, and Donald Trump is still seeking a meeting that Kim has not taken up."
+  update_date: "2026-12-24"
 
 PAK:
   pop: 255

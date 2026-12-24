@@ -5,9 +5,10 @@ leads:
   - "2026-12-23 Christmas truce takes effect in Ukraine"
   - "2026-12-24 Suicide bomber kills at least 27"
   - "2026-12-23 US and China extend their trade truce"
+  - "2026-12-23 China begins its second maritime"
   - "2026-12-23 Houthis take the Al-Arous summit"
+  - "2026-12-22 Zambia's parliament votes to end"
   - "2026-12-22 US planning for possible strikes on Cuba"
-  - "2026-12-24 Malaysia's king orders ministers"
   - "2026-12-23 Kenya declares its Ebola outbreak over"
 
 news:
@@ -47,6 +48,15 @@ news:
   sources:
   - {label: "AP via WSLS: Attacks hit Gaza and Saudi Arabia as Christmas celebrations start", url: "https://www.wsls.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"}
   confidence: confirmed
+- date: "2026-12-23"
+  countries: [CHN, TWN, JPN, PHL]
+  category: military
+  conflict: taiwan-strait
+  headline: "China begins its second maritime 'law enforcement operation' east of Taiwan"
+  summary: "China's transport ministry sent patrol ships into waters east of Taiwan and combined the mission with rescue drills, state television said, as a response to maritime boundary talks between Japan and the Philippines. Taiwan sent five coast guard vessels to shadow them and said China has no sovereign rights there. It matters because Beijing is using civilian agencies to claim control of the sea around Taiwan without sending warships."
+  sources:
+  - {label: "Taipei Times: China has no rights over waters east of Taiwan, coast guard says", url: "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870062"}
+  - {label: "Bloomberg: China stages maritime drills east of Taiwan to show jurisdiction", url: "https://www.bloomberg.com/news/articles/2026-12-24/china-stages-maritime-drills-east-of-taiwan-to-show-jurisdiction"}
 - date: "2026-12-23"
   countries: [UKR, RUS, USA]
   category: diplomatic
@@ -128,6 +138,14 @@ news:
   sources:
   - {label: "Sudan Tribune: Drone strike on commercial vehicles kills 16 in North Darfur, RSF-aligned ministry says", url: "https://sudantribune.com/article/322681"}
   confidence: reported
+- date: "2026-12-22"
+  countries: [ZMB]
+  category: political
+  headline: "Zambia's parliament votes to end presidential term limits, four months after Hichilema's re-election"
+  summary: "Lawmakers passed a motion by acclamation asking the government to draft an amendment scrapping the two-term limit. A bill can come no earlier than 2027 and needs two-thirds of parliament. President Hakainde Hichilema won a second term in August, and his main rival, Brian Mundubile, has been held since then in a treason investigation. It matters because Zambia was long seen as one of Africa's steadiest democracies."
+  sources:
+  - {label: "Free Malaysia Today (AFP): Zambia's parliament moves to end presidential term limit", url: "https://www.freemalaysiatoday.com/category/world/2026/12/23/zambia-s-parliament-moves-to-end-presidential-term-limit"}
+  - {label: "News Central: Zambia lawmakers move to scrap presidential term limit", url: "https://newscentraltv.com/zambia-lawmakers-move-to-scrap-presidential-term-limit"}
 - date: "2026-12-22"
   countries: [USA, CUB]
   category: military
@@ -213,6 +231,61 @@ news:
   sources:
   - {label: "Iran International: Iraq PM warns US envoy after strike kills three IRGC commanders", url: "https://iranintl.com/en/202612231428"}
   - {label: "Arab Times: Iran vows 'harsh response' to US over deadly Iraq strike", url: "https://www.arabtimesonline.com/news/iran-vows-harsh-response-to-us-over-deadly-iraq-strike-irgc-disputes-victims-identities/"}
+  confidence: reported
+- date: "2026-12-21"
+  countries: [NGA]
+  category: military
+  conflict: nigeria-northwest-banditry-and-jihadists
+  headline: "Gunmen kill at least 28 villagers in Nigeria's Zamfara state and abduct dozens"
+  summary: "Attacks over three days hit people from Kuncin Kalgo in Tsafe district, many of them gathering firewood. Amnesty International counted 28 dead and at least 59 abducted; residents say more than 30 died and some are still missing in the forest. Amnesty says 13 of the state's 14 local government areas have faced worsening attacks for more than ten years."
+  sources:
+  - {label: "Anadolu: Nigeria, plus de 30 villageois tués dans une nouvelle attaque armée (23 Dec 2026)", url: "https://www.aa.com.tr/fr/afrique/nigeria-plus-de-30-villageois-tu%C3%A9s-dans-une-nouvelle-attaque-arm%C3%A9e-dans-le-nord-ouest-du-pays/4168022"}
+  - {label: "The Nigerian Inquirer: Over 30 killed in bandits' attack on Zamfara villages", url: "https://inquirer.ng/2026/12/23/over-30-killed-in-bandits-attack-on-zamfara-villages"}
+- date: "2026-12-21"
+  countries: [BFA]
+  category: military
+  conflict: sahel-jihadist-insurgency
+  headline: "Gunmen kill at least 30 civilians in a village in eastern Burkina Faso"
+  summary: "Women and children were among those killed on 21 December in a village near Fada N'Gourma, local sources told AFP on 24 December. The attackers have not been identified. It follows a week in which al-Qaeda's affiliate JNIM hit army and militia posts across the north and centre of the country."
+  sources:
+  - {label: "RFI (AFP): Burkina Faso, au moins 30 civils tués par des hommes armés dans l'est (24 Dec 2026)", url: "https://www.rfi.fr/fr/en-bref/20261224-burkina-faso-au-moins-30-civils-tu%C3%A9s-par-des-hommes-arm%C3%A9s-dans-l-est"}
+- date: "2026-12-21"
+  countries: [SSD]
+  category: humanitarian
+  conflict: south-sudan-civil-conflict
+  headline: "Famine is projected in three counties of South Sudan's Jonglei state by the end of March"
+  summary: "A UN-backed panel of independent experts said on 21 December that famine is expected in three largely opposition-held counties, where a government offensive this year destroyed health posts and drove hundreds of thousands from their homes. UN agencies asked for money and unhindered access at once. It matters because the warning comes while there is still time to act, and weeks before the country's first election."
+  sources:
+  - {label: "AP: South Sudan faces threat of famine as peace deal falters (21 Dec 2026)", url: "https://apnews.com/article/south-sudan-famine-ipc-898dec56712d0e53019284ee2389dc8a"}
+  - {label: "UN News: Famine projected in three areas of South Sudan by March", url: "https://news.un.org/en/story/2026/12/1169040"}
+- date: "2026-12-20"
+  countries: [IND, PAK]
+  category: diplomatic
+  conflict: india-pakistan-rivalry
+  headline: "India and Pakistan summon each other's diplomats after Indian guards shoot dead a Pakistani man"
+  summary: "The man was killed on 17 December near Mamdot in Punjab. India says he was armed and opened fire; the two governments disagree on who he was and where he was found. It is the second such exchange in under three months over killings on the border, which has otherwise been quiet since the four-day conflict of May 2025."
+  sources:
+  - {label: "Al Jazeera: Killing of Pakistani man by India border forces deepens diplomatic tensions", url: "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions"}
+- date: "2026-12-20"
+  countries: [MOZ]
+  category: military
+  conflict: mozambique-cabo-delgado-insurgency
+  headline: "Insurgents raid a church service in Mozambique's Niassa province, a day after killing ten soldiers"
+  summary: "Gunmen surrounded worshippers at Manliha in Nipepe district. Police first reported no deaths, while a local priest said three people were killed and up to 50 may have been abducted. On 19 December an attack on an army post in Macomia killed ten soldiers, military sources told the Mozambique Times, and Islamic State claimed it. It matters because the insurgency is spreading west from Cabo Delgado."
+  sources:
+  - {label: "Rio Times (Carta de Moçambique, Mozambique Times): Islamic State claims Mozambique base attack", url: "https://www.riotimesonline.com/islamic-state-claims-ten-soldiers-killed-macomia-mozambique"}
+  - {label: "Il Sole 24 Ore: Three Christians killed and fifty abducted in northern Mozambique", url: "https://en.ilsole24ore.com/art/jihadist-attack-in-northern-mozambique-three-christians-killed-and-fifty-abducted-AJxukFvC"}
+  - {label: "RFI: Violência armada alastra para a província do Niassa", url: "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261223-viol%C3%AAncia-armada-atribu%C3%ADda-a-insurgentes-alastra-para-a-prov%C3%ADncia-do-niassa"}
+  confidence: disputed
+- date: "2026-12-20"
+  countries: [SSD]
+  category: military
+  conflict: south-sudan-civil-conflict
+  headline: "A cattle raid and ambush in South Sudan leave at least 115 dead, officials say"
+  summary: "Residents of Bor County chasing raiders who had taken about 175 cattle were ambushed over the weekend, two Jonglei state officials told AFP. They blamed young men from the Murle community; the toll has not been independently confirmed. The UN mission had warned on 14 December that armed youths were mobilising. It is one of the deadliest single episodes of the year there."
+  sources:
+  - {label: "Antigua News (AFP): South Sudan cattle raid and ambush leave 115 dead, officials say", url: "http://antigua.news/2026/12/24/south-sudan-jonglei-bor-cattle-raid-ambush"}
+  - {label: "Milli Chronicle (AFP): Cattle-raiding clashes kill 115 in Jonglei", url: "https://millichronicle.com/2026/12/23/cattle-raiding-clashes-kill-115-in-south-sudans-jonglei-state-839072.html"}
   confidence: reported
 - date: "2026-12-20"
   countries: [COD, RWA]
@@ -460,6 +533,14 @@ news:
   sources:
   - {label: "Antiwar.com (citing PressTV): Two people killed in suspected assassination in Iran", url: "https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/"}
   confidence: reported
+- date: "2026-12-19"
+  countries: [TCD]
+  category: military
+  conflict: lake-chad-basin-cameroon-chad
+  headline: "Gunmen kill 17 people setting out to fish on Lake Chad"
+  summary: "Twelve men and five women were shot dead at dawn near Ngouboua in western Chad, a local commander told the news agency EFE, and at least five more women were missing. He blamed Boko Haram, which nobody has independently confirmed. Villages around the lake live from fishing that has become deadly."
+  sources:
+  - {label: "Antigua News (EFE): Gunmen kill 17 in attack on Lake Chad fishing community", url: "https://antigua.news/2026/12/20/lake-chad-ngouboua-attack-fishing-community-boko-haram"}
 - date: '2026-12-19'
   countries: [YEM, SAU]
   category: military

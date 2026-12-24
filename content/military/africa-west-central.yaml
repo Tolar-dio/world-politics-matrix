@@ -67,15 +67,16 @@ conflicts:
 
 
     In August JNIM hit San, and Niger''s junta survived a coup attempt on 29-30 Aug 2026 only with Africa Corps help. On 10 Sept JNIM overran the Dioura camp in central Mali, killing around 100 soldiers and five Africa Corps personnel and taking dozens prisoner. On 6 Oct a Malian and Russian convoy reoccupied Kidal after the FLA withdrew.'
-  updated: "2026-11-27"
+  updated: "2026-12-24"
   situation: |
-    The military governments of Mali, Burkina Faso and Niger hold the capitals and main bases. Al-Qaeda's affiliate JNIM dominates much of the countryside in central and southern Mali and northern and eastern Burkina Faso, and still declares a blockade of Bamako. Islamic State's Sahel branch holds the Mali-Niger-Burkina borderlands and fights JNIM as well as the armies.
+    The dry-season offensive is under way, and Burkina Faso is taking the worst of it. Al-Qaeda's affiliate JNIM hit army and militia posts across the north and centre in mid-December, besieging the town of Tougouri, where residents gave RFI tolls of 10 to 40 militiamen. On 21 December unidentified gunmen killed at least 30 civilians, women and children among them, in a village near Fada N'Gourma in the east (AFP).
 
-    The dry season, which favours big offensives, has begun. In late November JNIM attacked army positions at Niono in central Mali and threatened to blockade Tonka near Timbuktu. In Niger, gunmen killed at least 13 National Guard members at Sanam on 26 November, and at least 38 villagers were killed near Tera earlier that month.
+    In Mali, JNIM has blockaded Tonka near Timbuktu since 28 November with mines, shells and drones. Residents say about ten civilians have died on the roads; the army denies there is a blockade. Bamako still depends on fuel convoys under military escort.
 
-    This page rests on reporting to late November.
+    Islamic State's Sahel branch holds the borderlands of the three countries and fights JNIM as well as the armies. Meeting on 23 December, the three military rulers vowed to defend their alliance and opened a door to talks with ECOWAS.
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
   log:
+    - text: "The military governments of Mali, Burkina Faso and Niger hold the capitals and main bases. Al-Qaeda's affiliate JNIM dominates much of the countryside in central and southern Mali and northern and eastern Burkina Faso, and still declares a blockade of Bamako. Islamic State's Sahel branch holds the Mali-Niger-Burkina borderlands and fights JNIM as well as the armies. The dry season, which favours big offensives, has begun. In late November JNIM attacked army positions at Niono in central Mali and threatened to blockade Tonka near Timbuktu. In Niger, gunmen killed at least 13 National Guard members at Sanam on 26 November, and at least 38 villagers were killed near Tera earlier that month. This page rests on reporting to late November."
     - text: "As of 27 November 2026 the juntas hold the capitals, regional towns and main bases, and Mali has regained Kidal, but JNIM dominates much of rural central and southern Mali, northern and eastern Burkina Faso, and the roads around Bamako, where its declared blockade persists. ISSP holds sway in the Menaka-Tillaberi-Tahoua borderlands and competes violently with JNIM. Niger's junta is weakened by the August coup attempt and two attacks on Niamey airport, and Mali's by the loss of its defence minister and a string of base overruns (Dioura in September). The dry season, which favours large offensives, starts in November. Gunmen killed at least 38 villagers from Tilim, seven of them women, as they travelled to the market in Tera in Niger's Tillaberi region around 12 November, AFP reported citing local sources; no group has claimed it, and TASS blamed the Islamic State. JNIM and ISSP have fought increasingly deadly battles along Burkina Faso's border with Mali since September, with ISSP claiming hundreds of JNIM dead in unverified statements, which ACLED analysts say diverts JNIM fighters from the juntas (Al Jazeera)."
     - text: "On 21 November JNIM attacked the main army positions in Niono in the Segou region, leaving burned vehicles in a military camp, and hit an Africa Corps armoured vehicle with a roadside bomb in the same region; JNIM claimed a heavy toll, which the army disputes, and the army said air strikes northeast of Niono killed four fighters (RFI, army statement via Benin Web TV). In Mali's Timbuktu region JNIM gave residents of Tonka until 27 November to leave before it blockades the town by road and river, in response to an army and Africa Corps detachment posted there since late summer; the army says the situation is under control (RFI, AFP). In Niger, gunmen killed at least 13 National Guard members and wounded 20 at Sanam in the Tillaberi region on 26 November, the defence ministry said, two days after 11 soldiers died in an attack blamed on Boko Haram near Baroua in the Lake Chad area (AFP via TV5Monde, AP, Al Jazeera)."
   technical:
@@ -194,8 +195,14 @@ conflicts:
   - {date: "2026-11-21", event: "JNIM attacks army positions in Niono, Segou region, and an Africa Corps post nearby; it claims a heavy toll, which the army disputes (RFI)."}
   - {date: "2026-11-22", event: "JNIM voice messages give residents of Tonka, Timbuktu region, five days to leave before a blockade of the town, where an army and Africa Corps detachment is posted (RFI, AFP)."}
   - {date: "2026-11-26", event: "Gunmen kill at least 13 National Guard members and wound 20 at Sanam, Tillaberi region, Niger's defence ministry says; no claim (AFP, AP)."}
+  - {date: "2026-12-14", event: "JNIM besieges Tougouri in north-central Burkina Faso."}
+  - {date: "2026-12-21", event: "Gunmen kill at least 30 civilians in a village near Fada N'Gourma, eastern Burkina Faso."}
   outlook: Watch the November-May dry season for large JNIM offensives, possible retaliation for the loss of Kidal, and whether the Bamako blockade tightens again. Watch for renewed JNIM-ISSP fighting in Niger and Menaka, further attacks on airbases and drone assets, and the political stability of the Niamey and Bamako juntas after the 2026 coup attempt and the Camara assassination. Critical Threats assesses JNIM aims to shape a new Bamako authority rather than seize the whole country.
   sources:
+  - {label: "RFI (AFP): Burkina Faso, au moins 30 civils tués par des hommes armés dans l'est (24 Dec 2026)", url: "https://www.rfi.fr/fr/en-bref/20261224-burkina-faso-au-moins-30-civils-tu%C3%A9s-par-des-hommes-arm%C3%A9s-dans-l-est"}
+  - {label: "RFI: Mali, les jihadistes du Jnim maintiennent le blocus de Tonka (18 Dec 2026)", url: "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"}
+  - {label: "Washington Post (AP): Sahel junta leaders vow to fight attempts to undermine their alliance", url: "https://www.washingtonpost.com/world/2026/12/23/burkina-faso-mali-niger-security-france-russia/0794269e-fef3-11f1-80de-af242cb53285_story.html"}
+  - {label: "Darkwater Research: JNIM Burkina post offensive, December 2026 (citing RFI)", url: "https://africa.darkwater-research.com/Key-Events/JNIM-Burkina-post-offensive-(Dec-2026)"}
   - {label: "RFI: Mali, les jihadistes du Jnim lancent un ultimatum aux habitants de Tonka (25 Nov 2026)", url: "https://www.rfi.fr/fr/afrique/20261125-mali-les-jihadistes-du-jnim-lancent-un-ultimatum-aux-habitants-de-tonka-dans-la-r%C3%A9gion-de-tombouctou"}
   - {label: "Citizen Digital (AFP): Jihadists threaten to cut off town in northern Mali (26 Nov 2026)", url: "https://citizen.digital/article/jihadists-threaten-to-cut-off-town-in-northern-mali-n394630"}
   - {label: "TV5Monde (AFP): Niger, 13 gardes tués dans une attaque terroriste à Sanam (27 Nov 2026)", url: "https://information.tv5monde.com/afrique/niger-le-ministere-de-la-defense-annonce-la-mort-de-13-gardes-nigeriens-dans-une-attaque-terroriste-2847211"}
@@ -271,7 +278,9 @@ conflicts:
     url: https://www.enca.com/news/jihadist-attack-kills-several-dozen-burkina-faso
   - {label: "SBS News (AFP): Armed attack in western Niger border region leaves at least 38 dead", url: "https://news.sbs.co.kr/english/article.do?news_id=N1008845576"}
   - {label: "Al Jazeera: Burkina Faso's rival armed groups turn on each other as state loses ground", url: "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"}
+
 - id: northern-mali-fla-rebellion
+  updated: "2026-12-24"
   name: Azawad Liberation Front (FLA) rebellion in northern Mali
   type: civil-war
   intensity: high
@@ -313,7 +322,13 @@ conflicts:
 
 
     On 4 July the FLA renewed its offensive, took most of Anefis in about two hours and besieged the base; a relief column was routed at Tabrichat on 5 July and a Mi-24 was shot down. A second FAMa-Africa Corps convoy retook Anefis on 9 July. The FLA ambushed a convoy returning from Anefis on 17 July, killing about 50 soldiers and capturing 20 (RFI). In August the FLA released 82 Malian prisoners and later about 60 more in exchange for one of its generals. After weeks of air strikes, about 120 vehicles of FAMa, Africa Corps, GATIA and MSA drove from Anefis to Kidal on 6 Oct and entered the town without major ground combat after the FLA announced a ''strategic and controlled withdrawal''.'
-  situation: Kidal town is back under Malian and Russian control as of 6 Oct 2026, but the FLA says the pullback is temporary and it keeps its forces intact. Analysts call the recapture symbolic rather than decisive (Control Risks via Reuters). Government forces hold bases at Anefis and Kidal and Gao airport, while ACLED analysts note they did not control the terrain around Anefis or the supply corridor; FLA and JNIM remain active in the Adrar des Ifoghas, around Tessalit-Aguelhok and on the RN18 corridor.
+  situation: |
+    Kidal town has been back in Malian and Russian hands since 6 October, but the desert around it is still contested. The army said on 24 December that it had struck a column of armed vehicles 45 km south of Tinzaouaten, near the Algerian border, destroying at least three. The claim comes from one side and names no group.
+
+    The separatist FLA called its October pullback temporary and kept its forces intact. It and al-Qaeda's JNIM are both active in the Adrar des Ifoghas and along the road from Kidal toward Algeria. Little independent reporting has come out of the region in December.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "Kidal town is back under Malian and Russian control as of 6 Oct 2026, but the FLA says the pullback is temporary and it keeps its forces intact. Analysts call the recapture symbolic rather than decisive (Control Risks via Reuters). Government forces hold bases at Anefis and Kidal and Gao airport, while ACLED analysts note they did not control the terrain around Anefis or the supply corridor; FLA and JNIM remain active in the Adrar des Ifoghas, around Tessalit-Aguelhok and on the RN18 corridor."
   technical:
   - Kidal fell in under 48 hours on 25-27 April 2026; Africa Corps confirmed its withdrawal around 27 April after Algerian mediation (France 24 via Wikipedia).
   - Negotiated weapons-for-safe-passage withdrawals by Malian and Russian forces from Tessit, Ber, Lere and the Intahaka gold mine; Labbezanga abandoned to ISSP (Wikipedia; Critical Threats).
@@ -375,8 +390,10 @@ conflicts:
     event: FLA releases 82 Malian prisoners.
   - date: '2026-10-06'
     event: FLA announces strategic withdrawal; FAMa and Africa Corps enter Kidal.
+  - {date: "2026-12-22", event: "Mali says it struck an armed convoy 45 km south of Tinzaouaten in the Kidal region."}
   outlook: Watch whether the FLA returns to convoy ambushes on the Anefis-Kidal and Gao-Kidal roads now that government lines are longer, whether Tessalit and Aguelhok are retaken, how JNIM reacts in the north, and whether Algeria resumes mediation. Possible friction between the FLA and JNIM over governance, and between JNIM and ISSP around Tessit and Menaka, are also key.
   sources:
+  - {label: "African Initiative (Russian state-linked, citing the Malian army): Strike on convoy in Kidal", url: "https://afrinz.ru/en/2026/12/malian-armed-forces-and-russian-africa-corps-strike-convoy-of-militants-in-kidal"}
   - *id001
   - *id002
   - &id022
@@ -395,7 +412,9 @@ conflicts:
     label: 'ACLED: Africa Overview, May 2026'
     url: https://acleddata.com/update/africa-overview-may-2026
   - *id004
+
 - id: coastal-west-africa-spillover
+  updated: "2026-12-24"
   name: Jihadist spillover into coastal West Africa (Benin, Togo)
   type: insurgency
   intensity: medium
@@ -435,7 +454,15 @@ conflicts:
 
     UN reporting says JNIM appointed a senior eastern commander for expansion into Benin, Cote d''Ivoire, Ghana, Niger and Togo, and an emir for Benin. Why it matters: the coastal states'' northern borderlands have long-standing grievances (herder-farmer tensions, park evictions) that JNIM exploits, and the corridor reaches toward Nigeria''s Kainji Lake area, where several jihadist groups now overlap.'
   year: JNIM claimed its first attack inside Nigeria on 28 Oct 2025 at Nuku, Kwara state, killing one soldier and seizing weapons (ACLED). Benin survived a coup attempt against President Talon on 7 Dec 2025. JNIM's regional offensive from early February 2026 reached Benin with ambushes on patrols and attacks on police and customs posts, a Chinese-run construction site and a school, then large raids on army positions at Kofouno (Alibori) and the former Pendjari Lodge (Atacora) on 4 and 7 March; the army said 15 soldiers died at Kofouno, JNIM claimed 11 across both, and JNIM seized an M113 armoured personnel carrier. In late May JNIM attacked positions in Koualou, a disputed border enclave with Burkina Faso, killing several soldiers and civilians. Benin held elections in January (parliament, where the ruling bloc won all 109 seats) and April (presidency, won by Romuald Wadagni). In Togo, the Africa Center counted at least 54 civilians and 8 soldiers killed in the year to early 2026.
-  situation: As of late October 2026, JNIM is entrenched in the parks along Benin's northern border and active in Togo's Savanes and the Benin-Nigeria-Niger borderlands. Benin's new president inherits a northern front with repeated base raids. No peace process exists. The Kainji/Borgu zone in Nigeria, where JNIM, Boko Haram cells, Lakurawa and Mahmuda all operate, is the next frontier (see the Nigeria northwest entry).
+  situation: |
+    JNIM keeps up pressure on northern Benin and Togo from eastern Burkina Faso, though one review found no newly documented attack in either country in December. A Sahel Watch profile says the UN has recorded six JNIM attacks in northern Benin in 2026 and the first signs of local recruitment.
+
+    Benin's new president, Romuald Wadagni, put security first in his address to parliament on 14 December and promised to work with neighbouring states. A Beninese military source told Jeune Afrique that armed groups in the area are regrouping amid a struggle between JNIM and Islamic State.
+
+    The forest belt around Kainji and Borgu in Nigeria, just across the border, is where several of these groups now overlap.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of late October 2026, JNIM is entrenched in the parks along Benin's northern border and active in Togo's Savanes and the Benin-Nigeria-Niger borderlands. Benin's new president inherits a northern front with repeated base raids. No peace process exists. The Kainji/Borgu zone in Nigeria, where JNIM, Boko Haram cells, Lakurawa and Mahmuda all operate, is the next frontier (see the Nigeria northwest entry)."
   technical:
   - JNIM uses the W-Arly-Pendjari forest complex as a sanctuary; forests provide cover from air strikes plus income from illegal timber and gold (Defense Post/AFP).
   - 4 and 7 Mar 2026 raids on Kofouno and the former Pendjari Lodge destroyed infrastructure and seized weapons and an M113 APC; Benin said its aircraft killed at least four attackers as they withdrew, and 21 militants in total (ACLED; Africanews).
@@ -485,6 +512,8 @@ conflicts:
     event: JNIM attack on military positions in Koualou reported.
   outlook: Watch the dry season for further base raids in Alibori and Atacora, any JNIM attacks further south or in Togo's Savanes, cooperation (or not) between Benin and the Sahel juntas, and whether JNIM consolidates in Nigeria's Kainji-Borgu belt.
   sources:
+  - {label: "The Nexus Brief: JNIM from eastern Burkina Faso to northern Benin (19 Dec 2026)", url: "https://thenexusbrief.com/two-armed-movements-push-toward-new-borders-frn-in-eastern-congo-and-jnim-toward-the-atlantic-coast"}
+  - {label: "Africa Defense Forum: Benin signals more aggressive counterterrorism approach", url: "https://adf-magazine.com/2026/12/benin-signals-more-aggressive-counterterrorism-approach"}
   - *id005
   - &id032
     label: 'Africanews: 15 soldiers killed in jihadist attack in northern Benin'
@@ -500,7 +529,9 @@ conflicts:
     url: https://en.wikipedia.org/wiki/2025_in_Benin
   - label: 'Benin Web TV: Faure Gnassingbe visits troops of Operation Koundjoare'
     url: https://beninwebtv.bj/togo-faure-gnassingbe-en-operation-de-charme-vers-les-militaires-de-loperation-koundjoare/
+
 - id: nigeria-northeast-jihadist-insurgency
+  updated: "2026-12-24"
   name: Northeast Nigeria jihadist insurgency (ISWAP and Boko Haram)
   type: insurgency
   intensity: high
@@ -552,7 +583,15 @@ conflicts:
 
 
     On 16 May a joint US-Nigerian operation killed Abu Bilal al-Minuki, head of IS''s Al Furqan regional office, and AFRICOM struck again on 17 May. The same day militants killed at least 17 police trainees at the Special Forces school in Buni Yadi (Yobe). The US withdrew most deployed troops on 3 July while keeping intelligence support. Raids continued through mid-2026 (Gajiganna, Biu, Magumeri). From 10-18 Oct 2026 the army claimed seven air strikes killed 103 ISWAP fighters around Monguno and Guzamala and hit the residence of ISWAP''s Wali of South Lake Chad.'
-  situation: As of late October 2026 the army holds Maiduguri, the state capitals and garrison towns, but ISWAP dominates the Lake Chad shoreline and islands, the Timbuktu Triangle and parts of Sambisa, and continues to raid bases in northern Borno and Yobe. JAS remains active in the Mandara/Gwoza area and on Lake Chad, and fights ISWAP. US involvement has scaled down to intelligence support after the July withdrawal. The army is pressing an air campaign in Monguno and Guzamala LGAs.
+  situation: |
+    Islamic State's West Africa Province (ISWAP) keeps probing army bases in Borno as the dry season sets in. On 22 December it attacked a forward base at Zangula and was driven off; security sources told the outlet Zagazola Makama that one soldier died and that an air strike killed 14 fighters, a claim from one side.
+
+    The army holds Maiduguri and the garrison towns, while ISWAP dominates the Lake Chad shoreline and parts of the Sambisa forest. Its rival JAS, the original Boko Haram, is active on the lake and in the Mandara hills.
+
+    A new strain is at the border. More than 20,000 Mahamid Arabs expelled by Niger have been registered in Yobe and Borno, and Nigeria closed some crossings on 21 December, saying militants were trying to exploit the influx.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of late October 2026 the army holds Maiduguri, the state capitals and garrison towns, but ISWAP dominates the Lake Chad shoreline and islands, the Timbuktu Triangle and parts of Sambisa, and continues to raid bases in northern Borno and Yobe. JAS remains active in the Mandara/Gwoza area and on Lake Chad, and fights ISWAP. US involvement has scaled down to intelligence support after the July withdrawal. The army is pressing an air campaign in Monguno and Guzamala LGAs."
   technical:
   - 'ISWAP armed-drone use: attacks on troops in the Timbuktu Triangle (mid-Jan 2026) and on Sabon Gari base (29 Jan 2026, at least 11 killed); Premium Times reported ISWAP acquired 35 drones via Lake Chad (ADF Magazine; Wikipedia).'
   - 'Drone payloads are improvised: mortar bombs and grenades attached to commercial quadcopters (ADF Magazine). Nigeria counters with the domestic Damisa explosive drone and Lithuanian DM4S SkyWiper jammers.'
@@ -626,8 +665,12 @@ conflicts:
     event: US withdraws most deployed forces; intelligence support continues.
   - date: '2026-10-18'
     event: Army strike on residence of ISWAP's Wali of South Lake Chad, Abu Saleem (army claim).
+  - {date: "2026-12-22", event: "ISWAP attacks a forward base at Zangula in Borno and is repelled."}
   outlook: Watch whether ISWAP's drone and base-raid campaign resumes in the dry season, whether JAS suicide bombings in Maiduguri continue, whether the US resumes strikes after the July drawdown, and the ISWAP-JAS rivalry on Lake Chad. Mass-casualty air-strike errors remain a risk to the government's legitimacy.
   sources:
+  - {label: "NewsNG (Zagazola Makama): Troops repel attack on Zangula in Borno", url: "https://newsng.ng/troops-repel-terrorist-attack-on-zangula-in-borno-as-airstrikes-neutralized-14-iswap"}
+  - {label: "RFI: Nigeria closes border crossings as Niger expels Mahamid Arabs", url: "https://www.rfi.fr/en/africa/20261222-nigeria-closes-border-crossings-as-niger-expels-mahamid-arabs"}
+  - {label: "US News (Reuters): Nigeria shuts some Niger border crossings over refugee influx", url: "http://www.usnews.com/news/world/articles/2026-12-22/nigeria-shuts-some-niger-border-crossings-over-refugee-influx"}
   - label: 'Wikipedia: Boko Haram insurgency'
     url: https://en.wikipedia.org/wiki/Boko_Haram_insurgency
   - *id005
@@ -657,7 +700,9 @@ conflicts:
   - &id015
     label: 'Wikipedia: 2025 in Nigeria'
     url: https://en.wikipedia.org/wiki/2025_in_Nigeria
+
 - id: nigeria-northwest-banditry-and-jihadists
+  updated: "2026-12-24"
   name: Northwest Nigeria banditry, Lakurawa and the Kainji-Borgu jihadist belt
   type: criminal
   intensity: high
@@ -702,7 +747,15 @@ conflicts:
 
     Why it matters: the merging of criminal and jihadist networks gives jihadists cash and local reach, links the Sahel insurgency to Nigeria''s heartland, and puts Abuja''s capital region within reach. Mass school abductions keep the crisis in the national and international spotlight.'
   year: 'The window opened with JNIM''s first claimed Nigerian attack (Nuku, Kwara, 28 Oct 2025) and a wave of abductions: 25 schoolgirls from a boarding school in Kebbi (15 Nov 2025), 38 worshippers in Eruku, Kwara (18 Nov) and 303 students and 12 teachers from St Mary''s Catholic School, Papiri, Niger state (21 Nov), all later freed by 21 Dec. On 25 Dec US forces fired more than a dozen missiles at Lakurawa/IS targets in Sokoto. Attacks in 2026 included Kasuwan-Daji, Borgu (50 killed, 3 Jan), the abduction of about 177 worshippers in Kurmin Wali, Kaduna (18 Jan), the Woro and Nuku massacre in Kwara (3-4 Feb, 162 to 200+ killed), three Borgu villages (46 killed, 14 Feb), Lakurawa raids in Arewa LGA, Kebbi (34 killed, 18-19 Feb) and Tungan Dutse, Zamfara (50+ killed, 19 Feb). ISSP claimed attacks in Kebbi (24 Mar, 10 soldiers) and Sokoto (16 May, 7 soldiers), its first in Nigeria since 2019. An air strike at Tumfa, Zamfara killed at least 72 civilians on 10 May. June 2026 was the deadliest month on record in Sokoto. Lakurawa clashed with the Mahmuda group in Niger state in August.'
-  situation: As of late October 2026 bandits dominate much of rural Zamfara, Katsina, Sokoto and western Niger state, with highway attacks and kidnappings continuing (Katsina residents protested in September). Lakurawa and ISSP operate along the Niger border in Sokoto and Kebbi; the Kainji-Borgu forests host overlapping jihadist cells. Government operations rely heavily on air power with repeated civilian casualties.
+  situation: |
+    Mass killings by armed gangs continue. Around 19 to 21 December gunmen attacked villagers at Kuncin Kalgo in Tsafe, Zamfara state. Amnesty International counts 28 dead and at least 59 abducted, while residents say more than 30 were killed. On 21 December gunmen took guests from a wedding in Mariga, Niger state.
+
+    Further west, jihadists and bandits overlap in the forests around Kainji lake. On 30 November and 1 December gunmen killed more than 40 people in three villages in Borgu and abducted many others, residents told Reuters.
+
+    The army reports rescues and air strikes, but Amnesty says 13 of Zamfara's 14 local government areas have faced worsening attacks for more than a decade.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of late October 2026 bandits dominate much of rural Zamfara, Katsina, Sokoto and western Niger state, with highway attacks and kidnappings continuing (Katsina residents protested in September). Lakurawa and ISSP operate along the Niger border in Sokoto and Kebbi; the Kainji-Borgu forests host overlapping jihadist cells. Government operations rely heavily on air power with repeated civilian casualties."
   technical:
   - 'First US strikes in Nigeria (25 Dec 2025): more than a dozen missiles hit Warriya, Alkasim and forest areas at Kawuri, Malgum and Bauni in Sokoto; some munitions landed elsewhere without detonating (ACLED). Nigeria called it a joint operation using Nigerian intelligence.'
   - ACLED had recorded 56 Islamist-related political violence incidents in Sokoto since 2024, all attributed to Lakurawa, before the US strikes.
@@ -765,8 +818,13 @@ conflicts:
     event: ISSP attack near Rumji Dan Tudu, Sokoto kills 7 soldiers.
   - date: '2026-08-22'
     event: Lakurawa and Mahmuda clash around Dikera and Binzi, Niger state.
+  - {date: "2026-12-01", event: "Gunmen kill more than 40 people in three villages in Borgu, Niger state."}
+  - {date: "2026-12-21", event: "Gunmen kill at least 28 villagers around Kuncin Kalgo in Zamfara and abduct dozens, Amnesty International says."}
   outlook: Watch whether Lakurawa and ISSP keep expanding along the Niger border, whether JNIM deepens its presence in Kainji-Borgu, whether US strikes resume, and further mass school kidnappings. Peace deals with bandit leaders have repeatedly broken down.
   sources:
+  - {label: "Anadolu: Nigeria, plus de 30 villageois tués dans une nouvelle attaque armée (23 Dec 2026)", url: "https://www.aa.com.tr/fr/afrique/nigeria-plus-de-30-villageois-tu%C3%A9s-dans-une-nouvelle-attaque-arm%C3%A9e-dans-le-nord-ouest-du-pays/4168022"}
+  - {label: "The Nigerian Inquirer: Over 30 killed in bandits' attack on Zamfara villages", url: "https://inquirer.ng/2026/12/23/over-30-killed-in-bandits-attack-on-zamfara-villages"}
+  - {label: "Daily Post: Bandits abduct wedding guests in Niger", url: "http://dailypost.ng/2026/12/22/bandits-abduct-wedding-guests-in-niger"}
   - *id012
   - *id013
   - *id007
@@ -780,6 +838,7 @@ conflicts:
   - *id014
   - *id015
   - *id016
+
 - id: nigeria-middle-belt-violence
   name: Middle Belt communal and herder-farmer violence (Plateau, Benue, southern Kaduna)
   type: intercommunal
@@ -863,6 +922,7 @@ conflicts:
   - *id014
   - *id015
 - id: lake-chad-basin-cameroon-chad
+  updated: "2026-12-24"
   name: Lake Chad Basin insurgency outside Nigeria (Cameroon Far North, Chad Lac, Niger Diffa)
   type: insurgency
   intensity: medium
@@ -901,7 +961,13 @@ conflicts:
 
     In Cameroon the Far North (Mayo-Sava, Mayo-Tsanaga, Logone-et-Chari) sees frequent raids, kidnappings for ransom and attacks on vigilance committees. Why it matters: the four states'' cooperation has frayed (Niger''s junta has cooled on Western partners) while the US is exploring new security ties with Cameroon.'
   year: Violence continued at a lower but steady level. In Chad, Boko Haram attacked a garrison on Barka Tolorom island on 4 May 2026, killing 23 soldiers. In Cameroon's Far North, insurgents targeted civilians, looted and kidnapped for ransom; June 2026 recorded the most violence in Mayo-Tsanaga since July 2025, and the US explored expanded military cooperation after an AFRICOM meeting with President Biya in May and an envoy visit in June (ACLED). In Niger's Diffa region, a separate rebel group, the Patriotic Liberation Movement for Justice, sabotaged the Niger-Benin oil pipeline near Agadem with an IED on 16 Nov 2025 and followed up with IEDs on patrols (ACLED). Cameroon's disputed October 2025 election, with protests in Garoua and Maroua in the north, added political stress.
-  situation: 'As of late October 2026 the jihadist threat in the three countries is chronic rather than escalating: small-unit raids, kidnappings and periodic attacks on island garrisons. Chad is also stretched by Sudan war spillover on its eastern border, and Cameroon by the Anglophone conflict.'
+  situation: |
+    Civilians on the lake are still being killed as they work. On 19 December gunmen on motorcycles shot dead 17 villagers, five of them women, as they set out to fish near Ngouboua in western Chad. The local commander blamed Boko Haram and said at least five other women were missing (EFE); nobody has independently confirmed who did it.
+
+    In all three countries the pattern is small raids, kidnappings and occasional attacks on island garrisons rather than captured territory. Chad is also stretched by the war in Sudan on its eastern border, and Cameroon by its separatist conflict. Niger has added a new pressure by expelling thousands of Mahamid Arabs, many of them into Nigeria's side of the lake region.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of late October 2026 the jihadist threat in the three countries is chronic rather than escalating: small-unit raids, kidnappings and periodic attacks on island garrisons. Chad is also stretched by Sudan war spillover on its eastern border, and Cameroon by the Anglophone conflict."
   technical:
   - Barka Tolorom (Chad) island garrison attack on 4 May 2026 killed 23 soldiers, showing JAS's continued capacity for boat-borne assaults on the lake (Wikipedia, 2026 in Chad).
   - 'Cameroon''s Far North: insurgents kidnap for ransom and loot; Mayo-Tsanaga saw its most violence since July 2025 in June 2026 (ACLED).'
@@ -941,8 +1007,11 @@ conflicts:
     event: Boko Haram attack on Barka Tolorom island garrison in Chad kills 23 soldiers.
   - date: '2026-06-30'
     event: June ends as the most violent month in Mayo-Tsanaga, Cameroon, since July 2025.
+  - {date: "2026-12-19", event: "Gunmen kill 17 people heading out to fish near Ngouboua in western Chad."}
   outlook: Watch the dry season (lake levels fall and mobility rises), ISWAP-JAS fighting on the islands, the shape of any new US-Cameroon security cooperation, and whether Chad's attention is diverted further by the Sudan war.
   sources:
+  - {label: "Antigua News (EFE): Gunmen kill 17 in attack on Lake Chad fishing community", url: "https://antigua.news/2026/12/20/lake-chad-ngouboua-attack-fishing-community-boko-haram"}
+  - {label: "RFI: Nigeria closes border crossings as Niger expels Mahamid Arabs", url: "https://www.rfi.fr/en/africa/20261222-nigeria-closes-border-crossings-as-niger-expels-mahamid-arabs"}
   - *id005
   - *id013
   - *id008
@@ -955,7 +1024,9 @@ conflicts:
     url: https://en.wikipedia.org/wiki/2025_in_Cameroon
   - label: 'HumAngle: ISWAP overruns key Borno sites in coordinated assault'
     url: https://humanglemedia.com/iswap-overruns-key-borno-sites-in-coordinated-assault/
+
 - id: cameroon-anglophone-crisis
+  updated: "2026-12-24"
   name: Anglophone Crisis (Ambazonia separatist conflict), Cameroon
   type: civil-war
   intensity: medium
@@ -989,7 +1060,15 @@ conflicts:
 
     The movement has fractured into many local militias and rival diaspora leaderships, and the war has become partly criminal (kidnapping for ransom). Why it matters: there is no credible negotiating partner on either side, and civilians are squeezed by separatist lockdowns and by army raids.'
   year: 'Separatists (the Ambazonia Governing Council and Ayaba Cho Lucas) declared a week-long lockdown from 6-12 Oct 2025 around the presidential election; Anglophone towns were largely deserted on 12 Oct. Attacks followed: a livestock ministry official was shot dead in Bamenda (28 Oct), four gendarmes were killed in an ambush in Tubah/Bambili (5 Nov), suspected separatists killed four worshippers at a mosque in Sabga (13 Nov), and IEDs killed soldiers in Bamenda (30 Nov) and Bangshie (17 Dec). Army raids in Bafut killed nine people including four civilians (5 Dec 2025) and a commander, ''General Jakaban'' (14 Mar 2026). Gunmen killed at least 15 at Gidado, Ndu (14 Jan 2026). On 19 Mar 2026 the Supreme Court annulled the life sentences of the ''Nera 10'' leaders and ordered a retrial. A separatist alliance declared a ceasefire for 15-17 April for Pope Leo XIV''s visit to Bamenda; fighting resumed afterwards, and an army raid at Ndzerem-Nyam, Jakiri killed at least 14 fighters and 6 civilians (26 Apr). Ambushes and shootings continued in Belo, Bambui and Noni into June 2026.'
-  situation: As of late October 2026 the conflict is a grinding low-intensity guerrilla war concentrated in Mezam (Bamenda, Bafut, Tubah), Bui, Boyo and Donga-Mantung in the Northwest, and Fako and Meme in the Southwest. Kidnappings for ransom, IEDs and small ambushes are the main separatist tools; army raids on hideouts often kill civilians. No negotiations are under way; the Nera 10 retrial is the one notable legal development.
+  situation: |
+    The fighting has become a war economy. Belgium's asylum research office, reviewing the evidence in December, found the separatist groups increasingly disorganised and competing with each other, with many living off kidnapping for ransom and 'taxes' on ordinary people. Clashes with the army continue in most of the English-speaking departments, and both sides abuse civilians.
+
+    UN figures for July to September record more than 1,600 protection incidents and nearly 900 people displaced. No peace talks are under way.
+
+    The next test is the election. Legislative and municipal votes have moved from 20 December to 7 February 2027, and separatists have enforced lockdowns around past votes.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of late October 2026 the conflict is a grinding low-intensity guerrilla war concentrated in Mezam (Bamenda, Bafut, Tubah), Bui, Boyo and Donga-Mantung in the Northwest, and Fako and Meme in the Southwest. Kidnappings for ransom, IEDs and small ambushes are the main separatist tools; army raids on hideouts often kill civilians. No negotiations are under way; the Nera 10 retrial is the one notable legal development."
   technical:
   - Separatists rely heavily on IEDs, including against soldiers in Bamenda (30 Nov 2025), Bangshie (17 Dec 2025) and Mile 6 Nkwen (28 Dec 2025) (Wikipedia timelines).
   - '''Ghost town'' lockdowns are a political weapon: a strict one-week lockdown was imposed for 6-12 Oct 2025 around the presidential vote.'
@@ -1040,8 +1119,11 @@ conflicts:
     event: Army raid at Ndzerem-Nyam, Jakiri kills 14 fighters and 6 civilians.
   - date: '2026-06-10'
     event: Two soldiers and two civilians shot dead at a bar in Noni, Bui.
-  outlook: Watch the Nera 10 retrial, whether the papal truce precedent leads to any talks, separatist lockdowns around the legislative elections postponed to 20 Dec 2026, and continued kidnapping-for-ransom.
+  outlook: "Watch separatist lockdowns around the elections on 7 February 2027, the Nera 10 retrial, and whether kidnapping for ransom keeps spreading."
   sources:
+  - {label: "CGRS Belgium: Régions anglophones, situation sécuritaire (18 Dec 2026)", url: "https://www.cgrs.be/en/country-information/regions-anglophones-situation-securitaire-2"}
+  - {label: "Global News Map (citing OCHA): Cameroon, Anglophone conflict", url: "https://globalnewsmap.org/conflict/cameroon-anglophone-conflict"}
+  - {label: "Journal du Cameroun: ELECAM urges rigour ahead of the 7 February 2027 elections", url: "https://en.journalducameroun.com/elecam-urges-rigour-respects-pre-election-court-rulings"}
   - &id039
     label: 'Wikipedia: Timeline of the Anglophone Crisis (2026)'
     url: https://en.wikipedia.org/wiki/Timeline_of_the_Anglophone_Crisis_(2026)
@@ -1052,6 +1134,7 @@ conflicts:
   - label: 'Wikipedia: 2026 in Cameroon'
     url: https://en.wikipedia.org/wiki/2026_in_Cameroon
   - *id018
+
 - id: eastern-drc-m23-war
   name: Eastern DR Congo war (M23/AFC, now FRN, vs Kinshasa)
   type: civil-war
@@ -1096,7 +1179,7 @@ conflicts:
     - Gen. Sultani Makenga (ARC chief of staff)
     - Lawrence Kanyuka (spokesman)
     strength: 'About 30,000 combatants (UN Group of Experts, June 2026), possibly approaching 40,000 after a July 2026 graduation of 9,318 recruits (unverified, KT Press). RDF in DRC: 3,000-4,000 (UN, 2024) to 4,000-7,000 (2025 estimate cited by Wikipedia).'
-  summary: Rwanda-backed M23 rebels hold Goma, Bukavu and much of North and South Kivu after their 2025 offensive, and briefly took Uvira in December 2025 before withdrawing under US pressure. Since then a FARDC-Burundian-Wazalendo coalition, backed by Chinese and Turkish drones and Western contractors, has been fighting M23 to a bloody stalemate on several axes. On 12 Oct 2026 former president Joseph Kabila became leader of a rebranded M23 political front, the FRN, which vowed to topple Tshisekedi by force.
+  summary: Rwanda-backed M23 rebels hold Goma, Bukavu and much of North and South Kivu after their 2025 offensive, and briefly took Uvira in December 2025 before withdrawing under US pressure. Since then a FARDC-Burundian-Wazalendo coalition, backed by Chinese and Turkish drones and Western contractors, has been fighting M23 on several axes. On 12 Oct 2026 former president Joseph Kabila became leader of a rebranded M23 political front, the FRN, which vowed to topple Tshisekedi by force. Its fighters are again closing in on Uvira.
   background: 'M23 is a mainly Congolese Tutsi rebel movement that first seized Goma in 2012 and re-emerged in late 2021. UN experts have repeatedly found that Rwanda commands and supports its operations, which Kigali frames as defence against the FDLR, a militia descended from perpetrators of the 1994 genocide. In January and February 2025 M23 and Rwandan forces captured Goma and Bukavu, the capitals of North and South Kivu, and set up parallel administrations, financed partly by the Rubaya coltan mines (about 15% of world supply; at least US$800,000 a month to M23 per UN).
 
 
@@ -1326,8 +1409,16 @@ conflicts:
 
     The ADF''s method is terror: roadblocks before massacres, fighters disguised as soldiers or Wazalendo, attacks on hospitals and churches, and abductions for labour and recruitment. Why it matters: it is the deadliest killer of civilians in eastern Congo, and Washington''s focus on M23 leaves this front comparatively neglected.'
   year: ADF killed 19 civilians at Mukondo (13 Oct 2025), at least 17 to 29 at Byambwe/Biambe hospital in Lubero (14-15 Nov 2025) and at least 50 at Matoto and Makoko (20 Nov). In 2026 it killed at least 16 in Lubero villages (2 Jan), 25 in Ituri (25 Jan), 66 in Irumu territory (8 Feb), at least 43 in Mambasa (2 Apr), 26-40 in Ituri and North Kivu (7 May), 20 in Beni territory (31 May), 10-30 near Beni (3 June) and 13 at Banana Ecole near Mambasa (8 Aug). Congolese and Ugandan forces freed at least 200 captives along the Epulu river (20 Apr). On 30 Apr the ADF clashed with Congolese forces at Suka na Mboka in Haut-Uele, about 50 km north of Ituri, near the Kibali gold mine. From 15 May an Ebola (Bundibugyo) outbreak in Ituri became the deadliest in DRC history (2,325+ deaths by 17 Aug), with mobs burning health facilities in Irumu and Djugu.
-  updated: '2026-11-12'
-  situation: "As of 12 November 2026 the ADF remains active in Beni and Lubero territories and has shifted weight north into Irumu and Mambasa (Ituri) and toward Haut-Uele. Over 8 to 11 November it killed at least 22 civilians and abducted at least 10 in raids on eight communities in Mambasa territory (AP, Radio Okapi), after killing at least 30 in Beni territory on 5 November (OCHA). UPDF-FARDC operations continue but have not stopped massacres. Insecurity is disrupting the Ebola response in Ituri and North Kivu, where the outbreak has passed 11,000 confirmed cases."
+  updated: "2026-12-24"
+  situation: |
+    The ADF, Islamic State's branch in Congo, is killing civilians almost weekly along the RN44 road through Mambasa, Ituri. One monitoring group counted 32 dead there between 30 November and 5 December, some of them members of an Ebola response crew. A week later it logged raids in Wamba, Haut-Uélé, much further north. A local rights group says more than 1,500 people have been killed in Mambasa territory this year; that figure is not independently verified.
+
+    The deadliest recent attack was on Cantine, near Beni, on 5 November. The World Health Organization puts the toll at 66, three health workers among them.
+
+    Uganda's army has fought the ADF alongside Congo's for five years. A Crisis Group report of 18 December says the campaign destroyed camps and secured some border areas but did not stop the massacres or the group's trade in gold, timber and cocoa.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of 12 November 2026 the ADF remains active in Beni and Lubero territories and has shifted weight north into Irumu and Mambasa (Ituri) and toward Haut-Uele. Over 8 to 11 November it killed at least 22 civilians and abducted at least 10 in raids on eight communities in Mambasa territory (AP, Radio Okapi), after killing at least 30 in Beni territory on 5 November (OCHA). UPDF-FARDC operations continue but have not stopped massacres. Insecurity is disrupting the Ebola response in Ituri and North Kivu, where the outbreak has passed 11,000 confirmed cases."
   technical:
   - 'Massacre method: roadblocks on main roads, then killings of trapped civilians with machetes and knives, sometimes beheadings; burning of homes and health centres (Wikipedia; ACLED).'
   - 'Disguise: fighters pose as soldiers, security officers or Wazalendo to gain access (Wikipedia).'
@@ -1387,8 +1478,13 @@ conflicts:
     event: ADF kills 13 at Banana Ecole near Mambasa.
   - {date: "2026-11-05", event: "ADF attack in Beni territory kills at least 30 civilians and destroys a health centre (OCHA via UN News)."}
   - {date: "2026-11-11", event: "ADF raids on eight communities in Mambasa territory over two days kill at least 22 civilians and abduct at least 10 (AP, Radio Okapi)."}
+  - {date: "2026-12-05", event: "ADF fighters kill nine civilians at Lukaya on the RN44, including Ebola responders."}
   outlook: Watch the ADF's northward drift toward Haut-Uele and the Kibali mine, any change in Ugandan force posture, and the interaction of ADF attacks with the Ebola response in Ituri and North Kivu.
   sources:
+  - {label: "Human Rights Watch: DR Congo, Islamist armed group's wave of killings (2 Dec 2026)", url: "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings"}
+  - {label: "EWRAC: Weekly incident brief, 29 November to 6 December 2026", url: "https://ewrac.org/analysis/weekly-incident-brief-ism-iscap-29-november-6-december-2026"}
+  - {label: "Radio Okapi: Crisis Group on five years of Uganda's deployment", url: "https://www.radiookapi.net/2026/12/22/actualite/securite/5-ans-apres-le-deploiement-de-lupdf-en-rdc-international-crisis-group"}
+  - {label: "Afreeque (Beto): APDEF reports more than 1,500 deaths in Mambasa in 2026", url: "https://afreeque.com/en/news/mambasa-apdef-reports-more-than-1-500-deaths-and-200-adf-attacks-in-2026"}
   - {label: "AP via CP24: Islamic State group-affiliated rebels kill at least 22 in Congo's eastern region", url: "https://www.cp24.com/news/world/2026/11/11/islamic-state-group-affiliated-rebels-kill-at-least-22-in-congos-eastern-region/"}
   - {label: "UN News: World News in Brief: Civilians killed in DR Congo", url: "https://news.un.org/en/story/2026/11/1168757"}
   - label: 'Wikipedia: Allied Democratic Forces insurgency'
@@ -1399,7 +1495,9 @@ conflicts:
   - *id019
   - *id020
   - *id021
+
 - id: central-african-republic-conflict
+  updated: "2026-12-24"
   name: Central African Republic armed-group conflict
   type: civil-war
   intensity: medium
@@ -1436,7 +1534,15 @@ conflicts:
 
     In Haut-Mbomou, the Azande Ani Kpi Gbe militia (founded 2023, also called ''Wagner Ti Azande'') fought the Fulani-led UPC; it saw the government''s 2025 deal with the UPC as betrayal. Why it matters: CAR shows both the durability and the costs of a Russian-run security model (regime survival, mining access, abuse allegations) that the Sahel juntas have copied.'
   year: Opposition parties boycotted the 28 Dec 2025 general election; Touadera won a third term with 77.9% (Constitutional Court, 19 Jan 2026) on 52.4% turnout, and the African Union said voting was peaceful except in Haut-Mbomou. AAKG fighters clashed with government forces in Haut-Mbomou in January 2026. Legislative and local runoffs were held on 26 Apr 2026. In justice, the Special Criminal Court began the in-absentia trial of ex-president Francois Bozize on 16 June 2026, and the ICC convicted former Seleka commander Mahamat Said Abdel Kani of crimes against humanity on 23 Sept 2026.
-  situation: As of late October 2026 Bangui and the main towns are under government and Russian protection, the UPC and 3R are formally disarming, and the main hotspot is Haut-Mbomou in the southeast, where the AAKG, UPC remnants and the army contest the Zemio-Mboki-Obo area near South Sudan. Data on violence in 2026 is sparse in the sources retrieved.
+  situation: |
+    Two borders are the danger now. In the southeast, military operations from 7 to 10 December around Zémio in Haut-Mbomou left health posts at Banangui and Tabane looted, cutting care for more than 23,000 people, according to the UN. A local outlet reports that Russian Wagner fighters looted and burned the village of Bar, 40 km from Zémio, on 16 December; no other source has confirmed it.
+
+    In the northeast, Sudan's war is spilling over. President Faustin-Archange Touadéra speaks of refugees, armed incursions and smuggled weapons in Vakaga. A local source told AFP that fighters from Sudan's RSF regularly retreat across the border near Am-Dafock and recruit there.
+
+    Bangui and the main towns stay under government and Russian protection.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of late October 2026 Bangui and the main towns are under government and Russian protection, the UPC and 3R are formally disarming, and the main hotspot is Haut-Mbomou in the southeast, where the AAKG, UPC remnants and the army contest the Zemio-Mboki-Obo area near South Sudan. Data on violence in 2026 is sparse in the sources retrieved."
   technical:
   - UPC and 3R signed disarmament agreements on 11 July 2025, mediated and guaranteed by Chad, committing to 'totally disarm, dissolve and reintegrate' (Wikipedia).
   - Wagner, not Africa Corps, remains the main Russian force in CAR as of August 2026, providing regime security and involved in resource exploitation (Wikipedia, Africa Corps).
@@ -1480,8 +1586,12 @@ conflicts:
     event: In-absentia trial of ex-president Bozize opens at the Special Criminal Court.
   - date: '2026-09-23'
     event: ICC convicts ex-Seleka commander Mahamat Said Abdel Kani.
+  - {date: "2026-12-10", event: "Military operations around Zémio leave health facilities looted, cutting care for more than 23,000 people, the UN says."}
   outlook: Watch whether UPC and 3R disarmament holds, AAKG-government relations in Haut-Mbomou, spillover from South Sudan and Sudan, and whether Russia finally swaps Wagner for Africa Corps.
   sources:
+  - {label: "OCHA: Central African Republic situation report no. 98 (15 Dec 2026)", url: "https://www.unocha.org/publications/report/central-african-republic/central-african-republic-situation-report-no-98-15-december-2026"}
+  - {label: "BSS (AFP): Central African Republic confronts Sudan war fallout", url: "https://www.bssnews.net/international/455736"}
+  - {label: "Afreeque (Corbeau News Centrafrique): Wagner fighters loot and burn village near Zémio", url: "https://afreeque.com/en/news/wagner-fighters-loot-and-burn-village-near-zemio"}
   - label: 'Wikipedia: Central African Republic Civil War'
     url: https://en.wikipedia.org/wiki/Central_African_Republic_Civil_War
   - label: 'Wikipedia: 2025 Central African general election'
@@ -1491,7 +1601,9 @@ conflicts:
   - *id003
   - label: 'Wikipedia: Azande Ani Kpi Gbe'
     url: https://en.wikipedia.org/wiki/Azande_Ani_Kpi_Gbe
+
 - id: mozambique-cabo-delgado-insurgency
+  updated: "2026-12-24"
   name: Cabo Delgado insurgency (Islamic State Mozambique), Mozambique
   type: insurgency
   intensity: medium
@@ -1528,7 +1640,15 @@ conflicts:
 
     Why it matters: the LNG project is one of Africa''s largest energy investments, and ISM''s survival despite years of Rwandan operations shows the limits of a town-guarding strategy. ISM also targets fishers and traders on the coast, while Mozambican forces have been accused of killing fishers at sea.'
   year: RDF forces killed at least 35 ISM fighters near Cogolo around 30 Nov 2025 and set up a post at Pangane; ISM killed five RDF soldiers at Cogolo on 24 Dec. TotalEnergies, having lifted force majeure in Oct 2025, restarted the LNG project on 27 Jan 2026. ISM overran two FADM positions in the Catupa forest on 31 Jan 2026 and held the forest through weeks of fighting (at least 15 killed on 23 Feb, including three Rwandan soldiers). On 15 Mar a FADM navy vessel fired on six fishing boats in Calugo bay, killing 13 fishers; commanders admitted responsibility. In July the military's northern headquarters moved to Mocimboa da Praia. An ISM force of up to 150 fighters crossed into Montepuez and Niassa from 27 July; FADM killed at least 16 at Shamba Kubwa on 1 Aug, and on 3 Sept ISM raided a hunting camp near Nanlixa, Marrupa, killing two staff and taking three hostages, released on 4 Oct for about US$53,000. Attacks on civilians, many involving abductions for ransom, rose to 19 in September across Macomia, Mocimboa da Praia, Muidumbe and Nangade; ISM claimed an IED on an RDF patrol on the Chinda-Mbau road on 16 Sept.
-  situation: As of late October 2026 ISM is active in the Macomia coast and Quiterajo, around Mocimboa da Praia, Muidumbe and Nangade, and has shown it can move south toward Ancuabe and west into Niassa. RDF and FADM conduct sporadic operations, including marine operations, from Mbau and Mocimboa da Praia; Tanzanian troops operate in Nangade. TotalEnergies is considering accelerating LNG expansion with about 10,000 workers on site. The US advised against all travel to Niassa in August 2026.
+  situation: |
+    The insurgents are hitting bases and moving west. On 19 December they attacked an army post at Namabo in Macomia district; military sources told the Mozambique Times that ten soldiers died, a major and a lieutenant among them, and Islamic State claimed the attack.
+
+    The next day gunmen raided a church service at Manliha in Nipepe district, in neighbouring Niassa province. Accounts differ sharply: police at first reported no deaths, while a local priest says three worshippers were killed, and as many as 50 people may have been abducted. It was the third attack on communities in the area that month, according to the priest.
+
+    Rwandan troops still guard the gas coast around Palma and Mocímboa da Praia, where TotalEnergies has restarted its LNG project.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of late October 2026 ISM is active in the Macomia coast and Quiterajo, around Mocimboa da Praia, Muidumbe and Nangade, and has shown it can move south toward Ancuabe and west into Niassa. RDF and FADM conduct sporadic operations, including marine operations, from Mbau and Mocimboa da Praia; Tanzanian troops operate in Nangade. TotalEnergies is considering accelerating LNG expansion with about 10,000 workers on site. The US advised against all travel to Niassa in August 2026."
   technical:
   - 'ISM attacks on civilians in Macomia, Mocimboa da Praia, Muidumbe and Nangade: 9 (July), 11 (August), 19 (September 2026); 11 of September''s involved abductions, with ransoms of 1,500 to 70,000 meticais (ACLED).'
   - 'Niassa raid: up to 150 fighters reached Ntola (Montepuez) on 27 July 2026, fought FADM on 30 July, were hit at Shamba Kubwa on 1 Aug (16+ killed), split into small groups and moved toward Balama and Marrupa; about 30 entered Marrupa on 31 Aug (ACLED).'
@@ -1599,8 +1719,14 @@ conflicts:
     event: ISM raids a hunting camp in Marrupa, Niassa; two staff killed, three hostages taken.
   - date: '2026-10-04'
     event: Niassa hostages released for about US$53,000.
+  - {date: "2026-12-19", event: "An attack on an army post at Namabo, Macomia, kills ten soldiers, military sources say."}
+  - {date: "2026-12-20", event: "Gunmen raid a church service in Nipepe, Niassa province; a priest says three worshippers are killed."}
   outlook: Watch the rainy season (from about December), which usually reduces ISM mobility, whether ISM keeps expanding into Niassa and Nangade, the scale of abductions for ransom, Rwanda's commitment as Kigali faces pressure over DRC, and security around the accelerating LNG build-out.
   sources:
+  - {label: "Rio Times (Carta de Moçambique, Mozambique Times): Islamic State claims Mozambique base attack", url: "https://www.riotimesonline.com/islamic-state-claims-ten-soldiers-killed-macomia-mozambique"}
+  - {label: "Il Sole 24 Ore: Three Christians killed and fifty abducted in northern Mozambique", url: "https://en.ilsole24ore.com/art/jihadist-attack-in-northern-mozambique-three-christians-killed-and-fifty-abducted-AJxukFvC"}
+  - {label: "Rio Times: Insurgents raid church in Mozambique (police account)", url: "https://www.riotimesonline.com/mozambique-insurgents-raid-church-nipepe-niassa"}
+  - {label: "RFI: Violência armada alastra para a província do Niassa", url: "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261223-viol%C3%AAncia-armada-atribu%C3%ADda-a-insurgentes-alastra-para-a-prov%C3%ADncia-do-niassa"}
   - &id048
     label: 'ACLED: Mozambique Conflict Monitor Update, October 2026'
     url: https://acleddata.com/update/mozambique-conflict-monitor-update-october-2026
@@ -1620,6 +1746,7 @@ conflicts:
     url: https://en.wikipedia.org/wiki/2026_in_Mozambique
   - label: 'Wikipedia: Islamic State - Mozambique Province'
     url: https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_Mozambique_Province
+
 battles:
 - id: soumpi-base-attack-2025
   name: Attack on Soumpi army base

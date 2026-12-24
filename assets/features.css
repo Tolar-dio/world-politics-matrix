@@ -433,3 +433,9 @@ body.tm-on .lens-box, body.tm-on .globe-tools { display: none; }
   .tour-body { padding-top: 8px; }
   .tour-dots { margin-top: 6px; }
 }
+
+/* wars that rarely lead the news, and the note on a page the news has overtaken */
+.quiet-now { margin: 3px 0 0 !important; font-size: 14px; line-height: 1.42; color: var(--ink-2); }
+.behind { font-family: var(--sans); font-size: 13.5px !important; line-height: 1.45; color: var(--ink-2); }
+.linkish { font: inherit; font-weight: 600; color: var(--ink); background: none; border: 0; padding: 6px 0; margin: -6px 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--brass); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.update p + p { margin-top: .7em !important; }

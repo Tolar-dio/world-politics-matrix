@@ -72,6 +72,12 @@ BEN:
     Benin is the birthplace of Vodun, which has official recognition and a national holiday every 10 January in Ouidah, the old slave port where the Door of No Return now stands as a memorial. The kingdom of Dahomey, with its Agojie women soldiers, ruled the south for two centuries. Cotonou's art scene draws on that heritage, and the return of royal treasures looted by France in 1892 became a national event in 2021.
   society: >-
     Cotton is the main export, and much of the economy runs on trade with Nigeria, formal and informal, through the port of Cotonou. Growth has been strong, but poverty remains widespread outside the south. Since 2021, jihadist groups from the Sahel have attacked army posts in the north near the Burkina Faso and Niger borders, killing dozens of soldiers in single raids.
+  update: "Romuald Wadagni gave his first address to parliament as president on 14 December and put security first. The UN has recorded six attacks in the north this year by JNIM, al-Qaeda's affiliate in the Sahel, and the first signs of local recruitment, a research profile says. He also promised to end power cuts by the end of his seven-year term: Benin produces only about 40 percent of the electricity it uses. On 17 December he was in Guinea to sign a cooperation pact."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "The Nexus Brief: JNIM from eastern Burkina Faso to northern Benin (19 Dec 2026)", url: "https://thenexusbrief.com/two-armed-movements-push-toward-new-borders-frn-in-eastern-congo-and-jnim-toward-the-atlantic-coast"}
+    - {label: "Energy News Africa: Wadagni pledges to end power cuts by 2033", url: "https://energynewsafrica.com/benin-president-wadagni-pledges-to-end-power-cuts-by-2033"}
+    - {label: "Benin Web TV: Cotonou and Conakry forge strategic partnership", url: "https://beninwebtv.bj/en/cotonou-and-conakry-forge-strategic-partnership-during-romuald-wadagnis-visit"}
 
 BWA:
   pop: 2.6
@@ -108,8 +114,7 @@ BFA:
   system: military
   snapshot: >-
     A junta led by Captain Ibrahim Traoré, which said it foiled a coup and assassination plot in
-    January 2026 and restored the death penalty in October, while jihadists hold much of the
-    countryside.
+    January 2026 and restored the death penalty in October, governs while jihadists hold much of the countryside.
   tags: [Military junta, Sahel insurgency, Alliance of Sahel States, Gold exporter]
   culture: >-
     Burkina Faso means "land of upright people", a name chosen by the revolutionary leader Thomas Sankara, whose image remains everywhere. Ouagadougou hosts FESPACO, Africa's biggest film festival, every two years, and the Mossi kingdom's Mogho Naba still holds a weekly ceremony at his palace. Bobo-Dioulasso's mud mosque and the country's masked dances reflect a deep mix of Islamic and older traditions.
@@ -317,17 +322,6 @@ COD:
     Congolese rumba, born in the bars of Léopoldville in the 1940s, became the soundtrack of post-independence Africa through stars like Franco and Papa Wemba, and is on UNESCO's heritage list. The sapeurs of Kinshasa and Brazzaville turn designer clothes into performance art. Lingala, the language of the music and the army, is spoken alongside Swahili, Kikongo, Tshiluba and French, the official language.
   society: >-
     Congo has vast reserves of cobalt, copper and coltan that power phones and electric cars, yet most people live on under $2 a day. Kinshasa has grown into a megacity of around 17 million. Fighting in the east has displaced several million people, and armed groups and soldiers alike have been accused of mass sexual violence. Artisanal miners, including children, dig much of the cobalt by hand.
-  update: >-
-    The rebel front launched by former president Joseph Kabila in October, the Front for the
-    Refoundation of the Nation (FRN), took Bunyakiri, Bitale and Bulambika on National Road 3 in South
-    Kivu's Kalehe territory in early November, and on 11 November the UN sanctions committee added FRN
-    as another name for the AFC rebel alliance. Since 16 November the army and allied Wazalendo militias
-    have counter-attacked in Kalehe, with air strikes backed by Burundian troops near Minembwe, while
-    fighting has spread to Masisi and Walikale in North Kivu and RFI reports new displacement in Kalehe,
-    Kabare, Uvira and Fizi. On 30 November FRN took Luvungi on the Ruzizi Plain, about 60 km north of
-    Uvira, the Burundi border city a Congolese intelligence assessment names as the rebels' next objective; Kabila accused the army of breaking the
-    ceasefire. The Doha talks remain stalled.
-  update_date: "2026-12-01"
   sources_extra:
     - {label: "Nile Post (Reuters): Rebels capture key town in eastern DR Congo in renewed push", url: "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push"}
     - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}
@@ -338,6 +332,8 @@ COD:
     - {label: "EWN (AFP): Kabila forms new force with M23", url: "https://www.ewn.co.za/2026/10/13/former-dr-congo-president-kabila-forms-new-force-with-m23-armed-group"}
     - {label: "Africanews: DRC accuses Kabila of planning 'general attack'", url: "https://www.africanews.com/2026/10/18/drc-accuses-ex-president-kabila-of-planning-general-attack-on-the-country/"}
     - {label: "BBC: Kabila coalition", url: "https://www.bbc.com/news/articles/c8y56re7ldqyo"}
+  update: "Rebels led by former president Joseph Kabila are closing on Uvira, the last big city on the road to Burundi. On 20 December a local official told AP that government troops had fled Sange, about 35 km to the north; the province denies that it fell. Kabila's Front for the Refoundation of the Nation includes the Rwanda-backed M23 and has been advancing down the Ruzizi plain since November. The fighting is feeding the second-largest Ebola outbreak on record, with 13,037 confirmed cases and 6,495 deaths by 10 December, and the World Health Organization has asked for a six-month truce so its teams can reach the sick. In Ituri and Haut-Uélé the Islamist ADF is killing villagers almost weekly. On 18 December the UN Security Council extended its peacekeeping mission for a year and allowed it to return to South Kivu. The Doha peace talks are stalled."
+  update_date: "2026-12-24"
 
 COG:
   pop: 6.5
@@ -600,6 +596,11 @@ GHA:
     Ghana was the first sub-Saharan colony to win independence, in 1957, and Kwame Nkrumah's pan-Africanism remains a point of pride. Highlife music, born in Accra's dance halls, fed into today's Afrobeats and hiplife. Kente cloth, woven by Asante and Ewe weavers, carries meaning in every colour and pattern. Christmas, Independence Day and the "Year of Return" for the diaspora are big civic moments.
   society: >-
     Ghana is a leading gold and cocoa producer and an oil exporter. A 2022 debt crisis forced a default and an IMF bailout, and inflation peaked above 50 percent before easing. Illegal small-scale gold mining, known as galamsey, has poisoned rivers and become a major political issue. Power has changed hands peacefully between the NDC and NPP several times since 1992.
+  update: "Parliament passed an amended bill in December that makes gay, bisexual and transgender identity a crime, along with defending the rights of LGBT people. It needs President John Mahama's assent, and UN experts urged him on 18 December to withhold it. Mahama is preparing for a bigger stage: Ghana chairs the African Union in 2027, and he has named peace and security as its first priority, followed by reform of the bloc's finances, climate and jobs."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "OHCHR: UN experts urge Ghana's president to withhold assent to anti-LGBT bill", url: "https://www.ohchr.org/en/press-releases/2026/12/ghana-un-experts-urge-president-withhold-assent-discriminatory-anti-lgbt"}
+    - {label: "The Presidency, Ghana: Mahama sets six priorities for the 2027 AU chairship", url: "https://presidency.gov.gh/mahama-sets-six-priorities-for-ghanas-2027-au-chairship"}
 
 GIN:
   pop: 15.1
@@ -824,6 +825,12 @@ MLI:
     Mali was the heart of medieval empires whose wealth in gold made Mansa Musa legendary, and Timbuktu's manuscripts and mud mosques testify to centuries of Islamic scholarship. Its music is famous worldwide, from the desert blues of Ali Farka Touré and Tinariwen to the kora of Toumani Diabaté. Bambara is the most widely spoken language.
   society: >-
     Gold is the main export, and the junta has pushed foreign miners for a bigger share. Jihadist groups and Tuareg separatists have fought the state since 2012. The army and Russian mercenaries have been accused of massacres, notably at Moura in 2022. Hundreds of schools are closed, and millions need food aid.
+  update: "The jihadists of JNIM are squeezing the north again. Since 28 November they have blockaded Tonka, on the river route to Timbuktu, with mines, shells and drones; residents say about ten civilians have died on the roads, while the army denies there is a blockade. The capital still lives on fuel convoys under military escort, more than a year after tankers were first attacked. In the far north, the army and Russia's Africa Corps have held Kidal since October but are still fighting armed groups in the desert around it. Mali's junta leader joined his counterparts from Burkina Faso and Niger on 23 December to defend their alliance and offer talks with ECOWAS, the bloc they left."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "RFI: Mali, les jihadistes du Jnim maintiennent le blocus de Tonka (18 Dec 2026)", url: "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"}
+    - {label: "Washington Post (AP): Sahel junta leaders vow to fight attempts to undermine their alliance", url: "https://www.washingtonpost.com/world/2026/12/23/burkina-faso-mali-niger-security-france-russia/0794269e-fef3-11f1-80de-af242cb53285_story.html"}
+    - {label: "Africa Defense Forum: Mali's roads of life under attack", url: "https://adf-magazine.com/2026/12/malis-roads-of-life-under-attack"}
 
 MRT:
   pop: 5.3
@@ -968,18 +975,12 @@ NER:
     Niger's main peoples, the Hausa, Zarma-Songhai, Tuareg and Fulani, have distinct traditions. The Wodaabe Fulani's Gerewol festival, where young men in elaborate makeup dance to be chosen by women, is world-famous. Agadez, a Saharan crossroads with a towering mud minaret, is UNESCO-listed, and Tuareg guitar bands like Bombino carry desert blues abroad.
   society: >-
     Niger has the world's highest birth rate and one of its lowest literacy rates. Most people farm or herd in a harsh climate. Uranium mined in the north long supplied French reactors; the junta nationalised Orano's local subsidiary. Jihadist groups linked to al-Qaeda and Islamic State have killed thousands of soldiers and civilians.
-  update: >-
-    On 29 August mutinous soldiers fired on the airport area, the presidential palace and the state
-    broadcaster in Niamey before the junta regained control; state television said dozens of
-    soldiers were killed or arrested, and Russia's ambassador said Africa Corps had been asked to
-    help put the mutiny down. Algeria, long at odds with the Sahel juntas, sent combat aircraft in
-    support, and in October its parliament approved deploying army units to Madama in northern
-    Niger.
-  update_date: 2026-10-25
   sources_extra:
     - {label: "Sahara Reporters: Niger arrests dozens of soldiers over attempted coup", url: "https://saharareporters.com/2026/08/30/niger-republic-arrests-dozens-soldiers-over-attempted-coup-nigeria-calls-constitutional"}
     - {label: "RFI via Modern Ghana: Niger coup attempt, 'Russians saved the day'", url: "https://www.modernghana.com/news/1523862/niger-coup-attempt-russians-saved-the-day-analy.html"}
     - {label: "BBC: Algeria approves deployment to Niger", url: "https://www.bbc.com/news/articles/cm4g14n1e5wko"}
+  update: "General Abdourahamane Tiani took over the chair of the Sahel alliance on 23 December, as the three juntas in it opened a door to talks with ECOWAS. At home he is expelling Mahamid Arabs, a nomadic community, and Nigeria says more than 20,000 of them have crossed its border. Jihadists keep killing in the west: gunmen shot dead at least 38 villagers on their way to market near Tera on 12 November and at least 13 National Guard members at Sanam on 26 November. The junta survived a mutiny in Niamey on 29 August, with help from Russia's Africa Corps."
+  update_date: "2026-12-24"
 
 NGA:
   pop: 237
@@ -993,14 +994,11 @@ NGA:
     Nigeria is Africa's cultural superpower. Nollywood is one of the world's largest film industries by output, and Afrobeats stars like Burna Boy, Wizkid and Tems fill stadiums worldwide. Its writers, from Chinua Achebe and Wole Soyinka to Chimamanda Ngozi Adichie, define African literature. More than 500 languages are spoken, with Hausa, Yoruba and Igbo the largest.
   society: >-
     Lagos is one of Africa's biggest cities and its fintech capital. Oil dominates exports, but the end of fuel subsidies in 2023 and a currency collapse pushed inflation above 30 percent. Jihadists in the north-east, bandit gangs that kidnap for ransom in the north-west, herder-farmer violence and separatists in the south-east strain the army.
-  update: >-
-    President Tinubu launched his re-election campaign at a rally in Kaduna on 24 October, ahead of a
-    presidential election AP puts in January 2027, with the cost-of-living crisis testing his support.
-    Atiku Abubakar and Peter Obi are his main expected rivals.
-  update_date: 2026-10-31
   sources_extra:
     - {label: "ABC News (AP): Nigerian president launches reelection bid amid cost of living crisis", url: "https://abcnews.com/International/wireStory/nigerian-president-launches-reelection-bid-cost-living-crisis-137541806"}
     - {label: "US News (Reuters): Nigeria's Tinubu launches re-election campaign as economic pain tests support", url: "https://www.usnews.com/news/world/articles/2026-10-24/nigerias-tinubu-launches-re-election-campaign-as-economic-pain-tests-support"}
+  update: "Nigeria votes for a president in January, and insecurity is overwhelming the campaign. Community leaders in Plateau state counted 98 dead after attacks on villages in Barkin Ladi between 3 and 5 December. Gunmen killed more than 40 people in Borgu, Niger state, at the start of the month and at least 28 in Zamfara around 21 December, and took at least 25 students from two schools in Kogi. In the northeast, Islamic State's local branch is attacking army bases. On 21 December President Bola Tinubu ordered some crossings with Niger closed as more than 20,000 expelled Mahamid Arabs arrived. He is seeking a second term, with Atiku Abubakar and Peter Obi as his main expected rivals. One clear success: Nigeria was declared free of Ebola on 7 December after containing an imported case."
+  update_date: "2026-12-24"
 
 RWA:
   pop: 14.6
@@ -1222,17 +1220,6 @@ SDN:
     Sudan was home to the kingdoms of Kush and Meroë, whose pyramids outnumber Egypt's. Sudanese music, from the songs of Mohammed Wardi to the haqiba style, is loved across the Horn of Africa. Sufi dervishes still whirl in Omdurman on Friday afternoons. Arabic is the main language, alongside dozens of others in Darfur, Kordofan and the east.
   society: >-
     More than 12 million people have been displaced by the war that began in April 2023, and famine has been confirmed in several areas. The RSF has been accused of genocide against the Masalit and other non-Arab groups in Darfur. Gold, much of it smuggled to the UAE, finances both sides. Khartoum was heavily destroyed before the army retook it.
-  update: >-
-    On 14 December Sudan said RSF fighters were massing in Ethiopia opposite Gedaref state and asked the
-    African Union and UN to intervene; Ethiopia has denied earlier accusations. The army's offensive
-    from late July broke the RSF ring around El Obeid and pushed west into Kordofan, and in November the
-    fighting shifted to Blue Nile, where the RSF-led Tasis alliance and SPLM-N fighters pressed toward
-    Ed Damazin and more than 250,000 people have been displaced this year. Drones are the main killer of
-    civilians, and the government accuses Ethiopia of letting them be launched from its territory. On 2
-    December the UAE, which the army accuses of backing the RSF, quit the US-led Quad mediation group,
-    leaving the US, Saudi Arabia and Egypt; army chief al-Burhan had rejected a Quad initiative,
-    accusing it of bias toward Abu Dhabi, and no truce is in place.
-  update_date: "2026-12-15"
   sources_extra:
     - {label: "Africanews (AFP): UAE withdraws from Sudan Quad peace talks as ceasefire efforts stall (2 Dec 2026)", url: "https://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall"}
     - {label: "CNBC Africa (Reuters): UAE withdraws from Quad grouping set up to end war in Sudan (2 Dec 2026)", url: "https://www.cnbcafrica.com/2026/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan"}
@@ -1243,6 +1230,8 @@ SDN:
     - {label: "Wikipedia: Sudanese civil war (2023 to present)", url: "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"}
     - {label: "Sudan Tribune: Sudan voices concern over RSF buildup on Ethiopian border", url: "https://sudantribune.com/article/322370"}
     - {label: "Anadolu: Türkiye, 7 other countries warn against military escalation in Sudan", url: "https://www.aa.com.tr/en/turkiye/turkiye-7-other-countries-warn-against-military-escalation-in-sudan/4159695"}
+  update: "Drones now decide much of Sudan's war, and they are pulling Ethiopia in. The army accuses the paramilitary RSF of launching them from Ethiopian soil at Gedaref, most recently on 22 and 23 December; Ethiopia has denied earlier accusations, and G7 countries have warned of a build-up on the border. The army strikes back the same way: on 14 December its drones killed at least 160 people at an RSF training camp near Nyala, officials on both sides told AP. Civilians die in between, among them at least nine people on a football pitch at a camp for the displaced in Nyala on 19 December. The army has pushed west into Kordofan since July, while the RSF presses in Blue Nile. No truce is in place, and the US-led mediation lost a member when the UAE quit on 2 December. Civilian groups meeting in Kigali called for an immediate humanitarian truce on 17 December."
+  update_date: "2026-12-24"
 
 TZA:
   pop: 70.5
@@ -1352,12 +1341,18 @@ ZMB:
   system: presidential
   story: election
   snapshot: >-
-    Hakainde Hichilema won a second term in August 2026 with about 61 percent, a reward for steering Zambia out of default and toward a copper boom.
+    Hakainde Hichilema won a second term in August 2026 with about 61 percent, and by December his parliament was moving to end the two-term limit.
   tags: [Copper economy, Peaceful elections, Debt restructuring, Victoria Falls]
   culture: >-
     Zambia's slogan "One Zambia, One Nation" reflects a deliberate effort to unite more than 70 ethnic groups. Kalindula and Zamrock, the psychedelic rock of the 1970s copper boom, are rediscovered abroad. Traditional ceremonies like the Kuomboka, when the Lozi king moves by royal barge to higher ground as the Zambezi floods, are national events.
   society: >-
     Copper makes up most exports, and Zambia aims to triple output. It defaulted on its debt in 2020 and became a test case for restructuring with China. A 2024 drought cut hydropower from Kariba and caused long power cuts. Power has changed hands peacefully at the ballot box three times.
+  update: "On 22 December parliament passed a motion to scrap the two-term limit on the presidency, four months after Hakainde Hichilema won his second term. It asks the government to draft an amendment, which can come no earlier than 2027 and needs two-thirds of lawmakers. His main rival in August, Brian Mundubile, who took nearly 38 percent, has been in detention since then in a treason investigation. Human Rights Watch documented a violent crackdown on the opposition after the vote. Farmers, meanwhile, are complaining that the state has not paid them for their maize, and one of Hichilema's own allies has taken up their case."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "Free Malaysia Today (AFP): Zambia's parliament moves to end presidential term limit", url: "https://www.freemalaysiatoday.com/category/world/2026/12/23/zambia-s-parliament-moves-to-end-presidential-term-limit"}
+    - {label: "News Central: Zambia lawmakers move to scrap presidential term limit", url: "https://newscentraltv.com/zambia-lawmakers-move-to-scrap-presidential-term-limit"}
+    - {label: "Lusaka Times: Chishimba turns on HH, 'pay the farmers'", url: "https://www.lusakatimes.com/2026/12/21/chishimba-turns-on-hh-stop-lying-pay-the-farmers"}
 
 ZWE:
   pop: 16.9
