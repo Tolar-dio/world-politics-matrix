@@ -434,10 +434,11 @@ GTM:
   snapshot: >-
     The exit of attorney general Consuelo Porras in May 2026 ended a long siege on Bernardo Arévalo's anti-corruption presidency, with barely a year left before the 2027 election.
   tags: [Anti-corruption fight, Maya majority highlands, Migration to the US, Volcanoes]
-  update: >-
-    Political violence is rising ahead of the 2027 general election. On 6 November gunmen killed congressman Julio César Portillo Paz of the UNE party and three police officers guarding him in Río Hondo, Zacapa; no motive or suspects have been named. The attack came three weeks after former anti-corruption prosecutor Juan Francisco Solórzano Foppa was shot dead in Guatemala City. President Arévalo condemned it and ordered security forces to support prosecutors. On 3 December Arévalo, who has said he will veto Congress's 2027 budget, ordered funds moved to the electoral tribunal now so the 27 June 2027 general election is paid for; the tribunal will formally call the vote on 22 January 2027.
-  update_date: "2026-12-06"
+  update: "On 18 December the government published President Bernardo Arevalo's veto of Congress's 2027 budget; if none is approved, the 2026 budget rolls over. On 17 December Congress extended a state of siege against criminal groups by 30 days and widened it to Escuintla and two municipalities in San Marcos. Political violence is a growing worry ahead of the 27 June 2027 general election."
+  update_date: "2026-12-24"
   sources_extra:
+    - {label: "Congreso de Guatemala: state of siege extended", url: "https://www.congreso.gob.gt/noticias_congreso/17723/2026/4"}
+    - {label: "Diario de Centro America: budget veto", url: "https://dca.gob.gt/noticias-guatemala-diario-centro-america/la-ronda-veto-al-presupuesto-relevo-en-el-mides-y-resultados-del-estado-de-sitio-en-zacapa-e-izabal"}
     - {label: "Al Jazeera (AFP, Reuters): Guatemalan lawmaker and three police officers killed in armed attack", url: "https://www.aljazeera.com/news/2026/11/7/guatemalan-lawmaker-and-three-police-officers-killed-in-armed-attack"}
     - {label: "Internazionale (Reuters): Guatemalan lawmaker, three police officers killed in armed attack", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/11/07/guatemalan-lawmaker-three-police-officers-killed-in-armed-attack"}
     - {label: "Prensa Libre: Presidente Bernardo Arévalo ordena traslado de fondos al TSE para las elecciones del 2027", url: "https://www.prensalibre.com/guatemala/politica/presidente-bernardo-arevalo-ordena-traslado-de-fondos-al-tse-para-las-elecciones-del-2027"}

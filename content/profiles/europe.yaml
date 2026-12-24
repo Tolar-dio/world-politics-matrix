@@ -428,16 +428,11 @@ GEO:
     Georgia claims to be the birthplace of wine, made for 8,000 years in clay vessels called qvevri, a UNESCO-listed method. The supra, a feast led by a toastmaster called the tamada, is the heart of social life. Polyphonic singing, a unique alphabet and the Orthodox Church shape identity. Khachapuri, cheese bread, is a national dish.
   society: >-
     Georgia fought a short war with Russia in 2008, and Russia occupies about a fifth of its territory in Abkhazia and South Ossetia. Most Georgians support joining the EU, and nightly protests followed the government's 2024 decision to suspend accession talks. Laws on "foreign agents" and LGBT rights mirror Russia's.
-  update: >-
-    Closing arguments began on 15 December in the ruling party's Constitutional Court case to ban five
-    opposition parties: the United National Movement, Coalition for Change, Strong Georgia-Lelo, the
-    Federalists and For Georgia. Georgian Dream says they threaten the constitutional order; the EU and
-    rights groups say a ban would amount to one-party rule. The ruling is due by June 2027 and cannot be
-    appealed. Tens of thousands marched in Tbilisi on 28 November, two years after the government
-    suspended EU accession talks, but the opposition alliance formed in March, originally of nine parties,
-    dissolved on 13 December after internal disputes.
-  update_date: "2026-12-15"
+  update: "Closing arguments ended on 17 December in the ruling party's Constitutional Court case to ban five opposition groups, and the judges are deliberating; the legal deadline is in June 2027 and there is no appeal. Georgian Dream says the parties threaten the constitutional order, while the EU and rights groups say a ban would amount to one-party rule. The opposition alliance formed in March dissolved on 13 December."
+  update_date: "2026-12-24"
   sources_extra:
+    - {label: "JAMnews: Georgia's case to ban opposition parties comes to end", url: "https://jam-news.net/georgias-case-to-ban-opposition-parties-comes-to-end-what-you-need-to-know-about-landmark-proceedings/"}
+    - {label: "DFWatch: Georgia's political future in the hands of seven judges", url: "https://dfwatch.net/georgias-political-future-in-the-hands-of-seven-judges-68154/"}
     - {label: "Reuters: Georgian court begins hearing lawsuit seeking ban on major opposition parties", url: "https://www.reuters.com/business/georgian-court-begins-hearing-lawsuit-seeking-ban-major-opposition-parties-2026-10-21"}
     - {label: "RFE/RL: Georgia faces new test as court weighs ban on 5 opposition parties", url: "https://www.rferl.org/a/georgia-faces-new-test-as-court-weighs-ban-on-five-opposition-parties/33880171.html"}
     - {label: "1TV: Constitutional Court to resume hearing of party ban lawsuit on November 9", url: "https://1tv.ge/lang/en/news/constitutional-court-to-resume-hearing-of-party-ban-lawsuit-on-november-9"}
@@ -475,15 +470,11 @@ GRC:
     Greece is the cradle of Western philosophy, democracy and theatre, and the Acropolis remains its emblem. The Orthodox Church shapes holidays, with Easter the biggest. Islands like Santorini and Mykonos draw millions of visitors. Rebetiko, the "Greek blues" born in refugee communities, and bouzouki music fill tavernas.
   society: >-
     The 2010s debt crisis cost Greece a quarter of its economy and sent hundreds of thousands of young people abroad. Growth has returned and debt is falling. Tourism is about a fifth of GDP. The 2023 Tempi rail crash, which killed 57, sparked the largest protests in years over corruption and state failure.
-  update: >-
-    A wiretapping scandal from 2022 is back at the centre of politics. In December Tal Dilian, founder
-    of the company behind the Predator spyware, told an Athens appeals court that the state intelligence service had bought and run it, contradicting Prime Minister Kyriakos Mitsotakis's long-held account. Dilian is
-    appealing an eight-year sentence over the affair, in which more than 90 politicians, journalists,
-    business leaders and military officials were targeted, and his claim is unproven. Greek media
-    reported that Mitsotakis might call an election as early as January; his spokesman said on 14
-    December that nothing had changed and the vote is due in the spring.
-  update_date: "2026-12-15"
+  update: "Kyriakos Mitsotakis ruled out early elections on 15 December, pointing to spring 2027. The Predator spyware affair is back at the centre of politics: the firm's founder told an appeals court the state intelligence service had bought and run it, a claim that is unproven, and on 23 December a court ordered Mitsotakis's former aide Grigoris Dimitriadis detained for refusing to testify before releasing him the same day."
+  update_date: "2026-12-24"
   sources_extra:
+    - {label: "To Vima: Budget debate ends under shadow of Predator wiretapping scandal", url: "https://www.tovima.com/politics/budget-debate-ends-under-shadow-of-predator-wiretapping-scandal"}
+    - {label: "AP via ABC: Greek court orders prime minister's former aide detained", url: "https://abcnews.com/International/wireStory/greek-court-orders-prime-ministers-former-aide-detained-139146844"}
     - {label: "eKathimerini: Court summons former Greek intelligence chief to testify in Predator spyware trial", url: "https://www.ekathimerini.com/politics/1324211/court-summons-former-greek-intelligence-chief-to-testify-in-predator-spyware-trial"}
     - {label: "Daily Sabah (AFP): Greek PM Mitsotakis dismisses possibility of snap vote amid pressure", url: "https://www.dailysabah.com/world/europe/greek-pm-mitsotakis-dismisses-possibility-of-snap-vote-amid-pressure"}
 
@@ -593,6 +584,11 @@ ITA:
     Italy holds more UNESCO World Heritage sites than almost any other country, from Rome and Florence to Venice and Pompeii. Its food, opera, fashion and design are global benchmarks. Regional identity is strong, with dialects and cuisines changing from town to town. Football, especially Serie A, and the Catholic Church shape national life.
   society: >-
     Italy has one of the world's oldest populations and one of the lowest birth rates, and many young people emigrate. The north is industrial and rich, the south poorer. Public debt is around 135 percent of GDP. Migration across the Mediterranean is a political flashpoint, and Meloni's government has tried to process asylum seekers in Albania.
+  update: "On 21 December Giorgia Meloni's government won a confidence vote on the 2027 budget 216 to 134, and on 22 December the Chamber of Deputies passed it 210 to 139, sending it to the Senate. The same day the centre-left opposition agreed a common platform and plans a primary early next year to choose a challenger for the 2027 election."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "Xinhua: Italian lower house passes 2027 budget confidence vote", url: "https://english.news.cn/20261223/14e155177c3f429eb2f741897694b877/c.html"}
+    - {label: "Reuters via The Star: Italy's opposition agrees common platform", url: "https://www.thestar.com.my/news/world/2026/12/22/italy039s-opposition-agrees-common-platform-to-challenge-meloni-in-2027-election"}
 
 XKX:
   pop: 1.6
@@ -1218,17 +1214,11 @@ GBR:
     Britain's cultural reach is vast: Shakespeare, the Beatles, the BBC, the Premier League and Harry Potter. The monarchy, now led by Charles III, remains popular. England, Scotland, Wales and Northern Ireland each have distinct identities, languages and sports traditions, and London is one of the world's most diverse cities.
   society: >-
     Since leaving the EU in 2020, the UK has struggled with low growth, stagnant wages and strained public services, especially the NHS. Immigration and small boat crossings are central political issues and fuelled Reform UK's rise. Scotland and Wales have devolved governments, and Northern Ireland's power-sharing is fragile.
-  update: >-
-    Andy Burnham has been prime minister since 20 July 2026, after Keir Starmer resigned. At a UK-EU
-    summit in Brussels on 20 November he agreed three deals: shared food and farm standards to end most
-    border checks from March 2028, linked carbon markets from 2028, and a scheme letting up to 100,000
-    young people a year from each side live and work in the other for up to three years. He remains
-    bound by Labour's pledge not to rejoin the EU single market or customs union. On 14 December his
-    government blamed Russia's FSB for a June cyberattack on the energy sector and sanctioned the unit
-    involved. He is due to publish a 10-year 'Plan for Britain' on 17 December, and Britain takes over
-    the G20 presidency in 2027.
-  update_date: "2026-12-15"
+  update: "On 17 December Andy Burnham published a 10-year plan, 'Hope for Britain', including a 60 billion pound council housing fund (which counts an existing 40 billion pound programme), a per-mile cap on rail fares and an elected Senate to replace the House of Lords. Buckingham Palace questioned the plan to abolish the Lords, and on 19 December Burnham condemned anonymous briefings against the King. Burnham has been prime minister since 20 July 2026."
+  update_date: "2026-12-24"
   sources_extra:
+    - {label: "GOV.UK: Prime Minister launches Hope for Britain", url: "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control"}
+    - {label: "The Guardian: Burnham demands anonymous briefings against King stop", url: "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"}
     - {label: "Al Jazeera: UK seeks closer ties with EU after Brexit fail", url: "https://www.aljazeera.com/news/2026/11/17/uk-seeks-closer-ties-with-eu-after-brexit-fail"}
     - {label: "US News (Reuters): UK PM Burnham ready to confront 'obvious truth' of Brexit's costs", url: "https://www.usnews.com/news/world/articles/2026-11-15/uk-pm-burnham-ready-to-confront-obvious-truth-of-brexits-costs"}
     - {label: "GOV.UK: UK-EU Summit 2026 Joint Statement", url: "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html"}

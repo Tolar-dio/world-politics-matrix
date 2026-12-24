@@ -92,6 +92,7 @@ threads:
       - {date: "2026-12-14", text: "Russia adds a Christmas truce, making three holiday ceasefires both sides say they will observe.", news: "2026-12-14 Russia adds a Christmas truce"}
       - {date: "2026-12-15", text: "Zelensky says he would step aside if the war ends, as the war's largest prisoner swap begins and missiles kill seven in Kyiv.", news: "2026-12-15 Zelensky tells Reuters he is ready"}
       - {date: "2026-12-16", text: "The largest prisoner exchange of the war ends with 1,002 freed on each side.", news: "2026-12-16 Russia and Ukraine complete the largest prisoner exchange"}
+      - {date: "2026-12-23", text: "The Christmas truce takes effect after a last day of heavy strikes.", news: "2026-12-23 Christmas truce takes effect in Ukraine"}
 
   - id: gulf-realignment
     title: "The Gulf rearms and realigns"
@@ -364,6 +365,7 @@ threads:
       - {date: "2026-10-29", text: "North Korea fires about ten ballistic missiles from near Wonsan.", news: "2026-10-29 North Korea fires about 10"}
       - {date: "2026-11-09", text: "China extends its pause on tariffs against US firms.", news: "2026-11-09 China extends its pause"}
       - {date: "2026-11-24", text: "Solomon Islands tells China it will not renew their 2022 security pact.", news: "2026-11-24 Solomon Islands tells China"}
+      - {date: "2026-12-23", text: "The US and China extend their trade truce to July 2027.", news: "2026-12-23 US and China extend their trade truce"}
 
   - id: pakistan-two-fronts
     title: "Pakistan's war on two fronts"

@@ -131,22 +131,12 @@ ISR:
     Israel's culture mixes Jewish traditions from Europe, the Middle East and North Africa, Hebrew revived as a spoken language, and a large Arab minority. Shabbat shapes the week. Tel Aviv is a secular tech and nightlife hub, while Jerusalem holds sites sacred to Jews, Christians and Muslims. Israeli TV dramas like "Fauda" and "Shtisel" have found global audiences.
   society: >-
     Israel is a high-tech economy with mandatory military service for most Jewish citizens. Ultra-Orthodox exemption from the draft, judicial reform and the role of religion divide society. The 7 October 2023 Hamas attack, which killed about 1,200 people, and the war in Gaza that followed, which killed tens of thousands of Palestinians, transformed politics and Israel's standing in the world.
-  update: >-
-    On 14 December the new cabinet voted unanimously to set up a state commission of inquiry into the 7
-    October 2023 attack, which Netanyahu had refused for three years. Gadi Eisenkot won the Knesset
-    confidence vote 58 to 50 on 10 December and was sworn in as prime minister with his cabinet straight
-    afterwards, ending Benjamin Netanyahu's time in office. His minority government of Yashar, Yesh
-    Atid, the Democrats, Yisrael Beytenu and United Torah Judaism, which signed a coalition deal on 9
-    December over restoring the draft exemption for yeshiva students, holds fewer than 61 seats and
-    passed with outside backing from Ra'am while the Joint List abstained; five lawmakers from his own
-    bloc, including Naftali Bennett, voted against. Yair Lapid is foreign minister, and Al Jazeera
-    reported Avigdor Lieberman at defence and Yair Golan at national security. Netanyahu, now opposition
-    leader, vowed to bring the government down. The 27 October election, on turnout of 77.7 percent, had
-    given Netanyahu's bloc 53 seats, Eisenkot's allies 48 and Arab-led parties a record 19.
-  update_date: "2026-12-15"
+  update: "On 22 December Prime Minister Gadi Eisenkot met Trump at Mar-a-Lago; Trump said he had no immediate plan to act against Iran, and Israel agreed to talk with Syria. Eisenkot's minority government, sworn in on 10 December after a 58 to 50 confidence vote, has set up a state commission of inquiry into the 7 October 2023 attack. Netanyahu, now opposition leader, has vowed to bring it down."
+  update_date: "2026-12-24"
   holders: >-
     Prime Minister Gadi Eisenkot (Yashar), sworn in on 10 December 2026; President Isaac Herzog, since 2021.
   sources_extra:
+    - {label: "JTA: Eisenkot wins Trump's public backing", url: "https://www.jta.org/2026/12/23/israel/eisenkot-wins-trumps-public-backing-but-faces-a-tougher-test-back-home"}
     - {label: "PBS NewsHour (AP): Eisenkot sworn in as Israel's next prime minister after winning vote in parliament", url: "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"}
     - {label: "Al Jazeera: Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu", url: "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"}
     - {label: "Times of Israel: Gadi Eisenkot sworn in as Israel's 15th prime minister, ending Netanyahu era", url: "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era"}
@@ -242,9 +232,10 @@ LBN:
     Beirut has long been the Arab world's publishing, nightlife and fashion capital, and Lebanese cuisine, from mezze to manakish, is loved worldwide. Fairuz's songs play every morning across the region. The country's 18 recognised religious sects shape marriage, schooling and politics. The Lebanese diaspora, larger than the population at home, is a lifeline.
   society: >-
     A 2019 financial collapse wiped out savings and pushed most people into poverty, and the 2020 Beirut port explosion killed over 200 people. The state shares power by sect: the president is Maronite Christian, the prime minister Sunni and the speaker Shia. Lebanon hosts more than a million Syrian refugees.
-  update: "On 18 December the UN Security Council voted 13 to 0, with Russia and China abstaining, for UNIFIL to withdraw in phases through 2027 after its mandate ends on 31 December; Prime Minister Nawaf Salam said it met some of Lebanon's demands, and Hezbollah called it a dangerous turning point. Large-scale fighting has largely paused since June under a US-brokered framework, but Israeli troops remain in the south and Israeli strikes continue. Hezbollah's leader Naim Qassem rejects disarmament. On 1 December the cabinet referred the October seizure of half a tonne of Hezbollah explosives to the Judicial Council, the court for crimes against state security, setting off daily protests by Hezbollah supporters, who have blocked the airport road and thrown fireworks, Molotov cocktails and grenades at troops guarding the Grand Serail; officials say more than 115 soldiers and police have been injured. Qassem has vowed open-ended protests, Prime Minister Nawaf Salam refuses to back down, and the Amal movement has stayed off the streets. On 8 December President Joseph Aoun signed the decree formalising the referral, and on 9 December supporters answered calls for a general strike by blocking roads and clashing with the army in several areas, the first coordinated action across the country. On 23 December supporters blocked the airport road and streets across Beirut in what security sources told Reuters was the widest mobilisation of the protests."
-  update_date: "2026-12-23"
+  update: "Hezbollah suspended its anti-government protests for 24 and 25 December and says they will resume. They began on 1 December, after the cabinet sent the seizure of hundreds of kilograms of the group's explosives to a special court, and on 23 December included roadblocks across Beirut. Prime Minister Nawaf Salam refuses to back down. On 18 December the UN Security Council voted for UNIFIL to withdraw in phases through 2027. Israeli troops remain in the south and Israeli strikes continue."
+  update_date: "2026-12-24"
   sources_extra:
+    - {label: "Channels TV (AFP): Hezbollah suspends anti-government protests for Christmas", url: "https://www.channelstv.com/2026/12/24/hezbollah-suspends-anti-government-protests-for-christmas/"}
     - {label: "Times of Israel: UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force", url: "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"}
     - {label: "Dawn (AFP): Hezbollah calls for strike, protests across Lebanon", url: "https://www.dawn.com/news/2050040/hezbollah-calls-for-strike-protests-across-lebanon"}
     - {label: "Times of Israel (AFP): Pro-Hezbollah protesters riot, block roads, as clashes with troops escalate across Lebanon", url: "https://www.timesofisrael.com/pro-hezbollah-protesters-riot-block-roads-as-clashes-with-troops-escalate-across-lebanon/"}

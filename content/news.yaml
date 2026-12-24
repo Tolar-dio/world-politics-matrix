@@ -1,5 +1,132 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
 news:
+- date: "2026-12-24"
+  countries: [PAK]
+  category: military
+  headline: "Suicide bomber kills at least 27 at a funeral near Peshawar"
+  summary: "A bomber detonated an explosive vest among mourners in Qambar Khel village, killing at least 27 people and wounding about 20, the provincial government said, with the toll likely to rise. No group claimed it. Police blamed 'Khawarij', the government's term for Pakistani Taliban and allied militants, but the Pakistani Taliban denied involvement and condemned the attack. It is one of Pakistan's deadliest attacks in recent years."
+  sources:
+  - {label: "AP via NPR member station: Suicide bomber kills 27 at a funeral in northwestern Pakistan", url: "https://www.ideastream.org/2026-12-24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan"}
+  confidence: confirmed
+- date: "2026-12-24"
+  countries: [MYS]
+  category: political
+  headline: "Malaysia's king orders ministers to stay after UMNO files their resignations"
+  summary: "Sultan Ibrahim decreed that all ministers and deputy ministers stay in Prime Minister Anwar Ibrahim's government so it can complete its term. UMNO says seven ministers and five deputies have formally resigned anyway, declared itself part of the opposition and called a special assembly for 9 January, while one of its ministers, Johari Abdul Ghani, said he would stay. It matters because the palace has stepped into the fight over whether Anwar can govern without Barisan Nasional."
+  sources:
+  - {label: "The Star: King orders all ministers, deputy ministers to stay on", url: "https://www.thestar.com.my/news/nation/2026/12/24/king-orders-all-ministers-deputy-ministers-to-stay-on-to-preserve-political-stability"}
+  - {label: "SCMP: Malaysia's king orders resigned Umno ministers to stay", url: "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government"}
+  - {label: "Malay Mail: Umno declares itself part of Opposition bloc", url: "https://www.malaymail.com/news/malaysia/2026/12/24/umno-declares-itself-part-of-opposition-bloc-insists-seven-ministers-and-five-deputies-have-formally-resigned/248346"}
+  confidence: confirmed
+- date: "2026-12-24"
+  countries: [LBN]
+  category: political
+  conflict: israel-hezbollah-lebanon
+  headline: "Hezbollah pauses its anti-government protests for Christmas"
+  summary: "Hezbollah suspended all mobilisations on 24 and 25 December and said they would resume afterwards. The pause follows Wednesday's roadblocks across Beirut in protest at the government referring a seizure of the group's explosives to a special court. Prime Minister Nawaf Salam has warned of 'the seeds of strife'."
+  sources:
+  - {label: "Channels TV (AFP): Hezbollah suspends anti-government protests for Christmas", url: "https://www.channelstv.com/2026/12/24/hezbollah-suspends-anti-government-protests-for-christmas/"}
+  - {label: "AP via WSLS: Attacks hit Gaza and Saudi Arabia as Christmas celebrations start", url: "https://www.wsls.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"}
+- date: "2026-12-24"
+  countries: [PSE, ISR]
+  category: military
+  conflict: israel-hamas-gaza
+  headline: "Israeli strike kills a couple in southern Gaza as the toll since the ceasefire reaches at least 1,820"
+  summary: "An overnight strike on a house killed a husband and wife and wounded two others, health officials at Nasser Hospital said. Israel's military said it struck a Hamas militant; it was not clear whether he was killed. Gaza's Health Ministry says at least 60 Palestinians have been killed since Gadi Eisenkot became Israel's prime minister and at least 1,820 since the October 2025 ceasefire."
+  sources:
+  - {label: "AP via WSLS: Attacks hit Gaza and Saudi Arabia as Christmas celebrations start", url: "https://www.wsls.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"}
+  confidence: confirmed
+- date: "2026-12-23"
+  countries: [UKR, RUS, USA]
+  category: diplomatic
+  conflict: russia-ukraine-war
+  headline: "Christmas truce takes effect in Ukraine after a last day of heavy Russian strikes"
+  summary: "The 48-hour, US-brokered pause began at 21:01 GMT on 23 December, the first of three holiday ceasefires. AP put the toll from the preceding Russian barrage at 17, and Al Jazeera at no fewer than 20. Russia accused Ukraine of breaching the truce on 24 December, which AP could not verify. European leaders called for a continuous ceasefire through 8 January. The US is monitoring through a mechanism that includes Ukrainian and Russian intelligence officials, Ukraine says."
+  sources:
+  - {label: "AP via WSLS: A US-brokered Christmas truce begins between Russia and Ukraine", url: "https://www.wsls.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"}
+  - {label: "Al Jazeera: Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes", url: "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"}
+  confidence: confirmed
+  good: true
+  thread: ukraine-talks
+- date: "2026-12-23"
+  countries: [USA, CHN]
+  category: economic
+  headline: "US and China extend their trade truce by six months, to July 2027"
+  summary: "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the truce, due to expire on 10 January, now runs to 10 July 2027, and China's Commerce Ministry confirmed it. Trump and Xi had left last week's G20 summit without agreeing an extension. It keeps the two largest economies from returning to triple-digit tariffs."
+  sources:
+  - {label: "Al Jazeera: US and China extend trade truce by 6 months", url: "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"}
+  - {label: "SBS: Today's major news, December 24", url: "https://news.sbs.co.kr/english/article.do?news_id=N1008908408"}
+  confidence: confirmed
+  good: true
+  thread: china-pressure
+- date: "2026-12-23"
+  countries: [SAU, YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Saudi Arabia intercepts a Houthi missile and drones as the Houthis claim hits on Riyadh and Yanbu energy sites"
+  summary: "The Saudi-led coalition said it destroyed a ballistic missile aimed at the east and four drones aimed at Riyadh, with no injuries. The Houthis claimed attacks on the Yanbu refinery and on a power station and refinery in Riyadh, which could not be verified. A Houthi health official said a Saudi strike on a market in northern Sanaa killed one person and wounded eight."
+  sources:
+  - {label: "Al Jazeera: Saudi forces down missile, drones as Houthis claim hits on energy sites", url: "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"}
+  - {label: "Al Arabiya: Saudi air defenses intercept Houthi ballistic missile, four drones", url: "https://english.alarabiya.net/News/middle-east/2026/12/24/saudi-air-defenses-intercept-houthi-ballistic-missile-four-drones"}
+  - {label: "Siasat (IANS): Houthis say one killed, 11 wounded in Saudi strikes", url: "https://www.siasat.com/houthis-say-one-killed-11-wounded-in-saudi-strikes-on-yemen-3607127/"}
+  confidence: reported
+- date: "2026-12-23"
+  countries: [YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthis take the Al-Arous summit overlooking Taiz, government officials say"
+  summary: "Four officials of the Saudi-backed government told AFP the Houthis had taken full control of Al-Arous, the roughly 3,000 metre top of Mount Sabr and the highest point in Taiz governorate. The Houthis announced the same, though field sources cited by Al-Quds said fighting continued. The height overlooks a besieged city where the UN says one million people are trapped."
+  sources:
+  - {label: "The New Arab: Yemen's Houthis seize key peak overlooking Taiz", url: "https://www.newarab.com/news/yemens-houthis-seize-key-peak-overlooking-taiz"}
+  - {label: "Al-Quds: Taiz battles escalate and Houthis announce control of Al-Arous", url: "https://alquds.com/en/posts/531901-taiz-battles-escalate-and-houthis-announce-control-of-al-arous-area"}
+  - {label: "Al Jazeera: Saudi forces down missile, drones as Houthis claim hits on energy sites", url: "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"}
+  confidence: confirmed
+- date: "2026-12-23"
+  countries: [PHL]
+  category: political
+  headline: "Philippines Congress confirms Vicente Sotto as vice president"
+  summary: "Both houses approved President Ferdinand Marcos Jr.'s nomination of Senator Vicente 'Tito' Sotto III six days after the Senate removed Sara Duterte. He serves the rest of the term to 30 June 2028. Two pro-Duterte senators asked the Supreme Court to block the votes, arguing her conviction fell short of the 16 needed."
+  sources:
+  - {label: "Philstar: Congress confirms Tito Sotto as 16th vice president", url: "https://www.philstar.com/headlines/2026/12/23/2578705/congress-confirms-tito-sotto-philippines-16th-vice-president"}
+  - {label: "Manila Times via Newswav: Congress clears way for Sotto confirmation", url: "https://newswav.com/article/congress-clears-way-for-sotto-confirmation-A2612_cdhkj3"}
+  confidence: confirmed
+- date: "2026-12-23"
+  countries: [NER, MLI, BFA]
+  category: diplomatic
+  conflict: sahel-jihadist-insurgency
+  headline: "Niger's Tiani takes the chair of the Sahel alliance as it opens a door to talks with ECOWAS"
+  summary: "At the alliance's summit in Ouagadougou, General Abdourahamane Tiani took the rotating chair and the three military leaders announced a framework for engaging ECOWAS, the West African bloc they left. Burkina Faso's Ibrahim Traore told Western states to leave the alliance alone. One analyst quoted does not expect the three to rejoin."
+  sources:
+  - {label: "3News: Niger's leader takes over the Sahel alliance as it agrees a framework for ECOWAS ties", url: "https://3news.com/news/world/sahel-alliance-tiani-chair-ecowas-framework"}
+  confidence: reported
+- date: "2026-12-23"
+  countries: [SDN, ETH]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "Sudan's army accuses Ethiopia of a second day of drone strikes into Gedaref"
+  summary: "The army said drones flying from Ethiopia fired missiles at Basinda on 22 December and at civilian sites in Doka on 23 December, and that it reserves the right to respond. No casualty figures were given. Ethiopia has denied earlier accusations. It raises the risk of the war drawing in a neighbouring state."
+  sources:
+  - {label: "Sudan Tribune: Sudan army says drones from Ethiopia hit Gedaref border areas", url: "https://sudantribune.com/article/322695"}
+  confidence: reported
+- date: "2026-12-23"
+  countries: [SDN]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "RSF-aligned ministry says an army drone killed 16 civilians in North Darfur"
+  summary: "The strike hit two commercial vehicles at Shaq al-Naam in Um Kaddada locality and wounded more than 10, the health ministry of the RSF-aligned administration said. It blamed the army, and there is no independent confirmation."
+  sources:
+  - {label: "Sudan Tribune: Drone strike on commercial vehicles kills 16 in North Darfur, RSF-aligned ministry says", url: "https://sudantribune.com/article/322681"}
+  confidence: reported
+- date: "2026-12-22"
+  countries: [USA, CUB]
+  category: military
+  headline: "US planning for possible strikes on Cuba has quickened, New York Times reports"
+  summary: "Unnamed US officials told the newspaper that planners are preparing possible military or covert action, including against Cuban drones, and that hundreds of Marines and special forces are heading to Guantanamo Bay for a month of training that could include rehearsing a raid. Trump has made no decision. Cuba says it has reinforced its defences and is readying reservists."
+  sources:
+  - {label: "San Juan Daily Star (New York Times): US ramps up planning for possible strikes on Cuba", url: "https://www.sanjuandailystar.com/post/us-ramps-up-planning-for-possible-strikes-on-cuba"}
+  - {label: "Democracy Now: NYT: US military preparing for possible strikes on Cuba", url: "https://www.democracynow.org/2026/12/23/headlines/nyt_us_military_preparing_for_possible_strikes_on_cuba"}
+  confidence: reported
+  thread: americas-campaign
 - date: "2026-12-23"
   countries: [UKR, RUS]
   category: military
@@ -7929,9 +8056,12 @@ upcoming:
 - date: '2026-12-18'
   countries: [LBN]
   event: "UN Security Council due to vote on France's draft resolution for an orderly drawdown of the UNIFIL force from 31 December; diplomats say adoption is not certain"
-- date: '2027-01-10'
+- date: '2027-07-10'
   countries: [CHN, USA]
-  event: "The US-China tariff truce expires unless the two sides agree to extend it"
+  event: "The US-China trade truce, extended on 23 December 2026, is due to expire"
+- date: '2027-01-09'
+  countries: [MYS]
+  event: "UMNO special general assembly after the party's break with Anwar Ibrahim's government"
 - date: "2026-12-17"
   countries: [LBN, COD, SOM]
   event: "UN Security Council votes expected on winding down its Lebanon force UNIFIL and renewing the missions in Congo and Somalia"

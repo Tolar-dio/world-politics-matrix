@@ -162,6 +162,7 @@ BEL:
 
 MYS:
   leader:
+    - {date: "2026-12-24", who: "Asyraf Wajdi Dusuki, UMNO secretary-general", text: "Said UMNO's seven ministers and five deputies had not merely signalled an intention to resign but had submitted formal resignation letters.", source: "Malay Mail", url: "https://www.malaymail.com/news/malaysia/2026/12/24/umno-declares-itself-part-of-opposition-bloc-insists-seven-ministers-and-five-deputies-have-formally-resigned/248346"}
     - {date: "2026-12-21", who: "Anwar Ibrahim, prime minister, after Barisan Nasional withdrew its support", text: "Said his government “continues to command a comfortable majority”.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"}
     - {date: "2026-11-26", who: "Anwar Ibrahim, prime minister, launching the National Security Policy 2026-2030", text: "On the South China Sea: “The security of this country must be safeguarded through good relations. That is the first priority.”", source: "Bernama", url: "https://www.bernama.com/en/general/news.php?id=2639838"}
   press:
@@ -252,3 +253,7 @@ AUS:
 CUB:
   leader:
     - {date: "2026-12-19", who: "Miguel Díaz-Canel, president", text: "Warned that an attack would mean ‘hell on earth for any invader’.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"}
+
+PAK:
+  leader:
+    - {date: "2026-12-24", who: "Asif Ali Zardari, President", text: "Called the funeral bombing near Peshawar \u201can act of extreme cowardice and inhumanity.\u201d", source: "AP via NPR member station", url: "https://www.ideastream.org/2026-12-24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan"}
