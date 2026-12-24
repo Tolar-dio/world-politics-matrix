@@ -8,6 +8,7 @@ leads:
   - "2026-12-23 China begins its second maritime"
   - "2026-12-23 Houthis take the Al-Arous summit"
   - "2026-12-22 Zambia's parliament votes to end"
+  - "2026-12-23 The UN will start 2027 with a caretaker leader"
   - "2026-12-22 US planning for possible strikes on Cuba"
   - "2026-12-23 Kenya declares its Ebola outbreak over"
 
@@ -48,6 +49,48 @@ news:
   sources:
   - {label: "AP via WSLS: Attacks hit Gaza and Saudi Arabia as Christmas celebrations start", url: "https://www.wsls.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"}
   confidence: confirmed
+- date: "2026-12-23"
+  countries: [ROU]
+  category: political
+  headline: "Romania's government stakes its survival on a budget passed without a vote"
+  summary: "Prime Minister Luca Niculescu used a special procedure to push the 2027 budget through parliament. The far-right AUR, which polls near 40 percent, wants to bring him down but lacks the signatures for a no-confidence motion. The plan would cut the EU's biggest deficit to 5.3 percent of output."
+  sources:
+  - {label: "MrEast: Romania pushes 2027 budget through without a vote", url: "https://www.mreast.eu/2026/12/romania-pushes-2027-budget-through-without-a-vote"}
+  - {label: "Agerpres: Government assumes responsibility for the 2027 budget", url: "https://agerpres.ro/english/2026/12/23/parliament---budget2027-government-assumes-responsibility-for-2027-state-budget-pm-niculescu-we-want--1625034"}
+- date: "2026-12-23"
+  countries: [HTI]
+  category: humanitarian
+  conflict: haiti-gang-war
+  headline: "More than 39,000 people have fled Haiti's biggest anti-gang offensive"
+  summary: "Three weeks into the fight for Carrefour, south of Port-au-Prince, the UN says about 340,000 people there need urgent help, and it launched a 60 million dollar plan to reach some of them. It counted at least 297 killed in the first nine days. The offensive is the state's most serious attempt to take ground back from the gangs, and civilians are paying for it."
+  sources:
+  - {label: "Outre-mer la 1ère (AFP): 340 000 personnes ont besoin d'une aide urgente en Haïti", url: "https://la1ere.franceinfo.fr/haiti-340-000-personnes-ont-besoin-d-une-aide-urgente-alerte-l-onu-1770323.html"}
+  - {label: "OHCHR: Türk decries high death toll in operation against gangs", url: "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs"}
+- date: "2026-12-23"
+  countries: [PSE, ISR]
+  category: humanitarian
+  conflict: west-bank-violence
+  headline: "Settler attacks in the West Bank reach their highest level in 20 years of UN records"
+  summary: "The UN humanitarian office has counted more than 2,650 attacks in 2026, up 79 percent on 2025, with nearly 3,000 Palestinians displaced and 15 communities emptied. Israel's new defence minister ordered about 30 illegal outposts evacuated on 17 December, and forces cleared one near Ofra on 22 December."
+  sources:
+  - {label: "Arab News: West Bank settler attacks hit 20-year high, UN says", url: "https://www.arabnews.pk/middle-east/west-bank-settler-attacks-hit-20-year-high-un-says-3010959"}
+  - {label: "Al Jazeera: New Israeli government talks change, but attacks continue (22 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks"}
+- date: "2026-12-23"
+  countries: [ESP]
+  category: political
+  headline: "Spain's new parliament elects a conservative speaker with far-right votes"
+  summary: "Cayetana Álvarez de Toledo of the People's Party won 186 of 350 votes, with the backing of Vox. The king meets party leaders on 28 and 29 December, and Alberto Núñez Feijóo hopes to be voted in as prime minister in the week of 11 January. Vox has not said whether it will join his government, which would put the far right in Spain's cabinet for the first time since Franco."
+  sources:
+  - {label: "RTVE: La nueva legislatura echa a andar con las Cortes en manos de PP y Vox", url: "https://www.rtve.es/noticias/20261223/constitucion-cortes-generales-2026/17371979.shtml"}
+  - {label: "Catalan News: PP and Vox secure control of Spanish Congress", url: "https://www.catalannews.com/politics/item/pp-and-vox-secure-control-of-spanish-congress-as-new-parliamentary-term-begins"}
+- date: "2026-12-23"
+  countries: [USA, GUY]
+  category: diplomatic
+  headline: "The UN will start 2027 with a caretaker leader after the Security Council fails to choose a secretary-general"
+  summary: "The General Assembly approved Catherine Pollard of Guyana by acclamation on 23 December to run the UN from 1 January to 28 February, when António Guterres leaves. Eleven rounds of voting in the Security Council ended in deadlock, the first since 1961. Pollard, who will be the first woman to lead the UN, cannot stand for the full post. It matters because the UN enters a year of wars with a money crisis and nobody permanent in charge."
+  sources:
+  - {label: "AP: UN approves Catherine Pollard as caretaker secretary-general", url: "https://apnews.com/un-caretaker-secretary-general-pollard-guterres-0f15911af66bf8e17f5c923582916725"}
+  - {label: "France 24: UN gives final approval to Catherine Pollard", url: "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"}
 - date: "2026-12-23"
   countries: [CHN, TWN, JPN, PHL]
   category: military
@@ -232,6 +275,23 @@ news:
   - {label: "Iran International: Iraq PM warns US envoy after strike kills three IRGC commanders", url: "https://iranintl.com/en/202612231428"}
   - {label: "Arab Times: Iran vows 'harsh response' to US over deadly Iraq strike", url: "https://www.arabtimesonline.com/news/iran-vows-harsh-response-to-us-over-deadly-iraq-strike-irgc-disputes-victims-identities/"}
   confidence: reported
+- date: "2026-12-21"
+  countries: [PRK]
+  category: military
+  conflict: korean-peninsula
+  headline: "Kim Jong Un tells his party that 'decisive measures' have been taken to expand nuclear forces"
+  summary: "State media reported the remarks from a four-day party meeting that closed on 21 December and gave no details of the measures. Kim said the line on the military and foreign policy would not otherwise change. North Korea tested ballistic missiles twice earlier in the month."
+  sources:
+  - {label: "Yonhap: N.K. leader highlights unspecified 'decisive' measures to expand nuclear capability", url: "https://en.yna.co.kr/view/AEN20261222003700315"}
+- date: "2026-12-21"
+  countries: [SEN]
+  category: economic
+  headline: "The IMF approves a $2 billion loan for Senegal, two years after hidden debts froze its last one"
+  summary: "The three-year programme releases about 366 million dollars at once. The Fund says Senegal's debt, 112 percent of output, is unsustainable unless creditors give up about 6.55 billion dollars. President Faye had to bypass parliament, led by his former mentor Ousmane Sonko, to pass the budget that unlocked it."
+  sources:
+  - {label: "IMF: Executive Board approves US$2 billion arrangement for Senegal", url: "https://www.imf.org/en/news/articles/2026/12/22/pr26426-imf-executive-board-approves-us-2-billion-ecf-arrangement-for-senegal"}
+  - {label: "RFI: Senegal secures $2bn IMF loan, exposing political divisions", url: "https://www.rfi.fr/en/africa/20261224-senegal-secures-2bn-imf-loan-offering-relief-but-exposing-political-divisions"}
+  - {label: "CNBC Africa (Reuters): Senegal needs $6.55 billion in creditor relief", url: "https://www.cnbcafrica.com/2026/imf-says-senegal-needs-6-55-billion-in-creditor-relief"}
 - date: "2026-12-21"
   countries: [NGA]
   category: military
@@ -1913,6 +1973,22 @@ news:
   sources:
   - {label: "Yahoo News (Reuters): Gunmen kidnap at least 25 students, kill teacher in Nigeria's Kogi", url: "https://www.yahoo.com/news/articles/gunmen-kidnap-students-kill-teacher-130714098.html"}
   - {label: "SABC News: Gunmen kidnap at least 25 students, kill teacher in Nigeria's Kogi", url: "https://www.sabcnews.com/sabcnews/gunmen-kidnap-at-least-25-students-kill-teacher-in-nigerias-kogi/"}
+- date: "2026-12-07"
+  countries: [CHE]
+  category: humanitarian
+  headline: "The UN asks for $37 billion to help 148 million people in 2027"
+  summary: "The appeal covers 41 countries and is 4 billion dollars larger than a year ago. The UN says 234 million people need help. In 2026 it reached 95 million with 45 percent of the money it asked for, and 31 million people in severe need got nothing. It also warns that one of the strongest El Niños on record could push nearly 50 million more into hunger."
+  sources:
+  - {label: "OCHA: UN and partners launch $37 billion aid appeal for 2027", url: "https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity"}
+  - {label: "OCHA: Global Humanitarian Overview 2027", url: "https://www.unocha.org/publications/report/world/global-humanitarian-overview-2027-7-december-2026"}
+- date: "2026-12-04"
+  countries: [FRA]
+  category: economic
+  headline: "The OECD raises its growth forecast for 2027 but warns that the world's buffers are wearing thin"
+  summary: "The organisation expects the world economy to grow 3.2 percent this year and 3.3 percent in 2027, helped by spending on artificial intelligence. It says persistently high energy prices combined with a fall in share prices could take 0.7 points off that. Inflation in the G20 is put at 3.9 percent for 2026, easing to 3.7 percent."
+  sources:
+  - {label: "OECD: Growth holds, but buffers are wearing thin", url: "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"}
+  confidence: confirmed
 - date: '2026-12-03'
   countries: [IND]
   category: political
@@ -8138,24 +8214,45 @@ upcoming:
 - date: '2026-12-28'
   countries: [LBY]
   event: "Saddam Haftar due to be sworn in as commander-in-chief of the eastern-based Libyan National Army, a parliamentary source says"
+- date: "2026-12-28"
+  countries: [ESP]
+  event: "King Felipe VI begins two days of talks with party leaders before naming a candidate for prime minister"
 - date: "2026-12-31"
   countries: [UKR, RUS]
   event: "Target date for a further exchange of about 700 prisoners on each side, provisionally agreed on 16 December"
+- date: "2027-01-01"
+  countries: [GUY]
+  event: "Catherine Pollard becomes caretaker secretary-general of the United Nations, until 28 February"
+- date: "2027-01-03"
+  countries: [USA]
+  event: "The new US Congress convenes, with Democrats in control of both houses"
 - date: '2027-01-04'
   countries: [TUR]
   event: "Hearings resume in the trial of jailed Istanbul mayor Ekrem Imamoglu and 435 co-defendants, with final defences due to begin"
+- date: "2027-01-05"
+  countries: [BRA]
+  event: "Lula is sworn in for a fourth term"
 - date: '2027-01-06'
   countries: [BEL]
   event: "First Chamber committee meeting on a declaration opening the constitution to revision, the route De Wever favours to dissolve parliament for early elections"
 - date: '2027-01-09'
   countries: [MYS]
   event: "UMNO special general assembly after the party's break with Anwar Ibrahim's government"
+- date: "2027-01-11"
+  countries: [ESP]
+  event: "Week in which Alberto Núñez Feijóo hopes to be voted in as Spain's prime minister"
 - date: '2027-01-15'
   countries: [HRV]
   event: "Croatia's parliament due back from winter recess (Reuters gives 15 January, the deputy prime minister 18 January), after Plenković said on 22 December he had rebuilt a majority of 77 following the Homeland Movement's exit"
+- date: "2027-01-16"
+  countries: [NGA]
+  event: "Nigeria elects a president, Senate and House of Representatives"
 - date: '2027-01-27'
   countries: [KGZ]
   event: "Kyrgyzstan's early presidential election, in which Sadyr Japarov seeks a second term; candidate registration closes on 23 December"
+- date: "2027-01-30"
+  countries: [DEU]
+  event: "Germany's Federal Assembly elects a new president"
 - date: "2027-02-06"
   countries: [FJI]
   event: "Latest date for Fiji's general election, with a referendum on the new constitution planned for the same day"
@@ -8180,18 +8277,60 @@ upcoming:
 - date: '2027-02-28'
   countries: [SLV]
   event: "El Salvador general election for president, the 60-seat Legislative Assembly and 44 municipal councils, with Nayib Bukele seeking a third straight term"
+- date: "2027-02-28"
+  countries: [GUY]
+  event: "The UN's caretaker leader's term ends; the Security Council must have agreed on a secretary-general or extend"
+- date: "2027-03-07"
+  countries: [EST]
+  event: "Estonia's parliamentary election"
+- date: "2027-03-19"
+  countries: [USA]
+  event: "US government funding runs out unless Congress passes a new deal"
 - date: '2027-03-31'
   countries: [LBN]
   event: "Date by which the UN Security Council says it will decide on future UN support for Lebanon after UNIFIL"
+- date: "2027-04-09"
+  countries: [ETH]
+  event: "Abiy Ahmed is due to be sworn in as Ethiopia's executive president"
+- date: "2027-04-10"
+  countries: [GMB]
+  event: "The Gambia's parliamentary election"
+- date: "2027-04-15"
+  countries: [SOM]
+  event: "Somalia's parliamentary election, on a timetable the opposition rejects; the presidential vote is set for 15 May"
+- date: "2027-04-18"
+  countries: [FRA]
+  event: "First round of France's presidential election; the runoff is on 2 May"
+- date: "2027-04-18"
+  countries: [FIN]
+  event: "Finland's parliamentary election"
 - date: '2027-05-03'
   countries: [BDI]
   event: "Burundi's presidential election, in which Évariste Ndayishimiye seeks a second term after his main rival Agathon Rwasa was barred"
+- date: "2027-06-06"
+  countries: [MEX]
+  event: "Mexico's federal midterm elections"
 - date: '2027-07-10'
   countries: [CHN, USA]
   event: "The US-China trade truce, extended on 23 December 2026, is due to expire"
 - date: '2027-07-18'
   countries: [HTI]
   event: Haiti presidential and parliamentary election, first round (moved from 13 December 2026; runoff and local polls 4 October 2027)
+- date: "2027-08-10"
+  countries: [KEN]
+  event: "Kenya's general election"
+- date: "2027-09-01"
+  countries: [PNG]
+  event: "The date Bougainville has set for independence from Papua New Guinea"
+- date: "2027-09-25"
+  countries: [SVK]
+  event: "Slovakia's parliamentary election is due"
+- date: "2027-10-24"
+  countries: [ARG]
+  event: "Argentina's presidential and congressional elections"
+- date: "2027-10-24"
+  countries: [CHE]
+  event: "Switzerland's federal election"
 - date: '2027-11-08'
   countries: [ETH]
   event: "COP32 UN climate conference opens in Addis Ababa, Ethiopia (8 to 19 November)"

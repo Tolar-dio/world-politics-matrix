@@ -145,18 +145,12 @@ BRA:
     Brazil is the world's largest Portuguese-speaking country and its culture is a fusion of Indigenous, African and European roots, from samba and bossa nova to funk carioca and sertanejo. Carnival in Rio and Salvador is the world's biggest street party. Football, with five World Cup wins, is a national religion, and telenovelas shape national conversation.
   society: >-
     Brazil is a farm superpower in soy, beef, coffee and sugar, and home to most of the Amazon rainforest, whose deforestation has slowed and sped up with politics. Inequality is among the world's highest. Evangelical churches have grown fast and become a major political force on the right. Gangs like the PCC and Comando Vermelho control parts of major cities.
-  update: >-
-    Lula won the 25 October runoff with 51.8 percent to 48.2 percent for Flávio Bolsonaro, on 80.8
-    percent turnout, for a record fourth, non-consecutive term that begins on 5 January 2027. Bolsonaro
-    first refused to concede, then withdrew his request to annul the vote and said he would lead the
-    opposition; despite a Supreme Court order to surrender his passports, he left for the United States
-    in late October. On 18 November the Prosecutor General's office charged him before the Supreme Court
-    with criminal slander against Lula over a January post linking the president to drug trafficking.
-  update_date: 2026-11-21
   holders: >-
     President Luiz Inácio Lula da Silva (PT), re-elected on 25 October 2026 for a fourth term
     starting on 5 January 2027.
   sources_extra:
+    - {label: "Planalto: Lula on the G20 and the partnership with Canada and Mexico", url: "https://www.gov.br/planalto/en/latest-news/2026/12/lula-says-neoliberal-globalization-has-failed-and-warns-of-the-absence-of-climate-change-from-the-g20-summit-agenda"}
+    - {label: "CBC: Canada-Brazil-Mexico partnership puts very different players on one team", url: "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437?cmp=rss"}
     - {label: "El País: Bolsonaro backtracks and says he will serve as Lula's opposition", url: "https://english.elpais.com/international/2026-10-27/bolsonaro-backtracks-and-says-he-will-serve-as-lulas-opposition.html"}
     - {label: "G1: PGR denuncia Flávio Bolsonaro por calúnia contra Lula", url: "https://g1.globo.com/politica/noticia/2026/11/18/pgr-denuncia-flavio-bolsonaro-por-calunia-contra-lula.ghtml"}
     - {label: "Al Jazeera: takeaways from Lula's win", url: "https://www.aljazeera.com/news/2026/10/26/brazil-election-2026-key-takeaways-from-lulas-historic-win"}
@@ -165,6 +159,8 @@ BRA:
     - {label: "Reuters: Flávio Bolsonaro leaves Brazil for US", url: "https://www.reuters.com/world/americas/flavio-bolsonaro-leaves-brazil-us-after-election-defeat-source-media-say-2026-10-27/"}
     - {label: "Al Jazeera: What's next for Brazil's Flavio Bolsonaro after election defeat", url: "https://www.aljazeera.com/news/2026/10/28/whats-next-for-brazils-flavio-bolsonaro-after-election-defeat"}
     - {label: "TIME: Flávio Bolsonaro, money laundering and the Supreme Court", url: "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"}
+  update: "Lula starts his fourth term on 5 January determined to be Donald Trump's loudest critic in the Americas. He refused to back the declaration at the G20 summit in Florida because it ignored climate change, and on 15 December he launched a partnership with Canada and Mexico covering trade, critical minerals and climate. Relations with Washington soured when the Trump administration sided with his rival, though the two governments settled a dispute over ambassadors on 22 December. He beat Flávio Bolsonaro in October by 51.8 percent to 48.2. Bolsonaro is in the United States, facing a slander charge at home."
+  update_date: "2026-12-24"
 
 CAN:
   pop: 40.1
@@ -377,18 +373,14 @@ SLV:
     El Salvador is Central America's smallest country, and pupusas, thick corn tortillas stuffed with cheese or beans, are its national dish, with their own national day. Archbishop Óscar Romero, murdered in 1980 and canonised in 2018, remains a towering figure. Surf Town on the Pacific coast is a tourism showcase.
   society: >-
     A 1980 to 1992 civil war killed some 75,000. Gangs like MS-13, formed among refugees in Los Angeles, then dominated neighbourhoods until Bukele's state of emergency since 2022 jailed more than 80,000 people, over 1 percent of adults. Murders have fallen dramatically, and Bukele's approval is very high. The US has sent deportees to the CECOT mega-prison.
-  update: >-
-    On 19 November Bukele registered with Vice President Félix Ulloa to seek a third straight term in
-    the general election on 28 February 2027, after a 2025 constitutional amendment allowed indefinite
-    re-election, lengthened terms to six years and scrapped runoffs. Polls give him 55 to 70 percent
-    against four opposition candidates. He has also sent more than 2,000 soldiers to Haiti since late
-    October, after four Salvadoran members of the UN-backed Gang Suppression Force went missing in an
-    ambush on 18 October.
-  update_date: "2026-11-19"
   sources_extra:
+    - {label: "WOLA: El Salvador ahead of February 2027", url: "https://www.wola.org/analysis/el-salvador-bukele-elections-2027"}
+    - {label: "Rio Times: Poll gives Bukele 91% approval", url: "https://www.riotimesonline.com/el-salvador-datapoll-bukele-approval-91-percent-survey"}
     - {label: "France 24 (AFP): Bukele says Salvadoran troops destroyed gang HQ in Haiti", url: "https://www.france24.com/en/live-news/20261110-bukele-says-salvadoran-troops-destroyed-gang-hq-in-haiti"}
     - {label: "Al Jazeera: Salvadoran troops target Haitian gang, leaving 20 dead", url: "https://www.aljazeera.com/news/2026/11/10/salvadoran-troops-target-haitian-gang-leaving-20-dead"}
     - {label: "The Straits Times (Reuters): El Salvador's Bukele seeks unprecedented third term as leader", url: "http://www.straitstimes.com/world/el-salvadors-bukele-expected-to-seek-unprecedented-third-term-as-leader"}
+  update: "Nayib Bukele is heading for a third straight term on 28 February with almost no contest. A Datapoll survey in early December gave him 84 percent of the vote and 91 percent approval. The Washington Office on Latin America, a rights group, says the vote lacks real competition: his party holds 57 of 60 seats, rewrote the rules that let him run again, and faces opponents without public funding. Abroad he has staked his reputation on Haiti, where Salvadoran troops are fighting gangs in Carrefour and three were killed on 15 December."
+  update_date: "2026-12-24"
 
 GRD:
   pop: 0.12
@@ -535,6 +527,13 @@ JAM:
     Jamaica gave the world ska, rocksteady, reggae and dancehall, and Bob Marley remains one of the most recognised people on Earth. Rastafari, born in 1930s Jamaica, spread globally through music. Its sprinters, from Usain Bolt to Shelly-Ann Fraser-Pryce, dominate world athletics. Patois is spoken by nearly everyone, alongside English.
   society: >-
     Tourism, remittances and bauxite drive the economy. Jamaica has cut its debt dramatically over the past decade. Violent crime, much of it linked to gangs and politics in Kingston's garrison communities, has long been among the world's highest, though murders fell sharply in 2024 and 2025.
+  update: "Fourteen months after Hurricane Melissa, tourists are back faster than homes. More than 50,000 visitors landed over three days in December and about 23,000 hotel rooms are open, though roughly 4,000 are still closed. The first modular homes for families in Shrewsbury, Westmoreland, were handed over only on 16 December. Prime Minister Andrew Holness, who says the government has spent J$106 billion and that no funds are missing, has ordered a report into the delays and wants the last shelters closed by mid-January. The World Bank puts the storm's cost at 57 percent of a year's output."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "Jamaica Gleaner: Holness defends Melissa response", url: "http://jamaica-gleaner.com/article/news/20261215/holness-defends-melissa-response-says-106b-spent"}
+    - {label: "Jamaica Observer: Holness orders probe into shelter delays", url: "https://www.jamaicaobserver.com/2026/12/16/holness-orders-probe-shelter-delays-january-deadline-looms"}
+    - {label: "Kingston Mouth: Caribbean week in review, 11 to 17 December 2026", url: "https://kingstonmouth.com/2026/12/19/caribbean-week-in-review-11-17-december-2026/"}
+    - {label: "RJR News: World Bank on Jamaica's growth", url: "https://radiojamaicanewsonline.com/business/world-bank-says-jamaicas-economic-growth-being-stifled-by-several-factors"}
 
 MEX:
   pop: 132
@@ -548,21 +547,18 @@ MEX:
     Mexico's culture draws on Aztec, Maya and other Indigenous civilisations and on Spanish colonial heritage. Día de Muertos, mariachi, lucha libre and a cuisine on UNESCO's heritage list are global icons. Frida Kahlo and Diego Rivera's murals defined modern Mexican art, and its filmmakers, like Guillermo del Toro and Alfonso Cuarón, lead Hollywood.
   society: >-
     Mexico is the United States' largest trading partner, and its factories are deeply woven into North American supply chains. Cartels control territory, extort businesses and drive a homicide rate that has topped 30,000 a year. More than 100,000 people are officially missing. Morena's dominance and a judicial overhaul have raised concerns about checks and balances.
-  update: >-
-    On 20 November soldiers captured Fausto Isidro Meza Flores, 'El Chapo Isidro', one of the FBI's most
-    wanted fugitives, in Sinaloa after a deadly firefight, and Mexico says it will try him at home
-    despite a US extradition request. On 27 November Sheinbaum said Mexico had filed a formal complaint
-    after the US DEA opened a tip line for reports on cartels and the officials who help them, calling
-    it interference and saying the relationship is one of coordination, not subordination. Federal
-    midterm elections are due in June 2027.
-  update_date: 2026-11-28
   sources_extra:
+    - {label: "AP: Mexico will continue pushing for trade deal with US", url: "https://apnews.com/article/068a3213cbbf67e131cac4195c55a33e"}
+    - {label: "JETRO: Sheinbaum on the state of US tariff talks (in Japanese)", url: "https://www.jetro.go.jp/biznews/2026/12/023b680cfbb87868.html"}
+    - {label: "Atlantic Council: Ten questions shaping 2027 in Latin America", url: "https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean"}
     - {label: "France 24 (AFP): Mexico captures drug cartel boss 'El Chapo Isidro' after deadly firefight", url: "https://www.france24.com/en/americas/20261121-mexico-captures-drug-cartel-boss-el-chapo-isidro-after-deadly-firefight"}
     - {label: "Al Jazeera: Mexico to try 'El Chapo Isidro' despite US extradition request", url: "https://www.aljazeera.com/news/2026/11/24/mexico-to-try-el-chapo-isidro-despite-us-extradition-request"}
     - {label: "Los Angeles Times: Mexico files formal complaint to U.S. over DEA tip line", url: "https://www.latimes.com/world-nation/story/2026-11-27/mexico-files-formal-complaint-to-u-s-over-dea-tip-line"}
     - {label: "Mexico News Daily: INE president resigns", url: "https://mexiconewsdaily.com/politics/ine-president-resigns/"}
     - {label: "La Jornada: Recibe Camara de Diputados oficio de renuncia de Guadalupe Taddei al INE", url: "https://www.jornada.com.mx/noticia/2026/10/26/politica/recibe-camara-de-diputados-oficio-de-guadalupe-taddei-de-renuncia-al-ine"}
     - {label: "Mexico News Daily: Sheinbaum pays tribute to Cuauhtemoc Cardenas", url: "https://mexiconewsdaily.com/politics/sheinbaum-tribute-cuauhtemoc-cardenas-october-29-mananera/"}
+  update: "Mexico enters 2027 without the trade security it had for a generation. Washington declined in July to extend the North American trade pact to 2042, so it is now reviewed every year, and Claudia Sheinbaum came home from the G20 without an interim deal. Steel and aluminium face tariffs of 50 percent and cars 25 percent. She has hedged by signing a partnership with Canada and Brazil. On security, her forces have taken down two of the most wanted cartel leaders this year, yet Sinaloa's gang war is flaring again. Federal midterm elections come on 6 June."
+  update_date: "2026-12-24"
 
 NIC:
   pop: 7.0
@@ -592,15 +588,12 @@ PAN:
     The canal shapes Panamanian identity; the 1999 handover from the US is a national milestone. Indigenous Guna people of the San Blas islands make the colourful mola textiles. Panama City's old quarter, Casco Viejo, sits across the bay from a skyline of banking towers. Rubén Blades made salsa a vehicle for political storytelling.
   society: >-
     The canal, banking, logistics and a large free trade zone make Panama one of Latin America's richest countries per head, but inequality is high. In 2023 mass protests forced the closure of a giant copper mine. Droughts have cut canal traffic, prompting plans for a new reservoir.
-  update: >-
-    A magnitude 7.7 earthquake and a 6.6 aftershock struck the Azuero peninsula on 9 October 2026,
-    damaging homes, schools and health centres in all ten provinces, mostly Veraguas, Herrera, Coclé and
-    Los Santos, and the government declared a state of emergency; no deaths were reported, and the canal
-    kept operating.
-  update_date: 2026-11-10
   sources_extra:
+    - {label: "Horwath HTL: Panama market report, December 2026", url: "https://horwathhtl.com/wp-content/uploads/2026/12/Panama-Market-Report-22-Dec-2026-Horwath-HTL.pdf"}
     - {label: "Reuters: Strong Panama quake shakes nation, but avoids major destruction", url: "https://www.reuters.com/business/environment/strong-80-magnitude-earthquake-felt-panama-usgs-2026-10-09"}
     - {label: "CBC (AP): Panama declares state of emergency as powerful quake aftershocks rattle communities", url: "https://www.cbc.ca/news/world/panama-earthquake-state-of-emergency-9.7377430"}
+  update: "Panama is running its two biggest canal ports on a temporary licence. The Supreme Court voided the contracts of Hong Kong's CK Hutchison in January, under pressure from Donald Trump, and a Maersk company operates Balboa for up to 18 months while a new tender is prepared. Trade has held up: the country's ports moved 9.34 million containers from January to November, 3 percent more than in 2025. The country is also repairing homes, schools and clinics after a magnitude 7.7 earthquake struck the Azuero peninsula in October."
+  update_date: "2026-12-24"
 
 PRY:
   pop: 7.0

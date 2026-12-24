@@ -348,6 +348,11 @@ COG:
     Brazzaville sits across the Congo River from Kinshasa, the world's closest pair of capitals, and the two cities share rumba, Lingala and the dandy culture of the sapeurs. The Poto-Poto school of painting, founded in 1951, gave the country an influential modern art tradition. French is official, with Lingala and Kituba as national languages.
   society: >-
     Oil makes up most exports and most state revenue, and the country has gone through repeated debt crises and IMF programmes. Most people live in Brazzaville and the oil city of Pointe-Noire, leaving the vast forest north thinly populated. Civil wars in the 1990s, which brought Sassou back to power in 1997, still shape politics and the security forces.
+  update: "Denis Sassou Nguesso has the fifth term he won in March and a public that does not believe in the system that gave it to him. An Afrobarometer survey published on 18 December, taken before the vote, found that 78 percent of Congolese want leaders chosen in regular elections, only 9 percent are satisfied with how democracy works, and just one in five trusts the electoral commission. Parliamentary elections are expected in 2027. On 20 December Sassou received the FIFA president, Gianni Infantino, in Brazzaville to talk about the national stadium."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "DNE Africa: Congo-Brazzaville elections, 78% back them, 9% satisfied", url: "https://africa.dailynewsegypt.com/congo-brazzaville-elections-survey"}
+    - {label: "Camer Press Agency: Gianni Infantino reçu à Brazzaville", url: "https://camerpressagency.com/congo-gianni-infantino-recu-par-denis-sassou-nguesso-a-brazzaville"}
 
 CIV:
   pop: 32.7
@@ -381,6 +386,12 @@ DJI:
     Djibouti's two main communities, the Somali Issa and the Afar, have distinct languages and traditions, and politics has long been balanced between them. Chewing khat, imported daily from Ethiopia, is an afternoon social ritual. Lake Assal, the lowest point in Africa, and the salt flats and volcanic landscapes of the Afar depression draw adventurous tourists.
   society: >-
     The economy runs on its port, which handles most of landlocked Ethiopia's trade, and on rent from foreign bases at the mouth of the Red Sea. China built its first overseas military base here. Despite this income, unemployment is high and many people live in poverty. Houthi attacks on shipping since 2023 have hit traffic through the nearby Bab el-Mandeb strait.
+  update: "The war across the strait has reached Djibouti. On 16 December a tanker was hit and sank about 61 km off its coast, with four crew missing; analysts suspect the Houthis. Days later Bloomberg reported that a logistics company owned by a nephew of President Ismaïl Omar Guelleh had helped ship detonators and explosive chemicals to the Houthis through Djibouti's port. The government disputes the report and says a private firm's actions are not state policy. The ports themselves are booming, with cargo up 9.5 percent in the first half of the year, but the IMF calls the country's debt unsustainable and on 18 December urged a relief deal without delay. Guelleh has ruled since 1999, and talk of who comes next is growing."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "Al Jazeera (AFP, Reuters): Oil tanker sunk, four crew missing after attack off Djibouti", url: "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"}
+    - {label: "Middle East Eye: Houthi weapons network runs through Djibouti, report says", url: "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report"}
+    - {label: "Somalia Today: IMF urges swift deal on Djibouti's debt", url: "https://somaliatoday.com/east-africa/imf-urges-swift-deal-on-djiboutis-unsustainable-debt-2026-12-21"}
 
 EGY:
   pop: 118
@@ -506,17 +517,8 @@ ETH:
     Ethiopia was never colonised, apart from a brief Italian occupation, and has its own calendar, its own script and one of the world's oldest Christian churches, whose rock-hewn churches at Lalibela still hold services. Coffee was first drunk here, and the coffee ceremony is a daily social ritual. Ethiopian distance runners are national heroes, and Amharic, Oromo and Tigrinya music fills Addis Ababa's bars.
   society: >-
     With some 135 million people, Ethiopia is Africa's second most populous country. State-led growth built roads, industrial parks and the Grand Ethiopian Renaissance Dam on the Blue Nile, inaugurated in 2025 over Egypt's objections. The 2020 to 2022 Tigray war killed hundreds of thousands. Inflation and a 2024 currency float have squeezed households.
-  update: >-
-    On 3 December both houses of parliament ratified constitutional amendments from the national
-    dialogue that merge the offices of prime minister and president into a single presidency with a
-    six-year term, renewable once; Reuters reports Abiy Ahmed will be sworn in as president on 9
-    April 2027, when President Taye Atske Selassie's term ends. The package also partly liberalises
-    land ownership and adds official working languages, but its full text has not been published,
-    and Tigray took no part in the approval. On the northern front, federal forces and the allied
-    Tigray Peace Force took Gual Gemhalo near Badme from Eritrean and Tigrayan forces on 26
-    November, according to ACLED, and both countries are massing troops along the border.
-  update_date: "2026-12-03"
   sources_extra:
+    - {label: "Addis Standard: IRC puts Ethiopia third among countries most at risk in 2027", url: "https://addisstandard.com/renewed-conflict-tensions-with-eritrea-and-drought-put-ethiopia-third-among-countries-most-at-risk-of-worsening-humanitarian-crisis-in-2027-irc-warns"}
     - {label: "CNBC Africa (Reuters): Ethiopia's Prime Minister Abiy to become president following constitutional changes", url: "https://www.cnbcafrica.com/2026/ethiopias-prime-minister-abiy-to-become-president-following-constitutional-changes"}
     - {label: "Addis Standard: Constitutional amendment makes Abiy President", url: "https://addisstandard.com/constitutional-amendment-makes-abiy-president-merging-head-of-state-and-government-offices-under-six-year-term/"}
     - {label: "ACLED: Conflict in Ethiopia", url: "https://acleddata.com/country/conflict-ethiopia"}
@@ -529,6 +531,8 @@ ETH:
     - {label: "Critical Threats: Ethiopia war security review, 6 October 2026", url: "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/october-6-2026"}
     - {label: "OCHA via ReliefWeb: Kenya, displaced people in Moyale, Flash Update No. 2", url: "https://reliefweb.int/report/kenya/kenya-humanitarian-situation-displaced-people-moyale-marsabit-county-flash-update-no-2-5-november"}
     - {label: "Addis Standard: More than 65 killed in armed attack in Benishangul-Gumuz's Assosa Zone, residents say", url: "https://addisstandard.com/more-than-65-killed-in-armed-attack-in-benishangul-gumuzs-assosa-zone-residents-say/"}
+  update: "Abiy Ahmed is about to become more powerful and less secure. Parliament approved constitutional changes on 3 December that merge the offices of president and prime minister, and Reuters reports he will be sworn in as president on 9 April 2027. Meanwhile three wars go on at once: raids by the TPLF in Tigray, the Fano revolt in Amhara, and a growing offensive against Oromo rebels north and west of the capital. The TPLF and Fano are now allies. Eritrean and Ethiopian troops face each other along the border, and Sudan accuses Ethiopia of letting drones be launched from its soil, which Ethiopia has denied. The International Rescue Committee ranks the country third most at risk of a worsening crisis in 2027."
+  update_date: "2026-12-24"
 
 GAB:
   pop: 2.6
@@ -766,15 +770,10 @@ MDG:
   snapshot: >-
     Gen Z protests over water and power cuts brought down President Rajoelina in 2025, and an army colonel now runs a transition that promises elections.
   tags: [Gen Z protests, Military transition, Vanilla, Unique wildlife, Cyclones]
-  update: >-
-    Cracks are opening in Colonel Michael Randrianirina's coalition. In a night session on 23 to 24
-    November the National Assembly removed its speaker, Siteny Randrianasoloniaiko, a close ally of the
-    military, and deputies of Marc Ravalomanana's TIM party walked out of the vote for his successor,
-    signalling a break with the regime. Randrianirina has also scolded officials over delays to the
-    national consultation meant to shape a new constitution, and says a referendum will come first, in
-    2027, with elections within two years.
-  update_date: 2026-11-28
   sources_extra:
+    - {label: "Afreeque (Midi Madagasikara): Electoral roll exceeds 10 million voters", url: "https://afreeque.com/en/news/madagascar-s-electoral-roll-exceeds-10-million-registered-voters"}
+    - {label: "Newsmada: Des partis politiques appellent au dialogue", url: "https://newsmada.com/2026/12/23/transition-politique-des-partis-politiques-appellent-au-dialogue-pour-batir-une-nouvelle-republique"}
+    - {label: "GSM Global: Randrianirina vows to press ahead with reforms", url: "https://gsmglobalnews.com/article/d20261223-ecf-mg1.html"}
     - {label: "Linfodrome: Madagascar, les députés destituent un proche des militaires au pouvoir", url: "https://www.linfodrome.com/international/128020-madagascar-en-pleine-transition-les-deputes-destituent-un-proche-des-militaires-au-pouvoir"}
     - {label: "allAfrica (Midi Madagasikara): Assemblée nationale, le TIM boycotte le vote", url: "https://fr.allafrica.com/stories/202611260455.html"}
     - {label: "Newsmada: Elections dans deux ans", url: "https://newsmada.com/2026/11/20/elections-dans-deux-ans-michael-randrianirina-presse-les-responsables-daccelerer-les-choses/"}
@@ -784,6 +783,8 @@ MDG:
     Madagascar's people descend from Austronesian sailors from Borneo and from East Africans, and Malagasy is related to languages of Indonesia. Famadihana, the "turning of the bones", sees families exhume ancestors, rewrap them in fresh cloth and dance with them. Hira gasy, all-day performances of song and oratory, are popular in the highlands.
   society: >-
     About 90 percent of the island's plants and animals are found nowhere else, including lemurs, but deforestation has destroyed much of their habitat. Madagascar supplies most of the world's vanilla. It is one of the world's poorest countries, frequently hit by cyclones and drought, with the south suffering repeated famines.
+  update: "Madagascar's military-led transition is registering voters for elections nobody has dated. The electoral commission had 10 million people on the roll by 23 December and expects about 12.5 million for votes in 2027. Several parties and civil groups say the year should go to rebuilding the state instead, and are asking for a political dialogue. President Michael Randrianirina, the colonel who took power after the Gen Z protests of 2025, said the same day he would push ahead with his reforms despite resistance. He has promised a constitutional referendum first."
+  update_date: "2026-12-24"
 
 MWI:
   pop: 22.2
@@ -997,7 +998,7 @@ NGA:
   sources_extra:
     - {label: "ABC News (AP): Nigerian president launches reelection bid amid cost of living crisis", url: "https://abcnews.com/International/wireStory/nigerian-president-launches-reelection-bid-cost-living-crisis-137541806"}
     - {label: "US News (Reuters): Nigeria's Tinubu launches re-election campaign as economic pain tests support", url: "https://www.usnews.com/news/world/articles/2026-10-24/nigerias-tinubu-launches-re-election-campaign-as-economic-pain-tests-support"}
-  update: "Nigeria votes for a president in January, and insecurity is overwhelming the campaign. Community leaders in Plateau state counted 98 dead after attacks on villages in Barkin Ladi between 3 and 5 December. Gunmen killed more than 40 people in Borgu, Niger state, at the start of the month and at least 28 in Zamfara around 21 December, and took at least 25 students from two schools in Kogi. In the northeast, Islamic State's local branch is attacking army bases. On 21 December President Bola Tinubu ordered some crossings with Niger closed as more than 20,000 expelled Mahamid Arabs arrived. He is seeking a second term, with Atiku Abubakar and Peter Obi as his main expected rivals. One clear success: Nigeria was declared free of Ebola on 7 December after containing an imported case."
+  update: "Nigeria votes for a president on 16 January, and insecurity is overwhelming the campaign. Community leaders in Plateau state counted 98 dead after attacks on villages in Barkin Ladi between 3 and 5 December. Gunmen killed more than 40 people in Borgu, Niger state, at the start of the month and at least 28 in Zamfara around 21 December, and took at least 25 students from two schools in Kogi. In the northeast, Islamic State's local branch is attacking army bases. On 21 December President Bola Tinubu ordered some crossings with Niger closed as more than 20,000 expelled Mahamid Arabs arrived. He is seeking a second term, with Atiku Abubakar and Peter Obi as his main expected rivals. One clear success: Nigeria was declared free of Ebola on 7 December after containing an imported case."
   update_date: "2026-12-24"
 
 RWA:
@@ -1071,16 +1072,19 @@ SEN:
   society: >-
     Senegal has never had a coup and has seen three peaceful transfers of power. Oil and gas production began in 2024. Fishing communities have been hit by foreign trawlers, and many young people attempt the dangerous Atlantic crossing to the Canary Islands. Wolof is the everyday language, French the official one.
 
-  update: >-
-    The standoff between President Faye and Ousmane Sonko, the former prime minister who now leads Pastef and chairs the National Assembly, has become a budget crisis. The Assembly, where Pastef holds 130 of 165 seats, rejected the revised 2026 budget on 3 November and on 18 November voted down the first part of the 2027 budget by 126 to 18, according to RFI. EFE reports that Pastef expelled Faye and 31 other members on 17 November, and on 19 November Faye put the revised 2026 budget into force by decree. On 29 November Faye said on state television that the country must not be 'brought to a standstill' and threatened to dissolve the Assembly, which he can do from 2 December, possibly triggering early elections. Without an adopted budget, a 2.2 billion dollar IMF programme cannot go to the Fund's board.
-  update_date: 2026-11-30
   sources_extra:
+    - {label: "IMF: Executive Board approves US$2 billion arrangement for Senegal", url: "https://www.imf.org/en/news/articles/2026/12/22/pr26426-imf-executive-board-approves-us-2-billion-ecf-arrangement-for-senegal"}
+    - {label: "RFI: Senegal secures $2bn IMF loan, exposing political divisions", url: "https://www.rfi.fr/en/africa/20261224-senegal-secures-2bn-imf-loan-offering-relief-but-exposing-political-divisions"}
+    - {label: "CNBC Africa (Reuters): Senegal needs $6.55 billion in creditor relief", url: "https://www.cnbcafrica.com/2026/imf-says-senegal-needs-6-55-billion-in-creditor-relief"}
     - {label: "BBC: Why Senegal's president is threatening to dissolve parliament", url: "https://www.bbc.com/news/articles/ckge3rzjv0wvo"}
     - {label: "CNBC Africa (Reuters): Senegal's president to push through 2026 budget changes as parliament impasse drags", url: "https://www.cnbcafrica.com/2026/senegal-president-implements-2026-budget-changes-by-decree-amid-impasse-with-parliament"}
     - {label: "RFI: Sénégal, le projet de budget 2027 rejeté par les députés", url: "https://www.rfi.fr/fr/afrique/20261119-s%C3%A9n%C3%A9gal-le-projet-de-budget-2027-rejet%C3%A9-par-les-d%C3%A9put%C3%A9s"}
     - {label: "Swissinfo (EFE): El presidente de Senegal aprueba por decreto presupuestos", url: "https://www.swissinfo.ch/spa/el-presidente-de-senegal-aprueba-por-decreto-presupuestos-entre-tensiones-con-su-exaliados/92411524"}
     - {label: "Africanews: Senegal's finance committee to review revised budget key to IMF deal", url: "https://www.africanews.com/amp/2026/10/28/senegals-finance-committee-to-review-revised-budget-key-to-imf-deal"}
     - {label: "Al Jazeera: Senegal's President Faye sacks PM Sonko and dissolves government", url: "https://www.aljazeera.com/news/2026/5/23/senegals-president-faye-sacks-pm-sonko-and-dissolves-government"}
+  update: "Senegal has its IMF loan, at the price of a deeper rift. The Fund approved about 2 billion dollars over three years on 21 December, two years after hidden debts froze its last programme. President Bassirou Diomaye Faye cleared the way a week earlier by putting the 2027 budget into force by decree, over the heads of a parliament led by his former mentor, Ousmane Sonko. The harder part follows: public debt stands at 112 percent of output, and the IMF says creditors must give up about 6.55 billion dollars. Faye can dissolve the assembly, which would mean early elections."
+  update_date: "2026-12-24"
+
 SYC:
   pop: 0.13
   religion: Catholic about 76%, Anglican and other Christian
@@ -1164,10 +1168,8 @@ ZAF:
   snapshot: >-
     The ANC fell to 30.8 percent in the November 2026 municipal elections, its worst result ever, as the DA became the largest party in Johannesburg, Tshwane and Ekurhuleni and coalition talks began across most big cities.
   tags: [Coalition government, Rainbow nation, Deep inequality, Mining economy, Rugby world champions]
-  update: >-
-    Final results of the 4 November municipal elections, declared on 8 November, gave the ANC 30.76 percent nationally, down from 45.59 percent in 2021 and its worst result since 1994, against 24.64 percent for the DA, about 9.7 percent for Jacob Zuma's MK party and about 6 percent for the EFF. The DA overtook the ANC in Johannesburg, Tshwane and Ekurhuleni and kept the only outright metro majority, in Cape Town, while more than half of councils have no majority; MK has asked for eThekwini's results to be frozen over alleged system failures. ANC secretary-general Fikile Mbalula called the result 'catastrophic'. New councils had 14 days to elect mayors, a test for the ANC-DA national unity government; in Durban the ANC helped elect MK's Mxolisi Phakathi. On 25 November Ramaphosa won a court ruling overturning the independent panel report that found he may have a case to answer over the theft of cash from his Phala Phala farm, the report that had opened impeachment proceedings against him.
-  update_date: 2026-11-29
   sources_extra:
+    - {label: "Inside Politics: Five political battles set to shape South Africa in 2027", url: "https://insidepolitic.co.za/analysis-five-political-battles-set-to-shape-south-africa-in-2027"}
     - {label: "News24: End of ANC's eThekwini reign as MK Party takes mayorship", url: "https://www.news24.com/politics/end-of-ancs-ethekwini-reign-as-mk-party-takes-mayorship-20261127-0851"}
     - {label: "BBC: South Africa's Ramaphosa wins court battle over impeachment threat", url: "https://www.bbc.co.uk/news/articles/cq4gn6gj3z37o"}
     - {label: "US News (Reuters): South Africa's ANC battered by local election losses ahead of coalition talks", url: "https://www.usnews.com/news/world/articles/2026-11-08/south-africas-anc-battered-by-local-election-losses-ahead-of-coalition-talks"}
@@ -1181,6 +1183,8 @@ ZAF:
     South Africa has 12 official languages, including Zulu, Xhosa, Afrikaans and sign language. Amapiano, the log-drum house music from the townships, has become a global genre, and kwaito, gqom and choral traditions thrive. The Springboks, back-to-back rugby world champions in 2019 and 2023, unite fans across racial lines in a way few institutions do.
   society: >-
     Three decades after apartheid, South Africa remains one of the world's most unequal countries, with unemployment above 30 percent. Eskom's rolling blackouts eased in 2024 but water failures are growing. Violent crime is high. It is Africa's most industrialised economy, with world-class banks and mines and deep townships.
+  update: "The ANC's collapse to 30.8 percent in November's municipal elections has put the national coalition in doubt. Its executive reportedly regards local deals with its government partner, the DA, as a last resort, while a left-wing bloc including the EFF, the Communists and Jacob Zuma's MK party wants the DA thrown out of government altogether. More than half of the country's councils have no majority. In 2027 the ANC also has to choose a successor to Cyril Ramaphosa as party leader. He won a court ruling in November that overturned the report behind impeachment proceedings against him."
+  update_date: "2026-12-24"
 
 SSD:
   pop: 12.2
@@ -1247,21 +1251,17 @@ TZA:
   society: >-
     Tanzania has long been among Africa's most peaceful countries. Tourism to Kilimanjaro, the Serengeti and Zanzibar, plus gold and farming, drive growth. Maasai communities have been evicted from Ngorongoro to make way for conservation and hunting, drawing international criticism.
 
-  update: >-
-    On 6 November the High Court cleared opposition leader Tundu Lissu of treason but jailed him for
-    four years for incitement; his request for bail was not granted and he has filed notice of appeal.
-    On 16 November President Samia met party leaders to propose a reconciliation and mediation
-    commission to prepare constitutional changes, but Lissu's Chadema stayed away. A year after the
-    October 2025 election killings no one has been held to account. Vice President Emmanuel Nchimbi
-    resigned in August after reportedly disagreeing with Samia over the crackdown and was replaced by
-    Deogratius Ndejembi.
-  update_date: 2026-11-21
   sources_extra:
+    - {label: "African Digest: Tanzania's reconciliation process faces disagreements", url: "https://africandigest.com/article/tanzania-s-reconciliation-process-faces-disagreements"}
+    - {label: "Rio Times: Tanzania swears in three election officials", url: "https://www.riotimesonline.com/tanzania-samia-swears-in-electoral-commissioners"}
     - {label: "The Citizen: Samia proposes reconciliation commission to steer constitutional reform talks", url: "https://www.thecitizen.co.tz/tanzania/news/national/samia-proposes-reconciliation-commission-to-steer-constitutional-reform-talks-5672984"}
     - {label: "The Chanzo: Samia opens reconciliation talks, but CHADEMA stays away", url: "https://thechanzo.com/2026/11/17/samia-opens-reconciliation-talks-but-chadema-stays-away"}
     - {label: "The Chanzo: Ndejembi sworn in as Tanzania's new vice president", url: "https://thechanzo.com/2026/08/29/ndejembi-sworn-in-as-tanzanias-new-vice-president/"}
     - {label: "Africanews: Tanzania's political crisis deepens after VP resignation", url: "https://www.africanews.com/amp/2026/08/27/tanzanias-political-crisis-deepens-after-vp-resignation/"}
     - {label: "Courthouse News (AFP): A year on, Tanzanians mourn election massacres", url: "https://www.courthousenews.com/a-year-on-tanzanians-mourn-election-massacres-in-state-of-terror/"}
+  update: "Talks to heal the wounds of the 2025 election are stuck before they start. President Samia Suluhu Hassan has offered a commission on reconciliation and constitutional change. The main opposition party, Chadema, wants its leader Tundu Lissu freed first; he was cleared of treason in November but jailed for four years for incitement. The ruling party refuses a foreign mediator. On 23 December Samia swore in three new members of the electoral commission, which her opponents do not trust. Hundreds were reported killed in protests after that vote, and no one has been held to account."
+  update_date: "2026-12-24"
+
 TGO:
   pop: 9.7
   religion: Christian about 45%, Muslim about 20%, traditional faiths

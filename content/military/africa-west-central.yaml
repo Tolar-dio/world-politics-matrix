@@ -870,8 +870,16 @@ conflicts:
 
     Why it matters: religious framing of the killings drove the US to designate Nigeria a ''country of particular concern'' in late 2025 and fed the Christmas strikes debate, while ACLED and other monitors find that both Christians and Muslims are victims and that most jihadist victims in the northeast are Muslim.'
   year: 'Attacks continued through the window: at least 12 killed at a Plateau mining site (16 Dec 2025); about 20 killed in an ambush on security forces at Kanam, Plateau (13 Mar 2026); 30 killed in Jos North on 29 Mar (ACLED cites 33 in a Palm Sunday Jos attack); at least 20 killed over several hours in Kwatas ward, Bokkos (9 Apr) with no security response; 20 at Kawel, Bokkos (21 Jun); and attacks around Otukpo in Benue (13 and 28 Jul, 8 and 14 killed) and Naridon, Kauru, Kaduna (27 Jul, 30 killed). April 2026 recorded the most political violence incidents in Plateau since ACLED coverage began in 1997, almost 60% of them attacks on civilians. Nine people were charged in Feb 2026 for a 2025 massacre that killed 150.'
-  updated: "2026-12-07"
-  situation: "As of 7 December 2026 violence remains endemic in Plateau's Bokkos, Bassa, Mangu, Barkin Ladi and Jos areas, Benue's Otukpo and Guma areas and southern Kaduna, with state-backed militias growing and federal forces stretched. No overarching peace process exists. From the night of 3 December into 5 December gunmen attacked villages in the Gashish and Ropp districts of Barkin Ladi and parts of Riyom, Bassa and Bokkos. The Berom Youth Moulders Association put the dead at 62 on 5 December, then said on 6 December that 98 victims had been buried in a mass grave, 11 people were missing and more than 2,000 homes destroyed; police confirmed only five deaths. Berom groups blame armed Fulani herders, while the Plateau chairman of Miyetti Allah called it a communal clash and said more than 10 Fulani were killed. Governor Caleb Mutfwang suspended political activity, banned motorcycles after 5pm and stopped jerrycan fuel sales, and President Tinubu ordered extra troops and police and the arrest of the attackers (Punch, Leadership, New Telegraph)."
+  updated: "2026-12-24"
+  situation: |
+    Reinforcements have not stopped the killing in Plateau. At least 14 people have died there since the army and police announced more forces for Barkin Ladi on 7 December, Daily Trust reports. Six of them were killed as they slept in a night raid on Fan district on 21 December.
+
+    The troops were sent after the worst attack in months. Between 3 and 5 December armed men hit eight villages around Barkin Ladi. The local council's president counted 80 dead, a Berom community group 98, and police at first confirmed five. Berom leaders blame Fulani gunmen; the Fulani herders' association calls it a communal clash with dead on both sides. France 24 says the attackers have not been identified.
+
+    There is no peace process, and the dry season, when herds move south and clashes rise, runs until April. It overlaps with a presidential election on 16 January.
+  # Superseded state-of-play text, newest first. Shown collapsed on the page.
+  log:
+    - text: "As of 7 December 2026 violence remains endemic in Plateau's Bokkos, Bassa, Mangu, Barkin Ladi and Jos areas, Benue's Otukpo and Guma areas and southern Kaduna, with state-backed militias growing and federal forces stretched. No overarching peace process exists. From the night of 3 December into 5 December gunmen attacked villages in the Gashish and Ropp districts of Barkin Ladi and parts of Riyom, Bassa and Bokkos. The Berom Youth Moulders Association put the dead at 62 on 5 December, then said on 6 December that 98 victims had been buried in a mass grave, 11 people were missing and more than 2,000 homes destroyed; police confirmed only five deaths. Berom groups blame armed Fulani herders, while the Plateau chairman of Miyetti Allah called it a communal clash and said more than 10 Fulani were killed. Governor Caleb Mutfwang suspended political activity, banned motorcycles after 5pm and stopped jerrycan fuel sales, and President Tinubu ordered extra troops and police and the arrest of the attackers (Punch, Leadership, New Telegraph)."
   technical:
   - 'Attack pattern: night raids by armed groups on motorcycles on isolated villages, lasting hours, often without security response (ACLED on Kwatas, Bokkos, 9 Apr 2026).'
   - Attacks on civilians made up almost 60% of violent incidents in Plateau in April 2026 (ACLED).
@@ -913,14 +921,18 @@ conflicts:
     event: At least 30 killed at Naridon, Kauru, Kaduna.
   - date: '2026-12-04'
     event: "Coordinated attacks on villages in Barkin Ladi and Riyom, Plateau, run into 5 December; Berom community leaders say 98 were buried in a mass grave, police confirm five deaths, and Tinubu orders reinforcements (Punch, Leadership, New Telegraph)."
-  outlook: Watch the dry-season migration period (roughly November to April), when clashes typically rise, the growth of state militias, and how US religious-freedom pressure shapes Abuja's response.
+  - {date: "2026-12-21", event: "Six people are killed in a night raid on Fan district, Barkin Ladi, two weeks after reinforcements were announced."}
+  outlook: "Watch the weeks around the 16 January election, whether troops stay in Barkin Ladi after it, and the rest of the dry season to April, when clashes usually peak."
   sources:
+  - {label: "France 24: Violence in Nigeria's Plateau state (24 Dec 2026)", url: "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised"}
+  - {label: "Timilegit (citing Daily Trust): 14 killed in Plateau since more troops were deployed", url: "https://timilegit.com/politics/plateau-attacks-14-killed-since-troops-deployed-fan-district-barkin-ladi-mangu"}
   - {label: "Punch: Plateau killings, Tinubu orders military offensive, arrest of perpetrators (7 Dec 2026)", url: "https://punchng.com/plateau-killings-tinubu-orders-military-offensive-arrest-of-perpetrators"}
   - {label: "Leadership via allAfrica: How gunmen killed scores in 2-day Plateau attacks (6 Dec 2026)", url: "https://allafrica.com/stories/202612070040.html"}
   - {label: "New Telegraph: Plateau attacks, death toll rises to 98 (6 Dec 2026)", url: "https://newtelegraphng.com/plateau-attacks-death-toll-rises-to-98-nine-members-of-one-family-killed/"}
   - *id017
   - *id014
   - *id015
+
 - id: lake-chad-basin-cameroon-chad
   updated: "2026-12-24"
   name: Lake Chad Basin insurgency outside Nigeria (Cameroon Far North, Chad Lac, Niger Diffa)

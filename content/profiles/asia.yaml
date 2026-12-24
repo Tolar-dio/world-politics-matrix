@@ -219,13 +219,12 @@ KAZ:
     Kazakhstan is the world's largest landlocked country, and nomadic culture, horses, yurts and eagle hunting, is central to national identity. Kazakh is the state language, but Russian is widely spoken, especially in cities. Astana's futuristic skyline was built from scratch as a new capital in 1997. Nauryz, the spring new year, is the biggest holiday.
   society: >-
     Oil, gas and uranium have made Kazakhstan Central Asia's richest country; it is the world's biggest uranium producer. Deadly unrest in January 2022 ended Nursultan Nazarbayev's behind-the-scenes rule. The country balances between Russia, China and the West and has become a key route for trade bypassing Russia.
-  update: >-
-    The new constitution is now in force: the single-chamber Kurultai elected under it confirmed Erlan
-    Karin as vice president on 31 August 2026 and reappointed Olzhas Bektenov as prime minister.
-  update_date: 2026-10-31
   sources_extra:
+    - {label: "Euronews: Kazakhstan pledges reliable energy supplies to G20 countries", url: "https://www.euronews.com/2026/12/17/kazakhstan-pledges-reliable-energy-supplies-to-g20-countries"}
     - {label: "Times of Central Asia: Kazakhstan vice president and prime minister approved", url: "https://timesca.com/kazakhstan-vice-president-prime-minister-approved/"}
     - {label: "Euronews: Kazakhstan enters a new political era after historic parliamentary reform", url: "https://www.euronews.com/2026/09/01/kazakhstan-enters-a-new-political-era-after-historic-parliamentary-reform"}
+  update: "President Kassym-Jomart Tokayev is selling Kazakhstan as the energy supplier that is not in a war zone. At the G20 in Miami in mid-December he said the country provides about 13 percent of the EU's oil imports and nearly 40 percent of the world's uranium. He also signed up to the Trump-backed transport corridor through Armenia, which would give Kazakh goods a route to Europe that avoids Russia. At home, the single-chamber parliament created by this year's new constitution confirmed Erlan Karin as vice president in August."
+  update_date: "2026-12-24"
 
 KGZ:
   pop: 7.3
@@ -496,6 +495,10 @@ SGP:
     Singapore's Chinese, Malay, Indian and Eurasian communities live together under policies that mix public housing blocks by ethnicity. Hawker centres, where cheap stalls sell chicken rice and laksa, are on UNESCO's heritage list. Singlish, a creole of English, Malay, Hokkien and Tamil, is a beloved if officially discouraged badge of identity.
   society: >-
     Singapore is one of the world's richest places per head and a major port, refining and finance centre. More than 80 percent of residents live in government-built flats. The People's Action Party has ruled since 1959. Laws on public order and speech are strict, and the death penalty is used for drug trafficking.
+  update: "Singapore's next shock could come from Washington rather than the Gulf. In November the US trade office proposed a tariff of up to 20 percent on its exports, arguing that its factories have too much capacity. Prime Minister Lawrence Wong said on 17 December, after the G20 summit in Miami, that the US is open to relief if Singapore takes 'certain measures', which he did not spell out. Talks on tariffs and chips will go on in the coming weeks."
+  update_date: "2026-12-24"
+  sources_extra:
+    - {label: "The Business Times: US open to tariff relief for Singapore, PM Wong says", url: "https://www.businesstimes.com.sg/international/us-open-tariff-relief-singapore-if-it-puts-place-certain-measures-pm-wong"}
 
 KOR:
   pop: 51.7
@@ -553,12 +556,14 @@ TWN:
     Taiwan's culture blends Hoklo, Hakka, mainland Chinese and Indigenous Austronesian heritage. Night markets, bubble tea and temple festivals like the Mazu pilgrimage draw huge crowds. Taiwan was the first place in Asia to legalise same-sex marriage, in 2019. A distinct Taiwanese identity has grown, especially among the young.
   society: >-
     Taiwan makes most of the world's most advanced chips, led by TSMC, which has made it central to the global economy and to US-China rivalry. It went from martial law to full democracy in the 1990s. Beijing claims the island and stages large military drills around it. Conscription was extended to a year in 2024.
-  update: >-
-    In local elections on 28 November the opposition Kuomintang won 11 of the 22 city and county posts, down from 14 in 2022, and President Lai Ching-te's Democratic Progressive Party doubled its tally to 10, flipping Taichung, Changhua, Chiayi City, Hsinchu County, Yilan and Yunlin while losing Penghu; an independent backed by the KMT and the Taiwan People's Party kept Hsinchu City. Taipei mayor Chiang Wan-an won a second term with about 53.7 percent, and the KMT held New Taipei and Taoyuan, so the six big cities split three each. A KMT-proposed referendum to abandon the 'nuclear-free homeland' policy passed with more than 7 million votes in favour, well above the roughly 5 million needed. The results reset the field for the presidential and legislative elections due in early 2028.
-  update_date: "2026-11-29"
   sources_extra:
+    - {label: "IntelliNews: South Korea, Taiwan parliaments turn their majorities on judges and cabinet", url: "https://www.intellinews.com/south-korea-taiwan-parliaments-turn-their-majorities-on-judges-and-cabinet"}
+    - {label: "Focus Taiwan: Cash handout moves closer to reality", url: "https://focustaiwan.tw/politics/202612180014"}
+    - {label: "Taipei Times: China has no rights over waters east of Taiwan", url: "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870062"}
     - {label: "Focus Taiwan (CNA): DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei", url: "https://focustaiwan.tw/politics/202611290003"}
     - {label: "Focus Taiwan (CNA): Nuclear power referendum passes", url: "https://focustaiwan.tw/politics/202611280030"}
+  update: "Taiwan is arguing with itself while China tests its coast guard. The opposition-run legislature has not passed the 2027 budget, which would lift defence spending above a trillion Taiwan dollars for the first time, though on 18 December it released money for a cash payment to every citizen. The premier is refusing to sign 11 opposition bills, and seven of the 15 seats on the Constitutional Court are empty, so nobody can settle the dispute. On 23 December Chinese patrol ships began a second 'law enforcement operation' east of the island. In November's local elections President Lai Ching-te's party doubled its city and county posts to 10."
+  update_date: "2026-12-24"
 
 TJK:
   pop: 10.8
@@ -678,15 +683,14 @@ VNM:
   holders: >-
     To Lam, Communist Party general secretary since 2024 and state president since 7 April 2026;
     Prime Minister Le Minh Hung, elected by the National Assembly on 7 April 2026.
-  update: >-
-    Le Minh Hung, a Politburo member and former central bank governor who headed the party Central
-    Committee's Organisation Commission, has been prime minister since the National Assembly elected him on 7 April
-    2026, the same day it made To Lam state president.
-  update_date: "2026-12-02"
   sources_extra:
+    - {label: "UCA News: Vietnam's president meets with Catholic bishops", url: "https://www.ucanews.com/news/vietnam-prez-meets-with-catholic-bishops-hints-at-closer-church-state-ties/116869"}
+    - {label: "Vatican News: Strengthening contacts for a possible papal visit", url: "https://www.vaticannews.va/en/vatican-city/news/2026-12/viet-nam-holy-see-relations-papal-visit-diplomacy-working-group.html"}
     - {label: "VOV: Politburo member Le Minh Hung elected as new Prime Minister for 2026-2031 term", url: "https://english.vov.vn/en/politics/domestic/politburo-member-le-minh-hung-elected-as-new-prime-minister-for-2026-2031-term-post1281963.vov"}
     - {label: "Jakarta Post: Vietnam's top leader To Lam expands power, new PM elected", url: "https://www.thejakartapost.com/world/2026/04/07/vietnams-top-leader-to-lam-expands-power-new-pm-elected.html"}
   culture: >-
     Vietnam's culture draws on Confucian, Buddhist and Taoist traditions, and Tet, the lunar new year, is the year's great family festival. Pho, banh mi and street coffee culture are national treasures. Ancestor worship is practised in most homes. Water puppetry, performed on ponds in the Red River delta, is a centuries-old art.
   society: >-
     Vietnam has been one of the world's fastest-growing economies, with Samsung, Apple suppliers and others moving factories there from China. The Communist Party tolerates no opposition. A sweeping "blazing furnace" anti-corruption campaign has brought down top leaders, and in 2025 the government merged provinces and cut tens of thousands of state jobs.
+  update: "To Lam, who holds both the party leadership and the presidency, is reaching out to an institution the Communist Party long distrusted. On 22 December he met Vietnam's Catholic bishops, their first direct meeting with him, and said Pope Leo XIV had been invited and wants to come. The two sides have been working toward a papal visit, which would be the first. Le Minh Hung, a former central bank governor, has been prime minister since April."
+  update_date: "2026-12-24"

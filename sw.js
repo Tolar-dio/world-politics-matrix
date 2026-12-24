@@ -2,7 +2,7 @@
    copy seen is used when there isn't (or when the network takes too long). Libraries never change
    under the same name, so those come from the cache. */
 const CACHE = 'wpm-1';
-const CORE = ['./', 'news.html', 'data/index.json', 'data/world.topo.json', 'data/military.json', 'data/news.json', 'data/threads.json', 'data/tours.json'];
+const CORE = ['./', 'news.html', 'data/index.json', 'data/world.topo.json', 'data/military.json', 'data/news.json', 'data/threads.json', 'data/tours.json', 'data/outlook.json'];
 
 self.addEventListener('install', (ev) => {
   ev.waitUntil(caches.open(CACHE).then((c) => Promise.allSettled(CORE.map((u) => c.add(u)))).then(() => self.skipWaiting()));

@@ -92,6 +92,7 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
 
     # Storylines.
     build_tours(content, data, ids)
+    build_outlook(content, data, ids, per_country, md, paras, pretty_date)
     build_threads(content, data, ids, per_country, md, pretty_date)
 
     # Forecasts.
@@ -362,6 +363,81 @@ def build_tours(content: Path, data: Path, ids: set[str]) -> None:
                           **({"alt": float(s["altitude"])} if s.get("altitude") else {}), "open": link})
         out.append({"id": str(t["id"]), "title": str(t["title"]), "dek": str(t.get("dek") or ""), "stops": stops})
     (data / "tours.json").write_text(json.dumps({"tours": out}, ensure_ascii=False, separators=(",", ":")))
+
+
+def _links(content: Path, data: Path, ids: set[str]):
+    """A checker for in-site links such as #KEN, #c/taiwan-strait, #t/hormuz-shock and #n/<story>."""
+    news_path = data / "news-full.json"
+    news_ids = {n["id"] for n in json.loads(news_path.read_text())["items"]} if news_path.exists() else set()
+    threads = {t["id"] for t in (_load_yaml(content / "threads.yaml") or {}).get("threads") or []}
+    conflicts = {c["id"] for c in json.loads((data / "military.json").read_text())["conflicts"]}
+
+    def ok(link: str) -> bool:
+        kind, _, ref = link.lstrip("#").partition("/")
+        return (not link or link in ("#conflicts", "#forecasts", "#threads") or (not ref and kind in ids) or (kind == "c" and ref in conflicts)
+                or (kind == "t" and ref in threads) or (kind == "n" and ref in news_ids))
+    return ok, conflicts, threads
+
+
+def build_outlook(content: Path, data: Path, ids: set[str], per_country: dict, md, paras, pretty_date) -> None:
+    """The year ahead: open questions, how they connect, the ways they could go and the signs to watch for."""
+    doc = _load_yaml(content / "outlook.yaml")
+    if not doc:
+        return
+    year = str(doc["year"])
+    link_ok, conflicts, threads = _links(content, data, ids)
+    fc = {f["id"] for f in (_load_yaml(content / "forecasts.yaml") or {}).get("forecasts") or []}
+    known = {q["id"] for q in doc["questions"]}
+
+    def link(value, where):
+        value = str(value or "")
+        if not (link_ok(value) or (value.startswith(f"#{year}/") and value.split("/")[1] in known)):
+            raise BuildError(f"{where}: `open: {value}` points nowhere")
+        return value
+
+    def codes(lst, where):
+        bad = [c for c in lst or [] if c not in ids]
+        if bad:
+            raise BuildError(f"{where}: unknown countries {bad}")
+        return list(lst or [])
+
+    out = []
+    for q in doc["questions"]:
+        where = f"outlook.yaml: {q.get('id')}"
+        for k in ("id", "title", "short", "countries", "read", "chain", "paths", "dispute"):
+            if not q.get(k):
+                raise BuildError(f"{where}: needs {k}")
+        if q.get("thread") and q["thread"] not in threads:
+            raise BuildError(f"{where}: unknown thread {q['thread']}")
+        for c in q.get("conflicts") or []:
+            if c not in conflicts:
+                raise BuildError(f"{where}: unknown conflict {c}")
+        for f in q.get("forecasts") or []:
+            if f not in fc:
+                raise BuildError(f"{where}: unknown forecast {f}")
+        paths = []
+        for p in q["paths"]:
+            signs = []
+            for s in p.get("signs") or []:
+                seen = str(s["seen"]) if s.get("seen") else None
+                signs.append({"text": str(s["text"]), "open": link(s.get("open"), where),
+                              **({"seen": seen, "pretty": pretty_date(seen)} if seen else {})})
+            if len(signs) < 2:
+                raise BuildError(f"{where}: path {p.get('name')} needs at least two signs")
+            paths.append({"name": str(p["name"]), "text": str(p["text"]), "gains": codes(p.get("gains"), where),
+                          "loses": codes(p.get("loses"), where), "signs": signs})
+        out.append({"id": q["id"], "title": str(q["title"]), "short": str(q["short"]), "countries": codes(q["countries"], where),
+                    "thread": q.get("thread"), "conflicts": q.get("conflicts") or [], "read": paras(q["read"]),
+                    "chain": [{"text": str(c["text"]), "open": link(c.get("open"), where)} for c in q["chain"]],
+                    "paths": paths, "dispute": str(q["dispute"]), "forecasts": q.get("forecasts") or [],
+                    "sources": _sources(q.get("sources"), where)})
+        for cid in out[-1]["countries"]:
+            if cid in per_country:
+                per_country[cid].setdefault("outlook", []).append(q["id"])
+    (data / "outlook.json").write_text(json.dumps({
+        "year": year, "as_of": str(doc["as_of"]), "pretty": pretty_date(str(doc["as_of"])), "title": str(doc["title"]), "lead": paras(doc["lead"]),
+        "numbers": [{"value": str(n["value"]), "label": str(n["label"]), "note": str(n.get("note") or ""), "source": n["source"]} for n in doc.get("numbers") or []],
+        "questions": out}, ensure_ascii=False, separators=(",", ":")))
 
 
 def _days_ago(news: dict, n: int) -> str:

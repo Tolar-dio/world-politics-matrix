@@ -69,7 +69,7 @@ Before adding an item, search the file for the same event. If yesterday's item s
 
 Most items are matched to storylines automatically (by conflict, or by country and keyword). Set `thread:` only when the automatic match would miss it.
 
-Add anything scheduled in the next few weeks to `upcoming:` (date, countries, event). First check it isn't there already; the build refuses two entries for the same event. When a date moves, change the entry. Delete entries once they have passed or been overtaken.
+Add anything scheduled in the next few weeks, and any national election or fixed deadline this year, to `upcoming:` (date, countries, event). First check it isn't there already; the build refuses two entries for the same event. When a date moves, change the entry. Delete entries once they have passed or been overtaken.
 
 Keep `news:` to the last 365 days. Move older items into `content/news-archive/<year>.yaml`, which the site doesn't load.
 
@@ -147,6 +147,18 @@ The big threads that tie countries together. For each storyline today's news mov
 - Add `countries:`, `links:` or `keywords:` when the story spreads.
 
 Start a new storyline only for something that will run for months and spans several countries.
+
+### The year ahead (`content/outlook.yaml`)
+
+Nine open questions the year turns on, each with a chain of causes, two or three ways it could go, and signs to watch for. It is the site's analysis, so keep its rules strictly:
+
+- Every run, read the `signs:` that aren't seen yet. When one has clearly happened, add `seen: "YYYY-MM-DD"` and `open:` a page that shows it. Seen means reported by a wire service or two independent outlets, not likely or claimed. If a sign turns out not to have happened, remove `seen`.
+- Never put a probability on a path. Odds come only from `forecasts:`.
+- Every sentence in `read:` and `chain:` must still be true. When the news changes one, rewrite it, and set `as_of:` at the top.
+- When a question is settled, rewrite its `read:` to say how it ended and replace it with a new one within the month. Keep between seven and nine. When a path becomes impossible, replace the path.
+- On the first run of each quarter, reread the whole file, refresh the four `numbers:`, and check that no path's signs are all seen while the text still calls it a possibility.
+
+The calendar on the same page comes from `upcoming:` in `content/news.yaml`. Keep every national election and fixed deadline of the year in it, not only the next few weeks.
 
 ### Forecasts (`content/forecasts.yaml`)
 

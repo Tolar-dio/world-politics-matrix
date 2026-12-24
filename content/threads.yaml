@@ -104,9 +104,7 @@ threads:
       Pakistan and Turkey, Egyptian promises of support and British jets. These deals tie Pakistan's army and
       Turkey's arms industry to Gulf wars, and they could outlast this crisis.
     watch: >-
-      Whether Saudi Arabia confirms damage from the Houthi strikes claimed on Riyadh and Jeddah
-      port, whether the Houthi offensive through Lahj reaches Aden, and whether Pakistan or Egypt
-      send forces.
+      Whether Taiz falls and the Houthis turn toward Aden, whether Oman's messages produce a pause, and whether Pakistan sends the troops it agreed to in November.
     links:
       - {from: YEM, to: SAU, label: "Houthi missiles and drones on Saudi cities; Saudi air strikes on Yemen"}
       - {from: SAU, to: PAK, label: "Mecca defence pact"}
@@ -198,8 +196,7 @@ threads:
     why: >-
       The Rwandan-backed M23 already holds Goma and Bukavu. In October former president Joseph Kabila launched a
       coalition with it, aimed at toppling President Tshisekedi, turning a regional war into a fight for Kinshasa
-      itself. US-brokered peace deals between Congo and Rwanda have not stopped the fighting, and an Ebola outbreak
-      has passed 5,000 deaths in the same eastern provinces.
+      itself. US-brokered peace deals between Congo and Rwanda have not stopped the fighting, and an Ebola outbreak has passed 6,800 deaths in the same eastern provinces.
     watch: >-
       Whether the rebels reach Uvira, whether a humanitarian truce is agreed so health workers can fight Ebola, and whether pressure on Rwanda to withdraw its troops comes to anything.
     links:
@@ -260,7 +257,7 @@ threads:
       war next door and anger at entrenched elites, which also drive the protests in France, Germany, Spain and
       Albania.
     watch: >-
-      Whether Vox joins Feijóo's government in Spain, who can form a new government in Belgium, Serbia's new government, Fico's survival, and Poland's court crisis.
+      Feijóo's investiture vote in Spain, expected in the week of 11 January, and whether Vox takes cabinet posts; who can form a government in Belgium; Serbia's presidential election on 27 December; and the French presidential election on 18 April.
     links:
       - {from: HUN, to: UKR, label: "Magyar's Hungary lifts its block on Ukraine's EU talks"}
       - {from: SRB, to: HUN, label: "Two strongmen voted out in one year"}
@@ -284,9 +281,7 @@ threads:
     dek: "Gadi Eisenkot is prime minister at the head of a minority government, ending Netanyahu's time in office, as Gaza's ceasefire frays."
     status: shifting
     why: >-
-      Israel's 27 October election left Netanyahu's bloc short of a majority, and President Herzog gave the mandate to
-      former army chief Gadi Eisenkot. Whoever governs inherits a fragile Gaza ceasefire with more than 1,500 killed
-      since it began, Israeli troops deep in south Lebanon, a possible new strike on Iran, and Trump's statement that
+      Israel's 27 October election left Netanyahu's bloc short of a majority, and former army chief Gadi Eisenkot took office on 10 December at the head of a minority government. He inherits a Gaza ceasefire under which more than 1,800 people have been killed, record settler violence in the West Bank, Israeli troops deep in south Lebanon, a possible new strike on Iran, and Trump's statement that
       US military aid will end this year.
     watch: >-
       Whether Eisenkot's minority government holds together on Ra'am's support and United Torah Judaism's draft
@@ -322,8 +317,7 @@ threads:
     why: >-
       The 3 November midterms gave Democrats the House and the Senate, and Vice President Vance blamed the Iran war.
       From January, Congress can block funding and investigate. Trump, now questioning results he first accepted, is
-      leaning on foreign policy where he acts alone: Iran, Ukraine talks, a summit with Xi and Putin, threats against
-      Cuba and a permanent base in Poland.
+      leaning on foreign policy where he acts alone: Iran, Ukraine talks, summits with Xi and Putin, threats against Cuba and a permanent base in Poland.
     watch: >-
       The new Democratic Congress, which sits from January; a decision on new Iran strikes; how far Washington goes on Cuba; and whether the holiday truces in Ukraine become something longer.
     links:
@@ -351,10 +345,10 @@ threads:
     why: >-
       Chinese coast guard and naval ships push into waters claimed by Taiwan and the Philippines almost daily, North
       Korea is testing missiles at twice last year's pace, and Washington is distracted by wars in the Middle East.
-      At the same time Trump and Xi are trading tariff pauses and planning a summit, so pressure and dealmaking run
+      At the same time Trump and Xi have met twice since November and extended their trade truce, so pressure and dealmaking run
       side by side.
     watch: >-
-      Any large Chinese drill around Taiwan, incidents at Scarborough and Second Thomas shoals, and the Shenzhen summit.
+      Whether coast guard patrols east of Taiwan turn into inspections of merchant ships, incidents at Scarborough and Second Thomas shoals, and the trade truce with Washington, which runs out on 10 July.
     links:
       - {from: CHN, to: TWN, label: "Coast guard and navy pressure, including near Pratas"}
       - {from: CHN, to: PHL, label: "Clashes at Scarborough and Second Thomas shoals"}

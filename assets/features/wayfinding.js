@@ -97,9 +97,9 @@
 
   /* ---------- jump links in a profile ---------- */
   // Sections come from several scripts; this puts them in reading order, then groups them.
-  const ORDER = ['Where things stand', 'In the news', 'Armed conflicts', 'Part of these storylines', 'What the markets expect', 'How power works',
+  const ORDER = ['Where things stand', 'In the news', 'The year ahead', 'Armed conflicts', 'Part of these storylines', 'What the markets expect', 'How power works',
     'In its own voice', 'Everyday life', 'Culture', 'Society', 'How it got here', 'By the numbers', 'Connections', 'Sources'];
-  const JUMPS = [['Now', 'Where things stand'], ['News', 'In the news'], ['Power', 'How power works'], ['Life', 'Everyday life'], ['Past', 'How it got here'], ['Numbers', 'By the numbers'], ['Ties', 'Connections'], ['Sources', 'Sources']];
+  const JUMPS = [['Now', 'Where things stand'], ['News', 'In the news'], ['Ahead', 'The year ahead'], ['Power', 'How power works'], ['Life', 'Everyday life'], ['Past', 'How it got here'], ['Numbers', 'By the numbers'], ['Ties', 'Connections'], ['Sources', 'Sources']];
   let spy = [];
 
   W.ext.afterProfile.push(() => {

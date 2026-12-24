@@ -111,7 +111,7 @@
     if (tour.id !== 'today') {
       return `<p class="tour-date">The end</p><h2 class="profile-name tour-title" id="profile-name" tabindex="-1">And then what?</h2>
         <p class="tour-text">Nobody knows how these stories go from here, but people do put odds on them. See what the markets expect, and make your own calls.</p>
-        <p class="tour-end"><a class="btn" href="#forecasts">Forecasts for the year ahead</a><a class="btn" href="#threads">Follow the storylines</a></p>`;
+        <p class="tour-end"><a class="btn solid" href="#2027">What 2027 turns on</a><a class="btn" href="#forecasts">Forecasts for the year ahead</a><a class="btn" href="#threads">Follow the storylines</a></p>`;
     }
     const up = W.news.upcoming.filter((u) => u.date >= new Date().toISOString().slice(0, 10)).slice(0, 3);
     return `<p class="tour-date">That's the briefing</p><h2 class="profile-name tour-title" id="profile-name" tabindex="-1">What to watch next</h2>
