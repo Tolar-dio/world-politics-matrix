@@ -52,7 +52,7 @@
   function goodNews(id) {
     const items = (W.news.items || []).filter((n) => n.good && (n.countries || []).includes(id)).sort((a, b) => b.date.localeCompare(a.date));
     if (!items.length) return '';
-    return `<h3 class="num-h">Good news</h3><ul class="news-mini">${items.slice(0, 2).map((n) => `<li><span class="news-date">${esc(W.fmtDate(n.date).replace(/ \d{4}$/, ''))}</span><a href="news.html#${esc(n.id)}">${esc(n.headline)}</a></li>`).join('')}</ul>`;
+    return `<h3 class="num-h">Good news</h3><ul class="news-mini">${items.slice(0, 2).map((n) => `<li><span class="news-date">${esc(W.fmtDate(n.date).replace(/ \d{4}$/, ''))}</span><a href="#n/${esc(n.id)}">${esc(n.headline)}</a></li>`).join('')}</ul>`;
   }
 
   const list = (title, arr) => (arr && arr.length ? `<h3 class="num-h">${title}</h3><ul class="ppl-list">${arr.map((x) => `<li>${x}</li>`).join('')}</ul>` : '');

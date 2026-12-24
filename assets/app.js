@@ -30,7 +30,7 @@
       none: ['Not classified yet', '#E4DED0'],
     },
     story: {
-      title: 'What defined 2026',
+      title: 'What is driving each country',
       key: (e) => e.story,
       items: [
         ['war', 'War or armed conflict', '#B9473C'],
@@ -45,17 +45,27 @@
       title: 'How long the leader has held power',
       key: (e) => e.tenure,
       items: [
-        ['new', 'Took power in 2026', '#F2E3B6'],
-        ['y1-3', 'Took power 2023 to 2025', '#E7BE72'],
-        ['y4-10', 'Took power 2016 to 2022', '#D28C4B'],
-        ['y11-20', 'Took power 2006 to 2015', '#A5533A'],
-        ['y20plus', 'Took power before 2006', '#6B2D38'],
+        ['new', '', '#F2E3B6'],
+        ['y1-3', '', '#E7BE72'],
+        ['y4-10', '', '#D28C4B'],
+        ['y11-20', '', '#A5533A'],
+        ['y20plus', '', '#6B2D38'],
         ['collective', 'Collective leadership', '#AEB7BC'],
       ],
       none: ['Not recorded', '#E4DED0'],
     },
   };
-  const YEAR = 2026;
+  // The year comes from the data build, and the steps in the tenure key count back from it
+  // (scripts/build.py uses the same ones), so nothing needs editing on 1 January.
+  let YEAR = new Date().getFullYear();
+  function setYear(y) {
+    YEAR = y;
+    const label = {
+      new: `Took power in ${y - 1} or ${y}`, 'y1-3': `Took power ${y - 4} to ${y - 2}`, 'y4-10': `Took power ${y - 10} to ${y - 5}`,
+      'y11-20': `Took power ${y - 20} to ${y - 11}`, y20plus: `Took power before ${y - 20}`,
+    };
+    for (const item of LENSES.tenure.items) if (label[item[0]]) item[1] = label[item[0]];
+  }
 
   const state = {
     lens: 'system',
@@ -165,7 +175,8 @@
       const z = f.properties;
       const hot = (state.hoverMil && state.hoverMil.type === 'conflict' && state.hoverMil.id === z.conflict)
         || (state.focus && state.focus.type === 'conflict' && state.focus.id === z.conflict);
-      if (hot) return ZONE_EDGE[z.intensity];
+      // In focus: stronger than its neighbours, but the map underneath stays readable.
+      if (hot) return ZONE_FILL[z.intensity].replace(/[\d.]+\)$/, z.strike ? '0.36)' : '0.62)');
       const fc = focusConflict();
       if (fc && z.conflict !== fc) return ZONE_FILL[z.intensity].replace(/[\d.]+\)$/, '0.1)');
       // Strike campaigns cover wide target areas, not front lines: draw them as a light wash.
@@ -305,6 +316,7 @@
     initZoom();
     initMarkerPicking();
 
+    world.controls().addEventListener('change', () => emit('camera'));
     sizeGlobe();
     applyTheme();
     const startAlt = mobileMQ.matches ? 3.0 : 2.3;
@@ -546,61 +558,80 @@
     try { localStorage.setItem('wpm-lens', name); } catch (_) { /* storage unavailable */ }
   }
 
-  /* ---------- search ---------- */
+  /* ---------- search: countries, leaders, capitals, wars, battles, bases, storylines, news, pages ---------- */
   const input = $('#search');
   const results = $('#search-results');
-  let matches = [], active = -1;
+  let matches = [], active = -1, entries = [];
+  const words = (t) => String(t).split(/[\s\-,.()'’/]+/).map(norm).filter(Boolean);
+
+  // Feature scripts add their own entries: {label, meta, icon, kind, rank, go, aka}. Lower rank wins ties.
+  function addSearch(list) {
+    for (const x of list) entries.push({ rank: 0.5, icon: '', aka: [], ...x, n: norm(x.label), w: words(x.label) });
+  }
+
+  function buildSearch() {
+    addSearch(index.entities.map((e) => ({
+      label: e.name, icon: e.flag, kind: e.kind === 'territory' ? 'Territory' : e.subregion || e.region || 'Country',
+      rank: e.kind === 'territory' ? 0.35 : 0, aka: [...(e.aka || []), norm(e.id), ...(e.id === 'USA' ? ['us', 'america'] : [])], go: () => select(e.id),
+    })));
+    addSearch(index.entities.filter((e) => e.kind === 'country' && e.leader).map((e) => ({
+      label: e.leader, icon: e.flag, kind: `Leads ${e.name}`, rank: 0.4, go: () => select(e.id),
+    })));
+    addSearch(mil.conflicts.map((c) => ({ label: c.name, icon: '⚔️', kind: 'Conflict', rank: 0.45, go: () => openConflict(c.id) })));
+    addSearch(mil.battles.map((b) => ({ label: b.name, icon: '💥', kind: `Battle, ${fmtDate(b.start)}`, rank: 0.8, go: () => openBattle(b.id) })));
+    addSearch(mil.bases.map((b) => ({ label: b.name, icon: '⚓', kind: KIND_LABEL[b.kind] || 'Base', rank: 0.85, go: () => openBase(b.id) })));
+    addSearch(news.items.map((n) => ({ label: n.headline, icon: '📰', kind: fmtDate(n.date), rank: 1.4, news: true, go: () => { location.hash = `#n/${n.id}`; } })));
+  }
 
   function runSearch(q) {
-    const n = norm(q);
+    const n = norm(q), toks = words(q);
     if (!n) return [];
     const scored = [];
-    for (const e of index.entities) {
-      const name = norm(e.name);
-      const words = e.name.toLowerCase().split(/[\s-]+/).map(norm);
-      let score = null;
-      if (name.startsWith(n)) score = 0;
-      else if (words.some((w) => w.startsWith(n))) score = 1;
-      else if ((e.aka || []).some((a) => a.startsWith(n)) || norm(e.id) === n) score = 2;
-      else if (n.length > 2 && name.includes(n)) score = 3;
-      if (score !== null) scored.push([score, e]);
-    }
-    scored.sort((a, b) => a[0] - b[0] || (a[1].kind === 'country' ? -1 : 1) - (b[1].kind === 'country' ? -1 : 1) || a[1].name.localeCompare(b[1].name));
-    return scored.slice(0, 8).map(([, e]) => e);
+    entries.forEach((x, i) => {
+      if (x.news && n.length < 3) return;
+      let s = null;
+      if (x.aka.includes(n)) s = 0;
+      else if (x.n.startsWith(n)) s = 0;
+      else if (toks.every((t) => x.w.some((w) => w.startsWith(t)))) s = 1;
+      else if (x.aka.some((a) => (n.length > 2 ? a.startsWith(n) : a === n))) s = 1.2;
+      else if (n.length > 3 && !x.news && x.n.includes(n)) s = 2;
+      if (s !== null) scored.push([s + x.rank, i, x]);
+    });
+    scored.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    let newsLeft = 4;
+    return scored.map((x) => x[2]).filter((x) => !x.news || newsLeft-- > 0).slice(0, 10);
   }
 
   function renderResults() {
-    if (!input.value.trim()) { results.hidden = true; input.setAttribute('aria-expanded', 'false'); return; }
-    if (!matches.length) {
-      results.innerHTML = `<li class="empty" role="option" aria-disabled="true">No country matches “${esc(input.value.trim())}”</li>`;
-    } else {
-      results.innerHTML = matches.map((e, i) => {
-        const meta = e.kind === 'territory' ? 'Territory' : esc(e.subregion || e.region || '');
-        return `<li role="option" id="opt-${e.id}" data-id="${e.id}" aria-selected="${i === active}"><span class="flag">${esc(e.flag)}</span><span>${esc(e.name)}</span><span class="meta">${meta}</span></li>`;
-      }).join('');
-    }
+    if (!input.value.trim()) { closeResults(); return; }
+    results.innerHTML = matches.length ? matches.map((x, i) => `
+      <li role="option" id="opt-${i}" data-i="${i}" aria-selected="${i === active}"><span class="flag" aria-hidden="true">${esc(x.icon)}</span><span class="res-label">${esc(x.label)}</span><span class="meta">${esc(x.kind)}</span></li>`).join('')
+      : `<li class="empty" role="option" aria-disabled="true">Nothing matches “${esc(input.value.trim())}”. Try a country, a leader, a war or a word from a headline.</li>`;
     results.hidden = false;
     input.setAttribute('aria-expanded', 'true');
-    input.setAttribute('aria-activedescendant', active >= 0 && matches[active] ? `opt-${matches[active].id}` : '');
+    input.setAttribute('aria-activedescendant', active >= 0 && matches[active] ? `opt-${active}` : '');
   }
 
   function closeResults() { results.hidden = true; input.setAttribute('aria-expanded', 'false'); active = -1; }
 
   function initSearch() {
+    buildSearch();
+    const openBar = (on) => { document.body.classList.toggle('searching', on); $('#search-btn').setAttribute('aria-expanded', String(on)); };
+    $('#search-btn').addEventListener('click', () => { openBar(true); input.focus(); });
     input.addEventListener('input', () => { matches = runSearch(input.value); active = matches.length ? 0 : -1; renderResults(); });
     input.addEventListener('keydown', (ev) => {
       if (ev.key === 'ArrowDown' && matches.length) { active = (active + 1) % matches.length; renderResults(); ev.preventDefault(); }
       else if (ev.key === 'ArrowUp' && matches.length) { active = (active - 1 + matches.length) % matches.length; renderResults(); ev.preventDefault(); }
-      else if (ev.key === 'Enter' && matches[active]) { pick(matches[active].id); ev.preventDefault(); }
+      else if (ev.key === 'Enter' && matches[active]) { pick(matches[active]); ev.preventDefault(); }
       else if (ev.key === 'Escape') { if (input.value) { input.value = ''; closeResults(); } else input.blur(); ev.stopPropagation(); }
     });
-    input.addEventListener('blur', () => setTimeout(closeResults, 150));
+    input.addEventListener('blur', () => setTimeout(() => { closeResults(); openBar(false); }, 150));
     input.addEventListener('focus', () => { if (input.value.trim()) { matches = runSearch(input.value); renderResults(); } });
     results.addEventListener('mousedown', (ev) => {
-      const li = ev.target.closest('li[data-id]');
-      if (li) { ev.preventDefault(); pick(li.dataset.id); }
+      const li = ev.target.closest('li[data-i]');
+      if (li) { ev.preventDefault(); pick(matches[+li.dataset.i]); }
     });
-    function pick(id) { input.value = ''; closeResults(); input.blur(); select(id); }
+    function pick(x) { input.value = ''; closeResults(); input.blur(); x.go(); }
   }
 
   /* ---------- intro panel ---------- */
@@ -609,7 +640,7 @@
   function renderIntro() {
     const c = index.counts;
     const countries = index.entities.filter((e) => e.kind === 'country');
-    $('#intro-count').textContent = `All ${c.countries} countries, from China to Tuvalu, updated ${index.checked}.`;
+    $('#intro-count').textContent = `${c.countries} countries, ${mil.conflicts.length} conflicts, one map. Rebuilt every day.`;
 
     // The year at a glance: storyline counts with the biggest examples
     const byPop = (a, b) => (b.pop || 0) - (a.pop || 0);
@@ -672,10 +703,10 @@
 
   function bucketFor(since) {
     if (since == null) return 'collective';
-    if (since >= 2026) return 'new';
-    if (since >= 2023) return 'y1-3';
-    if (since >= 2016) return 'y4-10';
-    if (since >= 2006) return 'y11-20';
+    if (since >= YEAR - 1) return 'new';
+    if (since >= YEAR - 4) return 'y1-3';
+    if (since >= YEAR - 10) return 'y4-10';
+    if (since >= YEAR - 20) return 'y11-20';
     return 'y20plus';
   }
 
@@ -694,12 +725,12 @@
       holders = `${L.state ? `<p>${esc(L.state)}</p>` : ''}${L.gov && L.gov !== L.state ? `<p>${esc(L.gov)}</p>` : ''}`;
     }
     const yrs = d.since != null ? YEAR - d.since : null;
-    const span = yrs == null ? 'Collective leadership' : yrs < 1 ? 'New in 2026' : yrs === 1 ? `One year in power, since ${d.since}` : `${yrs} years in power, since ${d.since}`;
+    const span = yrs == null ? 'Collective leadership' : yrs < 1 ? `New in ${YEAR}` : yrs === 1 ? `One year in power, since ${d.since}` : `${yrs} years in power, since ${d.since}`;
     const tenure = `<p class="tenure"><span class="swatch" style="background:${tenureLabel(d.since)}"></span>${span}</p>`;
     holders = `<div class="holders">${holders}${tenure}</div>`;
 
     const status = d.depth === 'full'
-      ? `<p class="status">Current to ${esc(d.current_to)}${d.update ? `, updated ${esc(d.update.date)}` : ''}</p>`
+      ? `<p class="status">${d.update ? `Updated ${esc(d.update.date)}` : `Full account up to ${esc(d.current_to)}`}</p>`
       : `<p class="status short">Short profile, checked ${esc(d.current_to)}</p>`;
 
     const update = d.update ? `<div class="update"><p><b>Update, ${esc(d.update.date)}.</b> ${d.update.html}</p></div>` : '';
@@ -730,7 +761,7 @@
         ${fact('Who holds power', holders, true)}
       </dl>
       ${d.tags && d.tags.length ? `<ul class="tags" aria-label="Descriptors">${d.tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
-      ${sec('Where things stand', update + paras(d.situation))}
+      ${sec('Where things stand', update + (d.update && d.depth === 'full' ? `<h3 class="num-h">The story up to ${esc(d.current_to)}</h3>` : '') + paras(d.situation))}
       ${d.conflicts && d.conflicts.length ? sec('Armed conflicts', `<ul class="war-rows">${d.conflicts.map((c) => `<li><button type="button" class="war-row" data-conflict="${c.id}"><span class="swatch" style="background:${WAR_FILL[{ high: 3, medium: 2, low: 1 }[c.intensity]]}"></span><span class="war-name">${esc(c.name)}<small>${esc(INTENSITY_LABEL[c.intensity])}</small></span></button></li>`).join('')}</ul>`) : ''}
       ${d.power ? sec('How power works', `<p class="power">${d.power}</p>`) : ''}
       ${sec('Culture', paras(d.culture))}
@@ -739,7 +770,7 @@
       ${sec('Sources', sources)}`;
 
     $('#profile').querySelectorAll('section a[href^="http"]').forEach((a) => { a.target = '_blank'; a.rel = 'noopener'; });
-    $('#close-btn').addEventListener('click', closeProfile);
+    $('#close-btn').addEventListener('click', () => closeProfile());
     ext.afterProfile.forEach((fn) => { try { fn(d, byId.get(d.id)); } catch (err) { console.error(err); } });
   }
 
@@ -756,7 +787,7 @@
       </div>
       <p class="snapshot">${esc(e.note)}</p>
       ${sov ? `<p class="sov-link"><button class="btn" type="button" id="sov-btn">Open ${esc(sov.name)}</button></p>` : ''}`;
-    $('#close-btn').addEventListener('click', closeProfile);
+    $('#close-btn').addEventListener('click', () => closeProfile());
     const sb = $('#sov-btn');
     if (sb) sb.addEventListener('click', () => select(sov.id));
   }
@@ -849,7 +880,6 @@
     $('#war-controls').hidden = mode !== 'conflict';
     if (mode === 'conflict') {
       renderWarLegend();
-      if (mobileMQ.matches) $('#war-controls details').open = false;
     }
     refreshLayers();
     refreshBrowseDots();
@@ -917,7 +947,7 @@
   function renderNewsList(el, items) {
     if (!el) return;
     el.innerHTML = items.length ? items.map((n) => `
-      <li><span class="news-date">${esc(fmtDate(n.date).replace(/ \d{4}$/, ''))}</span><a href="news.html#${esc(n.id)}">${esc(n.headline)}</a></li>`).join('')
+      <li><span class="news-date">${esc(fmtDate(n.date).replace(/ \d{4}$/, ''))}</span><a href="#n/${esc(n.id)}">${esc(n.headline)}</a></li>`).join('')
       : '<li class="news-empty">No news yet. The daily update fills this in.</li>';
   }
 
@@ -930,16 +960,16 @@
     return d;
   }
 
-  function showPanel(html) {
+  function showPanel(html, sheet) {
     $('#intro').hidden = true;
     $('#war-intro').hidden = true;
     $('#profile').hidden = false;
     $('#profile').innerHTML = html;
     $('#profile').querySelectorAll('a[href^="http"]').forEach((a) => { a.target = '_blank'; a.rel = 'noopener'; });
     const close = $('#close-btn');
-    if (close) close.addEventListener('click', closeProfile);
+    if (close) close.addEventListener('click', () => closeProfile());
     $('#sheet-scroll').scrollTop = 0;
-    setSheet(mobileMQ.matches ? (state.sheet === 'full' ? 'full' : 'open') : 'open');
+    setSheet(mobileMQ.matches ? sheet || (state.sheet === 'full' ? 'full' : 'open') : 'open');
     const heading = $('#profile-name');
     if (heading && !mobileMQ.matches) heading.focus({ preventScroll: true });
     emit('panel');
@@ -952,7 +982,7 @@
     if (world) world.controls().autoRotate = false;
     refreshPolygons();
     const hash = `#${type[0]}/${id}`;
-    if (location.hash !== hash) history.replaceState(null, '', hash);
+    setHash(hash);
     document.title = `${title}, World Politics Matrix`;
   }
 
@@ -1009,7 +1039,7 @@
       return;
     }
     if (!state.focus || state.focus.id !== id) return;
-    const chips = [TYPE_LABEL[d.type] || d.type, INTENSITY_LABEL[d.intensity], STATUS_LABEL[d.status], d.started ? `since ${fmtDate(d.started)}` : '', d.updated ? `updated ${fmtDate(d.updated)}` : '']
+    const chips = [TYPE_LABEL[d.type] || d.type, INTENSITY_LABEL[d.intensity], STATUS_LABEL[d.status], d.started ? `since ${fmtDate(d.started)}` : '', d.checked && d.checked > (d.updated || '') ? `checked ${fmtDate(d.checked)}` : d.updated ? `updated ${fmtDate(d.updated)}` : '']
       .filter(Boolean).map((t) => `<li>${esc(t)}</li>`).join('');
     const sides = d.sides.map((sd) => `
       <div class="side">
@@ -1031,6 +1061,7 @@
       <p class="snapshot">${d.summary}</p>
       <div class="flag-row">${flagsFor(d.countries)}</div>
       ${section('Where it stands', pList(d.situation))}
+      ${d.log && d.log.length ? `<details class="log"><summary>Earlier reporting <span>${d.log.length} note${d.log.length === 1 ? '' : 's'}</span></summary>${pList(d.log)}</details>` : ''}
       ${section('Who is fighting', sides)}
       ${section('The last 12 months', pList(d.year))}
       ${section('Battles and strikes', battles)}
@@ -1090,7 +1121,7 @@
       <dl class="facts">${facts}</dl>
       ${section('Why it matters', b.why ? `<p>${b.why}</p>` : '')}
       ${section('What is there', b.assets ? `<p>${b.assets}</p>` : '')}
-      ${section('In 2026', b.year ? `<p>${b.year}</p>` : '')}
+      ${section('Recent developments', b.year ? `<p>${b.year}</p>` : '')}
       ${section('Sources', sourceList(b.sources))}`);
   }
 
@@ -1106,8 +1137,19 @@
     });
   }
 
+  // Each page you open is a step in the browser's history, so Back returns to the last one.
+  // Steps within a tour or the time machine replace each other instead of piling up.
+  function setHash(hash) {
+    if (location.hash === hash || (!hash && !location.hash)) return;
+    const kind = (x) => (x.match(/^#(tour|today|time)\b/) || [])[1];
+    const replace = kind(hash) && kind(hash) === kind(location.hash);
+    history[replace ? 'replaceState' : 'pushState'](null, '', hash || location.pathname + location.search);
+  }
+
   function routeFromHash() {
     const h = decodeURIComponent(location.hash.slice(1));
+    if (!h) { if (!$('#profile').hidden) closeProfile(); return true; }
+    if (h === 'conflicts' && !$('#profile').hidden) closeProfile({ keepHash: true });
     for (const r of ext.routes) { try { if (r(h)) return true; } catch (err) { console.error(err); } }
     if (h === 'conflicts') { setMode('conflict'); return true; }
     const m = h.match(/^([cbm])\/(.+)$/);
@@ -1133,7 +1175,7 @@
     if (world) world.controls().autoRotate = false;
     refreshPolygons();
     if (fly) flyTo(e);
-    if (location.hash !== `#${id}`) history.replaceState(null, '', `#${id}`);
+    setHash(`#${id}`);
     document.title = `${e.name}, World Politics Matrix`;
 
     $('#intro').hidden = true;
@@ -1158,13 +1200,13 @@
     if (heading && !mobileMQ.matches) heading.focus({ preventScroll: true });
   }
 
-  function closeProfile() {
+  function closeProfile({ keepHash = false } = {}) {
     state.selected = null;
     state.focus = null;
     emit('close');
     refreshPolygons();
     showIntro();
-    history.replaceState(null, '', location.pathname + location.search);
+    if (keepHash !== true) setHash('');
     document.title = 'World Politics Matrix';
     setSheet('peek');
   }
@@ -1299,7 +1341,7 @@
       const dy = ev.clientY - startY;
       startY = null;
       const order = ['peek', 'open', 'full'];
-      let i = order.indexOf(state.sheet);
+      let i = Math.max(0, order.indexOf(state.sheet === 'tour' ? 'open' : state.sheet));
       if (!moved) i = state.sheet === 'full' ? (state.selected ? 1 : 0) : 2;
       else if (dy < -30) i = Math.min(2, i + 1);
       else if (dy > 30) i = Math.max(0, i - 1);
@@ -1319,6 +1361,7 @@
       fetch('data/news.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
     ]);
     index = idx;
+    setYear(idx.year || YEAR);
     if (m) mil = m;
     if (n) news = n;
     conflictById = new Map(mil.conflicts.map((c) => [c.id, c]));
@@ -1338,11 +1381,12 @@
 
     renderIntro();
     renderWarIntro();
-    renderNewsList($('#latest-news'), news.items.slice(0, 5));
     initSearch();
     initSheet();
     initWarControls();
     initPanelLinks();
+    // Phones start with the keys folded, so the globe gets the screen.
+    if (mobileMQ.matches) document.querySelectorAll('details.legend').forEach((x) => { x.open = false; });
     initGlobe($('#globe'));
     setLens(state.lens);
     document.querySelectorAll('.mode-switch button').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.mode)));
@@ -1374,6 +1418,7 @@
     window.addEventListener('hashchange', routeFromHash);
     emit('ready');
     routeFromHash();
+    if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
   }
 
   // Feature data that arrives after a profile is open re-renders it in place, once.
@@ -1390,25 +1435,28 @@
   }
 
   // Open a panel that belongs to neither a country nor a war (storylines, this week, compare...).
-  function openPanel({ hash, title, html }) {
+  function openPanel({ hash, title, html, sheet }) {
     state.selected = null;
     state.focus = null;
     refreshPolygons();
-    if (hash && location.hash !== hash) history.replaceState(null, '', hash);
+    if (hash) setHash(hash);
     document.title = `${title}, World Politics Matrix`;
-    showPanel(html);
+    showPanel(html, sheet);
   }
 
   window.WPM = {
-    ext, state, LENSES, YEAR,
+    ext, state, LENSES,
+    get YEAR() { return YEAR; },
     get world() { return world; }, get index() { return index; }, get byId() { return byId; },
     get mil() { return mil; }, get news() { return news; }, get mobile() { return mobileMQ.matches; },
-    get conflictById() { return conflictById; },
+    get conflictById() { return conflictById; }, addSearch, setHash,
     showTip(html) { tip.innerHTML = html; tip.hidden = false; placeTip(); },
     hideTip() { tip.hidden = true; renderTip(); },
     reduceMotion, esc, norm, mix, cssVar, isDark, fmtDate, dateRange, panelTop, section, sourceList, pList, flagsFor,
     on(evt, fn) { (ext.listeners[evt] = ext.listeners[evt] || []).push(fn); },
     emit, select, closeProfile, openPanel, rerenderProfile, showPanel, flyTo, flyToPoint, setMode, setLens, renderLegend,
+    colorOf: (id) => capColor({ properties: { id } }), setSheet, renderNewsList,
+    get baseById() { return baseById; }, get battleById() { return battleById; }, openMarker,
     refreshLayers, refreshPolygons, refreshBrowseDots, openConflict, openBattle, loadDetail, renderTip,
     setArcs(source, list) { if (list && list.length) ext.arcs.set(source, list); else ext.arcs.delete(source); refreshLayers(); },
     setRings(source, list) { if (list && list.length) ext.rings.set(source, list); else ext.rings.delete(source); refreshLayers(); },

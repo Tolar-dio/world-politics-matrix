@@ -93,7 +93,7 @@ IRQ:
 ISR:
   eat: ["Hummus, falafel and sabich in pitta", "Shakshuka, eggs in tomato sauce", "Shabbat dinner with challah bread"]
   listen: ["Mizrahi pop, from Omer Adam", "Israeli rock and folk songs", "Psytrance"]
-  argue: ["Who forms the next government", "The cost of the wars", "Military service for the ultra-Orthodox"]
+  argue: ["Eisenkot's fragile minority government", "The cost of the wars", "Military service for the ultra-Orthodox"]
   say: {lang: he, name: Hebrew, phrases: [["שלום (shalom)", "Hello", "sha-LOHM"], ["תודה (toda)", "Thank you", "toh-DAH"]]}
 
 JPN:

@@ -2,11 +2,13 @@
 
 This file is the standing instruction for the daily update job. It runs once a day as a scheduled task, starting from a fresh session with no memory of earlier runs. Everything it needs to know is here and in the repo.
 
+The site only stays good if pages stay short. **Rewrite, never stack.** When something changes, replace the old text with the new picture. Don't put new text in front of old text. The build refuses pages that break this and tells you which one.
+
 The job has four duties, in this order of priority:
 
 1. **News.** Record the significant political and military developments of the last day.
 2. **Accuracy.** Fix any conflict, country profile or leader that today's news makes out of date.
-3. **Rotation.** Re-check the 20 country profiles that have gone longest without a check, so every country gets a fresh look roughly every ten days.
+3. **Rotation.** Re-check the 20 country profiles that have gone longest without a check, so every country gets a fresh look roughly every ten days, and the four stalest conflicts.
 4. **Layers.** Keep storylines, forecasts, voices and the other layers current (section 5).
 
 If time or budget runs short, finish what you started, build, and push. A smaller correct update beats a larger broken one.
@@ -51,9 +53,17 @@ news:
     thread: hormuz-shock          # optional: a storyline id from content/threads.yaml
 ```
 
+### Today's front page (`leads:` at the top of `content/news.yaml`)
+
+Replace the whole `leads:` list on every run. It is the front page and the guided briefing, so it is the most read part of the site. Pick six to eight stories from the last two days, most important first: `"YYYY-MM-DD first words of the headline"`, copied exactly. Judge importance by how many lives and countries a story touches, not by how loud it is. Cover at least four regions, no more than two stories from any one war, and end with something going right if the day had it. The first two or three sentences of a lead's `summary` are what the briefing shows, so make them stand alone.
+
+Before adding an item, search the file for the same event. If yesterday's item said something was "due" or "set to" happen and it has now happened, rewrite that item instead of adding a second one.
+
+`good: true` is for things that made people's lives better or safer: a peace deal, a disease beaten, prisoners freed. A visit, a meeting, an election win or a promise is not good news.
+
 Most items are matched to storylines automatically (by conflict, or by country and keyword). Set `thread:` only when the automatic match would miss it.
 
-Add anything scheduled in the next few weeks to `upcoming:` (date, countries, event). Past items in `upcoming:` drop off the site by themselves.
+Add anything scheduled in the next few weeks to `upcoming:` (date, countries, event). First check it isn't there already; the build refuses two entries for the same event. When a date moves, change the entry. Delete entries once they have passed or been overtaken.
 
 Keep `news:` to the last 365 days. Move older items into `content/news-archive/<year>.yaml`, which the site doesn't load.
 
@@ -63,12 +73,21 @@ Conflict data lives in `content/military/*.yaml`, one file per region: `europe-r
 
 For every conflict that today's news touches:
 
-- Rewrite `situation` so it describes the state of play now.
+- Rewrite `situation` so it describes the state of play now, in one to three short paragraphs separated by blank lines. The limit is 1,800 characters. Lead with what is happening, not with "As of". If the text you replace holds sourced facts that appear nowhere else, move it to the top of `log:` (`- text: "..."`), which the page shows folded. Never write "Earlier picture:".
 - Append a dated line to `timeline`.
 - Update `casualties` or `displaced` only when a named, credible source publishes a new figure, and say who and when.
 - If territory changed hands, update `zones` and any `frontline` points, and set its `as_of` date. Lines are approximations drawn from written reporting; never copy map geometry from DeepStateMap, ISW or Liveuamap. Read their descriptions and place points from known town coordinates.
 - Change `status` or `intensity` only when the change is clear and lasting.
 - Set `updated: "YYYY-MM-DD"` on the conflict.
+
+Then look after the wars nobody is writing about:
+
+```bash
+python3 scripts/rotation.py conflicts 4                    # the four least recently checked
+python3 scripts/rotation.py mark-conflict <id> <id> ...    # after checking them
+```
+
+Search for recent reporting on each, fix what is out of date (and set `updated:`), then mark all four.
 
 For a new major or mid-size battle, strike or attack, add an entry to `battles:` in the same file with coordinates (from Wikipedia or GeoHack or an official source), sides, forces, losses and sources. `tier: major` is for strategically decisive or very large engagements; `mid` is for notable ones. If fighting breaks out somewhere new, add a new conflict entry following the schema. Never delete a conflict that ends. Set its status to `fragile-ceasefire` or `frozen` and say why in `situation`.
 
@@ -78,7 +97,7 @@ If a base is struck, expanded or opened, update its `year` text in `content/base
 
 For each country where today's news changes who holds power, the government, or the basic picture:
 
-- **Countries with a full account** (they have an entry in `content/2026/part-*.md`): add or replace `update:` and `update_date:` in its `content/profiles/<region>.yaml` entry. Don't edit the full account itself. If the people in charge changed, set `holders:` too.
+- **Countries with a full account** (they have an entry in `content/2026/part-*.md`): rewrite `update:` and `update_date:` in its `content/profiles/<region>.yaml` entry. An update is where the country stands now, newest first, in at most 1,300 characters. Drop older events; the news archive keeps them. Don't edit the full account itself. If the people in charge changed, set `holders:` too.
 - **Countries with a short profile**: rewrite `baseline:` (keep it under about 120 words), update `leaders:` and add to `sources:`.
 - Update `snapshot:` and the `story:` tag (`war`, `election`, `unrest`, `shock`, `steady`) if they no longer fit.
 - If the top leader changed, update the country in `content/tenure.yaml` (`leader`, `since`).
@@ -118,8 +137,12 @@ Start a new storyline only for something that will run for months and spans seve
 Questions tied to live prediction markets. The browser fetches the odds; the file holds the question and a snapshot.
 
 - When a market closes, the site resolves it by itself. If a market can't be read any more, set `resolution: yes` or `no` from reporting.
-- Once a week, replace questions decided more than a month ago with new ones on the big open questions. Find markets with `curl -s --compressed "https://gamma-api.polymarket.com/events?closed=false&limit=50&order=volume&ascending=false"` and pick ones with real volume. Copy the market's `slug`, write the question in plain English, and set `snapshot: {prob, as_of}` from the market's current price.
+- Once a week, remove questions decided more than a month ago and add new ones, so there are always at least fifteen open questions reaching three to twelve months ahead. Keep `featured:` pointing at four open ones. Find markets with `curl -s --compressed "https://gamma-api.polymarket.com/events?closed=false&limit=50&order=volume&ascending=false"` and pick ones with real volume. Copy the market's `slug`, write the question in plain English, and set `snapshot: {prob, as_of}` from the market's current price.
 - Tie each to a storyline with `thread:` where one fits.
+
+### Tours (`content/tours.yaml`)
+
+Guided tours of the globe. In the last week of each quarter, add one of 10 to 17 stops (`2027-q1` and so on) made only from facts already on the site, with `open:` pointing at the page behind each stop. The newest tour is the one on the front page.
 
 ### Corrections (`content/corrections.yaml`)
 
@@ -150,11 +173,14 @@ Before publishing, check your own work as a second reader would. If your environ
 ## 7. Build, check, publish
 
 ```bash
+git pull --rebase --autostash # first, so one build and one commit are enough
 python3 scripts/build.py      # must finish without errors
 git add -A
 git commit -m "Daily update YYYY-MM-DD: <three to six short phrases naming the main changes>"
-git pull --rebase && git push origin HEAD:main
+git push origin HEAD:main
 ```
+
+Make one commit. The build gives the same files every time it runs on the same content, so there is nothing to rebuild after the push. If the push is refused because someone else pushed, pull, rebuild, amend and push again.
 
 End the commit message with any attribution lines your environment asks for. GitHub Pages republishes the site within a few minutes of the push.
 

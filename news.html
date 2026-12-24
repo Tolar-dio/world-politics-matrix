@@ -8,6 +8,8 @@
 <meta name="theme-color" content="#E9ECEE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12191E" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='22' fill='%233E6A86'/%3E%3Cpath d='M18 26c6-6 12 2 16-2s8-4 12 2c-2 8-10 6-14 12s-10 8-14 2c-2-6 4-8 0-14z' fill='%23E3A86B'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23C8962E' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet">
@@ -46,6 +48,8 @@
         <button type="button" role="radio" data-cat="good" aria-checked="false">Good news</button>
       </div>
       <div class="news-region">
+        <label for="news-q">Search</label>
+        <input id="news-q" type="search" placeholder="A place, a name, a word" autocomplete="off">
         <label for="region">Region</label>
         <select id="region">
           <option value="all">Everywhere</option>
@@ -58,6 +62,7 @@
         </select>
       </div>
       <div id="feed"></div>
+      <div id="older"></div>
     </section>
 
     <aside class="news-side" aria-label="Coming up">

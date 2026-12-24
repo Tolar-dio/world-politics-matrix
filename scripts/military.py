@@ -69,6 +69,49 @@ def _slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+# ---------- limits that stop pages silting up ----------
+# `situation` says how things stand now. When it changes, the old text moves to `log:`; it is
+# never stacked behind "Earlier picture:". One page reached 20,000 characters that way.
+SITUATION_MAX = 1800
+
+
+def _check_situation(c: dict, where: str) -> None:
+    s = " ".join(str(c.get("situation") or "").split())
+    if len(s) > SITUATION_MAX:
+        raise BuildError(f"{where}: situation is {len(s)} characters, the limit is {SITUATION_MAX}. "
+                         "Rewrite it as the state of play now and move what it replaces to the top of `log:`")
+    if re.search(r"earlier picture", s, re.I):
+        raise BuildError(f"{where}: don't stack old text behind 'Earlier picture'. Rewrite `situation` and move the old text to `log:`")
+
+
+def _words(s) -> set[str]:
+    return {w for w in re.findall(r"[a-z]{4,}", str(s).lower())}
+
+
+def _check_upcoming(items: list) -> None:
+    """Refuse two entries for the same event on the same date."""
+    for i, a in enumerate(items):
+        for b in items[i + 1:]:
+            if str(a.get("date")) != str(b.get("date")) or not set(a.get("countries") or []) & set(b.get("countries") or []):
+                continue
+            wa, wb = _words(a.get("event")), _words(b.get("event"))
+            if wa and wb and len(wa & wb) / min(len(wa), len(wb)) >= 0.6:
+                raise BuildError(f"news.yaml upcoming: two entries for the same event on {a.get('date')}: "
+                                 f"'{str(a.get('event'))[:60]}' and '{str(b.get('event'))[:60]}'. Merge them")
+
+
+def _leads(refs: list, items: list) -> list[str]:
+    """Turn the `leads:` list (date + start of headline) into news ids, in order."""
+    out = []
+    for ref in refs:
+        d, _, start = str(ref).partition(" ")
+        hit = next((n for n in items if n["date"] == d and n["headline"].lower().startswith(start.lower())), None)
+        if not hit:
+            raise BuildError(f"news.yaml leads: '{ref}' matches no news item (use 'YYYY-MM-DD start of headline')")
+        out.append(hit["id"])
+    return out
+
+
 def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> dict:
     """Returns {'by_country': {ISO3: [{id, name, intensity}]}, 'war': {ISO3: intensity}}."""
     text = lambda s: md(" ".join(str(s).split()))[0] if s else ""
@@ -84,6 +127,7 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
                 raise BuildError(f"{where}: duplicate id")
             if c["type"] not in CONFLICT_TYPES:
                 raise BuildError(f"{where}: unknown type {c['type']}")
+            _check_situation(c, where)
             if c["intensity"] not in INTENSITY:
                 raise BuildError(f"{where}: unknown intensity {c['intensity']}")
             if c["status"] not in STATUS:
@@ -172,6 +216,8 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
             "summary": text(c["summary"]), "sides": sides,
             "background": paras(c.get("background")), "year": paras(c.get("year")),
             "situation": paras(c.get("situation")),
+            "checked": _iso(c.get("checked")) or None,
+            "log": [text(e.get("text")) for e in c.get("log") or [] if e.get("text")],
             "technical": [text(t) for t in c.get("technical") or []],
             "casualties": text(c.get("casualties")), "displaced": text(c.get("displaced")),
             "timeline": [{"date": _iso(t.get("date")), "event": text(t.get("event"))}
@@ -237,9 +283,12 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
         return "reported"
 
     npath = content / "news.yaml"
+    doc_leads: list = []
     news = {"built": date.today().isoformat(), "items": [], "upcoming": []}
     if npath.exists():
         doc = yaml.safe_load(npath.read_text()) or {}
+        doc_leads = doc.get("leads") or []
+        _check_upcoming(doc.get("upcoming") or [])
         for n in doc.get("news") or []:
             where = f"news.yaml: {n.get('headline')}"
             _need(n, ["date", "headline"], where)
@@ -268,7 +317,9 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
             })
     news["items"].sort(key=lambda x: x["date"], reverse=True)
     news["upcoming"].sort(key=lambda x: x["date"])
-    (data / "news.json").write_text(json.dumps(news, ensure_ascii=False, separators=(",", ":")))
+    news["leads"] = _leads(doc_leads, news["items"])
+    # extras.build adds storyline links, then writes the public files.
+    (data / "news-full.json").write_text(json.dumps(news, ensure_ascii=False, separators=(",", ":")))
 
     print(f"build: {len(light_conflicts)} conflicts, {len(clean_battles)} battles, {len(bases)} bases, "
           f"{len(news['items'])} news items")

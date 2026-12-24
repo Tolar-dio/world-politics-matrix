@@ -19,7 +19,8 @@
     // Polymarket's API takes up to about 20 slugs per request.
     for (let i = 0; i < poly.length; i += 20) {
       const qs = poly.slice(i, i + 20).map((f) => `slug=${encodeURIComponent(f.market.slug)}`).join('&');
-      jobs.push(fetch(`https://gamma-api.polymarket.com/markets?${qs}`).then((r) => r.json()).then((list) => {
+      // Closed markets only come back when asked for, so ask twice: that is how questions resolve themselves.
+      for (const extra of ['', '&closed=true']) jobs.push(fetch(`https://gamma-api.polymarket.com/markets?${qs}${extra}`).then((r) => r.json()).then((list) => {
         for (const m of list) {
           const prices = JSON.parse(m.outcomePrices || '[]').map(Number);
           const outcomes = JSON.parse(m.outcomes || '["Yes","No"]');
@@ -93,9 +94,10 @@
 
   async function openPanel() {
     if (!loaded) await init();
-    const groups = new Map();
-    for (const f of data.forecasts) {
-      const g = f.thread && threads.get(f.thread) ? threads.get(f.thread) : 'Other questions';
+    const groups = new Map(), today = new Date().toISOString().slice(0, 10);
+    const over = (f) => state(f).resolved || f.closes < today;
+    for (const f of [...data.forecasts].sort((a, b) => !!over(a) - !!over(b) || a.closes.localeCompare(b.closes))) {
+      const g = over(f) ? 'Decided' : f.thread && threads.get(f.thread) ? threads.get(f.thread) : 'Other questions';
       if (!groups.has(g)) groups.set(g, []);
       groups.get(g).push(f);
     }
@@ -150,7 +152,7 @@
   function intro() {
     const el = $('#intro-forecasts');
     if (!el || !data.forecasts.length) return;
-    const pick = ['netanyahu-out', 'iran-ceasefire-dec', 'ukraine-ceasefire-dec', 'hormuz-normal-dec'].map((id) => data.forecasts.find((f) => f.id === id)).filter(Boolean);
+    const pick = (data.featured || []).map((id) => data.forecasts.find((f) => f.id === id)).filter(Boolean);
     el.innerHTML = `<h2 class="intro-h">What the markets expect</h2><ul class="fc-mini">${pick.map((f) => `<li><span class="fc-mini-p">${pct(state(f).prob)}</span><span>${esc(f.question)}</span></li>`).join('')}</ul><p class="more-link"><a href="#forecasts">All ${data.forecasts.length} forecasts, and make your own calls</a></p>`;
   }
 

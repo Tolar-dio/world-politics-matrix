@@ -172,7 +172,7 @@ threads:
       Russian help, and Algeria has broken with its old caution by sending troops into Niger. Attacks are spreading
       into Benin, Togo and Nigeria.
     watch: >-
-      JNIM's blockades around Bamako, Algeria's deployment in Niger, and attacks in northern Benin and Togo.
+      Whether the three juntas' new framework for talks with ECOWAS goes anywhere, JNIM's blockades around Bamako, and attacks spilling into Benin and Togo.
     links:
       - {from: RUS, to: MLI, label: "Africa Corps fights alongside Mali's army"}
       - {from: RUS, to: NER, label: "Russian forces helped crush the August coup attempt"}
@@ -189,6 +189,7 @@ threads:
       - {date: "2026-10-21", text: "Burkina Faso's junta-appointed parliament restores the death penalty.", news: "2026-10-21 Burkina Faso's junta-appointed"}
       - {date: "2026-10-25", text: "Algeria approves its first foreign troop deployment since 1973, to Niger.", news: "2026-10-25 Algeria approves"}
       - {date: "2026-11-12", text: "Gunmen kill at least 38 villagers on their way to market in western Niger.", news: "2026-11-12 Gunmen kill at least 38"}
+      - {date: "2026-12-23", text: "Niger's Tiani takes the chair of the Sahel alliance, which offers a framework for dealing with ECOWAS.", news: "2026-12-23 Niger's Tiani takes the chair"}
 
   - id: congo-war
     title: "Congo's war turns political"
@@ -200,7 +201,7 @@ threads:
       itself. US-brokered peace deals between Congo and Rwanda have not stopped the fighting, and an Ebola outbreak
       has passed 5,000 deaths in the same eastern provinces.
     watch: >-
-      Whether the FRN pushes south toward Uvira and Kalemie, and whether Washington leans on Rwanda.
+      Whether the rebels reach Uvira, whether a humanitarian truce is agreed so health workers can fight Ebola, and whether pressure on Rwanda to withdraw its troops comes to anything.
     links:
       - {from: RWA, to: COD, label: "UN experts say Rwanda backs and commands M23"}
       - {from: UGA, to: COD, label: "Ugandan troops fight the ADF in Ituri"}
@@ -215,6 +216,8 @@ threads:
       - {date: "2026-10-12", text: "Kabila launches an armed coalition with M23 to topple Tshisekedi.", news: "2026-10-12 Joseph Kabila launches"}
       - {date: "2026-11-01", text: "Congo's Ebola deaths pass 5,000.", news: "2026-11-01 Congo's Ebola deaths"}
       - {date: "2026-11-08", text: "The FRN takes Bunyakiri and more than 160,000 people flee.", news: "2026-11-08 Kabila's FRN rebels"}
+      - {date: "2026-12-10", text: "Congo's Ebola outbreak passes 13,000 confirmed cases as the rebel offensive nears Uvira.", news: "2026-12-10 Congo's Ebola outbreak passes 13,000"}
+      - {date: "2026-12-20", text: "Rebels are reported to have taken Sange, on the road to Uvira; provincial officials deny it.", news: "2026-12-20 Rebels are reported to have taken Sange"}
 
   - id: americas-campaign
     title: "Washington's war in its own hemisphere"
@@ -277,7 +280,7 @@ threads:
       - {date: "2026-12-12", text: "Belgium's government falls as the king accepts De Wever's resignation.", news: "2026-12-12 Belgium's government falls"}
 
   - id: israel-after-netanyahu
-    title: "Israel after Netanyahu?"
+    title: "Israel after Netanyahu"
     dek: "Gadi Eisenkot is prime minister at the head of a minority government, ending Netanyahu's time in office, as Gaza's ceasefire frays."
     status: shifting
     why: >-
@@ -322,7 +325,7 @@ threads:
       leaning on foreign policy where he acts alone: Iran, Ukraine talks, a summit with Xi and Putin, threats against
       Cuba and a permanent base in Poland.
     watch: >-
-      A decision on new Iran strikes, whether Washington reaches its hoped-for Ukraine deal by early January, and the new Congress's first moves in January.
+      The new Democratic Congress, which sits from January; a decision on new Iran strikes; how far Washington goes on Cuba; and whether the holiday truces in Ukraine become something longer.
     links:
       - {from: USA, to: IRN, label: "The war that cost Republicans at the polls"}
       - {from: USA, to: CHN, label: "Tariff pause extended; Shenzhen summit"}
@@ -337,6 +340,9 @@ threads:
       - {date: "2026-11-04", text: "Vance blames the Iran war for the midterm rout.", news: "2026-11-04 Vance blames"}
       - {date: "2026-11-10", text: "The House shelves the impeachment of Defense Secretary Hegseth.", news: "2026-11-10 US House shelves"}
       - {date: "2026-11-14", text: "The White House announces a Trump, Xi and Putin meeting in Shenzhen.", news: "2026-11-14 White House says Trump, Xi and Putin"}
+      - {date: "2026-12-11", text: "The Senate passes a stopgap budget hours before a shutdown that would have halted aid to Ukraine.", news: "2026-12-11 US Senate passes a stopgap"}
+      - {date: "2026-12-14", text: "The G20 meets at Trump's own resort near Miami, with Putin on video and Zelensky not invited.", news: "2026-12-14 G20 leaders gather at Trump's Doral"}
+      - {date: "2026-12-22", text: "Trump tells Eisenkot he has no immediate plan to act against Iran.", news: "2026-12-22 Trump says he has no immediate plan"}
 
   - id: china-pressure
     title: "China's pressure campaign"
@@ -377,8 +383,7 @@ threads:
       imposed emergency rule on that province and detained Imran Khan's party leaders, and abroad it has signed the
       Mecca defence pact with Saudi Arabia. China, which has billions invested in Pakistan, is trying to mediate.
     watch: >-
-      Cross-border strikes on Afghanistan, TTP attacks in Khyber Pakhtunkhwa, and whether Pakistan sends troops to
-      the Gulf.
+      Further Pakistani strikes on Afghanistan, attacks in Khyber Pakhtunkhwa, where governor's rule runs until 11 February unless extended, and whether Pakistan sends troops to the Gulf.
     links:
       - {from: PAK, to: AFG, label: "Open war declared in February 2026"}
       - {from: CHN, to: PAK, label: "China mediates and protects its investments"}
@@ -392,3 +397,5 @@ threads:
       - {date: "2026-02-27", text: "Pakistan declares 'open war' on Afghanistan's Taliban.", conflict: pakistan-afghanistan-war}
       - {date: "2026-10-12", text: "Pakistan imposes emergency rule in Khyber Pakhtunkhwa and detains PTI leaders.", news: "2026-10-12 Pakistan imposes emergency"}
       - {date: "2026-11-11", text: "A Pakistani Taliban ambush kills 10 police officers in Kohat.", news: "2026-11-11 Pakistani Taliban ambush"}
+      - {date: "2026-12-23", text: "Pakistan bombs Paktika again; Kabul says 12 civilians died.", news: "2026-12-23 Pakistan bombs Paktika province"}
+      - {date: "2026-12-24", text: "A suicide bomber kills at least 27 mourners near Peshawar.", news: "2026-12-24 Suicide bomber kills at least 27"}

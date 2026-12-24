@@ -74,3 +74,9 @@ body.news-page { overflow: auto; height: auto; }
 .news-trust { font-family: var(--sans); font-size: 13.5px; color: var(--ink-2); line-height: 1.5; max-width: 70ch; }
 .news-trust b { font-weight: 600; color: var(--ink); }
 .ctry.thread { color: var(--brass-deep); font-weight: 600; }
+.item-h a { color: inherit; text-decoration: none; }
+.item-h a:hover { text-decoration: underline; text-decoration-color: var(--brass); }
+.news-region input { font: 15px var(--sans); padding: 8px 12px; border: 1px solid var(--rule); border-radius: 8px; background: var(--paper); color: var(--ink); min-width: 0; flex: 1 1 180px; max-width: 280px; }
+.news-region { flex-wrap: wrap; }
+@media (max-width: 899px) { .news-region input { font-size: 16px; } }
+#older .up-more { display: block; margin-top: 22px; }

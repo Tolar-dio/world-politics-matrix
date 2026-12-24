@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Keep track of when each country profile was last checked.
+"""Keep track of when each country profile and each conflict was last checked.
 
   python3 scripts/rotation.py next 20        print the 20 least recently checked countries
   python3 scripts/rotation.py mark KEN FRA   mark countries as checked today
-  python3 scripts/rotation.py status         summary of how stale the profiles are
+  python3 scripts/rotation.py status         summary of how stale the profiles and conflicts are
+  python3 scripts/rotation.py conflicts 4    print the 4 least recently checked conflicts
+  python3 scripts/rotation.py mark-conflict sudan-saf-rsf ...   mark conflicts as checked today
 """
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -29,6 +32,30 @@ def save(data):
     PATH.write_text("\n".join(lines) + "\n")
 
 
+def conflicts():
+    """[(last looked at, id, file)], stalest first. `updated` or `checked`, whichever is later."""
+    out = []
+    for path in sorted((ROOT / "content" / "military").glob("*.yaml")):
+        for c in yaml.safe_load(path.read_text()).get("conflicts") or []:
+            out.append((max(str(c.get("updated") or "2000-01-01"), str(c.get("checked") or "2000-01-01")), c["id"], path))
+    return sorted(out, key=lambda x: (x[0], x[1]))
+
+
+def mark_conflicts(names):
+    today, known = date.today().isoformat(), {cid: path for _, cid, path in conflicts()}
+    for cid in names:
+        if cid not in known:
+            sys.exit(f"unknown conflict {cid}")
+        lines = known[cid].read_text().split("\n")
+        at = next(i for i, ln in enumerate(lines) if re.match(rf"\s*- id: [\"']?{re.escape(cid)}[\"']?\s*$", ln))
+        pad = " " * (len(lines[at]) - len(lines[at].lstrip()) + 2)
+        if at + 1 < len(lines) and lines[at + 1].startswith(pad + "checked:"):
+            lines.pop(at + 1)
+        lines.insert(at + 1, f'{pad}checked: "{today}"')
+        known[cid].write_text("\n".join(lines))
+    print(f"marked {len(names)} conflicts as checked on {today}")
+
+
 def main():
     if len(sys.argv) < 2:
         print(__doc__)
@@ -47,10 +74,18 @@ def main():
             data[cid] = today
         save(data)
         print(f"marked {len(sys.argv) - 2} as checked on {today}")
+    elif cmd == "conflicts":
+        n = int(sys.argv[2]) if len(sys.argv) > 2 else 4
+        for d, cid, path in conflicts()[:n]:
+            print(cid, d, path.name)
+    elif cmd == "mark-conflict":
+        mark_conflicts(sys.argv[2:])
     elif cmd == "status":
         today = date.today()
         ages = sorted((today - date.fromisoformat(d)).days for d in data.values())
         print(f"{len(ages)} countries; oldest check {ages[-1]} days ago; median {ages[len(ages) // 2]} days")
+        stale = conflicts()
+        print(f"{len(stale)} conflicts; {sum(1 for x in stale if (today - date.fromisoformat(x[0])).days > 21)} not looked at in three weeks")
     else:
         print(__doc__)
 

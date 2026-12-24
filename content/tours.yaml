@@ -1,0 +1,119 @@
+# Guided tours: the globe flies from stop to stop while a short text tells the story.
+# Every fact here must already be on the site and sourced there; `open` points to that page.
+#
+# - id: kebab-case-id       address becomes #tour/<id>
+#   title, dek              shown on the front page and the first card
+#   stops:
+#     - date: "3 January"   free text shown above the title
+#       title, text         text is two to four short sentences
+#       countries: [ISO3]   highlighted on the globe
+#       at: [lat, lng]      where the camera goes
+#       open: "#VEN"        the page behind this stop (#ISO3, #c/conflict-id, #t/storyline-id, #n/news-id)
+tours:
+  - id: "2026"
+    title: "2026 in review"
+    dek: "Seventeen stops, from a raid in Caracas to a truce in Ukraine: how the year went, place by place."
+    stops:
+      - date: "3 January"
+        title: "A president is flown out of his own country"
+        text: "US forces raid Caracas before dawn, seize Nicolás Maduro and fly him to New York to face drug charges. Then comes the surprise: Washington backs his own vice president, Delcy Rodríguez, rather than the opposition. By December she has pardoned more than 1,000 people, but there is still no election date."
+        countries: [VEN, USA]
+        at: [10.5, -66.9]
+        open: "#VEN"
+      - date: "27 February"
+        title: "Pakistan and the Taliban go to open war"
+        text: "Pakistani jets bomb Kabul and Kandahar, and the defence minister calls it 'open war'. Islamabad says the Taliban shelter the militants who attack its soldiers. The bombing never really stops: in the week of Christmas it hits Paktika again."
+        countries: [PAK, AFG]
+        at: [34.0, 69.5]
+        open: "#c/pakistan-afghanistan-war"
+      - date: "28 February"
+        title: "The US and Israel attack Iran"
+        text: "Ali Khamenei, supreme leader for 37 years, is killed in the opening hours. Eight days later his son Mojtaba takes his place. Iran fires back at Israel, at US bases and at Gulf states that had tried to stay out of it."
+        countries: [IRN, ISR, USA, ARE, QAT, SAU, KWT, BHR]
+        at: [33.5, 50.5]
+        open: "#c/iran-war-2026"
+      - date: "5 March"
+        title: "A former rapper wins Nepal"
+        text: "Six months after young protesters brought down the government, a party founded in 2022 takes 182 of 275 seats. Balendra Shah, 35, beats the prime minister they toppled in his own constituency, and becomes the youngest leader the country has had."
+        countries: [NPL]
+        at: [27.9, 84.5]
+        open: "#NPL"
+      - date: "8 March"
+        title: "The Strait of Hormuz shuts, and everyone pays"
+        text: "Brent crude passes 100 dollars. About a fifth of the world's oil normally sails through this gap, and now Iran blocks nearly everyone while the US blockades Iran. Around 2,000 ships and 20,000 seafarers are stranded. In December it is still not back to normal."
+        countries: [IRN, OMN, ARE, QAT]
+        at: [26.5, 56.4]
+        open: "#t/hormuz-shock"
+      - date: "12 April"
+        title: "Hungary votes Orbán out"
+        text: "After 16 years of rewriting the rules in his favour, Viktor Orbán loses in a landslide. Péter Magyar, who had broken with him only two years earlier, takes 141 of 199 seats, enough to rewrite the constitution back."
+        countries: [HUN]
+        at: [47.2, 19.4]
+        open: "#HUN"
+      - date: "17 June"
+        title: "Peace in Islamabad lasts three weeks"
+        text: "Pakistan hosts the highest-level talks between the US and Iran in half a century, and a memorandum lifts both blockades. On 8 July it collapses after attacks on tankers, and US jets strike more than 80 targets."
+        countries: [PAK, IRN, USA]
+        at: [33.7, 73.0]
+        open: "#c/strait-of-hormuz-shipping-war"
+      - date: "20 July"
+        title: "Britain's seventh prime minister in ten years"
+        text: "Labour is routed in local elections and Keir Starmer resigns. Andy Burnham, mayor of Greater Manchester, wins a by-election to get into Parliament and takes over a month later without a contest or a general election."
+        countries: [GBR]
+        at: [53.6, -2.4]
+        open: "#GBR"
+      - date: "10 September"
+        title: "The Houthis reach the mouth of the Red Sea"
+        text: "Their truce with Saudi Arabia ended in July. Now they take Mocha, then Perim Island and the coast down to Bab al-Mandeb, the second great chokepoint in the region. In December they are fighting for the heights above Taiz."
+        countries: [YEM, SAU, DJI, ERI]
+        at: [13.3, 43.3]
+        open: "#c/yemen-civil-war"
+      - date: "3 October"
+        title: "War returns to Tigray"
+        text: "Ethiopian troops retake Mekelle and push to the Eritrean border within ten days. Ethiopia and Eritrea were allies in the last Tigray war. This time they have cut ties, and in late October Eritrean troops were still around the border towns of Zalambessa and Badme."
+        countries: [ETH, ERI]
+        at: [13.5, 39.5]
+        open: "#c/ethiopia-tigray-war"
+      - date: "25 October"
+        title: "Two big votes on one Sunday"
+        text: "In Brazil, Lula comes from behind to beat Flávio Bolsonaro by about 4.4 million votes. In Serbia, students who began by protesting a collapsed station canopy win an outright majority and end 14 years of Aleksandar Vučić's party."
+        countries: [BRA, SRB]
+        at: [10, -14]
+        altitude: 2.6
+        open: "#n/2026-10-25-student-list-wins-serbia-s-snap-election-vucic-concedes"
+      - date: "3 November"
+        title: "America turns on the war"
+        text: "Democrats win the House and the Senate, the biggest swing in Senate seats since 1958. Vice President Vance says 'the reason we lost is the war'. Trump calls that 'largely true', then six days later says without evidence that the vote was dishonest."
+        countries: [USA]
+        at: [39.5, -98.5]
+        open: "#t/trump-after-midterms"
+      - date: "19 November"
+        title: "A ruling for the Rohingya"
+        text: "The International Court of Justice finds that Myanmar committed genocide against the Rohingya, the first such ruling against a state. The general whose army carried out the campaign is now Myanmar's president."
+        countries: [MMR, BGD]
+        at: [20.8, 93.4]
+        open: "#MMR"
+      - date: "8 December"
+        title: "Germany's firewall breaks"
+        text: "Ulrich Siegmund of the far-right AfD is elected premier of Saxony-Anhalt on a secret ballot, with help from at least five members of other parties. He is the first far-right state leader since the Second World War."
+        countries: [DEU]
+        at: [51.9, 11.6]
+        open: "#DEU"
+      - date: "10 December"
+        title: "Israel after Netanyahu"
+        text: "Gadi Eisenkot, a former army chief, is sworn in by 58 votes to 50 at the head of a minority government. In Gaza, a ceasefire is 14 months old, and health officials count more than 1,800 Palestinians killed since it began."
+        countries: [ISR, PSE]
+        at: [31.6, 34.8]
+        open: "#t/israel-after-netanyahu"
+      - date: "December"
+        title: "The epidemic few people are watching"
+        text: "Congo's Ebola outbreak, the second largest on record, passes 13,500 cases and 6,800 deaths while rebels advance through the same provinces. There is good news at the edges: Nigeria and Kenya stamp out their outbreaks, and Uganda starts trials of a new vaccine."
+        countries: [COD, UGA, KEN, NGA, RWA]
+        at: [-1.5, 28.8]
+        open: "#t/congo-war"
+      - date: "24 December"
+        title: "A quiet night in Ukraine, for now"
+        text: "The year's biggest prisoner exchange frees 1,002 people on each side, and a Christmas truce takes hold hours after one last barrage. Two more holiday truces are agreed. Whether 2027 brings anything longer is the question the year ends on."
+        countries: [UKR, RUS]
+        at: [48.8, 33.5]
+        open: "#t/ukraine-talks"

@@ -204,7 +204,7 @@
   }
 
   const countryBtn = (cid) => { const e = W.byId.get(cid); return e ? `<button type="button" class="link" data-id="${cid}">${esc(e.flag)} ${esc(e.name)}</button>` : esc(cid); };
-  const newsRows = (items) => `<ul class="news-mini">${items.map((n) => `<li><span class="news-date">${esc(W.fmtDate(n.date).replace(/ \d{4}$/, ''))}</span><a href="news.html#${esc(n.id)}">${esc(n.headline)}</a></li>`).join('')}</ul>`;
+  const newsRows = (items) => `<ul class="news-mini">${items.map((n) => `<li><span class="news-date">${esc(W.fmtDate(n.date).replace(/ \d{4}$/, ''))}</span><a href="#n/${esc(n.id)}">${esc(n.headline)}</a></li>`).join('')}</ul>`;
   const battleRows = (list) => `<ul class="battle-list">${list.map((b) => `<li><button type="button" data-battle="${b.id}"><span class="bl-date">${esc(W.fmtDate(b.start))}</span><span class="bl-name">${esc(b.name)}<small>${esc(b.place)}</small></span><span class="tier ${b.tier}">${b.tier === 'major' ? 'Major' : 'Mid'}</span></button></li>`).join('')}</ul>`;
 
   function changeList(d) {

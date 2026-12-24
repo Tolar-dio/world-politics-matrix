@@ -39,7 +39,7 @@ NRU:
 NZL:
   eat: ["Hāngī, food cooked in an earth oven", "Pavlova, also claimed by Australia", "Meat pies and fish and chips"]
   listen: ["Lorde", "Haka and Māori waiata", "Six60 and Kiwi reggae"]
-  argue: ["The close election and who governs", "The Treaty of Waitangi", "Cost of living"]
+  argue: ["Coalition talks that hang on a new party", "The Treaty of Waitangi", "Cost of living"]
   say: {lang: mi, name: Māori (English is most widely spoken), phrases: [["Kia ora", "Hello", "kee-ah OH-ra"], ["Kia ora / Ngā mihi", "Thank you", "kee-ah OH-ra / nah MEE-hee"]]}
 
 PLW:

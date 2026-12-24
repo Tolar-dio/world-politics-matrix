@@ -1,4 +1,15 @@
 # Daily news feed. See UPDATING.md for the format. Newest first.
+# The front page: today's top stories in order, most important first. Each line is a date and the
+# first words of a headline below. Replace the whole list on every run (six to eight stories).
+leads:
+  - "2026-12-23 Christmas truce takes effect in Ukraine"
+  - "2026-12-24 Suicide bomber kills at least 27"
+  - "2026-12-23 US and China extend their trade truce"
+  - "2026-12-23 Houthis take the Al-Arous summit"
+  - "2026-12-22 US planning for possible strikes on Cuba"
+  - "2026-12-24 Malaysia's king orders ministers"
+  - "2026-12-23 Kenya declares its Ebola outbreak over"
+
 news:
 - date: "2026-12-24"
   countries: [PAK]
@@ -487,6 +498,15 @@ news:
   - {label: "Khaama Press: Four Pakistanis killed, two seriously injured in attack in Iran", url: "https://www.khaama.com/four-pakistanis-killed-attack-iran-sistan-baluchestan/"}
   confidence: confirmed
 - date: '2026-12-17'
+  countries: [RUS, UKR]
+  category: economic
+  conflict: russia-ukraine-war
+  headline: "EU adopts its 22nd sanctions package on Russia and locks its economic sanctions in until the end of 2029"
+  summary: "The Council of the EU formally adopted the package that ministers had agreed three days earlier. It adds 74 ships to the shadow fleet list, hits banks and crypto platforms, and for the first time bans visas for people who have fought for Russia in Ukraine. Economic sanctions will now be renewed every three years. It matters because every renewal needs all 27 governments to agree, which gave any one of them a regular chance to block it."
+  sources:
+  - {label: "TRT World (AFP): EU adopts 22nd sanctions package against Russia, extends curbs for 36 months", url: "https://www.trtworld.com/article/d30d27d5792f"}
+  - {label: "Interfax-Ukraine: EU formally adopts 22nd sanctions package against Russia", url: "https://en.interfax.com.ua/news/general/1253876.html"}
+- date: '2026-12-17'
   countries: [PHL]
   category: political
   headline: "Philippine government and former rebels of KAPATIRAN sign a deal to finish carrying out their 2000 peace agreement"
@@ -954,7 +974,6 @@ news:
   - {label: "Meduza: Russia and Ukraine each free 500 POWs in first stage of what could become war's largest prisoner swap", url: "https://meduza.io/en/feature/2026/12/15/russia-and-ukraine-each-free-500-pows-in-first-stage-of-what-could-become-war-s-largest-prisoner-swap"}
   confidence: confirmed
   thread: ukraine-talks
-  good: true
 - date: '2026-12-15'
   countries: [UKR, RUS]
   category: military
@@ -1050,7 +1069,6 @@ news:
   - {label: "Times of Israel: Visiting Ramallah, EU top diplomat warns delay in Palestinian election will impact future aid", url: "https://www.timesofisrael.com/liveblog-december-15-2026/"}
   confidence: confirmed
   thread: israel-after-netanyahu
-  good: true
 - date: '2026-12-15'
   countries: [HTI, SLV]
   category: military
@@ -1100,7 +1118,6 @@ news:
   - {label: "The National: Indian Prime Minister Modi arrives in Brussels to sign trade deal", url: "https://www.thenationalnews.com/news/europe/2026/12/16/indian-prime-minister-modi-arrives-in-brussels-to-sign-trade-deal/"}
   - {label: "Deccan Herald: PM Modi in Brussels to sign historic India-EU free trade pact", url: "https://www.deccanherald.com/india/pm-modi-in-brussels-to-sign-historic-india-eu-free-trade-pact-4256318"}
   confidence: confirmed
-  good: true
 - date: '2026-12-16'
   countries: [FRA]
   category: political
@@ -1162,7 +1179,6 @@ news:
   - {label: "BelTA: Belarus to host major Russia-Ukraine POW exchange on 15-16 December", url: "https://eng.belta.by/society/view/belarus-to-host-major-russia-ukraine-pow-exchange-on-1516-december-190397-2026/"}
   confidence: reported
   thread: ukraine-talks
-  good: true
 - date: '2026-12-14'
   countries: [UKR, RUS, USA]
   category: diplomatic
@@ -2264,7 +2280,6 @@ news:
 - date: '2026-12-06'
   countries: [GMB]
   category: political
-  good: true
   headline: "Adama Barrow wins a third term in The Gambia with 39 per cent after a peaceful vote, and his party says rivals have conceded"
   summary: "Independent Electoral Commission chairman Joseph Colley declared Barrow of the National People's Party 'duly elected' with 309,774 votes (39.3 per cent) to 272,222 (34.5 per cent) for Ousainou Darboe of the United Democratic Party, with Talib Bensouda of UNITE third on about 13 per cent and the Jammeh-backed Almameh Gibba fourth on about 11 per cent; turnout was about 69 per cent of 1.15 million voters. Barrow's party said his rivals called to concede within hours. It matters because a peaceful vote and a quick acceptance are a good sign for a country that ended Yahya Jammeh's 22-year rule only a decade ago, though Barrow won with well under half the vote and The Gambia still has no presidential term limit, so he can serve until 2032."
   sources:
@@ -2779,7 +2794,6 @@ news:
 - date: '2026-12-01'
   countries: [VEN]
   category: political
-  good: true
   headline: "Venezuela's acting president Delcy Rodríguez promises pardons in December for jailed protesters and political prisoners"
   summary: "Presenting her 'Venezuela Renace' economic plan to the National Assembly, Rodríguez said she would grant pardons this month to people who took part 'in periods of political violence', without saying how many or on what terms. The rights group Foro Penal counts 319 political prisoners. It matters because the US and the opposition have pressed for their release since Maduro's capture in January, and Rodríguez also said she wants a 'friendly' restructuring of Venezuela's foreign debt."
   sources:
@@ -3267,16 +3281,6 @@ news:
   - {label: "Xinhua: Iran says 2 'violating' tankers exploded in Hormuz Strait", url: "https://english.news.cn/20261128/c90613af77d94e459d12fabd6e6a6eb7/c.html"}
   - {label: "AFP via Arab News: Iran says US drone struck fishing boat in Hormuz: state media", url: "https://www.arabnews.com/middle-east/iran-says-us-drone-struck-fishing-boat-in-hormuz-state-media-3014452"}
   - {label: "Reuters and Anadolu via Express Tribune: Iran says US drone hit fishing boat, one missing", url: "https://tribune.com.pk/story/2642944/iran-says-us-drone-hit-fishing-boat-one-missing"}
-- date: '2026-11-29'
-  countries: [CHE]
-  category: political
-  headline: "Swiss voters look set to ease arms export rules, letting 36 partner countries buy Swiss weapons even while at war"
-  summary: "Projections by gfs.bern for the SRG broadcaster and by Leewas for Tamedia showed Swiss voters backing an amendment to the War Materiel Act on 29 November, with Leewas putting the yes vote at about 54 percent; official results were due later in the day. The change lets the EU and EFTA states and countries such as the US, UK, Japan and Australia buy Swiss war materiel even when involved in an armed conflict, if compatible with neutrality, and drops the blanket requirement for Swiss consent before re-export, though deliveries to Ukraine stay barred. It matters because European buyers had begun shunning Swiss suppliers over re-export bans, and left-wing parties and aid groups that forced the referendum say it erodes Swiss neutrality."
-  sources:
-  - {label: "SRF: Ja-Trend zur Änderung des Kriegsmaterialgesetzes", url: "https://www.srf.ch/news/abstimmungssonntag-ja-trend-zur-aenderung-des-kriegsmaterialgesetzes"}
-  - {label: "Al Jazeera: Swiss vote on easing arms export rules amid debate over neutrality", url: "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"}
-  - {label: "AFP via BSS: Neutral Swiss vote on easing arms export rules", url: "https://www.bssnews.net/international/451321"}
-  confidence: reported
 - date: '2026-11-28'
   countries: [TWN, CHN]
   category: political
@@ -3491,7 +3495,6 @@ news:
   - {label: "AP: Kenya cult leader found guilty of manslaughter of over 100 followers", url: "https://apnews.com/article/kenya-cult-paul-mackenzie-manslaughter-conviction-6f37fe64e35fc34ed5117809a4dea4d3"}
   - {label: "Al Jazeera: Kenyan cult leader guilty of manslaughter over 123 starvation deaths", url: "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths"}
   - {label: "The Star: Shakahola massacre: Mackenzie, 29 followers found guilty of manslaughter", url: "http://the-star.co.ke/news/2026-11-27-shakahola-fast-to-death-cult-mackenzie-29-followers-convicted"}
-  good: true
 - date: '2026-11-26'
   countries: [IRQ, IRN, SYR]
   category: political
@@ -4231,7 +4234,6 @@ news:
   - {label: "Al Arabiya (AFP): Iraqi forces enter Iran-backed group stronghold", url: "http://english.alarabiya.net/News/middle-east/2026/11/20/iraqi-security-forces-to-deploy-in-iranbacked-militia-stronghold-security-officials-say"}
   - {label: "France 24 (Reuters): Iraqi security forces deploy in Hezbollah stronghold under compromise deal", url: "https://www.france24.com/en/middle-east/20261120-iraqi-security-forces-to-deploy-in-hezbollah-stronghold-under-compromise-deal"}
   - {label: "Asharq Al-Awsat: Iraq refers oil smuggling case to judiciary as security forces deploy in Jurf al-Sakhar", url: "https://english.aawsat.com/arab-world/5344017-iraq-refers-oil-smuggling-case-judiciary-security-forces-deploy-jurf-al-sakhar"}
-  good: true
 - date: '2026-11-20'
   countries: [MEX, USA]
   category: military
@@ -4643,7 +4645,6 @@ news:
   sources:
   - {label: "Al Jazeera: Election-winning student movement enters Serbia's new parliament", url: "https://www.aljazeera.com/news/2026/11/17/election-winning-student-movement-enters-serbias-new-parliament"}
   - {label: "Yahoo News (Euronews): Serbia's new parliament meets for first time since student-led movement won election", url: "https://www.yahoo.com/news/politics/articles/serbias-parliament-meets-first-time-113136770.html"}
-  good: true
 - date: '2026-11-17'
   countries: [GBR, ISR, PSE]
   category: diplomatic
@@ -4759,7 +4760,6 @@ news:
   sources:
   - {label: "KSAT (AP): Macron leaves Francophonie summit in Cambodia with leadership dispute on hold", url: "https://www.ksat.com/news/2026/11/16/macron-leaves-francophonie-summit-in-cambodia-with-leadership-dispute-on-hold/"}
   - {label: "Cambodianess: Francophonie summit extends Mushikiwabo's mandate amid Rwanda-DR Congo tensions", url: "https://cambodianess.com/article/francophonie-summit-extends-mushikiwabos-mandate-amid-rwanda-dr-congo-tensions"}
-  good: true
 - date: '2026-11-15'
   countries: [YEM, SAU]
   category: military
@@ -7991,9 +7991,9 @@ news:
   countries: [RUS, UKR]
   category: economic
   conflict: russia-ukraine-war
-  headline: EU adopts 22nd sanctions package against Russia
-  summary: The Council of the EU approved its 22nd sanctions package, listing 1,569 individuals and entities in
-    Russia's military-industrial complex, which the Council called its largest-ever package of listings. It matters
+  headline: EU blacklists 1,569 people and companies in Russia's arms industry, its largest set of listings ever
+  summary: The Council of the EU added 826 companies and 743 of their chief executives in
+    Russia's military-industrial complex to its sanctions list, the largest set of listings it has ever agreed. It matters
     because Europe is tightening pressure on Moscow at the same moment Washington is pushing a new round of peace
     talks and easing some Russian energy restrictions.
   sources:
@@ -8040,423 +8040,77 @@ news:
   sources:
   - label: 'Estonian World: Ulle Madise takes office as Estonia''s president with call to rebuild trust'
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
+
 upcoming:
-- date: '2026-12-28'
-  countries: [LBY]
-  event: "Saddam Haftar due to be sworn in as commander-in-chief of the eastern-based Libyan National Army, a parliamentary source says"
-- date: '2027-01-06'
-  countries: [BEL]
-  event: "First Chamber committee meeting on a declaration opening the constitution to revision, the route De Wever favours to dissolve parliament for early elections"
-- date: '2027-01-15'
-  countries: [HRV]
-  event: "Croatia's parliament due back from winter recess (Reuters gives 15 January, the deputy prime minister 18 January), after Plenković said on 22 December he had rebuilt a majority of 77 following the Homeland Movement's exit"
-- date: '2027-03-31'
-  countries: [LBN]
-  event: "Date by which the UN Security Council says it will decide on future UN support for Lebanon after UNIFIL"
-- date: '2026-12-18'
-  countries: [LBN]
-  event: "UN Security Council due to vote on France's draft resolution for an orderly drawdown of the UNIFIL force from 31 December; diplomats say adoption is not certain"
-- date: '2027-07-10'
-  countries: [CHN, USA]
-  event: "The US-China trade truce, extended on 23 December 2026, is due to expire"
-- date: '2027-01-09'
-  countries: [MYS]
-  event: "UMNO special general assembly after the party's break with Anwar Ibrahim's government"
-- date: "2026-12-17"
-  countries: [LBN, COD, SOM]
-  event: "UN Security Council votes expected on winding down its Lebanon force UNIFIL and renewing the missions in Congo and Somalia"
-- date: "2026-12-19"
-  countries: [ALB]
-  event: "Next nationwide protest in Albania calling for Prime Minister Edi Rama to resign"
-- date: "2026-12-31"
-  countries: [UKR, RUS]
-  event: "Target date for a further exchange of about 700 prisoners on each side, provisionally agreed on 16 December"
-- date: "2027-02-08"
-  countries: [ESP, DEU, FRA]
-  event: "Pablo Hernández de Cos takes over from Christine Lagarde as president of the European Central Bank"
-- date: "2027-02-06"
-  countries: [FJI]
-  event: "Latest date for Fiji's general election, with a referendum on the new constitution planned for the same day"
-- date: '2026-12-18'
-  countries: [IRQ]
-  event: "End of the 72-hour window for Kataib Hezbollah fighters to register at new camps, and the reported deadline for the group to leave Jurf al-Sakhar"
-- date: '2026-12-16'
-  countries: [FJI]
-  event: "Fiji's parliament debates the revised Constitution (Amendment) Bill, with the third-reading vote due by 18 December and 36 votes needed"
-- date: '2026-12-18'
-  countries: [FRA]
-  event: "Further no-confidence motions expected as Lecornu pushes the 2027 budgets towards final adoption"
-- date: '2026-12-17'
-  countries: [GBR]
-  event: "Andy Burnham due to publish his 10-year 'Plan for Britain'"
 - date: '2026-12-24'
   countries: [UKR, RUS]
   event: "First of three agreed holiday truces, from 24 to 26 December, followed by 31 December to 2 January and 6 to 8 January"
-- date: '2026-12-31'
-  countries: [BGD, IND]
-  event: "Date by which Sheikh Hasina now says she will return to Bangladesh, after a planned 16 December return fell through"
-- date: '2027-02-11'
-  countries: [PAK]
-  event: "Governor's rule in Khyber Pakhtunkhwa expires unless parliament extends it a final time"
-- date: '2026-12-14'
-  countries: [USA, SAU]
-  event: "Date the US-Saudi civil nuclear agreement was due to take effect, which Trump is reported to be holding back until Saudi Arabia joins the Abraham Accords"
-- date: '2026-12-14'
-  countries: [ESP]
-  event: "Caretaker Prime Minister Pedro Sánchez receives Alberto Núñez Feijóo at La Moncloa to begin the handover of power"
-- date: '2026-12-15'
-  countries: [UKR, RUS]
-  event: "Exchange of 1,702 prisoners on each side, agreed in Abu Dhabi in November, due on 15 and 16 December"
-- date: '2026-12-16'
-  countries: [IND]
-  event: "EU leaders host Narendra Modi in Brussels for the signing of the EU-India trade deal, as the 17 to 18 December summit is cut short"
-- date: '2026-12-20'
-  countries: [COD]
-  event: "Mandate of the UN peacekeeping mission in Congo, MONUSCO, expires unless the Security Council renews it"
-- date: '2026-12-31'
-  countries: [UKR, RUS, USA]
-  event: "Holiday truce Trump says Putin agreed to, from 31 December to 2 January, with a second from 6 to 8 January"
-- date: '2026-12-14'
-  countries: [FRA]
-  event: "National Assembly votes on new no-confidence motions after Lecornu forced the revenue part of the social security budget through under Article 49.3"
-- date: '2027-01-01'
-  countries: [BEL]
-  event: "Bart De Wever's deadline for his coalition to agree a multi-year budget, after which he says his government would in effect fall"
-- date: '2027-01-27'
-  countries: [KGZ]
-  event: "Kyrgyzstan's early presidential election, in which Sadyr Japarov seeks a second term; candidate registration closes on 23 December"
-- date: '2026-12-11'
-  countries: [FRA]
-  event: "Earliest date for the National Assembly to debate the left's no-confidence motions after Lecornu forced the social security budget through under Article 49.3"
-- date: '2026-12-16'
-  countries: [DMA]
-  event: "Dominica's snap general election, called by Prime Minister Roosevelt Skerrit more than a year early"
-- date: '2026-12-10'
-  countries: [ISR]
-  event: "Knesset confidence vote on Gadi Eisenkot's emergency government, called for 2pm"
-- date: '2026-12-11'
-  countries: [USA]
-  event: "US federal funding runs out at midnight; the Pentagon has drafted plans to halt Ukraine support and start redeploying troops from Europe in a shutdown"
-- date: '2026-12-11'
-  countries: [THA]
-  event: "Thai House votes separately on no-confidence motions against Prime Minister Anutin Charnvirakul and 17 ministers"
-- date: '2026-12-23'
-  countries: [ESP]
-  event: "Spain's new parliament convenes, after which King Felipe VI consults party leaders and is expected to ask Alberto Núñez Feijóo to form a government"
-- date: '2027-02-25'
-  countries: [MNG]
-  event: "Mongolia's extraordinary presidential election after Khurelsukh's resignation, with any runoff due by 19 March"
-- date: '2026-12-12'
-  countries: [BGD, IND]
-  event: "The 1996 Ganges Water Sharing Treaty between India and Bangladesh expires, with no date set for talks on a new one"
-- date: '2026-12-17'
-  countries: [PHL]
-  event: "Philippine Senate impeachment court's tentative date to vote on the case against Vice President Sara Duterte, after closing arguments on 16 December"
-- date: '2026-12-23'
-  countries: [MLI, BFA, NER]
-  event: "Third summit of Alliance of Sahel States leaders in Ouagadougou"
-- date: '2026-12-06'
-  countries: [GMB]
-  event: "Expected announcement of results in The Gambia's presidential election"
-- date: '2026-12-10'
-  countries: [CYP]
-  event: "UN Secretary-General Guterres hosts Cypriot President Nikos Christodoulides and Turkish Cypriot leader Tufan Erhürman in New York"
-- date: '2026-12-05'
-  countries: [GMB]
-  event: "The Gambia's presidential election, in which Adama Barrow seeks a third term against Ousainou Darboe, Talib Bensouda and others"
-- date: '2026-12-14'
-  countries: [USA]
-  event: "G20 leaders' summit at Trump National Doral near Miami (14 to 15 December), with South Africa not invited"
-- date: '2026-12-06'
-  countries: [ISR]
-  event: "Gadi Eisenkot's mandate to form a government expires unless President Herzog grants a 14-day extension"
-- date: '2026-12-13'
-  countries: [ISR]
-  event: "Knesset confidence vote on Gadi Eisenkot's emergency government due by about this date, since the speaker must schedule it within seven days of notifying the Knesset"
-- date: '2026-12-02'
-  countries: [SEN]
-  event: "President Faye gains the constitutional power to dissolve Senegal's National Assembly"
-- date: '2026-12-01'
-  countries: [BGD]
-  event: "BNP rally in Dhaka against any revival of Awami League activity, ahead of Sheikh Hasina's planned return"
-- date: '2026-12-09'
-  countries: [AGO]
-  event: "MPLA congress in Luanda (9 to 10 December), where João Lourenço is the only candidate for party leader"
-- date: '2027-05-03'
-  countries: [BDI]
-  event: "Burundi's presidential election, in which Évariste Ndayishimiye seeks a second term after his main rival Agathon Rwasa was barred"
-- date: '2026-11-30'
-  countries: [GEO]
-  event: "Georgia's Constitutional Court resumes hearings on Georgian Dream's lawsuit to ban five opposition parties"
-- date: '2026-11-29'
-  countries: [ISR]
-  event: "Coalition talks between Gadi Eisenkot's Yashar and Naftali Bennett's party, postponed from 26 November"
-- date: '2026-12-01'
-  countries: [VEN]
-  event: "Venezuela's National Assembly begins repealing the 2024 Simon Bolivar law"
-- date: '2026-12-07'
-  countries: [SRB]
-  event: "Deadline for nominating candidates in Serbia's 27 December presidential election"
-- date: '2026-12-13'
-  countries: [SRB]
-  event: "Serbian Progressive Party congress decides whether to field a presidential candidate"
-- date: '2026-12-11'
-  countries: [ETH]
-  event: "Deadline for holders of Ethiopia's defaulted $1 billion Eurobond to accept a swap into new bonds, with settlement targeted for 18 December"
-- date: '2026-12-14'
-  countries: [FJI]
-  event: "Fiji's parliament sits (14 to 18 December), with a week of debate due on the Constitution (Amendment) Bill before a possible referendum"
-- date: '2026-12-02'
-  countries: [USA]
-  event: "NATO foreign ministers meet in Brussels"
-- date: '2026-12-02'
-  countries: [ARM, RUS]
-  event: "Armenian Prime Minister Nikol Pashinyan visits Moscow"
-- date: '2026-11-30'
-  countries: [IND]
-  event: "Special sitting of India's parliament opens; the government is expected to revive a constitutional amendment on delimitation"
-- date: '2026-12-01'
-  countries: [IRQ]
-  event: "National dialogue in Baghdad, hosted by top judge Faiq Zaidan, on the constitutional dispute between the federal government and the Kurdistan Regional Government"
-- date: '2026-11-30'
-  countries: [SWE]
-  event: "Riksdag votes on Ulf Kristersson as prime minister, the third vote since the September election"
-- date: '2026-11-25'
-  countries: [SLB, AUS]
-  event: "Solomon Islands Prime Minister Matthew Wale and Australia's Anthony Albanese sign the Australia-Solomon Islands Treaty in Canberra"
-- date: '2026-12-11'
-  countries: [IDN]
-  event: "Indonesia's People's Consultative Assembly elects a new vice president from Prabowo's two nominees, Andi Amran Sulaiman and Sugiono"
-- date: '2026-11-23'
-  countries: [UKR, LVA]
-  event: "UN Security Council high-level briefing on Ukraine's energy infrastructure and Black Sea food routes, chaired by Latvian President Edgars Rinkevics"
-- date: '2027-11-08'
-  countries: [ETH]
-  event: "COP32 UN climate conference opens in Addis Ababa, Ethiopia (8 to 19 November)"
-- date: '2026-11-28'
-  countries: [ZAF]
-  event: "State funeral for former deputy president Phumzile Mlambo-Ngcuka in Middledrift, Eastern Cape"
-- date: '2026-12-06'
-  countries: [ISR]
-  event: "Gadi Eisenkot's mandate to form a government expires, unless President Herzog extends it by up to 14 days"
-- date: '2026-12-14'
-  countries: [USA, UKR, RUS]
-  event: "G20 leaders' summit in Miami (14 to 15 December), where Zelensky says a three-way meeting with Trump and Putin could be held"
-- date: '2026-12-01'
-  countries: [EST, RUS]
-  event: "Estonia closes all five road border crossings with Russia for at least six months"
-- date: '2026-12-09'
-  countries: [CHE]
-  event: "Swiss parliament elects a successor to Federal Councillor Guy Parmelin (SVP ticket: Thomas Aeschi and Michael Graber)"
-- date: '2026-11-29'
-  countries: [SVN]
-  event: "Ljubljana mayoral runoff between Zoran Janković and Luka Mesec"
-- date: '2027-02-28'
-  countries: [SLV]
-  event: "El Salvador general election for president, the 60-seat Legislative Assembly and 44 municipal councils, with Nayib Bukele seeking a third straight term"
-- date: '2026-11-28'
-  countries: [GEO]
-  event: "Georgian opposition mass rally as the Constitutional Court hears the ruling party's case to ban five opposition parties"
-- date: '2026-11-19'
-  countries: [MNG]
-  event: "Mongolia's parliament votes on whether to accept President Khurelsukh's resignation"
-- date: '2026-11-27'
-  countries: [SRB]
-  event: "Deadline to call Serbia's early presidential election, which must be held by 27 December"
-- date: '2026-11-19'
-  countries: [DNK, USA]
-  event: "Danish parliament's final vote on the Greenland security agreement with the US"
-- date: '2026-11-20'
-  countries: [GBR]
-  event: "UK-EU summit in Brussels, with deals on food and drink trade, energy and emissions and youth mobility expected"
-- date: '2026-11-29'
-  countries: [ECU]
-  event: "Ecuador local elections for mayors, prefects and councillors"
-- date: '2026-11-30'
-  countries: [FJI]
-  event: "Fiji's parliament takes up the third reading of the Constitution (Amendment) Bill (30 November to 4 December), which needs a two-thirds majority"
-- date: '2026-11-17'
-  countries: [IRN, OMN]
-  event: "Iranian Foreign Minister Abbas Araghchi holds talks in Muscat with Oman's foreign minister"
-- date: '2026-11-18'
-  countries: [UKR]
-  event: "European Commission proposes how to close Ukraine's 70 billion euro funding gap for 2027"
-- date: '2026-11-19'
-  countries: [UKR, GBR, FRA, DEU, ITA, POL]
-  event: "Coalition of the Willing, about 36 countries ready to back a post-ceasefire force for Ukraine, meets in Berlin"
-- date: '2027-01-04'
-  countries: [TUR]
-  event: "Next hearing in the corruption trial of jailed Istanbul mayor Ekrem Imamoglu and 435 co-defendants"
-- date: '2026-11-16'
-  countries: [KHM, RWA, COD, ROU, MRT]
-  event: "Francophonie leaders choose a secretary-general: Louise Mushikiwabo (Rwanda), Dacian Ciolos (Romania, backed by Congo) and Coumba Ba (Mauritania)"
-- date: '2026-11-17'
-  countries: [ISR]
-  event: "Knesset votes on a new speaker, with Yashar! MK Matan Kahana expected to replace Likud's Amir Ohana"
-- date: '2026-11-17'
-  countries: [USA, JPN, AUS, IND, PHL]
-  event: "Trump arrives at the ASEAN summit in Manila and attends a Quad leaders' meeting; he meets President Marcos on 18 November"
-- date: '2026-11-19'
-  countries: [USA, CHN, RUS]
-  event: "Trump, Xi and Putin hold their first three-way meeting in Shenzhen, on the APEC sidelines, according to the Kremlin"
-- date: '2026-11-17'
-  countries: [MOZ]
-  event: "Opposition leader Venâncio Mondlane's trial opens at Mozambique's Supreme Court on five charges, including incitement to terrorism"
-- date: '2027-02-11'
-  countries: [SSD]
-  event: "South Sudan general elections, moved from 22 December 2026"
-- date: '2026-11-15'
-  countries: [FRA, KHM, COD, RWA]
-  event: "Francophonie (OIF) summit in Cambodia (15-16 November) chooses a secretary-general; Congo says it may leave if Rwanda's Louise Mushikiwabo is re-elected"
-- date: '2026-11-16'
-  countries: [PHL, IND]
-  event: "ASEAN summit in Manila (16-18 November), attended by India's Narendra Modi"
-- date: '2027-02-07'
-  countries: [CMR]
-  event: "Cameroon legislative and municipal elections"
-- date: '2026-11-13'
-  countries: [UKR, USA]
-  event: "US envoys Witkoff and Kushner due to brief Zelensky in Dublin after meeting Putin"
-- date: '2026-11-16'
-  countries: [RUS]
-  event: "EU due to adopt new Russia sanctions covering about 150 entities and 50 banks, France says"
-- date: '2026-11-28'
-  countries: [TWN]
-  event: "Taiwan local elections for mayors, county chiefs and borough chiefs"
-- date: '2026-12-07'
-  countries: [THA]
-  event: "Thai censure debate against Prime Minister Anutin, his first, expected from 7 to 11 December with the confidence vote on 11 December"
-- date: '2026-11-15'
-  countries: [PAK, IRN, TUR, AZE, KAZ, KGZ, TJK, TKM, UZB]
-  event: "Economic Cooperation Organization foreign ministers meet in Islamabad (15-16 November) without Afghanistan"
-- date: '2026-11-12'
-  countries: [NLD]
-  event: "Dutch lower house votes on the government's 2027 tax plan, which lacks a secure majority"
-- date: '2026-11-14'
-  countries: [MYS]
-  event: "Melaka state election in Malaysia"
-- date: '2026-11-17'
-  countries: [FRA]
-  event: "French unions' national day of strikes and protests over wages and living costs"
-- date: '2026-11-12'
-  countries: [LKA]
-  event: "Sri Lanka's government presents its 2027 budget to parliament"
-- date: '2026-11-12'
-  countries: [FRA, DEU, GBR, UKR]
-  event: "European Political Community summit, followed by an informal meeting of EU leaders on 13 November"
-- date: '2026-11-20'
-  countries: [GBR]
-  event: "EU-UK summit in Brussels with Prime Minister Andy Burnham"
-- date: '2026-12-06'
-  countries: [ISR]
-  event: "Gadi Eisenkot's 28 days to form a government run out; Herzog can extend by up to 14 days"
-- date: '2026-11-09'
-  countries: [CYP]
-  event: "UN meeting with the Greek Cypriot and Turkish Cypriot leaders"
-- date: '2026-11-27'
-  countries: [NZL]
-  event: "New Zealand's Electoral Commission declares the official 2026 election result, including special votes"
-- date: '2026-11-08'
-  countries: [ISR]
-  event: "President Herzog names the Knesset member he will task with forming Israel's next government"
-- date: '2026-11-06'
-  countries: [PRY]
-  event: "Paraguay's Senate continues the impeachment trial of President Santiago Peña; removal needs 30 of 45 votes, and Peña has asked for 72 more hours to prepare his defence"
-- date: '2026-11-16'
-  countries: [BEL]
-  event: "Bart De Wever reports back to King Philippe on Belgium's 2027 budget talks"
-- date: '2026-10-29'
-  countries: [CHN]
-  event: Chinese Communist Party Central Committee fifth plenum closes (opened 26 October)
-- date: '2026-10-31'
-  countries: [SOM]
-  event: UN Transitional Assistance Mission in Somalia support ends
-- date: '2026-11-01'
-  countries: [UKR, RUS]
-  event: Oleshky humanitarian ceasefire due to end at 22:59 Kyiv time (it began on 27 October)
-- date: '2026-11-01'
-  countries: [BGR]
-  event: Bulgarian presidential runoff, Iliana Iotova vs Andrey Gyurov
-- date: '2026-11-03'
-  countries: [USA]
-  event: 'US midterm elections: all 435 House seats, 35 Senate seats, 39 governorships, plus territorial votes'
-- date: '2026-11-03'
-  countries: [USA, IRN, ISR]
-  event: Period after the midterms flagged by Trump and reporting as when renewed US or Israeli strikes on Iran
-    could come if mediation fails
-- date: '2026-11-04'
-  countries: [ISR]
-  event: Official publication of Israel's election results; President Herzog then consults party leaders on who
-    should form a government, with Netanyahu caretaker until a new government is sworn in
-- date: '2026-11-04'
-  countries: [ZAF]
-  event: "South African municipal elections: all metro and local councils and 40 percent of district seats, the first local vote since the Government of National Unity formed"
-- date: '2026-11-04'
-  countries: [ISR]
-  event: "President Herzog begins consultations with Knesset parties on who should form the next government"
-- date: '2026-11-06'
-  countries: [BEL]
-  event: "King Philippe receives Bart De Wever again to decide on his resignation after consulting party leaders"
-- date: '2026-11-05'
-  countries: [GRD]
-  event: Grenada parliamentary election
-- date: '2026-11-06'
-  countries: [VAT, URY, ARG, PER]
-  event: "Pope Leo XIV visits Uruguay, Argentina and Peru (6 to 17 November), his first South American trip as pope"
-- date: '2026-11-08'
-  countries: [ZAF]
-  event: "Deadline for South Africa's Electoral Commission to declare final municipal election results"
-- date: '2026-11-17'
-  countries: [MWI]
-  event: "Nationwide protests called by the Human Rights Defenders Coalition over fuel and power shortages, in Lilongwe, Zomba and Mzuzu"
-- date: '2026-11-18'
-  countries: [LVA]
-  event: "Target date for Andris Kulbergs to win Saeima approval for a new Latvian government"
-- date: '2026-11-07'
-  countries: [NZL]
-  event: New Zealand general election
-- date: '2026-11-09'
-  countries: [TUR]
-  event: COP31 UN climate conference opens in Antalya, Turkey (9-20 November)
-- date: '2026-11-09'
-  countries: [RUS]
-  event: Novaya Gazeta due to cease publication
-- date: '2026-11-10'
-  countries: [ISR]
-  event: New Knesset sworn in after the 27 October election
-- date: '2026-11-10'
-  countries: [USA, RUS, UKR]
-  event: "US-mediated working-level Russia-Ukraine talks in Abu Dhabi on 10 and 11 November, Witkoff says"
-- date: '2026-11-15'
-  countries: [CPV]
-  event: Cape Verde presidential election
-- date: '2026-11-18'
-  countries: [CHN, USA]
-  event: "APEC leaders' summit in Shenzhen, China (18-19 November), with a first three-way Trump-Xi-Putin meeting confirmed by the White House"
-- date: '2026-11-29'
-  countries: [ESP]
-  event: Spanish general election
-- date: '2026-12-05'
-  countries: [GMB]
-  event: "Gambian presidential election; Adama Barrow seeks a third term"
-- date: '2026-12-27'
-  countries: [SRB]
-  event: Deadline for Serbia's early presidential election triggered by Vucic's resignation
-- date: '2027-07-18'
-  countries: [HTI]
-  event: Haiti presidential and parliamentary election, first round (moved from 13 December 2026; runoff and local polls 4 October 2027)
 - date: "2026-12-25"
   countries: [JPN]
   event: "Japan's cabinet due to approve a record 151.7 trillion yen draft budget"
 - date: "2026-12-25"
   countries: [BGD]
   event: "Start of the 25 to 27 December window in which Sheikh Hasina now says she will return to Bangladesh"
-- date: "2027-01-04"
+- date: '2026-12-27'
+  countries: [SRB]
+  event: "Serbia elects a president after Vučić's resignation: Radomir Saičić, Ivica Dačić and Bogoljub Karić are on the ballot, with a possible runoff on 10 January"
+- date: '2026-12-28'
+  countries: [LBY]
+  event: "Saddam Haftar due to be sworn in as commander-in-chief of the eastern-based Libyan National Army, a parliamentary source says"
+- date: "2026-12-31"
+  countries: [UKR, RUS]
+  event: "Target date for a further exchange of about 700 prisoners on each side, provisionally agreed on 16 December"
+- date: '2027-01-04'
   countries: [TUR]
-  event: "Final defences due to begin in the trial of Istanbul Mayor Ekrem Imamoglu"
-- date: "2027-02-11"
+  event: "Hearings resume in the trial of jailed Istanbul mayor Ekrem Imamoglu and 435 co-defendants, with final defences due to begin"
+- date: '2027-01-06'
+  countries: [BEL]
+  event: "First Chamber committee meeting on a declaration opening the constitution to revision, the route De Wever favours to dissolve parliament for early elections"
+- date: '2027-01-09'
+  countries: [MYS]
+  event: "UMNO special general assembly after the party's break with Anwar Ibrahim's government"
+- date: '2027-01-15'
+  countries: [HRV]
+  event: "Croatia's parliament due back from winter recess (Reuters gives 15 January, the deputy prime minister 18 January), after Plenković said on 22 December he had rebuilt a majority of 77 following the Homeland Movement's exit"
+- date: '2027-01-27'
+  countries: [KGZ]
+  event: "Kyrgyzstan's early presidential election, in which Sadyr Japarov seeks a second term; candidate registration closes on 23 December"
+- date: "2027-02-06"
+  countries: [FJI]
+  event: "Latest date for Fiji's general election, with a referendum on the new constitution planned for the same day"
+- date: '2027-02-07'
+  countries: [CMR]
+  event: "Cameroon legislative and municipal elections"
+- date: "2027-02-08"
+  countries: [ESP, DEU, FRA]
+  event: "Pablo Hernández de Cos takes over from Christine Lagarde as president of the European Central Bank"
+- date: '2027-02-11'
+  countries: [PAK]
+  event: "Governor's rule in Khyber Pakhtunkhwa expires unless parliament extends it a final time"
+- date: '2027-02-11'
   countries: [SSD]
-  event: "South Sudan's postponed general election"
+  event: "South Sudan general elections, moved from 22 December 2026"
 - date: "2027-02-15"
   countries: [SRB]
   event: "Deadline for Serbia's parliament to elect a government"
+- date: '2027-02-25'
+  countries: [MNG]
+  event: "Mongolia's extraordinary presidential election after Khurelsukh's resignation, with any runoff due by 19 March"
+- date: '2027-02-28'
+  countries: [SLV]
+  event: "El Salvador general election for president, the 60-seat Legislative Assembly and 44 municipal councils, with Nayib Bukele seeking a third straight term"
+- date: '2027-03-31'
+  countries: [LBN]
+  event: "Date by which the UN Security Council says it will decide on future UN support for Lebanon after UNIFIL"
+- date: '2027-05-03'
+  countries: [BDI]
+  event: "Burundi's presidential election, in which Évariste Ndayishimiye seeks a second term after his main rival Agathon Rwasa was barred"
+- date: '2027-07-10'
+  countries: [CHN, USA]
+  event: "The US-China trade truce, extended on 23 December 2026, is due to expire"
+- date: '2027-07-18'
+  countries: [HTI]
+  event: Haiti presidential and parliamentary election, first round (moved from 13 December 2026; runoff and local polls 4 October 2027)
+- date: '2027-11-08'
+  countries: [ETH]
+  event: "COP32 UN climate conference opens in Addis Ababa, Ethiopia (8 to 19 November)"

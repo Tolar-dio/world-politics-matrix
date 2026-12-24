@@ -249,7 +249,7 @@ ESP:
 SWE:
   eat: ["Köttbullar, meatballs with lingonberry", "Fika, coffee and cinnamon buns", "Pickled herring at midsummer"]
   listen: ["ABBA", "Swedish pop producers behind global hits", "Robyn and Swedish rap"]
-  argue: ["Gang shootings and bombings", "Who forms the next government", "Immigration"]
+  argue: ["Gang shootings and bombings", "Kristersson's minority government", "Immigration"]
   say: {lang: sv, name: Swedish, phrases: [["Hej", "Hi", "HAY"], ["Tack", "Thank you", "TAHK"]]}
 
 CHE:

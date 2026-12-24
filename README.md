@@ -1,13 +1,13 @@
 # World Politics Matrix
 
-A clickable 3D globe of where every country stands in 2026. Click a country (or search for it) to get:
+A clickable 3D globe of where every country stands now, rebuilt every day, with a daily briefing, guided tours, a map of every war and a news archive. Click a country (or search for it) to get:
 
 - **Where things stand** in 2026, with every source linked, plus dated updates when news breaks
 - **How power works**, **who holds power** and how long they've held it
 - **Culture** and **Society** portraits, plus a few descriptors
 - A fact sheet: capital, population, area, languages, religion, currency, system of government
 
-The globe can be coloured three ways: by **system of government**, by **what defined 2026** for that country, or by **how long its leader has held power**. The side panel opens with the year at a glance and the world's longest-serving leaders.
+The globe can be coloured three ways: by **system of government**, by **what is driving events** there, or by **how long its leader has held power**. The side panel opens with today's top stories, a guided briefing, what changed since your last visit and the countries you follow.
 
 Larger or busier countries get a full account of the year; smaller or quieter ones get a shorter profile, marked as such at the top.
 
@@ -91,7 +91,7 @@ Each entry in `content/profiles/*.yaml` is keyed by the country's three-letter c
 | `religion` | Main religions, in a few words |
 | `system` | One of `presidential`, `semi-presidential`, `parliamentary`, `const-monarchy`, `exec-monarchy`, `one-party`, `military`, `religious`, `contested` |
 | `system_note` | Optional one-line qualifier |
-| `story` | 2026 storyline key: `war`, `election`, `unrest`, `shock` or `steady` |
+| `story` | Storyline key: `war`, `election`, `unrest`, `shock` or `steady` |
 | `snapshot` | One or two sentences shown on hover and at the top of the profile |
 | `tags` | Four to six short descriptors |
 | `culture`, `society` | Paragraphs; a blank line starts a new paragraph |

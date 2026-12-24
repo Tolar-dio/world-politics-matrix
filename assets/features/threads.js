@@ -1,4 +1,4 @@
-/* Storylines: the big threads that tie countries together, drawn as arcs across the globe. */
+/* Storylines: the big threads that tie countries together, highlighted together on the globe. */
 (() => {
   'use strict';
   const W = window.WPM;
@@ -16,18 +16,6 @@
     if (!open || W.state.mode !== 'politics' || e.kind !== 'country') return null;
     return open.countries.includes(e.id) ? null : W.mix(base, W.isDark() ? '#172027' : '#F6F7F7', 0.62);
   });
-
-  function drawArcs(t) {
-    if (!t) { W.setArcs('thread', []); return; }
-    const arcs = t.links.map((l) => {
-      const a = W.byId.get(l.from), b = W.byId.get(l.to);
-      if (!a || !b) return null;
-      return { startLat: a.lat, startLng: a.lng, endLat: b.lat, endLng: b.lng, label: `${a.name} and ${b.name}: ${l.label}`,
-        color: W.isDark() ? ['rgba(232,199,106,0.95)', 'rgba(255,240,200,0.95)'] : ['rgba(140,100,20,0.95)', 'rgba(200,150,46,0.95)'],
-        stroke: 0.7, dash: 0.42, gap: 0.12, animate: 2800, scale: 0.35 };
-    }).filter(Boolean);
-    W.setArcs('thread', arcs);
-  }
 
   function fly(t) {
     const pts = t.countries.map((c) => W.byId.get(c)).filter(Boolean);
@@ -57,13 +45,12 @@
     if (!t) return;
     open = t;
     if (W.state.mode !== 'politics') W.setMode('politics', { keepPanel: true });
-    drawArcs(t);
     fly(t);
     const nb = newsById();
     const [label, color] = STATUS[t.status];
     const key = t.key.map((k) => {
       const link = k.conflict ? ` <button type="button" class="link" data-conflict="${k.conflict}">Open the conflict</button>`
-        : k.news ? ` <a href="news.html#${esc(k.news)}">Read the story</a>` : (k.sources || []).map((s) => ` <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label.split(':')[0])}</a>`).join('');
+        : k.news ? ` <a href="#n/${esc(k.news)}">Read the story</a>` : (k.sources || []).map((s) => ` <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label.split(':')[0])}</a>`).join('');
       return `<li><span>${esc(k.pretty)}</span><p>${k.text}${link}</p></li>`;
     }).join('');
     const news = t.news.map((x) => nb.get(x)).filter(Boolean).slice(0, 15);
@@ -73,9 +60,9 @@
       <p class="snapshot">${esc(t.dek)}</p>
       <div class="flag-row">${W.flagsFor(t.countries)}</div>
       ${W.section('Why it matters', `<p>${t.why}</p>`)}
-      ${W.section('How the pieces connect', `<ul class="thread-links">${links}</ul><p class="num-help">The gold arcs on the globe trace these links. Hover over one for its label.</p>`)}
+      ${W.section('How the pieces connect', `<ul class="thread-links">${links}</ul>`)}
       ${W.section('Key moments', key ? `<ol class="timeline thread-key">${key}</ol>` : '')}
-      ${W.section('Latest', news.length ? `<ul class="news-mini">${news.map((n) => `<li><span class="news-date">${esc(W.fmtDate(n.date).replace(/ \d{4}$/, ''))}</span><a href="news.html#${esc(n.id)}">${esc(n.headline)}</a></li>`).join('')}</ul>` : '')}
+      ${W.section('Latest', news.length ? `<ul class="news-mini">${news.map((n) => `<li><span class="news-date">${esc(W.fmtDate(n.date).replace(/ \d{4}$/, ''))}</span><a href="#n/${esc(n.id)}">${esc(n.headline)}</a></li>`).join('')}</ul>` : '')}
       ${W.section('What to watch', t.watch ? `<p>${t.watch}</p>` : '')}
       ${t.conflicts.length ? W.section('Wars in this storyline', `<ul class="war-rows">${t.conflicts.map((c) => W.conflictById.get(c)).filter(Boolean).map((c) => `<li><button type="button" class="war-row" data-conflict="${c.id}"><span class="swatch" style="background:#B9473C"></span><span class="war-name">${esc(c.name)}</span></button></li>`).join('')}</ul>`) : ''}
       <p class="sov-link"><a href="#threads">All storylines</a></p>` });
@@ -84,7 +71,6 @@
 
   function openAll() {
     open = null;
-    drawArcs(null);
     W.openPanel({ hash: '#threads', title: 'Storylines', html: `
       ${W.panelTop('Storylines', 'The big threads that tie countries together')}
       <p class="snapshot">No country's story stands alone. These are the threads running through this year's news, and the links between the places they touch.</p>
@@ -107,7 +93,7 @@
   let ready = false; const queue = [];
   const whenReady = (fn) => (ready ? fn() : queue.push(fn));
 
-  const clear = () => { if (open) { open = null; drawArcs(null); W.refreshPolygons(); } };
+  const clear = () => { if (open) { open = null; W.refreshPolygons(); } };
   W.on('close', clear);
   W.on('select', clear);
   W.on('mode', (m) => { if (m === 'conflict') clear(); });
@@ -123,9 +109,10 @@
     threads.sort((a, b) => b.count7 - a.count7 || (b.latest || '').localeCompare(a.latest || ''));
     byThread = new Map(threads.map((t) => [t.id, t]));
     ready = true;
+    W.addSearch(threads.map((t) => ({ label: t.title, icon: '🧵', kind: 'Storyline', rank: 0.45, go: () => { location.hash = `#t/${t.id}`; } })));
     queue.splice(0).forEach((fn) => fn());
     const el = $('#intro-threads');
-    if (el && threads.length) el.innerHTML = `<h2 class="intro-h">Storylines</h2><ul class="thread-cards">${threads.slice(0, 4).map(card).join('')}</ul><p class="more-link"><a href="#threads">All ${threads.length} storylines</a></p>`;
+    if (el && threads.length) el.innerHTML = `<h2 class="intro-h">Storylines</h2><ul class="thread-cards">${threads.slice(0, 3).map(card).join('')}</ul><p class="more-link"><a href="#threads">All ${threads.length} storylines</a></p>`;
     W.rerenderProfile();
   });
 })();

@@ -11,6 +11,15 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-24"
+    where: {type: news, id: ""}
+    what: "A 12 October item called a set of EU sanctions listings the bloc's 22nd sanctions package"
+    was: "EU adopts 22nd sanctions package against Russia (12 October)"
+    now: "On 12 October the EU added 1,569 people and companies to its sanctions list. The 22nd package was agreed on 14 December and adopted on 17 December."
+    why: "The October item gave the listings a package number their source never used."
+    sources:
+      - {label: "EEAS: EU adopts its largest-ever package of sanctions listings", url: "https://www.eeas.europa.eu/eeas/eu-adopts-its-largest-ever-package-sanctions-listings-targeting-industry-behind-russias-war_en"}
+      - {label: "Interfax-Ukraine: EU formally adopts 22nd sanctions package against Russia", url: "https://en.interfax.com.ua/news/general/1253876.html"}
   - date: "2026-12-23"
     where: {type: country, id: SRB}
     what: "The reason given for the detention of Belgrade's mayor was wrong"

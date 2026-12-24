@@ -8,8 +8,9 @@
   W.ext.afterProfile.push((d) => {
     const status = document.querySelector('#profile .status');
     if (status && d.checked) {
+      const said = status.textContent.trim();
       status.textContent = d.depth === 'full'
-        ? `${status.textContent.trim()}. Last checked ${d.checked}`
+        ? (said === `Updated ${d.checked}` ? `Checked and updated ${d.checked}` : `${said}. Last checked ${d.checked}`)
         : `Short profile, last checked ${d.checked}`;
     }
     if (d.corrections && d.corrections.length) {

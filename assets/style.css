@@ -118,6 +118,7 @@ button { font: inherit; color: inherit; }
 .wordmark a { color: var(--ink); text-decoration: none; }
 .wordmark { text-shadow: 0 0 2px var(--fog), 0 0 8px var(--fog), 0 0 14px var(--fog); }
 
+.search-btn { display: none; }
 .search { position: relative; flex: 1 1 220px; max-width: 340px; min-width: 0; order: 3; }
 .search input {
   width: 100%;
@@ -431,18 +432,30 @@ body[data-mode="conflict"] .mode-switch button[aria-checked="true"] { background
 .news-empty { display: block !important; font-family: var(--sans); font-size: 14px; color: var(--ink-2); }
 .more-link { font-family: var(--sans); font-size: 14px; margin: 10px 0 0 !important; }
 
+/* ---------- search results, wider ---------- */
+.res-label { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.3; }
+.search-results .meta { max-width: 130px; text-align: right; line-height: 1.25; }
+
 /* ---------- mobile: globe full screen, profile in a bottom sheet ---------- */
 @media (max-width: 899px) {
   .app { display: block; height: 100dvh; }
   .stage { position: absolute; inset: 0; }
   .masthead { padding: 14px 16px 0; gap: 10px; }
-  .search { width: 100%; flex-basis: 100%; max-width: none; order: 3; }
-  .wordmark { order: 0; }
+  /* One row of name, news and search; the box opens over it. Then the mode switch. */
+  .search { display: none; position: absolute; left: 12px; right: 12px; top: 10px; max-width: none; z-index: 3; }
+  .searching .search { display: block; }
+  .search input { font-size: 16px; padding: 12px 14px; }
+  .search-hint { display: none; }
+  .search-btn { display: grid; place-items: center; order: 1; width: 40px; height: 40px; margin: -8px -6px -8px 0; border: 0; background: none; color: var(--ink); cursor: pointer; }
+  .search-btn svg { width: 21px; height: 21px; }
+  .wordmark { order: 0; font-size: 19px; }
   .news-link { order: 1; margin-left: auto; }
   .mode-switch { order: 2; }
+  .masthead::before { content: ""; order: 2; flex-basis: 100%; height: 0; margin: -4px 0; }
+  .mode-switch { order: 3; }
   .mode-switch button { padding: 6px 13px; font-size: 13px; }
   .layer-toggles { border-radius: 10px; }
-  .lens-box { left: 16px; right: 16px; bottom: calc(76px + env(safe-area-inset-bottom)); max-width: none; gap: 8px; }
+  .lens-box { left: 16px; right: 16px; bottom: calc(160px + env(safe-area-inset-bottom)); max-width: none; gap: 8px; }
   .lens-switch button { padding: 7px 11px; font-size: 13px; }
   .legend-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .legend-list li { white-space: normal; line-height: 1.25; }
@@ -450,11 +463,12 @@ body[data-mode="conflict"] .mode-switch button[aria-checked="true"] { background
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
     height: 92dvh; border-left: 0; border-top: 1px solid var(--rule);
     border-radius: 14px 14px 0 0; box-shadow: 0 -12px 30px -18px rgba(31, 42, 51, 0.45);
-    transform: translateY(calc(92dvh - 64px - env(safe-area-inset-bottom)));
+    transform: translateY(calc(92dvh - 148px - env(safe-area-inset-bottom)));
     transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
   }
   .sheet[data-state="open"] { transform: translateY(34dvh); }
   .sheet[data-state="full"] { transform: translateY(0); }
+  .sheet[data-state="tour"] { transform: translateY(38dvh); }
   .sheet-handle {
     display: grid; place-items: center; width: 100%; height: 26px; flex: none;
     border: 0; background: transparent; cursor: pointer; touch-action: none;

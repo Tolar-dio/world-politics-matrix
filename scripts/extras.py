@@ -91,6 +91,7 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
             per_country[cid]["checked"] = pretty_date(str(d))
 
     # Storylines.
+    build_tours(content, data, ids)
     build_threads(content, data, ids, per_country, md, pretty_date)
 
     # Forecasts.
@@ -112,9 +113,9 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
             "countries": [c for c in f.get("countries") or [] if c in ids], "thread": f.get("thread"),
             "why": str(f.get("why") or ""), "market": {"source": mk["source"], "slug": str(mk["slug"])},
             "snapshot": {"prob": float(snap.get("prob", 0)), "as_of": str(snap.get("as_of") or "")},
-            "resolution": f.get("resolution") if f.get("resolution") in ("yes", "no") else None,
+            "resolution": {True: "yes", False: "no"}.get(f.get("resolution"), f.get("resolution")) if f.get("resolution") in ("yes", "no", True, False) else None,
         })
-    (data / "forecasts.json").write_text(json.dumps({"as_of": str(fdoc.get("as_of") or ""), "forecasts": fout}, ensure_ascii=False, separators=(",", ":")))
+    (data / "forecasts.json").write_text(json.dumps({"as_of": str(fdoc.get("as_of") or ""), "featured": [x for x in fdoc.get("featured") or [] if x in {f["id"] for f in fout}], "forecasts": fout}, ensure_ascii=False, separators=(",", ":")))
     for f in fout:
         for cid in f["countries"]:
             per_country[cid].setdefault("forecasts", []).append(f["id"])
@@ -225,7 +226,7 @@ THREAD_STATUS = {"escalating", "grinding", "talks", "shifting", "cooling"}
 
 def build_threads(content: Path, data: Path, ids: set[str], per_country: dict, md, pretty_date) -> None:
     doc = _load_yaml(content / "threads.yaml") or {}
-    news_path = data / "news.json"
+    news_path = data / "news-full.json"
     news = json.loads(news_path.read_text()) if news_path.exists() else {"items": []}
     mil_path = data / "military.json"
     conflicts = {c["id"] for c in json.loads(mil_path.read_text())["conflicts"]} if mil_path.exists() else set()
@@ -301,7 +302,66 @@ def build_threads(content: Path, data: Path, ids: set[str], per_country: dict, m
             if cid in per_country:
                 per_country[cid].setdefault("threads", []).append({"id": tid, "title": str(th["title"])})
     (data / "threads.json").write_text(json.dumps({"threads": out}, ensure_ascii=False, separators=(",", ":")))
-    news_path.write_text(json.dumps(news, ensure_ascii=False, separators=(",", ":")))
+    write_news(data, news)
+    news_path.unlink(missing_ok=True)
+
+
+FULL_DAYS = 5
+
+
+def write_news(data: Path, news: dict) -> None:
+    """The globe loads news.json: every headline, with full text only for the last few days.
+    Full stories live in one file per month, which the news page and story panels fetch on demand."""
+    dump = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
+    folder = data / "news"
+    folder.mkdir(exist_ok=True)
+    months: dict[str, list] = {}
+    for n in news["items"]:
+        months.setdefault(n["date"][:7], []).append(n)
+    for old in folder.glob("*.json"):
+        if old.stem not in months:
+            old.unlink()
+    for m, items in months.items():
+        (folder / f"{m}.json").write_text(dump({"month": m, "items": items}))
+    cut = _days_ago(news, FULL_DAYS)
+    light = []
+    for n in news["items"]:
+        if n["date"] < cut:
+            n = {k: v for k, v in n.items() if k not in ("summary", "sources", "pretty") and v not in (None, False, [])}
+        light.append(n)
+    out = {**news, "items": light, "months": [{"id": m, "n": len(v)} for m, v in sorted(months.items(), reverse=True)]}
+    (data / "news.json").write_text(dump(out))
+
+
+def build_tours(content: Path, data: Path, ids: set[str]) -> None:
+    doc = _load_yaml(content / "tours.yaml") or {}
+    news_path = data / "news-full.json"
+    news_ids = {n["id"] for n in json.loads(news_path.read_text())["items"]} if news_path.exists() else set()
+    threads = {t["id"] for t in (_load_yaml(content / "threads.yaml") or {}).get("threads") or []}
+    mil = json.loads((data / "military.json").read_text())
+    conflicts = {c["id"] for c in mil["conflicts"]}
+    out = []
+    for t in doc.get("tours") or []:
+        stops = []
+        for s in t.get("stops") or []:
+            where = f"tours.yaml: {t.get('id')}: {s.get('title')}"
+            for k in ("date", "title", "text", "at"):
+                if not s.get(k):
+                    raise BuildError(f"{where}: needs {k}")
+            bad = [c for c in s.get("countries") or [] if c not in ids]
+            if bad:
+                raise BuildError(f"{where}: unknown countries {bad}")
+            link = str(s.get("open") or "")
+            kind, _, ref = link.lstrip("#").partition("/")
+            ok = (not link or (not ref and kind in ids) or (kind == "c" and ref in conflicts)
+                  or (kind == "t" and ref in threads) or (kind == "n" and ref in news_ids))
+            if not ok:
+                raise BuildError(f"{where}: `open: {link}` points nowhere")
+            stops.append({"date": str(s["date"]), "title": str(s["title"]), "text": " ".join(str(s["text"]).split()),
+                          "countries": s.get("countries") or [], "lat": float(s["at"][0]), "lng": float(s["at"][1]),
+                          **({"alt": float(s["altitude"])} if s.get("altitude") else {}), "open": link})
+        out.append({"id": str(t["id"]), "title": str(t["title"]), "dek": str(t.get("dek") or ""), "stops": stops})
+    (data / "tours.json").write_text(json.dumps({"tours": out}, ensure_ascii=False, separators=(",", ":")))
 
 
 def _days_ago(news: dict, n: int) -> str:

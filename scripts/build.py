@@ -145,10 +145,10 @@ def main_ids(base: dict[str, dict]) -> set[str]:
 
 def alias_table(base: dict[str, dict], ids: set[str]) -> dict[str, str]:
     table: dict[str, str] = {}
-    for cid in ids:
+    for cid in sorted(ids):  # sorted, so every build gives the same file
         c = base[cid]
         for n in [c["name"], c["official"], *(c.get("altSpellings") or [])]:
-            if n and len(n) > 3:
+            if n and len(n) > 3 and norm(n):
                 table.setdefault(norm(n), cid)
     manual = {
         "United States": "USA", "USA": "USA", "United Kingdom": "GBR", "UK": "GBR",
@@ -251,6 +251,10 @@ def parse_parts(aliases: dict[str, str]) -> tuple[list[dict], dict[str, dict]]:
 
 
 # ---------- profiles ----------
+# An update is a short state of play, not a diary.
+UPDATE_MAX = 1300
+
+
 def load_profiles(ids: set[str]) -> dict[str, dict]:
     profiles: dict[str, dict] = {}
     for path in sorted((CONTENT / "profiles").glob("*.yaml")):
@@ -264,6 +268,10 @@ def load_profiles(ids: set[str]) -> dict[str, dict]:
                 fail(f"{path.name}: {cid} has unknown system '{p['system']}'")
             if p.get("story") and p["story"] not in STORY_KEYS:
                 fail(f"{path.name}: {cid} has unknown story '{p['story']}'")
+            size = len(" ".join(str(p.get("update") or "").split()))
+            if size > UPDATE_MAX:
+                fail(f"{path.name}: {cid} update is {size} characters, the limit is {UPDATE_MAX}. "
+                     "Rewrite it as where the country stands now; older events are already in the news archive")
             profiles[cid] = p
     return profiles
 
@@ -292,8 +300,10 @@ def paras(text: str | None) -> list[str]:
 
 
 # ---------- tenure ----------
+# Measured back from the current year, so nothing goes stale on 1 January. app.js uses the same steps.
+YEAR = date.today().year
 TENURE_BUCKETS = [  # (key, first year inclusive)
-    ("new", 2026), ("y1-3", 2023), ("y4-10", 2016), ("y11-20", 2006), ("y20plus", 0),
+    ("new", YEAR - 1), ("y1-3", YEAR - 4), ("y4-10", YEAR - 10), ("y11-20", YEAR - 20), ("y20plus", 0),
 ]
 
 
@@ -397,7 +407,7 @@ def main() -> None:
             "war": mil["war"].get(cid, 0),
             "kind": "country", "area": round(c.get("area") or 0),
             "group": browse_group(cid, c.get("region")),
-            "aka": sorted({a for a in aka.get(cid, []) if a != norm(name)}, key=len)[:6],
+            "aka": sorted({a for a in aka.get(cid, []) if a != norm(name)}, key=lambda a: (len(a), a))[:6],
         })
         detail = {
             "id": cid, "name": name, "official": c.get("official"), "flag": c.get("flag", ""),
@@ -456,7 +466,7 @@ def main() -> None:
     profiled = sum(1 for cid in ids if profiles.get(cid, {}).get("culture"))
     latest = max((p["as_of"] for p in parts_meta), default=None)
     index = {
-        "built": date.today().isoformat(),
+        "built": date.today().isoformat(), "year": YEAR,
         "current_to": pretty_date(latest) if latest else checked,
         "checked": checked,
         "counts": {"countries": len(ids), "full": covered, "profiled": profiled},

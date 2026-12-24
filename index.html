@@ -4,10 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>World Politics Matrix</title>
-<meta name="description" content="A clickable globe of where every country stands in 2026: who holds power, how the system works, and what daily life and culture look like.">
+<meta name="description" content="The world on one globe, updated every day: the news, every country and who runs it, every war and what is at stake.">
 <meta name="theme-color" content="#E9ECEE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12191E" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='22' fill='%233E6A86'/%3E%3Cpath d='M18 26c6-6 12 2 16-2s8-4 12 2c-2 8-10 6-14 12s-10 8-14 2c-2-6 4-8 0-14z' fill='%23E3A86B'/%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23C8962E' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<meta property="og:title" content="World Politics Matrix">
+<meta property="og:description" content="The world on one globe, updated every day.">
+<meta property="og:image" content="https://tolar-dio.github.io/world-politics-matrix/assets/icons/share.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="data/index.json" as="fetch" crossorigin>
+<link rel="preload" href="data/news.json" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet">
@@ -24,9 +33,10 @@
         <button type="button" role="radio" data-mode="conflict" aria-checked="false">Conflicts</button>
       </div>
       <a class="news-link" href="news.html">News</a>
+      <button type="button" class="search-btn" id="search-btn" aria-label="Search" aria-expanded="false"><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="7.6" cy="7.6" r="5.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11.6 11.6l4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
       <div class="search" role="search">
-        <label class="visually-hidden" for="search">Find a country</label>
-        <input id="search" type="search" placeholder="Find a country" autocomplete="off" spellcheck="false"
+        <label class="visually-hidden" for="search">Search countries, leaders, wars and news</label>
+        <input id="search" type="search" placeholder="Country, leader, war, headline" autocomplete="off" spellcheck="false"
                role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
         <kbd class="search-hint" aria-hidden="true">/</kbd>
         <ul id="search-results" class="search-results" role="listbox" hidden></ul>
@@ -45,7 +55,7 @@
       <div id="politics-controls" class="controls">
       <div class="lens-switch" role="radiogroup" aria-label="Colour countries by">
         <button type="button" role="radio" data-lens="system" aria-checked="true">System</button>
-        <button type="button" role="radio" data-lens="story" aria-checked="false">2026 storyline</button>
+        <button type="button" role="radio" data-lens="story" aria-checked="false">Storyline</button>
         <button type="button" role="radio" data-lens="tenure" aria-checked="false">Time in power</button>
       </div>
       <details class="legend" id="legend-wrap" open>
@@ -74,26 +84,28 @@
     <button class="sheet-handle" id="sheet-handle" type="button" aria-label="Expand profile"><span></span></button>
     <div class="sheet-scroll" id="sheet-scroll">
       <div id="intro" class="intro">
-        <p class="intro-lede">Spin the globe, pick a country, and read where it stands in 2026: who holds power, how the system works, and what life there is like.</p>
-        <p class="intro-count" id="intro-count"></p>
-        <div class="intro-actions">
-          <button type="button" class="btn" id="random-btn">Show me a country</button>
-        </div>
+        <h2 class="home-date" id="home-date">Today</h2>
+        <div id="home-lead"></div>
+        <div id="home-tour"></div>
+        <div id="home-since"></div>
+        <div id="home-follow"></div>
+        <div id="home-next"></div>
+        <div id="intro-threads"></div>
+        <div id="home-good"></div>
+        <div id="intro-forecasts"></div>
         <div id="intro-today"></div>
         <div id="intro-week"></div>
-        <div id="intro-threads"></div>
-        <div id="intro-forecasts"></div>
-        <h2 class="intro-h">Latest news</h2>
-        <ul class="news-mini" id="latest-news"></ul>
-        <p class="more-link"><a href="news.html">All news and what's coming up</a></p>
-        <h2 class="intro-h">The year at a glance</h2>
-        <ul class="glance" id="glance"></ul>
-        <h2 class="intro-h">Longest in power</h2>
-        <ol class="longest" id="longest"></ol>
-        <h2 class="intro-h">How a profile works</h2>
-        <p>Every profile opens with where things stand this year, sourced line by line, then explains how power works and who holds it. The culture and society sections are background on daily life and identity, so they don't carry citations. Smaller or quieter countries get a shorter profile, and it says so at the top.</p>
-        <h2 class="intro-h">Browse by region</h2>
-        <div id="browse" class="browse"></div>
+        <h2 class="intro-h">Explore</h2>
+        <div class="intro-actions">
+          <button type="button" class="btn" id="random-btn">Show me a country</button>
+          <a class="btn" href="#quiz">Quiz me</a>
+        </div>
+        <details class="fold"><summary>Browse by region</summary><div id="browse" class="browse"></div></details>
+        <details class="fold"><summary>What is driving each country</summary><ul class="glance" id="glance"></ul></details>
+        <details class="fold"><summary>Longest in power</summary><ol class="longest" id="longest"></ol></details>
+        <details class="fold"><summary>How a profile works</summary>
+          <p>Every profile opens with where things stand, sourced line by line, then explains how power works and who holds it. The culture, society, everyday life and history sections are background knowledge, so they don't carry citations. Smaller or quieter countries get a shorter profile, and it says so at the top.</p></details>
+        <p class="intro-count" id="intro-count"></p>
         <p class="intro-foot">Borders from <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Capitals, languages and currencies from <a href="https://github.com/mledoze/countries">mledoze/countries</a> (ODbL). Borders shown are the de facto lines and imply no position on disputed claims. <a href="#corrections">How we check facts, and corrections</a>.</p>
       </div>
       <div id="war-intro" class="intro" hidden>
@@ -120,6 +132,8 @@
 <script src="assets/vendor/topojson-client-3.1.0.min.js"></script>
 <script src="assets/vendor/globe.gl-2.46.2.min.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/features/guide.js"></script>
+<script src="assets/features/home.js"></script>
 <script src="assets/features/layers.js"></script>
 <script src="assets/features/live.js"></script>
 <script src="assets/features/timemachine.js"></script>
@@ -129,5 +143,6 @@
 <script src="assets/features/passport.js"></script>
 <script src="assets/features/connections.js"></script>
 <script src="assets/features/people.js"></script>
+<script src="assets/features/wayfinding.js"></script>
 </body>
 </html>
