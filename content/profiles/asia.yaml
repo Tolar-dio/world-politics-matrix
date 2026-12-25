@@ -43,8 +43,8 @@ BGD:
     Bangladesh was born from the Bengali language movement: on 21 February 1952 students died defending Bangla against Urdu, a day now marked worldwide as International Mother Language Day. Rabindranath Tagore wrote its national anthem. Pohela Boishakh, the Bengali new year, is a huge secular festival, and Dhaka's rickshaw art is a vivid folk tradition.
   society: >-
     Bangladesh is the world's second-largest garment exporter, and millions of women work in its factories. Microcredit and NGOs helped cut poverty sharply. It is one of the most densely populated countries on Earth and among the most exposed to floods, cyclones and sea-level rise. It hosts about a million Rohingya refugees from Myanmar.
-  update: "On 19 December supporters of Sheikh Hasina's banned Awami League blocked highways in Gopalganj and Madaripur and security forces opened fire; police put the toll at eight dead and more than 50 injured, and Border Guard Bangladesh deployed thousands of personnel the next day. Al Jazeera says protests since Hasina announced her return in November have killed nearly 20 people. Hasina, sentenced to death in absentia, did not return from India on 16 December as first announced and says she will come back by 31 December, without giving a date or route. The government of Prime Minister Tarique Rahman says she will be arrested on arrival and has asked India to extradite her; police say they arrested 11,772 Awami League members in November."
-  update_date: "2026-12-20"
+  update: "Sheikh Hasina, sentenced to death in absentia, plans to cross back from India on 26 December, an aide says, after missing an earlier date of 16 December. The government of Prime Minister Tarique Rahman says she will be arrested. On 19 December police fired on supporters of her banned Awami League who blocked highways, and put the toll at eight dead. Al Jazeera says protests since she announced her return in November have killed nearly 20 people, and police say they arrested 11,772 party members in November."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "Al Jazeera: Seven killed as Hasina's supporters clash with Bangladeshi security forces (19 Dec 2026)", url: "https://aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"}
     - {label: "The Star (AFP): Bangladesh deploys security personnel after protest death toll hits eight (20 Dec 2026)", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/mayhem-in-dhaka-bangladesh-deploys-security-personnel-after-protest-death-toll-hits-eight"}
@@ -52,7 +52,8 @@ BGD:
     - {label: "AP: Bangladesh's ousted leader Sheikh Hasina plans to return from exile", url: "https://apnews.com/article/bangladesh-sheikh-hasina-exile-india-1c668d190907b8ff9c041427fd25c8cb"}
     - {label: "Reuters: Bangladesh vows to arrest Hasina if she returns from India", url: "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/bangladesh-vows-arrest-hasina-if-she-returns-india-2026-11-23/"}
     - {label: "Gulf News (AFP): Ex-Bangladesh PM Hasina to return home despite threat of death", url: "https://gulfnews.com/world/asia/ex-bangladesh-pm-hasina-to-return-home-despite-threat-of-death-2-1.500748778"}
-
+  sources:
+  - {label: "India TV: Hasina plans comeback on December 26, says aide", url: "https://www.indiatvnews.com/news/world/sheikh-hasina-plans-comeback-in-bangladesh-on-december-26-after-two-years-in-exile-says-aide-2026-12-23-1062676"}
 BTN:
   pop: 0.80
   religion: Vajrayana Buddhism about 75%, Hinduism about 23%
@@ -105,17 +106,13 @@ KHM:
     Angkor Wat, the largest religious monument in the world, appears on the flag and anchors Khmer identity. Apsara dance, nearly wiped out under the Khmer Rouge, was rebuilt by surviving dancers. Water festivals and Pchum Ben, when families honour ancestors at pagodas, are central to the year. Cambodian rock of the 1960s is rediscovered by new generations.
   society: >-
     The Khmer Rouge killed about a quarter of the population between 1975 and 1979, and its legacy still shapes society. Garment exports, tourism and Chinese investment drive growth. Online scam compounds, many tied to Chinese crime groups and holding trafficked workers, became a major industry and a diplomatic liability. The opposition has been dissolved and critics jailed.
-  update: >-
-    Cambodia and Thailand have agreed to resume direct talks on their maritime dispute without the
-    compulsory arbitration Phnom Penh had sought, Thailand's prime minister said on 12 December
-    after meeting Hun Manet in Hanoi. Border crossings remain largely closed and ambassadors have
-    not returned. Hun Manet says a crackdown has broken up the big scam compounds, though he admits
-    smaller operations survive.
-  update_date: "2026-12-16"
+  update: "Cambodia and Thailand have agreed to resume direct talks on their maritime dispute without the compulsory arbitration Phnom Penh had sought, Thailand's prime minister said on 12 December after meeting Hun Manet in Hanoi. Border crossings remain largely closed and ambassadors have not returned. Hun Manet says a crackdown has broken up the big scam compounds, though he admits smaller operations survive. On 15 December the US sanctioned five Cambodian security firms over the compounds."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "Thai PBS World: Thailand and Cambodia agree to resume bilateral talks without compulsory arbitration", url: "https://www.thaipbsworld.com/world/574130"}
     - {label: "Cambodianess: PM urges South Korea to lift travel advisories after online scam crackdown", url: "https://cambodianess.com/article/pm-urges-south-korea-to-lift-travel-advisories-for-cambodia-after-online-scam-crackdown"}
-
+  sources:
+  - {label: "Cambodia Daily: US sanctions Cambodian security firms", url: "https://english.cambodiadaily.com/2026/12/22/us-sanctions-cambodian-security-firms-over-alleged-support-for-scam-compounds"}
 CHN:
   pop: 1416
   religion: Mostly non-religious, with Buddhist, folk, Christian and Muslim minorities
@@ -201,12 +198,13 @@ JPN:
     Japan blends deep tradition, from tea ceremony and Shinto shrines to the imperial line, the world's oldest monarchy, with global pop culture: anime, manga, video games and J-pop. Seasonal rituals like cherry blossom viewing are national events. Baseball and sumo are the top sports, and Shohei Ohtani is a national hero.
   society: >-
     Japan has the world's oldest population; nearly 30 percent are over 65, and the population is shrinking. A weak yen has fuelled record tourism. Long working hours, low birth rates and a gender gap in pay and leadership are persistent issues. Immigration is rising slowly, a politically sensitive change.
-  update: "Prime Minister Sanae Takaichi is remaking Japan as a military and spending power. On 18 December her cabinet approved the first new security strategy since 2022, with about 66.3 trillion yen for defence over five years and a decision on nuclear submarines due in the 2027 fiscal year. On 23 December she announced a record budget of 151.7 trillion yen, up from 122.3 trillion, which the cabinet is due to approve on 25 December. Voters are staying with her: polls in December put cabinet approval between 50 and 58 percent. Relations with China remain cold. Beijing condemned Japan's long-range missiles, fined two Japanese-owned firms about 77 million dollars over gallium exports, and launched a coast guard operation east of Taiwan in protest at Japan's boundary talks with the Philippines."
-  update_date: "2026-12-24"
+  update: "Prime Minister Sanae Takaichi is remaking Japan as a military and spending power. On 18 December her cabinet approved the first new security strategy since 2022, with about 66.3 trillion yen for defence over five years and a decision on nuclear submarines due in the 2027 fiscal year. On 25 December the cabinet approved a record draft budget of 151.7 trillion yen, up from 122.3 trillion, which now goes to parliament. Voters are staying with her: polls in December put cabinet approval between 50 and 58 percent. Relations with China remain cold. Beijing condemned Japan's long-range missiles, fined two Japanese-owned firms about 77 million dollars over gallium exports, and launched a coast guard operation east of Taiwan in protest at Japan's boundary talks with the Philippines."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "The Straits Times (Reuters): Japan budget, new debt capped at 39.5 trillion yen", url: "https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge"}
     - {label: "The Japan Times: Support for Takaichi holds steady, polls show (21 Dec 2026)", url: "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/cabinet-support-rate-december"}
-
+  sources:
+  - {label: "Xinhua: Japan's Cabinet approves record 151.66 trillion yen draft budget", url: "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html"}
 KAZ:
   pop: 20.8
   religion: Sunni Islam about 70%, Orthodox Christian about 25%

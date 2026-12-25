@@ -23,11 +23,11 @@ conflicts:
     summary: "Sudan's army and the paramilitary Rapid Support Forces have fought since April 2023 in what the UN calls the world's largest humanitarian crisis. After the RSF captured El Fasher in October 2025 and completed its hold on Darfur, the war moved into Kordofan, where the army counterattacked from July 2026 and broke the RSF ring around El Obeid. Both sides now rely heavily on drones, which the UN says caused most civilian deaths in 2026."
     background: "The war began on 15 April 2023 when a power struggle between army chief Abdel Fattah al-Burhan and RSF commander Mohamed Hamdan Dagalo (Hemedti) over integrating the RSF into the army turned into fighting in Khartoum. The RSF grew out of the Janjaweed militias that the Bashir government armed in Darfur, and it was formalized in 2013. In March 2025 the army retook the presidential palace and declared Khartoum liberated, and the RSF consolidated in the west.\n\nIn February 2025 the RSF and the SPLM-N faction of Abdelaziz al-Hilu signed a charter in Nairobi for a rival 'Government of Peace and Unity', whose leadership was named in July 2025 with Hemedti as chair and headquarters in Nyala. That split matters because it gives the de facto east/west division of the country a political shape, and because both governments now compete for aid channels, currency and recognition."
     year: "On 26 October 2025 the RSF overran the army's 6th Infantry Division headquarters in El Fasher after an 18-month siege. Senior officers had left two days earlier; many of those left behind were killed while fleeing. Sudan War Monitor estimated at least 3,000 dead in the first days, the WHO cited reports of more than 460 people killed at the Saudi Maternity Hospital, and a UN mission later said the assault bore 'hallmarks of genocide'. The fall gave the RSF all five Darfur state capitals.\n\nThe RSF then pushed east into Kordofan. It retook Bara in late October 2025, overran the army's 22nd Infantry Division at Babanusa on 1 December, and seized the Heglig oilfield on 8 December, after which South Sudanese troops deployed to guard it under a three-way arrangement. A drone strike blamed on the RSF killed at least 116 people, including 43 children, in Kalogi on 4 December. The army answered by breaking the sieges of Dilling (late January 2026) and Kadugli (early February), though the RSF re-encircled Kadugli within weeks. Bara changed hands again in March.\n\nThrough mid-2026 the RSF tried to strangle El Obeid, the army's main base in Kordofan, with ground pressure from Bara, Umm Sumeima and Kazgil and record drone strikes on its power and water systems. It also opened a southeastern front in Blue Nile with the SPLM-N, taking Kurmuk in March, losing it in July and retaking it in August. In late July the army seized Bara, Um Sayala and the RSF depot at Gebrat al-Sheikh, opening a direct road from El Obeid to Khartoum. ACLED called it the start of a 'third phase' of the war. By early October the army had pushed west through Hamrat al-Wiz and Sodari to Al-Mazroub.\n\nThe air war intensified on both sides. The UN counted more than 1,000 civilians killed by drones from January to May 2026 and at least 306 from 1 to 21 October. On 18 October a double-tap strike on a truck in Dibab, West Kordofan killed at least 139, and on 19 October a strike on Amiet market in the disputed Abyei area killed 153 according to local officials. South Sudan blamed the army, which denied involvement."
-    updated: "2026-12-24"
-    situation: |
+    updated: "2026-12-25"
+    situation: |-
       Sudan is split in two, and the war is now fought by drone as much as on the ground. The army holds Khartoum, the Nile valley, the east and most of North Kordofan. The Rapid Support Forces hold Darfur and much of West Kordofan, where the army has retaken the road hub of Al-Khuwei and is pushing toward En Nahud.
 
-      The new danger is in the southeast. An RSF offensive with allied SPLM-N rebels has come within about 40 km of Ed Damazin in Blue Nile, where the UN says more than 257,000 people have been displaced this year. Sudan accuses Ethiopia of letting the RSF gather and launch drones from its soil, most recently at Gedaref on 22 and 23 December. Ethiopia denies it.
+      The new danger is in the southeast. An RSF offensive with allied SPLM-N rebels has come within about 40 km of Ed Damazin in Blue Nile, where the UN says more than 257,000 people have been displaced this year. Sudan accuses Ethiopia of letting the RSF gather and launch drones from its soil, most recently at Gedaref on 22 and 23 December. Ethiopia denies it, and on 24 December told the RSF to stay clear of its border and offered to host talks.
 
       Civilians are the main victims of the drones: the UN human rights office had counted at least 1,630 killed this year by early December. A strike on a football pitch at a displacement camp near Nyala on 19 December killed at least 43 people, 10 of them children, according to Médecins Sans Frontières. A rights group blamed the army.
 
@@ -151,6 +151,7 @@ conflicts:
       - {date: "2026-12-19", event: "Drone strike on a football pitch at a displacement camp in Nyala kills at least 9, including children (AFP); Emergency Lawyers says 13 and blames the army. Civilian groups in Kigali call for an immediate humanitarian truce (17 to 18 Dec, Asharq Al-Awsat)."}
       - {date: "2026-12-21", event: "MSF's toll for the 19 December Nyala strike reaches at least 43; the UN warns the war could spread across the region."}
       - {date: "2026-12-23", event: "The army accuses Ethiopia of drone strikes on Basinda and Doka; an RSF-aligned ministry says an army drone killed 16 in North Darfur (Sudan Tribune)."}
+      - {date: "2026-12-24", event: "Ethiopia tells the RSF to stay clear of its border and offers to host talks (Sudan Tribune)."}
     outlook: "Watch whether the SAF pushes from North Kordofan into West Kordofan toward En Nahud and Babanusa before the RSF can regroup, and whether the RSF answers with a renewed push on El Obeid, Kadugli or Blue Nile. The drone war on cities and markets is likely to keep rising. Diplomatically, the Quad and Quintet are pursuing a humanitarian truce and a prisoner exchange, but sticking points include RSF withdrawal from cities, rival aid bodies and oil transit revenue. The Ethiopian war in Tigray adds a new risk: Addis Ababa accuses Sudan of backing the TPLF, while Khartoum accuses Ethiopia of backing the RSF."
     sources:
       - {label: "Akhbar (Asharq Al-Awsat, AFP): RSF drones target Sudan city near Ethiopia", url: "https://akhbar.com/en/news/rsf-drones-target-sudan-city-near-ethiopia/"}
@@ -225,6 +226,7 @@ conflicts:
       - {label: "Al Jazeera: US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan (10 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"}
       - {label: "News.az (Xinhua): Drone attack on market, football field in Sudan kills at least 43", url: "https://news.az/news/drone-attack-on-market-football-field-in-sudan-kills-at-least-43"}
       - {label: "Africanews (AP): UN Security Council concerned about spreading conflict in Sudan", url: "https://www.africanews.com/2026/12/22/un-security-council-concerned-about-spreading-conflict-in-sudan"}
+      - {label: "Sudan Tribune: Ethiopia tells RSF to stay clear of its borders", url: "https://sudantribune.com/article/322700"}
   - id: south-sudan-civil-conflict
     updated: "2026-12-24"
     name: "South Sudan conflict (government vs SPLA-IO)"
@@ -775,7 +777,8 @@ conflicts:
       - {label: "Critical Threats: Africa File (6 Aug 2026)", url: "https://www.criticalthreats.org/analysis/ethiopia-tplf-drc-fdlr-rwanda-red-sea-saudi-houthi-somalia-fgs-us-aussom-africa-file-august-6-2026"}
 
   - id: libya-militia-conflict
-    updated: "2026-12-22"
+    checked: "2026-12-25"
+    updated: "2026-12-25"
     name: "Libya: western militia clashes and east-west rivalry"
     type: civil-war
     intensity: low
@@ -796,10 +799,12 @@ conflicts:
     summary: "Libya remains split between the Tripoli-based government and the Haftar family's Libyan National Army. Violence in 2026 has been mostly militia fighting in the west, including a May battle at Zawiya that shut the country's largest working refinery, alongside targeted killings in the east."
     background: "Since the 2020 ceasefire Libya has had rival governments in Tripoli and the east. In the west, armed groups funded by the state compete for territory, smuggling routes and access to oil infrastructure; in the east, Khalifa Haftar's LNA controls Cyrenaica and much of the south and has grown close to Russia.\n\nThis matters for the wider region because southeastern Libya is a reported supply route for Sudan's RSF, and because Russia's position in Libya supports its operations across the Sahel."
     year: "Saif al-Islam Gaddafi was shot dead in Zintan on 3 February 2026. In late February dozens of soldiers were killed on the Niger and Chad borders in an LNA-affiliated operation. On 5 to 10 May rival Zawiya militias fought around the refinery: the security directorate announced a campaign against criminal groups, mortars and artillery hit the refinery and nearby homes, and one side used improvised one-way attack drones on a scale not seen before in Libyan urban fighting. The refinery shut for two days. On 10 and 11 August drones struck the refinery three times in two days, and on 12 August an attack on a substation knocked out over 700 MW. The same day as the first drone attack, the LNA's intelligence chief Fawzi al-Mansouri was killed by a car bomb in Benghazi. On 21 August Putin met Saddam Haftar, and on 25 August the rival governments reached an initial agreement on overhauling the electoral system."
-    situation: |
-      The eastern camp has completed a handover between generations. On 21 December the House of Representatives named Lt Gen Saddam Haftar commander-in-chief of the Libyan National Army in place of his 83-year-old father, Field Marshal Khalifa Haftar. He is due to be sworn in on 28 December, and US envoy Massad Boulos welcomed the move (AFP via Arab News, The National, Al Jazeera).
+    situation: |-
+      The eastern camp has completed a handover between generations. The House of Representatives named Saddam Haftar commander-in-chief of the Libyan National Army on 21 December, and his 83-year-old father Khalifa formally handed him command on 24 December. A swearing-in is expected on 28 December. The Tripoli-based High Council of State rejects the appointment as unilateral.
 
-      Western Libya remains a patchwork of militias, with Zawiya the most volatile flashpoint near Tripoli. The International Crisis Group had warned that raising Saddam Haftar's standing in US-led unification talks could provoke resistance there.
+      The Guardian reports that an internal inquiry by the Tripoli government alleges people under Saddam Haftar planned sabotage and assassinations in August, an untested claim that puts a US unification deal at risk.
+
+      Western Libya remains a patchwork of militias, with Zawiya a flashpoint. In a sign of repair, a pipeline to Zawiya reopened on 23 December and Tripoli's international airport after 12 years.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of 22 December 2026 the eastern camp has completed a generational handover: on 21 December the House of Representatives unanimously named Lt Gen Saddam Haftar commander-in-chief of the Libyan National Army in place of his 83-year-old father, Field Marshal Khalifa Haftar, abolishing the deputy post Saddam had held since August 2025; he is due to be sworn in on 28 December and US envoy Massad Boulos welcomed the move (AFP via Arab News, The National, Al Jazeera)."
@@ -826,7 +831,9 @@ conflicts:
       - {date: "2026-08-21", event: "Putin meets Saddam Haftar in Moscow."}
       - {date: "2026-08-25", event: "Rival governments reach an initial agreement on electoral reform."}
       - {date: "2026-12-21", event: "House of Representatives names Saddam Haftar LNA commander-in-chief, replacing his father Khalifa; swearing-in expected on 28 December (AFP via Arab News)."}
-    outlook: "Watch Zawiya and Tripoli militia rivalries, any deal that elevates Saddam Haftar, and Russia's response to US-led unification efforts."
+      - {date: "2026-12-22", event: "The Tripoli-based High Council of State rejects Saddam Haftar's appointment (Al-Monitor)."}
+      - {date: "2026-12-24", event: "Khalifa Haftar formally hands command to Saddam (Reuters), and Tripoli International Airport reopens (The National)."}
+    outlook: "Watch the 28 December oath, any legal challenge by the High Council of State, whether the US unification deal survives the sabotage allegations, Zawiya and Tripoli militia rivalries, and Russia's response."
     sources:
       - {label: "Arab News (AFP): Saddam Haftar replaces father as commander-in-chief of eastern Libya's army (21 Dec 2026)", url: "https://www.arabnews.com/middle-east/saddam-haftar-replaces-father-as-commander-in-chief-of-eastern-libyas-army-3017274"}
       - {label: "The National: Saddam Haftar replaces father as eastern Libya's army chief (21 Dec 2026)", url: "https://www.thenationalnews.com/news/mena/2026/12/21/saddam-haftar-replaces-father-as-eastern-libyas-army-chief/"}
@@ -839,7 +846,11 @@ conflicts:
       - {label: "CEPA: Putin's empire-building base hunt reaches Libya (Jan 2025)", url: "https://cepa.org/article/putins-empire-building-base-hunt-reaches-libya/"}
       - {label: "UT Austin Intelligence Studies Project: Russian air base infrastructure in Libya (Jun 2026)", url: "https://intelligencestudies.utexas.edu/?p=6779"}
       - {label: "Al Arabiya: Saif al-Islam Gaddafi has been killed (3 Feb 2026)", url: "https://english.alarabiya.net/News/north-africa/2026/02/03/saif-alislam-gaddafi-has-been-killed-gaddafi-family-source-tells-al-arabiya"}
-
+      - {label: "Reuters: Khalifa Haftar hands command to his son", url: "https://www.reuters.com/world/africa/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-his-son-2026-12-24/"}
+      - {label: "Al-Monitor: Tripoli council rejects Saddam Haftar appointment", url: "https://www.al-monitor.com/originals/2026/12/libyas-tripoli-parliament-rejects-rival-chambers-appointment-army-chief"}
+      - {label: "Guardian: Deal to unify Libya falters over report", url: "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report"}
+      - {label: "The National: Libya reopens Tripoli's main airport after more than a decade", url: "https://www.thenationalnews.com/news/mena/2026/12/25/libya-reopens-tripolis-main-airport-after-more-than-a-decade-of-closure"}
+      - {label: "Anadolu: Libya reopens crude pipeline after 53-day shutdown", url: "http://www.aa.com.tr/en/europe/libya-reopens-crude-oil-pipeline-after-53-day-shutdown/4169258"}
 battles:
   - id: nyala-camp-strikes-dec-2026
     name: "Drone strikes on the RSF camp near Nyala"

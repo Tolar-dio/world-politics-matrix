@@ -69,7 +69,7 @@ SLB:
 TON:
   eat: ["Lu pulu, corned beef in taro leaves", "Ota ika, raw fish salad", "Roast pig at feasts"]
   listen: ["Lakalaka dance on UNESCO's list", "Church brass bands", "Pacific reggae"]
-  argue: ["The king and nobles' power", "Emigration", "Rebuilding after the 2022 volcano"]
+  argue: ["The king and nobles' power", "Emigration", "Drought and water shortages"]
   say: {lang: to, name: Tongan, phrases: [["Mālō e lelei", "Hello", "MAH-loh eh leh-LAY"], ["Mālō", "Thank you", "MAH-loh"]]}
 
 TUV:

@@ -229,6 +229,7 @@ conflicts:
       - {label: "Mexico News Daily: US bombing of Mexican cartels won't happen, Sheinbaum says (22 Aug 2025)", url: "https://mexiconewsdaily.com/politics/us-bombing-mexico-sheinbaum-friday-mananera-recap/"}
 
   - id: colombia-armed-conflict
+    checked: "2026-12-25"
     name: "Colombia's armed conflict (ELN, FARC dissidents, Clan del Golfo)"
     type: insurgency
     intensity: medium
@@ -277,11 +278,11 @@ conflicts:
     summary: "Colombia's government is fighting several armed groups at once: the ELN guerrilla, rival FARC dissident factions and the Clan del Golfo trafficking army. Since taking office on 7 August 2026, President Abelardo de la Espriella has abandoned negotiations in favour of air strikes and a hunt for the groups' leaders. In Catatumbo, on the Venezuelan border, an ELN war against FARC dissidents has displaced more than 80,000 people since January 2025."
     background: "The 2016 peace deal with the FARC left gaps that the ELN, FARC dissidents who rejected or abandoned the deal, and the Clan del Golfo moved to fill, competing for coca, mining and smuggling routes. President Gustavo Petro (2022 to 2026) pursued 'Total Peace' talks with most groups, with limited results. In January 2025 the ELN launched an offensive against FARC dissident Front 33 in Catatumbo, killing at least 80 people in the first days and causing one of Colombia's largest displacement crises in decades.\n\nThe US designated the Clan del Golfo a terrorist organization in December 2025, linking Colombia's conflict to Washington's wider 'narco-terrorism' campaign. The 2026 election became a referendum on security: de la Espriella, a hard-line right-wing lawyer, narrowly beat leftist senator Iván Cepeda in the 21 June runoff, 49.66 percent to 48.70 percent."
     year: "Under Petro, the military continued selective bombing. A strike in Calamar, Guaviare, in November 2025 killed 20 members of Mordisco's faction, seven of them forcibly recruited minors, prompting military and disciplinary inquiries. In January 2026, 26 bodies, four of them minors, were recovered in El Retorno, Guaviare, after fighting between the Mordisco and Calarcá factions. The ELN pressed its war in Catatumbo, using explosive drones and mines; by July 2026 local authorities counted more than 200 dead and more than 80,000 displaced.\n\nDe la Espriella took office in Cali on 7 August 2026 and declared dialogue 'completely exhausted'. In his first weekend, troops and the air force killed a 28th Front commander and three others near the Meta, Guaviare and Vichada border, and five Carlos Patiño fighters in El Tambo, Cauca, while a vehicle bomb exploded near Santander de Quilichao. On 11 August the first bombing of his term hit El Sinaí in San Calixto, Catatumbo, killing two alleged ELN members and injuring three civilians. The ELN answered with a roughly 80 kg car bomb at the Los Patios police station on 31 August (one civilian killed, eleven injured) and an explosive-drone attack on the El Trapiche military base in early September that killed an army captain and two soldiers. In mid-September the army reported killing five ELN fighters in Morales, sur de Bolívar."
-    updated: "2026-12-16"
-    situation: |
-      President Abelardo de la Espriella has replaced his predecessor's "total peace" talks with an all-out offensive, and the violence is rising on both sides. Gunmen killed at least 13 people at a house in Yarumales, Cauca, on 14 December. Two days earlier a drone swarm killed six soldiers in Ábrego, an attack military intelligence linked to the ELN.
+    updated: "2026-12-25"
+    situation: |-
+      President Abelardo de la Espriella has replaced his predecessor's "total peace" talks with an all-out offensive, and the violence is rising on both sides. Two police officers were killed at El Tambo, Cauca, on 23 December, which the president blames on a FARC dissident front. A massacre in Quinchía killed eight on 20 December, and gunmen killed at least 13 people in Yarumales, Cauca, on 14 December. Two days earlier a drone swarm killed six soldiers in Ábrego, an attack military intelligence linked to the ELN.
 
-      The government is bombing the camps of ELN rebels, FARC dissidents and the Clan del Golfo. One strike near Valdivia killed at least 20 fighters, soon after an explosive drone came down near the president's helicopter in Pasto and killed a woman.
+      The government said on 22 December it had killed five members of the Segunda Marquetalia faction in Guainía. It is bombing the camps of ELN rebels, FARC dissidents and the Clan del Golfo. A strike near Valdivia reportedly killed 22 fighters, soon after an explosive drone came down near the president's helicopter in Pasto and killed a woman.
 
       Congress passed a "submission law" in November that offers shorter sentences only to members who help dismantle their groups. The International Crisis Group warns that killing leaders tends to split groups and raise violence in the short run. The border region of Catatumbo remains contested, and Venezuelan forces, with reported US help, struck an ELN camp on their side in October.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -332,7 +333,11 @@ conflicts:
       - date: "2026-12-13"
         event: "A drone swarm and rifle attack kills six soldiers and wounds four in Ábrego, Norte de Santander, late on 12 December, which military intelligence links to the ELN; a motorcycle bomb in El Paujil, Caquetá, wounds about 30 on 11 December (El Tiempo, Al Jazeera)."
       - {date: "2026-12-14", event: "Gunmen in two trucks kill at least 13 people and injure seven in Yarumales, Padilla, in Cauca (Al Jazeera)."}
-    outlook: "Watch the 90-day mark in early November 2026 for whether any of the named leaders are killed or captured, and whether killings fragment the groups as Crisis Group warns. Expect more ELN drone and car-bomb attacks on bases and police stations in Norte de Santander and Arauca, more civilian-harm controversy from air strikes, and possible US involvement in strikes on Colombian soil now that Bogotá and Washington are closely aligned."
+      - {date: "2026-12-15", event: "A blast at a fair in Inz\u00e1, Cauca, injures more than 60; no group claims it (Infobae)."}
+      - {date: "2026-12-20", event: "Gunmen kill eight people in Quinch\u00eda, Risaralda (AP)."}
+      - {date: "2026-12-22", event: "The president says an air strike in Guain\u00eda killed five Segunda Marquetalia members (Presidencia)."}
+      - {date: "2026-12-23", event: "Two police officers are killed at El Tambo, Cauca (El Heraldo)."}
+    outlook: "Watch for holiday violence with no ceasefire announced, more air strikes on named leaders and whether they split the groups as Crisis Group warns, ELN drone attacks in Norte de Santander and Arauca, the fight with dissidents in Cauca, and possible US involvement in strikes on Colombian soil."
     sources:
       - {label: "Al Jazeera: Thirteen killed in Colombia's Cauca region amid wave of attacks", url: "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"}
       - {label: "Colombia Reports: At least 13 killed in southwest Colombia massacre", url: "https://colombiareports.com/at-least-13-killed-in-southwest-colombia-massacre/"}
@@ -357,6 +362,11 @@ conflicts:
       - {label: "Al Jazeera: One killed in drone attack that Colombian president says targeted him (9 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"}
       - {label: "Guardian (AFP): Colombian president says 20 Farc dissidents killed in airstrike on camp", url: "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"}
       - {label: "Reuters: Colombia president says four arrested in attack that targeted him", url: "https://www.reuters.com/world/americas/colombia-president-says-four-arrested-attack-that-targeted-him-2026-12-10/"}
+      - {label: "El Heraldo: two police officers killed at El Tambo", url: "https://www.elheraldo.co/colombia/2026/12/23/de-la-espriella-lamenta-la-muerte-de-policias-asesinados-en-el-tambo-y-ordena-persecucion-contra-el-frente-carlos-patino-de-las-disidencias-de-las-farc"}
+      - {label: "Presidencia: air strike on Segunda Marquetalia", url: "https://www.presidencia.gov.co/prensa/Paginas/Presidente-de-la-Espriella-confirma-golpe-historico-a-la-Segunda-Marquetalia-con-la-baja-de-su-principal-20261222.aspx"}
+      - {label: "El Expreso: 22 killed in Valdivia bombing, president says", url: "https://elexpreso.co/hoy/bombardeo-en-valdivia-provoca-la-desmovilizacion-de-seis-hombres-y-deja-22-abatidos-en-el-norte-de-antioquia"}
+      - {label: "AP: massacre in Quinchia", url: "http://apnews.com/article/colombia-violencia-masacre-8623ac46ccb0a4560ea31e8974508071"}
+      - {label: "Infobae: more than 60 hurt in blast at Inza fair", url: "https://www.infobae.com/colombia/2026/12/15/mas-de-60-heridos-dejo-atentado-con-explosivos-durante-ferias-y-fiestas-en-inza-cauca-esto-es-lo-que-se-conoce/"}
   - id: ecuador-gang-war
     updated: "2026-12-24"
     name: "Ecuador's war on gangs and the Colombia border dispute"
@@ -494,9 +504,11 @@ conflicts:
     summary: "Haiti's armed gangs, united since 2024 in the Viv Ansanm coalition, control most of Port-au-Prince and are expanding into the Artibonite and Centre departments. More than 5,915 people were killed in 2025 and over 3,000 in the first half of 2026, many of them in government operations using explosive drones with help from a US private military company. A UN-authorized Gang Suppression Force began deploying in April 2026, and nearly 1.5 million Haitians are displaced."
     background: "Haiti's state has been weakening for years. On 29 February 2024 rival gang federations G9 and G-Pèp joined forces as Viv Ansanm ('Living Together') and went on to take control of most of the capital. A Kenyan-led Multinational Security Support mission, authorized by the UN in 2023, arrived in 2024 but lacked troops, money and equipment.\n\nIn 2025 the government turned to explosive drones operated with the help of Vectus Global, a firm led by Blackwater founder Erik Prince, and the US designated Viv Ansanm a terrorist organization. In late 2025 the UN Security Council (Resolution 2793) replaced the Kenyan mission with a larger Gang Suppression Force of up to 5,500 personnel. These choices matter because they shape who is doing the killing: in some quarters most of the dead were killed in state operations rather than by gangs."
     year: "In the last quarter of 2025 the UN recorded 1,523 killings, bringing 2025 to more than 5,915. Drone use nearly doubled between November 2025 and January 2026; Human Rights Watch counted 1,243 people killed by drones between March 2025 and January 2026, including 17 children. On 14 January 2026 FPV drones destroyed three homes belonging to gang leader Jimmy Chérizier, who survived. In the first quarter of 2026, 1,642 people were killed, more than 69 percent of casualties occurring during security operations. Police retook the Carrefour Aéroport area in February, but gangs struck back in the countryside: on 29 to 31 March they attacked 16 localities around the capital and in Lower Artibonite, killing at least 83, and Gran Grif attacks in Artibonite killed at least 70 more.\n\nThe first 400 Chadian troops of the Gang Suppression Force arrived on 1 April 2026 as Kenyan police withdrew. In the second quarter, 1,408 people were killed; this time gangs caused 55 percent of casualties, with clashes between rival gangs in Cité Soleil and the Plaine du Cul-de-Sac killing 463 people and displacing more than 18,000. Gangs carried out their first raids in Séguin, in the South-East. In September the IOM counted nearly 1.5 million displaced. Sri Lankan and Bangladeshi contingents began arriving in October 2026, and on 18 October gangs destroyed a GSF armoured vehicle with explosives in Croix-des-Bouquets and took four Salvadoran air force technicians hostage."
-    updated: "2026-12-24"
-    situation: |
+    updated: "2026-12-25"
+    situation: |-
       The biggest offensive yet against Haiti's gangs has emptied a suburb. Since 2 December police, a government drone unit and Salvadoran troops have fought to retake Carrefour, south of Port-au-Prince, which gangs had held since 2024. The UN counted at least 297 killed by 10 December and said the true toll is probably higher. By 23 December more than 39,000 people had fled, and the UN says about 340,000 need urgent help.
+
+      On 23 December police and Salvadoran troops opened a second push, into Village de Dieu and Martissant.
 
       The gangs are hitting back elsewhere. On 14 December one killed more than a dozen people in Gros-Morne in Artibonite, over 100 miles away. The Viv Ansanm coalition still controls most of the capital, and the UN-backed Gang Suppression Force remains well short of its planned 5,500 members.
 
@@ -546,6 +558,7 @@ conflicts:
       - {date: "2026-12-15", event: "Three Salvadoran soldiers are killed in clashes with gangs; UN rights chief Volker Türk says at least 297 people died in the Carrefour operation between 2 and 10 December (Al Jazeera, Reuters, Guardian)."}
       - {date: "2026-12-14", event: "A gang kills more than a dozen people in Gros-Morne, Artibonite."}
       - {date: "2026-12-23", event: "The UN launches a 60 million dollar emergency plan as the number displaced from Carrefour passes 39,000."}
+      - {date: "2026-12-23", event: "Police and Salvadoran troops move against the 5 Segond gang in Village de Dieu and Martissant (HaitiLibre, Antigua News)."}
     outlook: "Watch whether the state can hold Carrefour once the fighting stops, whether violence keeps spreading into Artibonite, the civilian toll of drone strikes, and whether July's elections are still possible."
     sources:
       - {label: "Outre-mer la 1ère (AFP): 340 000 personnes ont besoin d'une aide urgente en Haïti", url: "https://la1ere.franceinfo.fr/haiti-340-000-personnes-ont-besoin-d-une-aide-urgente-alerte-l-onu-1770323.html"}
@@ -564,7 +577,8 @@ conflicts:
       - {label: "Yahoo News (Al Jazeera, AFP, Reuters): El Salvador pledges more than 2,000 soldiers as Haiti delays elections (29 Oct 2026)", url: "https://www.yahoo.com/news/world/articles/el-salvador-pledges-more-2-073638689.html"}
       - {label: "Reuters (via Internazionale): Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs (3 Dec 2026)", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs"}
       - {label: "Al Jazeera: Salvadoran troops in Haiti seize critical infrastructure from gangs (4 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"}
-
+      - {label: "HaitiLibre: Zapping of December 24", url: "https://www.haitilibre.com/en/news-49189-zapping-haiti-of-december-24-2026.html"}
+      - {label: "Antigua News: Haiti police drones target Izo gang in Martissant", url: "https://antigua.news/2026/12/24/haiti-police-drones-izo-gang-martissant"}
   - id: brazil-rio-faction-war
     updated: "2026-12-24"
     name: "Rio de Janeiro police war against Comando Vermelho"

@@ -216,18 +216,8 @@ COL:
     Colombia is the land of Gabriel García Márquez's magical realism, vallenato accordion music and cumbia, and global pop stars Shakira, Karol G and J Balvin. Medellín's transformation from cocaine capital to innovation hub is a national story. Coffee culture, salsa in Cali and Barranquilla's carnival are sources of pride.
   society: >-
     A 2016 peace deal disarmed the FARC guerrillas after 50 years of war, but dissident factions, the ELN and the Clan del Golfo cartel still fight over coca and mining areas. Colombia remains the world's largest cocaine producer. It has taken in nearly three million Venezuelans. Inequality and land ownership are long-running grievances.
-  update: >-
-    On 14 December gunmen killed at least 13 people at a house in Yarumales, Cauca. On 14 December
-    President Abelardo de la Espriella broke off diplomatic relations with Cuba and Nicaragua, which
-    he called authoritarian regimes that shelter criminals, and gave their diplomats 24 hours to
-    leave. On 19 November unions and opposition groups held a second national strike in three months
-    against the government's fiscal rescue bill, which had already dropped a plan to put VAT on
-    basic foods; the government counted 285 protest actions with about 55,000 people. In Cali,
-    former president Gustavo Petro called the government illegitimate and urged permanent
-    mobilisation, and President De la Espriella replied that he would not allow a coup and asked US
-    authorities to investigate Petro. Earlier, on 29 October, he ordered a military build-up in
-    Cúcuta after a killing and a bombing near the Venezuelan border.
-  update_date: "2026-12-16"
+  update: "On 21 December Congress passed the government's fiscal rescue law, which also gives President Abelardo de la Espriella six months of special powers to shrink the state, and on 23 December the government raised the 2027 minimum wage by 10.1 percent. Violence continues: two police officers were killed in Cauca on 23 December and a massacre in Risaralda killed eight on 20 December. On 14 December the president broke off relations with Cuba and Nicaragua. Unions and opposition groups have twice held national strikes against the fiscal law, and former president Gustavo Petro calls the government illegitimate."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "Al Jazeera: Thirteen killed in Colombia's Cauca region amid wave of attacks", url: "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"}
     - {label: "Infobae: De la Espriella respondió a declaraciones de Petro", url: "https://www.infobae.com/colombia/2026/11/20/de-la-espriella-respondio-a-declaraciones-de-petro-catalogadas-como-posible-incitacion-a-un-golpe-de-estado-este-gobierno-no-llego-al-poder-por-las-armas"}
@@ -238,7 +228,10 @@ COL:
     - {label: "Reuters: Colombia opens embassy in Jerusalem", url: "https://www.reuters.com/world/americas/colombia-opens-embassy-jerusalem-restores-free-trade-deal-with-israel-2026-10-14/"}
     - {label: "DW: Colombia cuts diplomatic ties with Cuba and Nicaragua", url: "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434"}
     - {label: "Diario Libre (EFE): Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua", url: "https://www.diariolibre.com/mundo/america-latina/2026/12/14/abelardo-de-la-espriella-anuncia-ruptura-con-cuba-y-nicaragua/3749587"}
-
+  sources:
+  - {label: "El Pais: Congress approves the tax reform", url: "https://elpais.com/america-colombia/2026-12-21/el-congreso-aprueba-la-reforma-tributaria-de-abelardo-de-la-espriella.html"}
+  - {label: "Mintrabajo: 2027 minimum wage made official", url: "https://www.mintrabajo.gov.co/web/guest/gobierno-nacional-oficializa-el-salario-m%C3%ADnimo-y-el-auxilio-de-transporte-para-2027"}
+  - {label: "El Heraldo: two police officers killed at El Tambo", url: "https://www.elheraldo.co/colombia/2026/12/23/de-la-espriella-lamenta-la-muerte-de-policias-asesinados-en-el-tambo-y-ordena-persecucion-contra-el-frente-carlos-patino-de-las-disidencias-de-las-farc"}
 CRI:
   pop: 5.2
   religion: Catholic about 47%, evangelical about 22%
@@ -270,9 +263,8 @@ CUB:
     Cuban music, from son and rumba to the Buena Vista Social Club and reggaeton, has shaped Latin sound worldwide. Santería blends Yoruba gods with Catholic saints. Baseball, classic American cars, cigars, and the faded colonial grandeur of Old Havana are global symbols of the island. Its ballet and medical schools are internationally respected.
   society: >-
     The 1959 revolution built free healthcare and education, but the economy has collapsed since the pandemic, with food, medicine and fuel shortages. More than a tenth of the population has emigrated since 2021. Cuba depended on Venezuelan oil, so the US move against Caracas hit it hard. Small private businesses have been allowed since 2021.
-  update: >-
-    Washington is openly weighing force against Cuba. Trump said in November that he wants to 'get Cuba done' before he leaves office. The New York Times reported on 11 December that the US had offered several Cuban leaders, including President Miguel Díaz-Canel and Raúl Castro, exile in Turkey, and on 22 December that planning for possible strikes had quickened, though Trump has made no decision. Hundreds of US Marines are being sent to Guantánamo. The US added sanctions in November and again on 18 December, and Florida has charged Raúl Castro, 95, over the 1996 shootdown of exile planes. Díaz-Canel warned on 19 December that an attack would mean 'hell on earth for any invader' while saying he was willing to talk, and China told the US to stop threatening the island.
-  update_date: "2026-12-23"
+  update: "Washington is openly weighing force against Cuba. Trump said in November that he wants to 'get Cuba done' before he leaves office. The New York Times reported on 11 December that the US had offered several Cuban leaders, including President Miguel D\u00edaz-Canel and Ra\u00fal Castro, exile in Turkey, and on 22 December that planning for possible strikes had quickened, though Trump has made no decision. Hundreds of US Marines are being sent to Guant\u00e1namo. On 24 December Trump said Secretary of State Marco Rubio is talking to Cuba and did not rule out regime change, and Trinidad and Tobago downgraded ties with Havana. The US has added sanctions, and Florida has charged Ra\u00fal Castro, 95, over the 1996 shootdown of exile planes. D\u00edaz-Canel warned on 19 December that an attack would mean 'hell on earth for any invader' while saying he was willing to talk, and China told the US to stop threatening the island."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "US News (AP): Florida brings more charges against former Cuba president Raul Castro", url: "http://www.usnews.com/news/us/articles/2026-10-19/florida-brings-more-charges-against-former-cuba-president-raul-castro"}
     - {label: "Reuters: US issues new Cuba sanctions, takes aim at sectors of Cuban economy", url: "https://www.reuters.com/world/americas/us-issues-new-cuba-sanctions-takes-aim-sectors-cuban-economy-2026-11-05"}
@@ -282,7 +274,9 @@ CUB:
     - {label: "Al Jazeera: Cuba warns against US invasion", url: "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"}
     - {label: "Yahoo (Newsweek): China warns US over Cuba", url: "https://www.yahoo.com/news/world/articles/china-warns-us-necessary-measures-173841120.html"}
     - {label: "ABC News: Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign", url: "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652"}
-
+  sources:
+  - {label: "Al Jazeera: Trump says Rubio talks to Cuba 'a lot'", url: "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"}
+  - {label: "Al Jazeera: Trinidad and Tobago downgrades ties with Cuba", url: "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"}
 DMA:
   pop: 0.066
   religion: Catholic about 60%, Protestant
@@ -471,18 +465,8 @@ HTI:
     Haiti became the world's first Black republic in 1804 after a revolution of enslaved people defeated Napoleon's army. Haitian Creole is spoken by everyone, French by a minority. Vodou is a central spiritual tradition that blends West African religion with Catholicism. Haitian painting, especially naive art, and kompa music are internationally loved.
   society: >-
     Haiti is the poorest country in the Americas. Since the assassination of President Jovenel Moïse in 2021, gang coalitions have taken most of the capital and spread to the countryside, and more than a million people have been displaced. A Kenyan-led security mission struggled for lack of funds before the UN approved a new gang suppression force.
-  update: >-
-    The UN says at least 297 people were killed in the Carrefour operation between 2 and 10 December
-    and wants an independent investigation, and three Salvadoran soldiers were killed in clashes
-    with gangs on 15 December. On 2 and 3 December Haitian police, the coast guard and the
-    government drone task force, with Salvadoran troops landing by sea, secured the power plant and
-    the Amiral Killick coast guard base in Carrefour, a suburb on the main road south that a gang
-    led by Krisla has held for more than two years, and the army said it had retaken the National
-    Penitentiary. It is the first big gain for the roughly 2,500 troops El Salvador sent after four
-    Salvadoran personnel went missing in October, many of them operating outside the UN-backed Gang
-    Suppression Force. Prime Minister Alix Didier Fils-Aimé called it a new phase and said the task
-    now is to hold the ground; elections remain postponed to July 2027.
-  update_date: "2026-12-16"
+  update: "On 23 December police and Salvadoran troops opened a new operation against the 5 Segond gang in Village de Dieu and Martissant, in southern Port-au-Prince. It follows the fight for neighbouring Carrefour, where the government secured the power plant and coast guard base in early December; the UN counted at least 297 people killed there by 10 December and more than 39,000 have fled. Three Salvadoran soldiers were killed on 15 December. Elections remain postponed to July 2027."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "Al Jazeera (AFP, Reuters): Three Salvadoran soldiers killed in Haiti amid anti-gang offensive", url: "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"}
     - {label: "The Guardian: Security operation against Haitian gangs kills hundreds in Carrefour", url: "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"}
@@ -493,7 +477,9 @@ HTI:
     - {label: "AP: El Salvador sends special forces to Haiti", url: "https://apnews.com/article/el-salvador-haiti-special-forces-gangs-03ec2bf89616d8b313c54da34c24eab1"}
     - {label: "Yahoo News (Al Jazeera, AFP, Reuters): El Salvador pledges more than 2,000 soldiers as Haiti delays elections", url: "https://www.yahoo.com/news/world/articles/el-salvador-pledges-more-2-073638689.html"}
     - {label: "Reuters (via Internazionale): Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs"}
-
+  sources:
+  - {label: "HaitiLibre: Zapping of December 24", url: "https://www.haitilibre.com/en/news-49189-zapping-haiti-of-december-24-2026.html"}
+  - {label: "Antigua News: Haiti police drones target Izo gang in Martissant", url: "https://antigua.news/2026/12/24/haiti-police-drones-izo-gang-martissant"}
 HND:
   pop: 11.0
   religion: Evangelical about 45%, Catholic about 35%
@@ -644,14 +630,15 @@ PER:
     Peru was the heart of the Inca empire, and Quechua and Aymara are still widely spoken. Machu Picchu and Cusco draw visitors from around the world. Lima is a world food capital, with ceviche and a Japanese-Peruvian fusion called Nikkei. Mario Vargas Llosa, who died in 2025, won the Nobel Prize in Literature.
   society: >-
     Peru has had seven presidents since 2016, several of them jailed. Mining of copper, gold and silver drives the economy, and the central bank has kept inflation low despite the chaos. Informal work dominates. Deadly protests after the ouster of Pedro Castillo in 2022 exposed deep divides between Lima and the southern Andes.
-  update: "Keiko Fujimori's honeymoon is over. Ipsos has her approval down from 57 percent in August to 33 percent in December, and the main reason is crime, the issue she ran on: November saw more than 200 murders, and extortion of bus drivers, shops and schools goes on. The state of emergency in Lima and Callao, which puts soldiers behind the police, has been extended for 60 days from 27 December. She has a cooperative Congress, which gave her 90 days of power to legislate by decree on security and El Niño, and growth reached 3.3 percent in the third quarter. Opposition lawmakers want an inquiry into the role of the Argentine consultant Fernando Cerimedo in her campaign; observers from the Organization of American States found no irregularities that changed the result."
-  update_date: "2026-12-24"
+  update: "A landslide on 21 December in Puno region killed at least 64 people and cut the highway to Brazil, during a strong El Ni\u00f1o that has brought floods elsewhere. President Keiko Fujimori's approval has fallen from 57 percent in August to 33 percent in December, according to Ipsos, mainly over crime, and the state of emergency in Lima and Callao has been extended for 60 days from 27 December. She has a cooperative Congress, which gave her 90 days of power to legislate by decree on security and El Ni\u00f1o, and growth reached 3.3 percent in the third quarter. Opposition lawmakers want an inquiry into an Argentine consultant's role in her campaign; OAS observers found no irregularities that changed the result."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "RPP: Alonso Cárdenas, Poder sin resultados (23 Dec 2026)", url: "https://rpp.pe/columnistas/alonso_cardenas/alonso-cardenas-poder-sin-resultados-noticia-1724103"}
     - {label: "Radio Nacional: Estado de emergencia en Lima y Callao, 60 días más", url: "https://www.radionacional.gob.pe/noticias/politica/gobierno-prorroga-estado-de-emergencia-en-lima-y-callao-por-60-dias-para-luchar-contra-el-crimen"}
     - {label: "Americas Quarterly: Fujimori's early victories mask growing challenges", url: "https://www.americasquarterly.org/article/fujimoris-early-victories-mask-growing-challenges"}
     - {label: "Expreso: Cinco meses del gobierno de Keiko Fujimori", url: "https://www.expreso.com.pe/politica/el-equilibrio-fragil-cinco-meses-del-gobierno-de-keiko-fujimori-noticia/1341664"}
-
+  sources:
+  - {label: "Al Jazeera: Peru landslide death toll climbs to 64", url: "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"}
 KNA:
   pop: 0.047
   religion: Christian, mostly Anglican and Methodist
@@ -745,12 +732,7 @@ TTO:
     Trinidad's Carnival is one of the world's great festivals, with calypso, soca and masquerade bands. The steelpan, made from oil drums in the 1930s, is the national instrument. Indo-Trinidadians, descended from indentured labourers, have made chutney music, Diwali and Phagwah part of national life. Cricket and Brian Lara are sources of pride.
   society: >-
     Oil, gas and petrochemicals have made the country relatively wealthy, though output is declining. Gang violence has driven murders to record highs, prompting states of emergency. Politics largely splits between the Afro-Trinidadian-backed PNM and the Indo-Trinidadian-backed UNC.
-  baseline: >-
-    Kamla Persad-Bissessar's United National Congress won the April 2025 election, returning her to
-    the job she held from 2010 to 2015. She has aligned closely with the Trump administration on
-    Venezuela, though she said Trinidad took no part in the January 2026 raid that seized Maduro. In
-    March 2026 her government extended a state of emergency over persistent violent crime; it ended on
-    17 September 2026, amid anger over arrests made under it.
+  baseline: "Kamla Persad-Bissessar's United National Congress won the April 2025 election, returning her to the job she held from 2010 to 2015. She has aligned closely with the Trump administration on Venezuela, though she said Trinidad took no part in the January 2026 raid that seized Maduro. In March 2026 her government extended a state of emergency over persistent violent crime; it ended on 17 September 2026, amid anger over arrests made under it. On 24 December 2026 it downgraded ties with Cuba and said it is withdrawing its diplomats from Havana, keeping consular relations."
   leaders: {state: "President Christine Kangaloo", gov: "Prime Minister Kamla Persad-Bissessar, since May 2025"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 41-seat House of
@@ -761,7 +743,7 @@ TTO:
     - {label: "Al Jazeera: state of emergency extended", url: "https://www.aljazeera.com/news/2026/3/14/trinidad-and-tobago-extends-state-of-emergency-for-another-three-months"}
     - {label: "Gleaner: Trinidad and Tobago ends long state of emergency, anger mounts over arrests", url: "https://jamaica-gleaner.com/article/world-news/20260917/trinidad-and-tobago-ends-long-state-emergency-anger-mounts-over-arrests"}
     - {label: "Gleaner: not part of the US operation", url: "https://jamaica-gleaner.com/article/news/20260103/pm-says-trinidad-not-part-us-military-operation-against-venezuela"}
-
+    - {label: "Al Jazeera: Trinidad and Tobago downgrades ties with Cuba", url: "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"}
 USA:
   pop: 347
   religion: Protestant about 40%, Catholic about 20%, no religion about 28%

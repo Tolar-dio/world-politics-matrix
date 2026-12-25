@@ -1148,11 +1148,12 @@ conflicts:
   - *id018
 
 - id: eastern-drc-m23-war
+  checked: "2026-12-25"
   name: Eastern DR Congo war (M23/AFC, now FRN, vs Kinshasa)
   type: civil-war
   intensity: high
   status: active
-  updated: "2026-12-23"
+  updated: "2026-12-25"
   started: 2025-01-27 (M23 capture of Goma; M23 resurgence began in late 2021)
   countries:
   - COD
@@ -1203,12 +1204,12 @@ conflicts:
 
 
     From mid-August a government offensive with contractors pushed on Minembwe; on 17 Sept FRN/Twirwaneho fighters ambushed Vectus Global contractors near Mulima, wounding ex-Green Beret Tim Kennedy and killing a New Zealander. In September FARDC and Wazalendo made notable gains in southern Masisi (Kazinga, a hill near Kibabi, the Ufamandu villages) while the RP529 and RP1030 axes changed hands repeatedly. Burundian and Rwandan troops exchanged fire across the Kagera River on 5 Sept. On 12 Oct Kabila launched the FRN in Goma; the same week FRN fought a ten-day battle in the Kaziba and Walungu highlands, displacing 12,000+ households, and announced plans to march on Uvira and Kalemie.'
-  situation: |
-    The rebels are closing in on Uvira, the last big town the government holds in South Kivu. Sange, about 35 km to its north, was reported to have fallen after fighting on 20 December. A local administrator told AP the army fled; the governor's spokesman denies the town is lost.
+  situation: |-
+    The rebels are pushing toward Uvira, the last big town the government holds in South Kivu. Doctors Without Borders said on 24 December that Sange, to its north, is under rebel control, with fighting further south toward Kiliba. It cited a UN figure of about 200,000 people displaced. Congo's army says Rwanda has sent about 3,000 troops into the Ruzizi Plain; Rwanda denies it.
 
-    The rebel coalition, now called the Front for the Refoundation of the Nation and including M23, already holds Goma, Bukavu and the Rubaya mines. Since November it has pushed along the road toward Walikale and down the Ruzizi Plain to Luvungi. The army holds Uvira, Walikale and the Beni-Butembo area. Congo accuses Rwanda of backing the advance, and an international contact group has demanded that Rwandan troops leave.
+    The rebel coalition, now called the Front for the Refoundation of the Nation and including M23, already holds Goma, Bukavu and the Rubaya mines. Since November it has also pushed along the road toward Walikale. The army holds Uvira, Walikale and the Beni-Butembo area.
 
-    The Doha peace talks have stalled. The Security Council renewed the UN mission for a year on 18 December and allowed it to return gradually to South Kivu. The war is also hampering the response to a vast Ebola outbreak, with more than 13,000 confirmed cases and 6,495 deaths reported by 10 December.
+    The US has asked for a one-month humanitarian pause; Kinshasa says it cannot oppose one but wants Rwanda bound by it. A vast Ebola outbreak, with more than 13,000 confirmed cases by 10 December, is harder to fight amid the war.
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
   log:
     - text: "As of 23 December 2026 rebels are reported to have taken Sange, about 35 km north of Uvira, after fighting on 20 December. A local administrator told AP the army fled; the South Kivu governor's spokesman denies the town has fallen, and Congo's army accuses Rwanda of backing the advance."
@@ -1276,11 +1277,11 @@ conflicts:
     lng: 28.92
     radius_km: 30
     note: FRN offensive from 11 Oct 2026; FRN says it will march on Uvira.
-  - name: Uvira and Ruzizi Plain (government)
+  - name: Uvira and Ruzizi Plain (contested)
     lat: -3.2
     lng: 29.12
     radius_km: 35
-    note: Held by M23 10 Dec 2025 to Jan 2026; government since; M23 left the plain in May 2026.
+    note: Held by M23 10 Dec 2025 to Jan 2026; government since. FRN advanced down the plain again from November 2026 and by 24 December was fighting south of Sange.
   - name: Minembwe and Itombwe highlands (contested)
     lat: -3.55
     lng: 28.9
@@ -1336,7 +1337,9 @@ conflicts:
     event: "Rebel offensive pushes towards Uvira as Congo's Ebola outbreak passes 13,000 confirmed cases; the Great Lakes contact group demands Rwanda withdraw its troops (Africanews, Africa Center)."
   - {date: "2026-12-18", event: "UN Security Council unanimously renews MONUSCO until 20 December 2027 (resolution 2845), allowing a conditional return to South Kivu."}
   - {date: "2026-12-20", event: "Rebels are reported to have taken Sange on the road to Uvira (AP); provincial officials deny it."}
-  outlook: Watch whether FRN attacks toward Uvira and the Ruzizi Plain, whether the late-October Doha meeting and a December round in Tanzania happen, whether Washington follows its sanctions with further pressure on Rwanda after the missed mid-July withdrawal expectation, the Burundi-Rwanda border, and the impact of the Ebola outbreak on operations in North Kivu.
+  - {date: "2026-12-17", event: "Congo's army says Rwanda has sent about 3,000 troops into the Ruzizi Plain; Rwanda denies it (Actualite.cd, Kivu Media)."}
+  - {date: "2026-12-24", event: "Doctors Without Borders says Sange is under rebel control and, citing UN figures, that about 200,000 people are displaced (MSF)."}
+  outlook: "Watch whether Uvira holds, whether the proposed US humanitarian pause takes effect, what comes of Kinshasa's mission to mediator Qatar, whether Washington presses Rwanda harder, the Burundi border, and the effect of the fighting on the Ebola response."
   sources:
   - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}
   - {label: "Nile Post (Reuters): Rebels capture key town in eastern DR Congo in renewed push", url: "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push"}
@@ -1386,6 +1389,12 @@ conflicts:
   - {label: "Africa Center for Strategic Studies: Africa Media Review for December 11, 2026", url: "https://africacenter.org/daily-media-review/africa-media-review-for-december-11-2026/"}
   - {label: "CBS17 (AP): Rebels seize town of Sange in eastern Congo, a local official and residents say", url: "https://www.cbs17.com/news/ap-rebels-seize-town-of-sange-in-eastern-congo-in-latest-advance-a-local-official-and-residents-say/"}
   - {label: "Africanews (AFP): Kinshasa accuses Rwanda of using mercenaries as rebels approach key city", url: "https://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/"}
+  - {label: "MSF: Au Sud-Kivu, les equipes medicales debordees", url: "http://www.msf.fr/actualites/rdc-au-sud-kivu-les-equipes-medicales-debordees-face-a-l-afflux-de-blesses-et-a-la-propagation-du-cholera"}
+  - {label: "Actualite.cd: army statement on Rwandan troops in the Ruzizi Plain", url: "https://actualite.cd/2026/12/17/sud-kivu-des-mercenaires-de-type-caucasien-neutralises-et-plusieurs-equipements"}
+  - {label: "Kivu Media: army accuses Rwanda of sending a brigade", url: "https://kivumedia.com/en/south-kivu-army-accuses-rwanda-of-sending-a-brigade-into-the-ruzizi-plain-three-civilians-killed-in-sange"}
+  - {label: "Military Affairs: rebels advance on Uvira, Kinshasa accuses Rwanda", url: "https://military-affairs.com/en/wire/afrika/2026/12/22/dr-congo-rebels-advance-uvira-kinshasa-accuses-rwanda"}
+  - {label: "Africanews: Kinshasa accuses Rwanda of using mercenaries as rebels approach key city", url: "https://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/"}
+  - {label: "Actualite.cd: Kinshasa says it cannot oppose a humanitarian truce", url: "https://actualite.cd/2026/12/22/treve-humanitaire-nous-ne-pouvons-pas-nous-opposer-une-telle-idee-repete-kinshasa-mais"}
 - id: drc-adf-insurgency
   name: ADF (Islamic State Central Africa) insurgency in Ituri and North Kivu
   type: insurgency

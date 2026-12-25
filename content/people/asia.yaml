@@ -255,7 +255,7 @@ THA:
 TLS:
   eat: ["Ikan sabuko, grilled fish", "Batar da'an, corn with pumpkin and beans", "Coffee, the main export"]
   listen: ["Tebe dance songs", "Portuguese-influenced folk", "Reggae"]
-  argue: ["The oil fund running down", "Jobs for young people", "Joining ASEAN"]
+  argue: ["The oil fund running down", "Jobs for young people", "What ASEAN membership will bring"]
   say: {lang: pt-TL, name: Tetum (Portuguese is also official), phrases: [["Botarde", "Good morning", "boh-TAR-deh"], ["Obrigadu", "Thank you", "oh-bree-GAH-doo"]]}
 
 TUR:

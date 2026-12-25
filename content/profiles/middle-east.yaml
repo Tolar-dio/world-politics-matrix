@@ -345,19 +345,8 @@ TUR:
     Turkey bridges Europe and Asia, and Istanbul, once Constantinople, holds Byzantine and Ottoman wonders like the Hagia Sophia. Turkish TV dramas are the world's second most exported after America's. Tea, coffee, kebabs and baklava, the hamam and football rivalries between Galatasaray, Fenerbahçe and Beşiktaş are part of daily life. Kurds make up about a fifth of the population.
   society: >-
     Turkey is a major manufacturing and tourism economy and hosts the world's largest refugee population, mostly Syrians. High inflation since 2021 hit living standards. The PKK announced its dissolution in 2025 after a 40-year insurgency. Erdoğan's power has grown since a 2016 coup attempt, after which tens of thousands were purged.
-  update: >-
-    At the G20 on 15 December Trump said Turkey now fully qualifies to buy F-35 jets because it has
-    dealt with its Russian S-400 missiles; Washington must still certify that to Congress before any
-    sale. Jailed Istanbul mayor Ekrem İmamoğlu was sentenced in September to two years in prison in
-    a separate insult case that carries a political ban. On 12 November the court in his main
-    corruption trial, which now has 436 defendants, freed eight of them, including his lawyer Mehmet
-    Pehlivan, but kept İmamoğlu and 37 others in custody; the next hearing is on 4 January 2027. In
-    mid-November police raided Sözcü TV and the authorities put it under a government-appointed
-    trustee, the third such takeover of an opposition broadcaster in a year, and on 22 November
-    thousands marched in Istanbul against the crackdown at a rally called by the opposition Yeni
-    Parti. On 25 November Erdoğan received Khalifa Haftar, the eastern Libyan commander Turkey
-    fought against in 2019 and 2020, on his first official visit to Turkey.
-  update_date: "2026-12-16"
+  update: "The government set the 2027 net minimum wage at 36,521 lira on 22 December, up about 30 percent. At the G20 Trump said Turkey now qualifies to buy F-35 jets, though Washington must still certify that to Congress. Jailed Istanbul mayor Ekrem \u0130mamo\u011flu received two-year sentences with political bans in September and November in separate cases, which bite if upheld on appeal. His main corruption trial, with 436 defendants, resumes on 4 January 2027. In November the authorities put the broadcaster S\u00f6zc\u00fc TV under a government trustee, drawing thousands to an opposition march, and Erdo\u011fan received eastern Libya's Khalifa Haftar."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "Reuters: Trump tells Erdogan F-35s are set to go to Turkey", url: "https://www.reuters.com/world/middle-east/trump-tells-erdogan-f-35s-are-set-go-turkey-2026-12-15/"}
     - {label: "Foreign Exchanges: World roundup, December 15 2026", url: "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"}
@@ -365,7 +354,9 @@ TUR:
     - {label: "Arab News (AFP): Eastern Libya leader Haftar visits Erdogan in Turkiye as ties thaw", url: "https://www.arabnews.com/middle-east/eastern-libya-leader-haftar-visits-erdogan-in-turkiye-as-ties-thaw-3014006"}
     - {label: "Turkish Minute: Turkish court frees Istanbul mayor's lawyer, 7 others in corruption trial", url: "https://turkishminute.com/2026/11/13/turkish-court-frees-istanbul-mayors-lawyer-7-others-in-corruption-trial/"}
     - {label: "Turkish Minute: Jailed Istanbul mayor İmamoğlu sentenced to 2 years in insult case", url: "https://www.turkishminute.com/2026/09/11/jailed-istanbul-mayor-imamoglu-sentenced-to-2-years-in-insult-case/"}
-
+  sources:
+  - {label: "Anadolu: Turkiye raises minimum wage 30% for 2027", url: "https://aa.com.tr/en/economy/turkiye-raises-minimum-wage-30-for-2027/4167757"}
+  - {label: "Balkan Insight: Imamoglu handed new jail term", url: "https://balkaninsight.com/2026/11/18/turkish-court-hands-imamoglu-new-jail-term-political-ban/bi/"}
 ARE:
   pop: 11.3
   name: United Arab Emirates

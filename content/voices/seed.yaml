@@ -257,3 +257,13 @@ CUB:
 PAK:
   leader:
     - {date: "2026-12-24", who: "Asif Ali Zardari, President", text: "Called the funeral bombing near Peshawar \u201can act of extreme cowardice and inhumanity.\u201d", source: "AP via NPR member station", url: "https://www.ideastream.org/2026-12-24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan"}
+
+TTO:
+  leader:
+    - {date: "2026-12-24", who: "Ministry of Foreign and CARICOM Affairs statement", text: "On downgrading ties with Cuba: “This decision does not imply the breakdown of consular relations.”", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"}
+  abroad:
+    - {date: "2026-12-25", who: "Al Jazeera", text: "Reported Cuba's charge that the move reflects “total submission to the US policy that this government has adopted”.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"}
+
+TJK:
+  leader:
+    - {date: "2026-12-24", who: "Emomali Rahmon, president, in his annual address to parliament", text: "Warning that the Nurek reservoir is low: “If this continues, we will have to supply electricity for four hours instead of eight.”", source: "Asia-Plus", url: "https://asiaplus.news/en/2026/12/25/what-did-emomali-rahmon-say-between-the-lines-of-his-address/"}

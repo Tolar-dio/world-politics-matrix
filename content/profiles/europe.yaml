@@ -1134,16 +1134,14 @@ UKR:
   system: semi-presidential
   system_note: Under martial law since 2022, which suspends elections.
   story: war
-  snapshot: >-
-    A brief US-brokered ceasefire in May collapsed within days, and the war ground on along a 745-mile front as both sides escalated long-range strikes.
+  snapshot: "Russia's full-scale war is in its fifth year, with the front barely moving in 2026 and US-brokered holiday truces from late December."
   tags: [Russian invasion, Martial law, EU candidate, Drone warfare]
   culture: >-
     Ukrainian identity has strengthened sharply since 2014, and especially since 2022, with many people switching from Russian to Ukrainian. Embroidered vyshyvanka shirts, borscht, which is UNESCO-listed, and Cossack history are symbols of pride. Ukraine won Eurovision in 2016 and 2022. Kyiv's Saint Sophia Cathedral dates to the 11th century.
   society: >-
     Russia's full-scale invasion has killed tens of thousands of civilians and soldiers, displaced millions and occupied about a fifth of the country. Ukraine has become a world leader in drone warfare. The economy depends on Western aid. Corruption scandals, including one in the energy sector in 2025, remain sensitive.
-  update: >-
-    A 48-hour Christmas truce took effect on the night of 23 December, the first of three holiday ceasefires both sides say they will observe (24 to 26 December, 31 December to 2 January and 6 to 8 January), after a last Russian barrage that AP says killed 17. Russia accused Ukraine of breaching it on 24 December, which AP could not verify. The two sides freed 1,002 prisoners each on 15 and 16 December, the largest exchange of the war, and provisionally agreed to swap about 700 more each. Zelensky told Reuters he would step aside if the war ends with security guarantees, and has said Ukraine is ready for a ceasefire on the current front line; Moscow still demands the rest of Donbas first. Russia keeps hitting the power grid, and in November Zelensky banned reporting on infrastructure damage.
-  update_date: "2026-12-24"
+  update: "A 48-hour Christmas truce took effect on the night of 23 December, the first of three holiday ceasefires both sides say they will observe (24 to 26 December, 31 December to 2 January and 6 to 8 January), after a last Russian barrage that AP says killed 17. Both sides report violations: long-range strikes largely paused, but fire near the front did not. The two sides freed 1,002 prisoners each on 15 and 16 December, the largest exchange of the war, and provisionally agreed to swap about 700 more each. Zelensky told Reuters he would step aside if the war ends with security guarantees, and has said Ukraine is ready for a ceasefire on the current front line; Moscow still demands the rest of Donbas first. Russia keeps hitting the power grid, and in November Zelensky banned reporting on infrastructure damage."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "Anadolu: Russia-Ukraine prisoner exchange enters 2nd day in Belarus", url: "https://mobile.aa.com.tr/en/russia-ukraine-war/russia-ukraine-prisoner-exchange-enters-2nd-day-in-belarus/4160954"}
     - {label: "Reuters: Zelenskiy says he is ready to step aside if Russia stops war", url: "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"}
@@ -1161,7 +1159,9 @@ UKR:
     - {label: "Kyiv Independent: Russia confirms ceasefire for Christmas, New Year holidays", url: "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays"}
     - {label: "President of Ukraine: We have managed to agree on a ceasefire for three periods", url: "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"}
     - {label: "Interfax-Ukraine: Ukrainian POWs arrive in Belarus's Gomel", url: "https://en.interfax.com.ua/news/general/1252362.html"}
-
+  sources:
+  - {label: "Kyiv Independent: Russian attacks kill 2, injure 10 despite ceasefire", url: "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/"}
+  - {label: "Euronews: Russia and Ukraine accuse each other of breaching Christmas ceasefire", url: "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"}
 GBR:
   pop: 69.6
   name: United Kingdom

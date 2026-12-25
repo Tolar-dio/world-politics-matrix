@@ -332,9 +332,12 @@ COD:
     - {label: "EWN (AFP): Kabila forms new force with M23", url: "https://www.ewn.co.za/2026/10/13/former-dr-congo-president-kabila-forms-new-force-with-m23-armed-group"}
     - {label: "Africanews: DRC accuses Kabila of planning 'general attack'", url: "https://www.africanews.com/2026/10/18/drc-accuses-ex-president-kabila-of-planning-general-attack-on-the-country/"}
     - {label: "BBC: Kabila coalition", url: "https://www.bbc.com/news/articles/c8y56re7ldqyo"}
-  update: "Rebels led by former president Joseph Kabila are closing on Uvira, the last big city on the road to Burundi. On 20 December a local official told AP that government troops had fled Sange, about 35 km to the north; the province denies that it fell. Kabila's Front for the Refoundation of the Nation includes the Rwanda-backed M23 and has been advancing down the Ruzizi plain since November. The fighting is feeding the second-largest Ebola outbreak on record, with 13,037 confirmed cases and 6,495 deaths by 10 December, and the World Health Organization has asked for a six-month truce so its teams can reach the sick. In Ituri and Haut-Uélé the Islamist ADF is killing villagers almost weekly. On 18 December the UN Security Council extended its peacekeeping mission for a year and allowed it to return to South Kivu. The Doha peace talks are stalled."
-  update_date: "2026-12-24"
-
+  update: "Rebels led by former president Joseph Kabila are closing on Uvira, the last big city on the road to Burundi. Doctors Without Borders said on 24 December that they control Sange, to the north, and UN figures put the displaced at about 200,000. Kabila's Front for the Refoundation of the Nation includes the Rwanda-backed M23; Congo's army says Rwanda has sent about 3,000 troops, which Rwanda denies. The fighting feeds the second-largest Ebola outbreak on record, with 13,037 confirmed cases and 6,495 deaths by 10 December, and the World Health Organization has asked for a six-month truce. In Ituri and Haut-U\u00e9l\u00e9 the Islamist ADF is killing villagers almost weekly. On 18 December the UN Security Council extended its peacekeeping mission for a year. The Doha peace talks are stalled."
+  update_date: "2026-12-25"
+  sources:
+  - {label: "MSF: Au Sud-Kivu, les equipes medicales debordees", url: "http://www.msf.fr/actualites/rdc-au-sud-kivu-les-equipes-medicales-debordees-face-a-l-afflux-de-blesses-et-a-la-propagation-du-cholera"}
+  - {label: "Actualite.cd: army statement on Rwandan troops in the Ruzizi Plain", url: "https://actualite.cd/2026/12/17/sud-kivu-des-mercenaires-de-type-caucasien-neutralises-et-plusieurs-equipements"}
+  - {label: "Military Affairs: rebels advance on Uvira, Kinshasa accuses Rwanda", url: "https://military-affairs.com/en/wire/afrika/2026/12/22/dr-congo-rebels-advance-uvira-kinshasa-accuses-rwanda"}
 COG:
   pop: 6.5
   religion: Christian about 85%
@@ -573,8 +576,7 @@ GMB:
     The Gambia is a ribbon of land on both banks of its river, almost entirely surrounded by Senegal, with which it shares Wolof, Mandinka and Fula culture. Griots, hereditary praise singers and historians, play the kora, a 21-string harp-lute. Kunta Kinteh Island, linked to the story of Alex Haley's "Roots", draws heritage visitors from the African diaspora.
   society: >-
     Tourism, groundnuts and remittances drive the economy, and many young Gambians attempt the dangerous "back way" to Europe. Unemployment is high. A truth commission documented the killings and torture of Yahya Jammeh's 22-year rule, and a special court with ECOWAS is being set up to try abuses.
-  baseline: >-
-    Adama Barrow defeated the dictator Yahya Jammeh in 2016; Jammeh left for exile only after a regional military intervention. Barrow won again in 2021 after breaking with the coalition that had backed him on a promise to serve three years. On 5 December 2026 he won a third five-year term with 39.3% of the vote, ahead of his former vice president Ousainou Darboe of the United Democratic Party (34.5%), Talib Ahmed Bensouda of UNITE (13.2%) and the Jammeh-backed Almameh Gibba (about 11%), on about 69% turnout. Voting with marbles was peaceful, and Barrow's party said rivals conceded quickly. With no term limits and a divided opposition, he can rule until 2032.
+  baseline: "Adama Barrow defeated the dictator Yahya Jammeh in 2016; Jammeh left for exile only after a regional military intervention. Barrow won again in 2021 after breaking with the coalition that had backed him on a promise to serve three years. On 5 December 2026 he won a third five-year term with 39.3% of the vote, ahead of his former vice president Ousainou Darboe of the United Democratic Party (34.5%), Talib Ahmed Bensouda of UNITE (13.2%) and the Jammeh-backed Almameh Gibba (about 11%), on about 69% turnout. Voting with marbles was peaceful, and Barrow's party said rivals conceded quickly. Darboe later alleged irregularities on result forms, which the ruling alliance rejects, though his party says it is not withdrawing its concession. With no term limits and a divided opposition, he can rule until 2032."
   leaders: {state: "President Adama Barrow, since 2017", gov: "The president heads the government"}
   power: >-
     A presidential republic. The president is directly elected by simple plurality for five-year
@@ -587,7 +589,8 @@ GMB:
     - {label: "3News: Adama Barrow wins third term as Gambia's electoral commission declares him winner", url: "https://3news.com/news/world/gambia-presidential-election-barrow-results"}
     - {label: "TimesLIVE (Reuters): Gambia's Barrow wins election for third term", url: "https://www.timeslive.co.za/news/africa/2026-12-06-gambias-barrow-wins-election-for-third-term-provisional-results-show"}
     - {label: "Premium Times via allAfrica: President Adama Barrow re-elected for third term", url: "https://allafrica.com/stories/202612070164.html"}
-
+    - {label: "Voice Gambia: UDP queries petition period", url: "https://www.voicegambia.com/udps-lamin-manneh-queries-petition-filing-period-calls-for-electoral-reforms/"}
+    - {label: "The Point: NPP alliance rejects UDP allegations", url: "https://thepoint.gm/africa/gambia/headlines/npp-alliance-rejects-udp-election-allegations"}
 GHA:
   pop: 35.1
   religion: Christian about 71%, Muslim about 20%
@@ -680,17 +683,14 @@ KEN:
     Kenya is home to more than 40 ethnic groups, with Swahili and English as national languages and Sheng, a Nairobi street mix, as the language of youth. Its distance runners, mostly from the Kalenjin highlands, have dominated world athletics for decades. Nairobi's matatu minibuses, painted with graffiti and blasting music, are a mobile art form. Ngũgĩ wa Thiong'o made it a centre of African literature.
   society: >-
     Nairobi is East Africa's business and tech hub, home of the M-Pesa mobile money system used by most adults. Tourism, tea, flowers and remittances are big earners. Heavy debt has driven unpopular tax rises, and the 2024 Gen Z protests against a finance bill, in which dozens were killed, showed a new, cross-ethnic youth politics.
-  update: >-
-    Former president Uhuru Kenyatta and Rigathi Gachagua, long at odds, met publicly in December at
-    Kenyatta's home in a joint challenge to President William Ruto in Mount Kenya, where Ruto has
-    been campaigning hard ahead of the August 2027 election. No joint opposition candidate has been
-    named for 2027. In late October Rigathi Gachagua proposed naming one five months before the
-    vote, while Ndindi Nyoro's party openly feuded with Gachagua's allies.
-  update_date: "2026-12-16"
+  update: "Former president Uhuru Kenyatta and Rigathi Gachagua, long at odds, met publicly in December at Kenyatta's home in a joint challenge to President William Ruto in Mount Kenya, where Ruto has been campaigning hard ahead of the August 2027 election. No joint opposition candidate has been named for 2027. In late October Rigathi Gachagua proposed naming one five months before the vote, while Ndindi Nyoro's party openly feuded with Gachagua's allies. Gachagua now threatens protests from January over election technology and the voter register, and Ruto has warned against them."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "The Star (Kenya): Ruto's major battle for Mt Kenya as Uhuru and Gachagua close ranks", url: "https://www.the-star.co.ke/news/2026-12-12-ruto-fights-for-mt-kenya-pie-as-uhuru-gachagua-reunite"}
     - {label: "The Star (Kenya): DCP, Ruto's allies gang up on Nyoro", url: "https://www.the-star.co.ke/news/2026-10-31-dcp-rutos-allies-gang-up-on-nyoro"}
-
+  sources:
+  - {label: "Nation: Gachagua warns of January protests", url: "https://nation.africa/kenya/news/politics/gachagua-sets-three-demands-for-iebc-warns-of-january-protests-11255344"}
+  - {label: "KBC: Ruto warns opposition against January protests", url: "https://www.kbc.co.ke/ruto-warns-opposition-against-planned-january-protests"}
 LSO:
   pop: 2.4
   religion: Christian about 90%
@@ -747,8 +747,8 @@ LBY:
     Libya's coast holds some of the best-preserved Roman cities anywhere, at Leptis Magna and Sabratha, though war has kept tourists away. Tribal and family ties are central to identity and politics. Amazigh, Tebu and Tuareg minorities have revived their languages and culture since 2011 after decades of suppression under Gaddafi.
   society: >-
     Africa's largest proven oil reserves fund public salaries and subsidies for most Libyans, but militias, rival central bank claims and blockades disrupt income. Libya is a main departure point for migrants crossing to Italy, many held in abusive detention centres. Floods in Derna in 2023 killed thousands after dams burst.
-  update: "On 21 December the eastern-based House of Representatives unanimously named Lt Gen Saddam Haftar commander-in-chief of the Libyan National Army, replacing his 83-year-old father, Field Marshal Khalifa Haftar, and abolishing the deputy post Saddam had held since August 2025; he is due to be sworn in on 28 December, and US envoy Massad Boulos welcomed the appointment. The parliament's new speaker, Al-Salhin Abdulnabi, who replaced Aguila Saleh in October, held talks at Russia's State Duma on 14 December. On 22 November sea drones that Ukraine claimed sank a Russian warship at Benghazi's naval base, and the UN mission warned that Libya must not become a battleground for foreign conflicts. The House of Representatives has proposed a joint committee with Tripoli's High State Council to unify state institutions and prepare elections."
-  update_date: "2026-12-21"
+  update: "On 24 December Field Marshal Khalifa Haftar formally handed command of the eastern-based Libyan National Army to his son Saddam, whom parliament had named commander-in-chief on 21 December; a swearing-in is expected on 28 December. The Tripoli-based High Council of State rejects the move, while US envoy Massad Boulos welcomed it. The Guardian reports that a Tripoli government inquiry alleges plots by people under Saddam Haftar, putting a US unification deal at risk. Tripoli's international airport reopened after 12 years. The two sides still run separate governments and have discussed a joint committee to prepare elections."
+  update_date: "2026-12-25"
   sources_extra:
     - {label: "Arab News (AFP): Saddam Haftar replaces father as commander-in-chief of eastern Libya's army (21 Dec 2026)", url: "https://www.arabnews.com/middle-east/saddam-haftar-replaces-father-as-commander-in-chief-of-eastern-libyas-army-3017274"}
     - {label: "Al Jazeera: Who is Saddam Haftar, eastern Libya's new military commander? (21 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya"}
@@ -760,7 +760,9 @@ LBY:
     - {label: "Central Bank of Libya: Final handover of the governor's responsibilities completed", url: "https://cbl.gov.ly/en/central-bank-of-libya-completes-final-handoverof-governors-responsibilities/"}
     - {label: "Al Jazeera: Libya's parliament removes speaker Aguila Saleh after 12 years", url: "https://www.aljazeera.com/news/2026/10/7/libyas-parliament-removes-speaker-aguila-saleh-after-12-years"}
     - {label: "The National: Libya replaces parliamentary speaker Aguila Saleh after 12 years", url: "https://www.thenationalnews.com/news/mena/2026/10/07/libya-replaces-parliamentary-speaker-aguila-saleh-after-12-years/"}
-
+  sources:
+  - {label: "Reuters: Khalifa Haftar hands command to his son", url: "https://www.reuters.com/world/africa/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-his-son-2026-12-24/"}
+  - {label: "The National: Libya reopens Tripoli's main airport after more than a decade", url: "https://www.thenationalnews.com/news/mena/2026/12/25/libya-reopens-tripolis-main-airport-after-more-than-a-decade-of-closure"}
 MDG:
   pop: 32.7
   religion: Christian about 85%, traditional ancestor veneration widely practised
@@ -1294,15 +1296,7 @@ TUN:
     Tunisia was home to Carthage, and its Roman ruins, the holy city of Kairouan and the whitewashed village of Sidi Bou Said draw visitors. Its personal status code of 1956 gave women more rights than anywhere else in the Arab world. Malouf music, inherited from Andalusia, and a lively cinema and theatre scene thrive. Couscous and harissa are central to the table.
   society: >-
     Tunisia's 2011 revolution toppled Zine El Abidine Ben Ali and began the Arab Spring. Economic stagnation, high youth unemployment and shortages of basic goods have followed. Sfax is a key departure point for migrants to Italy, and Saied's remarks about sub-Saharan migrants in 2023 set off attacks against them.
-  baseline: >-
-    Kais Saied, a law professor elected in 2019, suspended parliament in 2021 and rewrote the
-    constitution to give himself sweeping power. He won a second term in October 2024 with 91
-    percent after rivals were jailed or disqualified. In 2026 the courts went further: the top court
-    confirmed convictions in the mass conspiracy case in September, and on 15 December an appeals
-    court upheld a life sentence plus 30 years for Ennahdha leader Rached Ghannouchi and raised
-    former prime minister Ali Laarayedh's term to 47 years. Protesters rallied in four regions on 12
-    December for jobs and freedoms, and the UGTT union has called a march for 17 December over the
-    2027 budget.
+  baseline: "Kais Saied, a law professor elected in 2019, suspended parliament in 2021 and rewrote the constitution to give himself sweeping power. He won a second term in October 2024 with 91 percent after rivals were jailed or disqualified. In 2026 the courts went further: the top court confirmed convictions in the mass conspiracy case in September, and on 15 December an appeals court upheld a life sentence plus 30 years for Ennahdha leader Rached Ghannouchi and raised former prime minister Ali Laarayedh's term to 47 years. On 17 December, the anniversary of the 2010 uprising, thousands marched in Tunis against Saied at the call of the UGTT union and other groups."
   leaders: {state: "President Kais Saied, since 2019", gov: "Prime Minister Sara Zaafrani Zenzri, since March 2025"}
   power: >-
     A presidential republic under the 2022 constitution, which concentrates power in the president,
@@ -1315,7 +1309,7 @@ TUN:
     - {label: "Madar: Tunisia's joint committee fails to agree 2027 finance bill", url: "https://eng.madar.mr/maghreb/tunisia-joint-committee-no-deal-2027-finance-bill-parliament-version-to-president-ugtt-march-20261210"}
     - {label: "Al-Monitor: jail terms upheld and increased", url: "https://www.al-monitor.com/originals/2026/02/tunisia-upholds-and-increases-jail-terms-opponents-and-security-officials"}
     - {label: "Al Jazeera: top court upholds convictions", url: "https://www.aljazeera.com/news/2026/9/3/tunisias-top-court-upholds-conviction-of-opposition-figures-activists"}
-
+    - {label: "Al Jazeera: Tunisians rally against Saied", url: "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary"}
 UGA:
   pop: 51.4
   religion: Christian about 84%, Muslim about 14%

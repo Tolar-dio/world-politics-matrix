@@ -2,17 +2,165 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2026-12-23 Christmas truce takes effect in Ukraine"
+  - "2026-12-25 Christmas truce cuts long-range strikes"
+  - "2026-12-24 Two sailors are missing"
+  - "2026-12-25 Death toll from Peru"
+  - "2026-12-24 About 200,000 flee"
+  - "2026-12-25 Bangladesh braces"
   - "2026-12-24 Suicide bomber kills at least 27"
-  - "2026-12-23 US and China extend their trade truce"
-  - "2026-12-23 China begins its second maritime"
-  - "2026-12-23 Houthis take the Al-Arous summit"
-  - "2026-12-22 Zambia's parliament votes to end"
-  - "2026-12-23 The UN will start 2027 with a caretaker leader"
-  - "2026-12-22 US planning for possible strikes on Cuba"
-  - "2026-12-23 Kenya declares its Ebola outbreak over"
+  - "2026-12-24 Trinidad and Tobago downgrades"
+  - "2026-12-24 Tripoli's main airport reopens"
 
 news:
+- date: "2026-12-25"
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-war
+  headline: "Christmas truce cuts long-range strikes but not the fighting at the front"
+  summary: "Both sides report violations of the 48-hour truce, which runs until the night of 25 December. President Zelensky said Russia held off on long-range strikes but kept attacking with small drones, artillery and small arms near the front; Ukrainian officials counted two people killed in Donetsk region over the past day. Russia says Ukraine attacked its positions, and Putin called any violations minor. It matters because this pause is the first test for the two that are due to follow."
+  sources:
+  - {label: "Kyiv Independent: Russian attacks kill 2, injure 10 despite ceasefire", url: "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/"}
+  - {label: "Euronews: Russia and Ukraine accuse each other of breaching Christmas ceasefire", url: "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"}
+  confidence: confirmed
+  thread: ukraine-talks
+- date: "2026-12-24"
+  countries: [OMN, IRN, IND]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Two sailors are missing after a tanker is attacked off Oman"
+  summary: "The British maritime agency UKMTO reported an attack causing multiple casualties north of Sohar, and India said three Indian sailors were hurt and two were missing from the tanker Al Tarf. Iran's Revolutionary Guards separately claimed that tankers had hit their mines, which the US Treasury secretary called a lie. Iran's foreign minister said the strait will not reopen until US attacks and the war end."
+  sources:
+  - {label: "UKMTO warning 268-26: tanker attacked north of Sohar", url: "https://www.ukmto.org/-/media/ukmto/products/20261224-ukmto_warning_268-26.pdf"}
+  - {label: "Indian Express: Seafarers missing after projectile strikes tanker MT Al Tarf", url: "http://indianexpress.com/article/world/indian-seafarers-missing-projectile-strikes-oil-tanker-mt-al-tarf-gulf-of-oman-shinas-11019898"}
+  - {label: "Al Jazeera: Iran war live, Araghchi says reopening Hormuz depends on US ending war", url: "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"}
+  - {label: "Iran International: mine claims and US denial", url: "https://www.iranintl.com/en/202612246957"}
+  confidence: confirmed
+  thread: hormuz-shock
+- date: "2026-12-24"
+  countries: [COD, RWA, BDI]
+  category: humanitarian
+  conflict: eastern-drc-m23-war
+  headline: "About 200,000 flee as Congo's rebels press toward Uvira"
+  summary: "Doctors Without Borders said Sange, north of Uvira, is under the control of the Front for the Refoundation of the Nation, the rebel alliance that includes M23, with fighting further south. Citing UN figures, it said about 200,000 people are displaced, and said its teams had admitted more than 25 wounded in Uvira in 48 hours, amid cholera. Congo's army accuses Rwanda of sending about 3,000 troops, which Rwanda denies."
+  sources:
+  - {label: "MSF: Au Sud-Kivu, les equipes medicales debordees", url: "http://www.msf.fr/actualites/rdc-au-sud-kivu-les-equipes-medicales-debordees-face-a-l-afflux-de-blesses-et-a-la-propagation-du-cholera"}
+  - {label: "Africanews: Kinshasa accuses Rwanda of using mercenaries as rebels approach key city", url: "https://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [PER]
+  category: humanitarian
+  headline: "Death toll from Peru's highway landslide reaches 64"
+  summary: "Regional authorities put the toll from Monday's landslide in San Gaban district, Puno, at 64 or more, with at least 61 injured, according to Al Jazeera. It buried more than 200 metres of the highway to Brazil during an unusually strong El Nino, which the finance minister warned could cost the economy up to 1.5 percent of output next year."
+  sources:
+  - {label: "Al Jazeera: Peru landslide death toll climbs to 64", url: "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"}
+  - {label: "CTV News: Death toll rises to 54 in Peru mudslide", url: "https://www.ctvnews.ca/climate-and-environment/article/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino/"}
+  confidence: confirmed
+- date: "2026-12-24"
+  countries: [TTO, CUB, USA]
+  category: diplomatic
+  headline: "Trinidad and Tobago downgrades its ties with Cuba"
+  summary: "The government is withdrawing its diplomats from Havana, effective immediately, while keeping consular relations. Cuba called it submission to US policy and the US charg\u00e9 d'affaires welcomed it. It further isolates Havana in its own neighbourhood, days after Colombia broke off relations."
+  sources:
+  - {label: "Al Jazeera: Trinidad and Tobago downgrades ties with Cuba", url: "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount"}
+  - {label: "Trinidad Guardian: US applauds downgrade", url: "https://guardian.co.tt/news/us-applauds-kamla-over-cuba-diplomatic-downgrade-6.2.2737631.416c98bbfc"}
+  - {label: "Xinhua: Trinidad and Tobago downgrades ties with Cuba", url: "https://english.news.cn/northamerica/20261225/174e7f7939424adc9c96e4f6f38c99d6/c.html"}
+  confidence: confirmed
+- date: "2026-12-24"
+  countries: [USA, CUB]
+  category: diplomatic
+  headline: "Trump says Rubio is talking to Cuba and does not rule out regime change"
+  summary: "Speaking at Mar-a-Lago, Trump called Cuba a failed nation and said Secretary of State Marco Rubio had been speaking to its government a lot. Asked whether regime change was the goal, he said 'We'll see what happens'. Al Jazeera reports he told NBC he would decide within a couple of weeks whether military operations are needed."
+  sources:
+  - {label: "Al Jazeera: Trump says Rubio talks to Cuba 'a lot'", url: "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"}
+  confidence: reported
+- date: "2026-12-25"
+  countries: [JPN]
+  category: economic
+  headline: "Japan's cabinet approves a record budget with more for defence"
+  summary: "The draft budget for the year from April is about 151.7 trillion yen, roughly 940 billion dollars, including about 13.4 trillion yen for defence. It keeps new borrowing under 40 trillion yen despite a planned cut to the consumption tax on food. It now goes to parliament."
+  sources:
+  - {label: "Xinhua: Japan's Cabinet approves record 151.66 trillion yen draft budget", url: "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html"}
+  - {label: "FMT (AFP): Japan govt approves record budget for fiscal 2027", url: "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-govt-approves-record-budget-request-for-fiscal-2027"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [BGD, IND]
+  category: political
+  headline: "Bangladesh braces for Sheikh Hasina's promised return on Saturday"
+  summary: "An aide says the ousted prime minister, sentenced to death in absentia, plans to cross back from India on 26 December. The government says she will be arrested. Clashes around the announcement have already killed people, and her arrival would test the government of Prime Minister Tarique Rahman. Whether she will travel is not certain: she has put the date back before."
+  sources:
+  - {label: "India TV: Hasina plans comeback on December 26, says aide", url: "https://www.indiatvnews.com/news/world/sheikh-hasina-plans-comeback-in-bangladesh-on-december-26-after-two-years-in-exile-says-aide-2026-12-23-1062676"}
+  - {label: "HNGN: Hasina plans return despite death sentence", url: "https://www.hngn.com/articles/274236/20261224/hasina-plans-return-bangladesh-despite-death-sentence.htm"}
+  confidence: reported
+- date: "2026-12-24"
+  countries: [LBY]
+  category: humanitarian
+  conflict: libya-militia-conflict
+  headline: "Tripoli's main airport reopens after 12 years"
+  summary: "Tripoli International Airport, wrecked in the fighting of 2014, has reopened. A day earlier a crude pipeline from the Hamada field to Zawiya resumed after armed men had shut it for 53 days. Both are rare signs of repair in a country still split between two governments."
+  sources:
+  - {label: "The National: Libya reopens Tripoli's main airport after more than a decade", url: "https://www.thenationalnews.com/news/mena/2026/12/25/libya-reopens-tripolis-main-airport-after-more-than-a-decade-of-closure"}
+  - {label: "Anadolu: Libya reopens crude pipeline after 53-day shutdown", url: "http://www.aa.com.tr/en/europe/libya-reopens-crude-oil-pipeline-after-53-day-shutdown/4169258"}
+  confidence: confirmed
+  good: true
+- date: "2026-12-24"
+  countries: [LBY]
+  category: political
+  conflict: libya-militia-conflict
+  headline: "Khalifa Haftar hands eastern Libya's army to his son Saddam"
+  summary: "Field Marshal Khalifa Haftar formally transferred command of the Libyan National Army to Saddam Haftar, three days after parliament named him. The rival High Council of State in Tripoli has rejected the appointment as unilateral. It settles the succession in the east while complicating talks to reunite the country."
+  sources:
+  - {label: "Reuters: Khalifa Haftar hands command to his son", url: "https://www.reuters.com/world/africa/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-his-son-2026-12-24/"}
+  - {label: "Al-Monitor: Tripoli council rejects Saddam Haftar appointment", url: "https://www.al-monitor.com/originals/2026/12/libyas-tripoli-parliament-rejects-rival-chambers-appointment-army-chief"}
+  confidence: confirmed
+- date: "2026-12-24"
+  countries: [ETH, SDN]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "Ethiopia tells Sudan's RSF to stay away from its border and offers to host talks"
+  summary: "Prime Minister Abiy Ahmed's office said no attacks on Sudan would be launched from Ethiopian territory and renewed an offer to host an inclusive dialogue. Sudan's army accuses Ethiopia of hosting the Rapid Support Forces and their drones, which Ethiopia denies."
+  sources:
+  - {label: "Sudan Tribune: Ethiopia tells RSF to stay clear of its borders", url: "https://sudantribune.com/article/322700"}
+  confidence: reported
+- date: "2026-12-23"
+  countries: [HTI, SLV]
+  category: military
+  conflict: haiti-gang-war
+  headline: "Haitian police and Salvadoran troops move against the gang that holds Village de Dieu"
+  summary: "A new operation targeted the 5 Segond gang, led by a man known as Izo, in Village de Dieu and Martissant in southern Port-au-Prince, and continued on 24 December. No confirmed casualty figure has been published. It opens a second front while the fight for neighbouring Carrefour goes on."
+  sources:
+  - {label: "HaitiLibre: Zapping of December 24", url: "https://www.haitilibre.com/en/news-49189-zapping-haiti-of-december-24-2026.html"}
+  - {label: "Antigua News: Haiti police drones target Izo gang in Martissant", url: "https://antigua.news/2026/12/24/haiti-police-drones-izo-gang-martissant"}
+  - {label: "El Salvador: operativo de militares salvadorenos en Haiti", url: "https://www.elsalvador.com/noticias/internacional/-haiti-operativo-militares-salvadorenos/1310467/2026"}
+  confidence: confirmed
+- date: "2026-12-24"
+  countries: [SYR]
+  category: military
+  conflict: syria-transition-conflict
+  headline: "A blast in western Damascus kills three"
+  summary: "An explosion in a car in the Mazzeh district killed three people and wounded seven, state news agency SANA reported, citing the health ministry. No group has claimed it."
+  sources:
+  - {label: "New Arab: Christmas with Hormuz tensions, strikes in Yemen and Gaza", url: "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza"}
+  - {label: "Israel National News: strikes reported across the Middle East", url: "https://www.israelnationalnews.com/news/439554"}
+  confidence: confirmed
+- date: "2026-12-24"
+  countries: [IRQ, USA, IRN]
+  category: military
+  conflict: iraq-militias-us-isis
+  headline: "Blast near Baghdad hits an Iran-backed militia, killing at least five"
+  summary: "At least five people were killed in an attack on two Kataib Hezbollah vehicles near Jurf al-Sakhar, according to reporting cited by Iran International. Militia-linked media blamed the United States, a US official denied it, and Iraq's military denied there was an air strike."
+  sources:
+  - {label: "Iran International: at least five Kataib Hezbollah members killed at Jurf al-Sakhar", url: "https://www.iranintl.com/en/202612243021"}
+  - {label: "Asharq Al-Awsat: Iraqi intelligence document rules out airstrike", url: "https://english.aawsat.com/arab-world/5356778-iraqi-intelligence-document-rules-out-airstrike-two-vehicles-jurf-al-sakhar"}
+  - {label: "Israel National News: strikes reported across the Middle East", url: "https://www.israelnationalnews.com/news/439554"}
+  confidence: disputed
+- date: "2026-12-24"
+  countries: [TJK]
+  category: economic
+  headline: "Tajikistan's president warns that power may have to be rationed"
+  summary: "In his annual address Emomali Rahmon said the Nurek reservoir is nearly four metres lower than a year earlier. No limits have been introduced so far this winter, but he warned that if this continues, supply would have to be four hours a day instead of eight."
+  sources:
+  - {label: "Asia-Plus: what Rahmon said in his address", url: "https://asiaplus.news/en/2026/12/25/what-did-emomali-rahmon-say-between-the-lines-of-his-address/"}
+  confidence: reported
 - date: "2026-12-24"
   countries: [PAK]
   category: military
@@ -361,9 +509,10 @@ news:
   countries: [MMR]
   category: military
   conflict: myanmar-civil-war
-  headline: "Myanmar's military-backed leader says offensive operations will stop for two days over Christmas"
-  summary: "Min Aung Hlaing said all offensive operations would halt for two days from 24 December, Reuters reported. The Irrawaddy reported a day earlier that air strikes from 19 to 22 December had killed 24 people and wounded 45 in Karenni, Rakhine, Chin and Magwe. No response from the Arakan Army or other armed groups had been reported."
+  headline: "Myanmar's army-backed leader calls a 36-hour Christmas pause in offensive operations"
+  summary: "Min Aung Hlaing said all offensive operations would halt for 36 hours from 24 December, Reuters reported. The Irrawaddy reported a day earlier that air strikes from 19 to 22 December had killed 24 people and wounded 45 in Karenni, Rakhine, Chin and Magwe. No response from the Arakan Army or other armed groups had been reported."
   sources:
+  - {label: "Al Jazeera: Myanmar to pause offensives over Christmas as air strikes continue", url: "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue"}
   - {label: "MarketScreener (Reuters): Myanmar military to stop offensive for two days for Christmas", url: "https://www.marketscreener.com/news/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says-ce7959dadc8df327"}
   - {label: "The Irrawaddy: Myanmar regime bombs kill 24 as coup leader preaches Christmas peace", url: "https://www.irrawaddy.com/news/burma/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace.html"}
 - date: "2026-12-21"
@@ -8202,12 +8351,9 @@ upcoming:
 - date: '2026-12-24'
   countries: [UKR, RUS]
   event: "First of three agreed holiday truces, from 24 to 26 December, followed by 31 December to 2 January and 6 to 8 January"
-- date: "2026-12-25"
-  countries: [JPN]
-  event: "Japan's cabinet due to approve a record 151.7 trillion yen draft budget"
-- date: "2026-12-25"
+- date: "2026-12-26"
   countries: [BGD]
-  event: "Start of the 25 to 27 December window in which Sheikh Hasina now says she will return to Bangladesh"
+  event: "Sheikh Hasina says, through an aide, that she will cross back into Bangladesh from India; the government says she will be arrested"
 - date: '2026-12-27'
   countries: [SRB]
   event: "Serbia elects a president after Vučić's resignation: Radomir Saičić, Ivica Dačić and Bogoljub Karić are on the ballot, with a possible runoff on 10 January"
