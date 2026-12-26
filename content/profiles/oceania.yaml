@@ -24,18 +24,18 @@ FJI:
   pop: 0.93
   religion: Christian about 64%, Hindu about 28%, Muslim about 6%
   system: parliamentary
-  story: unrest
-  snapshot: >-
-    Parliament passed Sitiveni Rabuka's bill to rewrite the 2013 constitution by the bare minimum of votes, and voters will decide on it in Fiji's first national referendum, planned for election day by February 2027.
+  story: "election"
+  snapshot: "Fiji votes on 3 February 2027 in a general election and, on the same day, its first national referendum, on Sitiveni Rabuka's bill to replace most of the 2013 constitution."
   tags: [Former coup leader, Indigenous and Indo-Fijian, Rugby sevens, Tourism]
   culture: >-
     Fiji's iTaukei Indigenous majority and Indo-Fijian community, descended from indentured sugar workers, each keep distinct traditions, from kava ceremonies to Diwali. Rugby sevens is a national obsession; Fiji's Olympic golds in 2016 and 2020 were the country's first medals. Village life, chiefly systems and church on Sunday shape society.
   society: >-
     Tourism and sugar drive the economy. Tensions between iTaukei and Indo-Fijians led to four coups between 1987 and 2006, the first led by Rabuka himself. Climate change has forced several villages to relocate. Drug trafficking through the Pacific has fuelled a surge in methamphetamine use and HIV.
-  update: >-
-    On 17 December parliament passed the bill that would replace most of the 2013 constitution by 35 votes to 17, exactly two-thirds of the 52 members present. Two members of the National Federation Party, which opposed the bill, voted for it. The final text drops immunity for past coup makers and says no immunity can be granted for overthrowing a government. It now goes to Fiji's first national referendum, which needs more than half of those voting, and which Prime Minister Sitiveni Rabuka has said will be held on the same day as the general election, due by 6 February 2027.
-  update_date: "2026-12-17"
+  update: "The general election and the referendum on the new constitution are both set for 3 February 2027. Parliament was dissolved on 20 December and the writs were issued the next day; Prime Minister Sitiveni Rabuka and his cabinet stay on until a new government is formed. The bill passed on 17 December by 35 votes to 17, exactly two-thirds of members present. It drops immunity for past coup makers, says no immunity can be granted for overthrowing a government, and needs more than half of those voting."
+  update_date: "2026-12-26"
   sources_extra:
+    - {label: "PINA: Writ issued for 3 February vote", url: "https://pina.com.fj/2026/12/21/writ-issued-fijians-face-dual-vote-on-government-and-new-constitution-on-03-february/"}
+    - {label: "The Star (Reuters): Fiji set to vote on new government on February 3", url: "https://www.thestar.com.my/news/world/2026/12/22/fiji-set-to-vote-on-new-government-on-february-3"}
     - {label: "FBC News: Constitution Bill passes as Fiji moves towards referendum", url: "https://www.fbcnews.com.fj/news/constitution-bill-passes-as-fiji-moves-towards-referendum/"}
     - {label: "Fijivillage: Parliament passes Constitution Bill after support from Tikoduadua and Kiran", url: "https://www.fijivillage.com/feature/parliament-passes-constitution-bill-after-support-from-tikoduadua-and-kiran-36e013"}
     - {label: "RNZ (via Scoop): Fiji PM Rabuka delays vote on Constitution Bill after mounting pressure", url: "https://www.scoop.co.nz/stories/WO2611/S00009/fiji-pm-rabuka-delays-vote-on-constitution-bill-after-mounting-pressure.htm"}

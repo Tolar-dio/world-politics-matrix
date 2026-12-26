@@ -267,3 +267,11 @@ TTO:
 TJK:
   leader:
     - {date: "2026-12-24", who: "Emomali Rahmon, president, in his annual address to parliament", text: "Warning that the Nurek reservoir is low: “If this continues, we will have to supply electricity for four hours instead of eight.”", source: "Asia-Plus", url: "https://asiaplus.news/en/2026/12/25/what-did-emomali-rahmon-say-between-the-lines-of-his-address/"}
+
+BHS:
+  leader:
+    - {date: "2026-12-21", who: "Philip Davis, Prime Minister, to parliament", text: "Refusing calls to resign: “I am on the wall and I'm not coming down.”", source: "Caribbean360", url: "https://caribbean360.com/bahamas-pm-refuses-to-resign-i-am-on-the-wall-and-i-m-not-coming-down"}
+
+BRB:
+  leader:
+    - {date: "2026-12-25", who: "Mia Mottley, Prime Minister, in her Christmas message", text: "“So much of what we are proud of in this country begins with people taking responsibility for each other.”", source: "Barbados Today", url: "https://barbadostoday.bb/2026/12/25/christmas-day-message-from-prime-minister-mia-mottley/"}

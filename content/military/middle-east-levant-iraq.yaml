@@ -28,13 +28,13 @@ conflicts:
     summary: "A US-brokered ceasefire has stopped full-scale war in Gaza since 10 October 2025 and returned all hostages, but Israel holds a growing share of the Strip behind the 'Yellow Line' and conducts near-daily strikes. Phase two, which trades Hamas disarmament for further Israeli withdrawal and an international force, is deadlocked."
     background: "The war began with the Hamas-led attack on Israel on 7 October 2023 and the Israeli offensive that followed, which by October 2025 had killed tens of thousands and destroyed most of Gaza's buildings. Trump's 20-point plan produced a phase-one deal signed on 9 October 2025: a ceasefire, release of the remaining hostages in exchange for Palestinian prisoners, aid, and an Israeli pullback to a demarcation called the Yellow Line, which left about 53% of the Strip under Israeli control.\n\nThe UN Security Council endorsed the plan in Resolution 2803 on 17 November 2025, creating a Board of Peace as a transitional authority and authorising a temporary International Stabilization Force. The plan assumes Hamas disarms and the IDF steps back further as the ISF deploys. Neither has happened, so the interim line has become the de facto map of Gaza."
     year: "The ceasefire was tested within days. On 19 October 2025 Israeli strikes killed at least 45 after two soldiers died in Rafah, and on 28-29 October strikes killed at least 104, including 66 or more women and children, after another soldier's death. Strikes continued through November (33 killed on 19 November, at least 24 on 22 November). The last hostage body was recovered on 26 January 2026. Israel began building berms along the Yellow Line in December 2025, and BBC Verify found markers in Gaza City's Tuffah district moved about 295 metres west.\n\nPhase two was declared on 14 January 2026 with the creation of a Palestinian technocratic committee (NCAG) under Ali Shaath, and the Board of Peace charter was ratified at Davos that month. The Rafah crossing reopened on 2 February. A February summit in Washington raised $7 billion in pledges against an estimated $70 billion need. The Board's March disarmament plan was rejected by Hamas, and Israel said it would not move without disarmament. By late April Reuters judged Israel controlled at least 64% of the Strip, and in May Netanyahu said Israel held 60% and ordered the army to reach 70%.\n\nIn July Hamas announced it was dissolving its government, Morocco became the first country to sign an ISF participation agreement (16 July) and Israel's cabinet approved an initial ISF entry of up to 200 troops (26 July). On 31 July the Board announced Hamas had accepted a 15-point roadmap, but a 3 August Board statement said no withdrawal beyond the Yellow Line until weapons and tunnels are decommissioned, and Netanyahu rejected the document on 9 August. In September the Board unveiled a $2.4 billion recovery plan at the UN, a war-damaged building in Gaza City collapsed killing at least 20 (16 September), and UNRWA put deaths since the ceasefire at 1,394 (24 September). In October Israel reportedly blocked construction of an ISF base, while the IDF listed 31 'violations' in the first half of the month, most of them its own strikes on named militants."
-    updated: "2026-12-24"
-    situation: |
-      The October 2025 ceasefire exists on paper. Israeli strikes and shelling continue most days, and Gaza's Health Ministry says at least 1,820 people have been killed since it began, at least 60 of them since Gadi Eisenkot became prime minister on 10 December. The ministry's toll for the whole war is about 75,000.
+    updated: "2026-12-26"
+    situation: |-
+      The October 2025 ceasefire exists on paper. Israeli strikes and shelling continue most days, and Gaza's Health Ministry says at least 1,820 people have been killed since it began, at least 70 of them since Gadi Eisenkot became prime minister on 10 December. The ministry's toll for the whole war is about 75,000.
 
       Israel holds roughly 60 to 64% of the Strip, behind what it calls the Yellow Line. Nearly all of Gaza's two million people live in the rest, mostly in tents and ruins. Winter storms have flooded camps, and health officials say five children have died of cold this season. The UN says the new government has not loosened limits on aid; Israel's aid agency COGAT says it has.
 
-      Eisenkot is reported to have given Hamas four months to disarm and has ruled out leaving the Yellow Line for now. But he has also opened doors his predecessor kept shut: Israeli officers met Gaza's planned civilian administration for the first time on 14 December, and Palestinian police are to train in Egypt. About 500 foreign troops could deploy near Rafah early in the new year. Hamas has not handed over its weapons.
+      Eisenkot is reported to have given Hamas four months to disarm and has ruled out leaving the Yellow Line for now. But he has also opened doors his predecessor kept shut: Israeli officers met Gaza's planned civilian administration for the first time on 14 December, and Palestinian police are to train in Egypt. An initial force of up to 500 foreign troops could deploy near Rafah early in the new year; none were inside Gaza as of 23 December. Hamas has not handed over its weapons.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of 24 December 2026 Israeli strikes continue despite the ceasefire. Gaza's Health Ministry says at least 1,820 people have been killed since October 2025, including at least 60 since Gadi Eisenkot became prime minister."
@@ -128,6 +128,8 @@ conflicts:
       - {date: "2026-12-22", event: "Gaza health ministry puts the war's toll at 74,956 and deaths since the ceasefire at 1,817; Sisi presses Eisenkot to implement the Trump plan in their first call (Anadolu)."}
       - {date: "2026-12-23", event: "Strikes in central Gaza kill at least three, Palestinian health officials say (AP)."}
       - {date: "2026-12-24", event: "An Israeli strike on a house in southern Gaza kills a couple; Israel says it targeted a Hamas militant (AP)."}
+      - date: "2026-12-26"
+        event: "Israeli fire kills at least four, health officials say; Israel says it targeted people crossing the Yellow Line (AP)."
     outlook: "Watch whether Hamas begins to hand over weapons within the four months Prime Minister Eisenkot is reported to have set, whether the first international troops deploy near Rafah early in 2027, and whether Gaza's planned civilian administration is allowed in. A collapse could mean renewed large-scale operations."
     sources:
       - {label: "Anadolu: Gaza death toll from Israeli war nears 75,000 as 9 more Palestinians killed (22 Dec 2026)", url: "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"}
@@ -167,6 +169,10 @@ conflicts:
       - {label: "AP: Protests intensify in Lebanon, and Israeli strikes kill 3 in Gaza", url: "https://apnews.com/article/mideast-lebanon-hezbollah-israel-23-december-2026-bec382f82f7c4c127cb72b0f628f8e50"}
       - {label: "Al Jazeera: Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran", url: "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"}
       - {label: "AP via WSLS: Attacks hit Gaza and Saudi Arabia as Christmas celebrations start", url: "https://www.wsls.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"}
+      - label: "AP: Israeli fire kills at least four people in Gaza"
+        url: "https://dailyjournal.net/2026/12/26/israeli-fire-kills-at-least-four-people-in-gaza-and-other-mideast-news/"
+      - label: "The Defense Post: Gaza stabilisation force explained"
+        url: "https://thedefensepost.com/2026/12/23/gaza-stabilization-force-guide/"
   - id: west-bank-violence
     name: "West Bank: settler violence and Israeli military operations"
     type: insurgency
@@ -269,10 +275,10 @@ conflicts:
     summary: "Hezbollah reopened fire on 2 March 2026 after the US-Israeli war on Iran began, and Israel answered with its deepest invasion of Lebanon in a generation, crossing the Litani and taking Beaufort. Since a 19 June ceasefire Israel holds a 570-600 sq km 'security zone' behind its own Yellow Line, while a US-brokered Israel-Lebanon framework asks the Lebanese army to disarm Hezbollah zone by zone."
     background: "Israel and Hezbollah fought from October 2023 in support of Gaza, escalating in September-November 2024 with the pager attacks, the killing of Hassan Nasrallah and an Israeli ground invasion, ended by a November 2024 ceasefire. Israel kept five hilltop positions and struck Lebanon almost daily, killing 331 people (at least 127 civilians) by November 2025, and assassinated Hezbollah's chief of staff Haytham Ali Tabatabai in Beirut in November 2025.\n\nWhen the US and Israel struck Iran on 28 February 2026 and killed Ali Khamenei, Hezbollah entered the war on 2 March. Lebanon's government, which had already declared a state monopoly on arms and sent the army south of the Litani, banned Hezbollah's military activities and opened the first direct talks with Israel since 1983. The war matters because it decides whether Hezbollah survives as an armed force and whether southern Lebanon becomes a long-term Israeli-held buffer."
     year: "From 2 March Israel struck Beirut's southern suburbs (Dahiyeh), the Bekaa and the south, killing intelligence chief Hussain Makled, Quds Force officers at a Beirut hotel (8 March) and dozens in Nabi Chit (7 March). Ground forces entered border towns from 3 March and launched a full ground operation on 16 March; Defense Minister Katz announced demolition of border villages and control up to the Litani on 24 March. Five divisions fought for Khiam and Bint Jbeil, which the 98th Division encircled by 13 April. On 8 April, hours after the US-Iran ceasefire, 'Operation Eternal Darkness' hit more than 100 targets in ten minutes, killing at least 357.\n\nA US truce took effect on 16-17 April, but Israel kept its positions and declared a Yellow Line around 55 villages. Fighting continued under the truce: the IDF crossed the Litani in early May, was repelled at Haddatha (19-21 May) and captured Zawtar al-Sharqiyah, Yohmor and Beaufort Castle (27-31 May), then ordered evacuation of everything south of the Zahrani. Hezbollah introduced fibre-optic FPV drones and killed four 401st Brigade soldiers near Kfar Tebnit. After the 1 June mutual cessation, a 19 June truce mediated by the US, Qatar and Iran, and the 26 June Israel-Lebanon framework, large-scale combat ended. Fighting moved underground: the IDF took and demolished the Ali al-Taher ridge complex (3-11 September) and cleared Mansouri (28 September). The Lebanese death toll since 2 March reached 4,387 by 11 October."
-    situation: |
+    situation: |-
       The June ceasefire holds loosely. Israel occupies a strip of southern Lebanon of about 570 to 600 square km, says it will stay for years, and bars residents from returning. It keeps striking what it calls Hezbollah weapons stores, most recently in the Bekaa Valley.
 
-      The sharper crisis is inside Lebanon. Hezbollah supporters have protested for three weeks against government decisions on the group's weapons, blocking the airport road and streets across Beirut. They have paused for 24 and 25 December and say they will be back. By 6 December the prime minister counted more than 111 soldiers and police hurt.
+      The sharper crisis is inside Lebanon. Hezbollah supporters have protested for three weeks against government decisions on the group's weapons, blocking the airport road and streets across Beirut. After a short Christmas pause they clashed with security forces near the government headquarters on 25 December. President Aoun says the decisions will stand but he is open to talk. By 6 December the prime minister counted more than 111 soldiers and police hurt.
 
       A long-standing buffer is also going. The UN force in the south, UNIFIL, ends its mandate on 31 December after nearly five decades and will withdraw through 2027, keeping only limited tasks such as escorting aid. The Security Council says it will decide by 31 March what UN support Lebanon gets next. Hezbollah says it will cooperate on a state monopoly of arms, but not give up its arsenal while Israel holds Lebanese land.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -285,7 +291,7 @@ conflicts:
       - text: "As of October 2026 Israel holds a security zone of roughly 570-600 sq km up to its Yellow Line, about 12 km deep in places and anchored on Beaufort, with winterised positions and plans for a fallback 'Gray Line' on ridges. The IDF says it will stay 'for years' and keeps striking Hezbollah; about 10 Hezbollah fighters were killed trying to cross the line during one brigade's rotation. The LAF is deploying in Nabatieh and pilot zones and seizing arms caches but does not confront Hezbollah directly. Hezbollah says it will cooperate on a state 'monopoly of arms' but will not give up its arsenal while Israel occupies Lebanese land. More than one million people were displaced and Israel bars return to the zone."
       - text: "On 4 November an Israeli drone strike near Qabrikha killed a man the health ministry and Israeli media identified as a motorcyclist and medical worker, the first such death the ministry has recorded since September; the IDF said it hit two 'suspects' observing its troops. Protests by Hezbollah supporters against the 1 December referral of the Dahr al-Baidar explosives case continued for a sixth day on 6 December, with the airport road blocked again; on 5 December protesters threw two grenades at a riot police unit in Beirut's Bechara El Khoury area, one of which exploded, injuring 29 Internal Security Forces members, and on 6 December Prime Minister Salam put the number of soldiers and police hurt over the week at more than 111. Army commander Rodolphe Haykal told a Hezbollah envoy that the airport highway and the offices of the president and prime minister were red lines, and Hezbollah asked supporters to stay off the airport road (Anadolu, AFP, Alhurra)."
       - text: "On 9 December, the ninth and largest day of protests, Hezbollah supporters blocked roads across Lebanon; organisers announced a halt at 11am but blockades resumed later, including on the airport road, and on 10 December Israeli and Lebanese military delegations were due to resume US-mediated talks by video on verifying that Hezbollah does not return to areas vacated by Israeli troops (Al Jazeera, Jerusalem Post)."
-    updated: "2026-12-24"
+    updated: "2026-12-26"
     technical:
       - "Israeli divisions engaged: 36th, 91st, 146th, 162nd and 98th (98th from 7 Apr 2026); five divisions at peak (Wikipedia: 2026 Lebanon war)."
       - "Israeli-declared Yellow Line (18 Apr 2026) encloses 55 towns and villages, including parts of Marjayoun District north of the Litani and the Shebaa area; occupied area about 570-600 sq km (Wikipedia)."
@@ -346,6 +352,8 @@ conflicts:
       - {date: "2026-12-18", event: "Security Council adopts resolution 2844 (13-0, Russia and China abstaining) for UNIFIL's phased withdrawal through 2027 after its mandate ends on 31 December; a call on Israel to withdraw north of the Blue Line is dropped (Anadolu, Times of Israel, Al-Monitor)."}
       - {date: "2026-12-23", event: "Hezbollah supporters block the Beirut airport road; Israel says it struck a weapons store in the Bekaa."}
       - {date: "2026-12-24", event: "Hezbollah suspends its protests for Christmas, saying they will resume afterwards (AFP)."}
+      - date: "2026-12-25"
+        event: "Clashes return near the Grand Serail as Hezbollah supporters resume protests (Jerusalem Post, Al Jazeera)."
     outlook: "Watch whether Israel formalises the fallback 'Gray Line', whether the LAF moves from seizing caches to dismantling Hezbollah infrastructure north of the Litani (the step Hezbollah warns could mean civil war), whether displaced residents are ever allowed back to the 55 villages, and whether the US-Iran track holds, since Hezbollah's restraint has tracked Tehran's. Renewed strikes on Dahiyeh would signal collapse of the 1 June understanding."
     sources:
       - {label: "Anadolu: UN Security Council adopts resolution on gradual UNIFIL withdrawal from Lebanon", url: "https://www.aa.com.tr/en/world/un-security-council-adopts-resolution-on-gradual-unifil-withdrawal-from-lebanon/4164140"}
@@ -381,6 +389,10 @@ conflicts:
       - {label: "Reuters via Yahoo: Hezbollah steps up anti-government protests in Lebanon", url: "https://www.yahoo.com/news/articles/hezbollah-steps-anti-government-protests-064528398.html"}
       - {label: "France 24: Hezbollah supporters block roads in escalated anti-government protests in Beirut", url: "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"}
       - {label: "Asharq Al-Awsat: Israel says it hit Hezbollah arms storage site in Bekaa", url: "https://english.aawsat.com/arab-world/5355986-israel-says-it-hit-hezbollah-arms-storage-site-bekaa"}
+      - label: "Jerusalem Post: Hezbollah supporters clash with security forces in Beirut"
+        url: "https://www.jpost.com/middle-east/article-919393"
+      - label: "Al Jazeera video: Clashes in Beirut after Christmas"
+        url: "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas"
   - id: syria-transition-conflict
     name: "Syrian internal conflicts (government vs SDF, Druze Sweida, Alawite coast, ISIS)"
     type: civil-war
@@ -497,6 +509,7 @@ conflicts:
       - {label: "New Arab: Christmas with Hormuz tensions, strikes in Yemen and Gaza", url: "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza"}
       - {label: "Israel National News: strikes reported across the Middle East", url: "https://www.israelnationalnews.com/news/439554"}
   - id: israel-syria-southern-zone
+    checked: "2026-12-26"
     name: "Israeli occupation zone in southern Syria"
     type: border-clash
     intensity: low
@@ -517,11 +530,13 @@ conflicts:
     summary: "Since Assad's fall Israel has occupied the UN buffer zone on the Golan, the Syrian side of Mount Hermon and positions deeper in Quneitra and Daraa, raiding villages and striking Syrian forces. It also acts as protector of Sweida's Druze, flying equipment into the province."
     background: "On 8 December 2024 Israel declared the 1974 disengagement agreement void and moved troops into the demilitarised buffer zone and onto Mount Hermon. Over the following year the UN logged about 900 Israeli ground incursions in Quneitra and Enab Baladi counted about 830 air raids across Syria. Israel says it is preventing hostile forces and weapons from reaching its border; Damascus calls it an occupation. US-mediated security talks in 2025 did not produce an agreement."
     year: "On 28 November 2025 an Israeli arrest raid in Beit Jinn on the slopes of Mount Hermon turned into a firefight that killed 13 Syrians and wounded Israeli soldiers. Netanyahu visited Israeli-held Syrian territory on 19 November 2025 and pledged to protect the Druze. On 20 March 2026 Israeli jets struck government positions at Izraa in Daraa during fighting in Sweida. Incursions and detentions continued (e.g. two people detained in Quneitra on 20 May 2026), and in October 2026 Israel was reported to be building up in Sweida province and airlifting hardware to hills held by the Druze National Guard, while a Syrian was killed in a raid in mid-October, sparking protests."
-    updated: "2026-12-23"
-    situation: |
-      Israel holds a strip of southwestern Syria along the Golan Heights, including the summit of Mount Hermon, and raids villages beyond it. After meeting Trump, Prime Minister Eisenkot said on about 22 December that Israel would return to talks with Syria, but would not withdraw before it has satisfactory security arrangements.
+    updated: "2026-12-26"
+    situation: |-
+      Israel holds a strip of southwestern Syria along the Golan Heights, including the summit of Mount Hermon, and raids villages beyond it. On 25 December Syrian state media said its troops bulldozed farmland in northern Quneitra. Syria has condemned such incursions as violations of its sovereignty.
 
-      The talks follow a crisis. On 16 December an Israeli shell hit a UN observer post near Mount Hermon and killed four Nepalese peacekeepers. Israel apologised and opened an inquiry, and Syria again demanded that it leave. On 4 December Israeli forces killed six gunmen they said were approaching their zone in Daraa province.
+      Withdrawal is now openly discussed. After meeting Prime Minister Eisenkot on 22 December, Trump said he believed Israel would give the territory back, without naming which or when. Syria welcomed that. Eisenkot agreed to return to talks but says there will be no withdrawal before security arrangements he is satisfied with, and former defence minister Israel Katz has warned against leaving Mount Hermon.
+
+      The talks follow a crisis. On 16 December an Israeli shell hit a UN observer post near Mount Hermon and killed four Nepalese peacekeepers. Israel apologised and opened an inquiry. On 4 December Israeli forces killed six gunmen they said were approaching their zone in Daraa province.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of 23 December 2026 Israel has signalled a return to talks with Syria. After meeting Trump, Prime Minister Eisenkot said they agreed to pursue dialogue, but that Israel will not withdraw troops before satisfactory security arrangements; Trump said he believed Israel would give territory back, without saying which."
@@ -535,7 +550,7 @@ conflicts:
       - "Israel built positions inside Quneitra and Daraa as a precursor to a military line parallel to the Golan (The National, 22 Oct 2026)."
       - "Helicopter resupply of Sweida over the Yarmouk River basin; surveillance and radar equipment dropped on hills (The National)."
       - "Beit Jinn raid 28 Nov 2025: 13 killed (BBC via EUAA)."
-    casualties: "No cumulative figure retrieved; incidents include 13 killed at Beit Jinn (28 Nov 2025) and one Syrian killed in mid-Oct 2026 (EUAA; Jerusalem Post). Estimated well under 100 deaths in the 12-month window."
+    casualties: "No cumulative figure retrieved. Recent incidents include four Nepalese peacekeepers killed on 16 Dec 2026 and six gunmen killed in Daraa on 4 Dec 2026. Estimated well under 100 deaths in the 12-month window."
     displaced: "No figures retrieved."
     zones:
       - {name: "Mount Hermon (Syrian side) and Beit Jinn", lat: 33.3800, lng: 35.8700, radius_km: 8, note: "Israeli-held summit positions; Beit Jinn raid Nov 2025."}
@@ -555,6 +570,10 @@ conflicts:
       - {date: "2026-12-04", event: "Israeli forces kill at least four armed men approaching the zone in the Yarmouk Basin, Daraa; an Israeli helicopter is lightly damaged by gunfire (Al Jazeera, Jerusalem Post)."}
       - {date: "2026-12-16", event: "An Israeli artillery shell hits an UNDOF position near Mount Hermon, killing four Nepalese peacekeepers; Israel calls it a mistake and opens an inquiry (Al-Monitor, Jerusalem Post)."}
       - {date: "2026-12-22", event: "Eisenkot says he and Trump agreed to pursue dialogue with Syria, with no troop withdrawal before security arrangements."}
+      - date: "2026-12-23"
+        event: "Syria welcomes Trump's remarks on Israeli withdrawal (Al Arabiya, via JFeed)."
+      - date: "2026-12-25"
+        event: "Israeli forces bulldoze farmland in northern Quneitra, Syrian state TV reports (Asharq Al-Awsat)."
     outlook: "Watch for a formal Israel-Syria security arrangement (blocked partly by Sweida), any Israeli base inside Sweida province, and clashes if Syrian troops move against the Druze National Guard."
     sources:
       - {label: "Brussels Signal: Trump expects Israel to hand occupied territory back to Syria", url: "https://brusselssignal.eu/2026/12/trump-expects-israel-to-hand-occupied-territory-back-to-syria/"}
@@ -568,6 +587,14 @@ conflicts:
       - {label: "Jerusalem Post: IDF strikes, kills six armed terrorists spotted approaching southern Syria buffer zone (4 Dec 2026)", url: "https://www.jpost.com/israel-news/defense-news/article-917116"}
       - {label: "Al Jazeera: Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran", url: "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"}
       - {label: "Modern Diplomacy: Israel agrees to Syria dialogue as Trump seeks to revive regional diplomacy", url: "https://moderndiplomacy.eu/2026/12/23/israel-agrees-to-syria-dialogue-as-trump-seeks-to-revive-regional-diplomacy/"}
+      - label: "Newscord: Trump says he believes Israel will return territory to Syria"
+        url: "https://newscord.org/article/trump-says-he-believes-israel-will-return-territory-to-syria--Story_20261224_aa8cecd1"
+      - label: "JFeed: Syria responds to Trump remarks"
+        url: "https://www.jfeed.com/middleeast/syria-israel-deal-eisenkot-trump"
+      - label: "Asharq Al-Awsat: Israeli forces bulldoze farmland in northern Quneitra"
+        url: "https://english.aawsat.com/arab-world/5357031-israeli-forces-bulldoze-farmland-fruit-trees-northern-quneitra-syria"
+      - label: "Eastern Herald: Katz warns on Mount Hermon withdrawal"
+        url: "https://easternherald.com/2026/12/24/katz-warns-eisenkot-mount-hermon-withdrawal/"
   - id: iraq-militias-us-isis
     name: "Iraq: Iran-aligned militias vs US and neighbours, plus ISIS remnants"
     type: air-missile-campaign
@@ -599,9 +626,9 @@ conflicts:
     summary: "During the 2026 US-Israeli war on Iran, Iraqi militias fired hundreds of drones and rockets at US sites, the Kurdistan Region and Gulf neighbours, and US strikes killed scores of PMF fighters and senior commanders. US troops left Iraq on 30 September 2026, and Prime Minister Ali al-Zaidi is trying to disarm the militias by mid-2027, with Kataib Hezbollah and Nujaba refusing."
     background: "Iraq's Iran-aligned militias, many of them inside the state-funded Popular Mobilization Forces, attacked US forces repeatedly after October 2023, and the US designated several as terrorist groups. A 2024 US-Iraq agreement set the end of the coalition mission in federal Iraq for September 2025 and in Kurdistan for September 2026. Elections in November 2025 were followed by a fight over the premiership in which Trump publicly opposed Nouri al-Maliki (Jan 2026).\n\nWhen the US and Israel attacked Iran on 28 February 2026, Iraq became a secondary front. The fight matters because it tests whether the Iraqi state can control groups that answer to Tehran, and because militia attacks reached Kuwait, Saudi Arabia and Jordan."
     year: "From 28 February militias under the Islamic Resistance in Iraq banner launched daily drone and rocket attacks: up to 47 claimed in a day (17 March), strikes on the US embassy in Baghdad (14-18 March), Victory Base near the airport, Erbil airport and the Harir base, oil fields (Sarsang, Majnoon) and refineries, a UN office in Sulaymaniyah and a base where a French soldier was killed (13 March). Iran itself struck Erbil airport and the US consulate. The US hit back across Iraq: by 12 March the PMF counted 32 strikes, including a raid on the 19th Brigade at al-Qaim and Akashat in which the PMF reported 99 dead and 43 missing, and a Baghdad strike that killed Kataib Hezbollah spokesman Abu Ali al-Askari. Kataib Hezbollah paused attacks on the embassy on 18-19 March and kidnapped an American journalist in Baghdad on 31 March.\n\nAfter the 8 April US-Iran ceasefire, Iraq's new government under Ali al-Zaidi pushed to put militia weapons under state control, and several factions said in June they would hand over arms. The US designated seven militia commanders (17 April) and offered rewards for KH, KSS and Ansar Allah al-Awfiya leaders. Attacks did not stop entirely: militias struck Saudi Arabia in July, prompting US and Saudi air strikes in Iraq, and Kurdistan had absorbed 966 drones and missiles by 2 August. US forces left Iraq on 30 September."
-    updated: "2026-12-25"
-    situation: |
-      Iraq is trying to bring its Iran-backed militias to heel while the US and Iran fight over its head. On 21 December a strike on a vehicle in Dhi Qar province killed four people. Regional officials told Reuters three were commanders in Iran's Quds Force; Tehran says they were pilgrims. A US official said American forces did it, though Washington has not formally confirmed it, and Baghdad called it a violation of its sovereignty.
+    updated: "2026-12-26"
+    situation: |-
+      Iraq is trying to bring its Iran-backed militias to heel while the US and Iran fight over its head. On 21 December a strike on a vehicle in Dhi Qar province killed four people. Regional officials told Reuters three were commanders in Iran's Quds Force; Tehran says they were pilgrims. A US official said American forces did it, though Washington has not formally confirmed it, and Baghdad called it a violation of its sovereignty. On 25 December Kataib Hezbollah claimed a drone attack on Kuwait as retaliation, and a day later Baghdad sent a delegation to Tehran over drone attacks on tankers off Basra.
 
       At home the government has won a round. Prime Minister Ali al-Zaidi dissolved Kataib Hezbollah's three brigades on 15 December and sent an armoured division toward Jurf al-Sakhar, the stronghold it had held for more than a decade. The Interior Ministry says federal forces took over the area by 18 December without a fight. A reported deal gives a committee until 30 June 2027 to bring all weapons under state control.
 
@@ -667,6 +694,10 @@ conflicts:
       - {date: "2026-12-21", event: "Strike on a vehicle in Dhi Qar kills four, three of them Iranians; a US official says US forces carried it out against a Kataib Hezbollah commander; the government condemns it and the prime minister orders an investigation (AFP via Arab News, Iran International)."}
       - {date: "2026-12-22", event: "Revolutionary Guards vow a harsh response to the Dhi Qar strike; Iraq protests to the US envoy."}
       - {date: "2026-12-24", event: "A blast near Jurf al-Sakhar on two Kataib Hezbollah vehicles kills at least five; the cause is disputed and Iraq's military denies an air strike (Iran International, Asharq Al-Awsat)."}
+      - date: "2026-12-25"
+        event: "Kataib Hezbollah claims the previous day's drone attack on Kuwait (Al Arabiya)."
+      - date: "2026-12-26"
+        event: "An Iraqi delegation led by Hadi al-Ameri arrives in Tehran over attacks on tankers off Basra (The National)."
     outlook: "Watch whether KH and Nujaba accept disarmament before Zaidi's mid-2027 deadline, renewed militia strikes on Gulf states or Kurdistan if the US-Iran track collapses, ISIS activity in the vacuum left by the US departure, and the fate of thousands of ISIS detainees transferred from Syria."
     sources:
       - {label: "Arab News (AFP): Iraq investigates car fire that killed 4 amid reports of drone strike (21 Dec 2026)", url: "https://www.arabnews.com/middle-east/iraq-investigates-car-fire-that-killed-4-amid-reports-of-drone-strike-3017316"}
@@ -693,6 +724,10 @@ conflicts:
       - {label: "Iran International: at least five Kataib Hezbollah members killed at Jurf al-Sakhar", url: "https://www.iranintl.com/en/202612243021"}
       - {label: "Asharq Al-Awsat: Iraqi intelligence document rules out airstrike", url: "https://english.aawsat.com/arab-world/5356778-iraqi-intelligence-document-rules-out-airstrike-two-vehicles-jurf-al-sakhar"}
       - {label: "Israel National News: strikes reported across the Middle East", url: "https://www.israelnationalnews.com/news/439554"}
+      - label: "Al Arabiya (AFP): Iraq's Kataib Hezbollah claims attack on Kuwait"
+        url: "https://english.alarabiya.net/News/gulf/2026/12/26/iraq-s-kataib-hezbollah-claims-attack-on-kuwait"
+      - label: "The National: Iraq sends pro-Iran politician to Tehran over oil tanker drone attacks"
+        url: "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage"
 battles:
   - id: undof-mount-hermon-shelling-dec-2026
     name: "Israeli shelling of a UN post near Mount Hermon"

@@ -1,5 +1,6 @@
 conflicts:
   - id: us-caribbean-narco-campaign
+    checked: "2026-12-26"
     name: "US campaign against Venezuela and 'narco-terrorist' groups (Operation Southern Spear)"
     type: air-missile-campaign
     intensity: medium
@@ -46,11 +47,13 @@ conflicts:
     summary: "Since September 2025 the United States has waged a lethal air and naval campaign against small boats it says carry drugs for designated 'narco-terrorist' groups, killing at least 259 people by late December 2026. On 3 January 2026 a raid on Caracas captured Nicolás Maduro, and the acting government that replaced him now cooperates with Washington. The boat strikes continue, mostly in the eastern Pacific."
     background: "In 2025 the Trump administration began treating Latin American drug trafficking groups as terrorist organizations and military targets. On 2 October 2025 it told Congress that the US was in a 'non-international armed conflict' with designated cartels, whose members it called 'unlawful combatants', and that drug smuggling amounted to an 'armed attack' on the US. Congress has passed no authorization for this use of force, and former government lawyers and rights groups say the strikes amount to extrajudicial killings, while the White House says it acts within the law of armed conflict. This matters because it is the legal basis for every strike in the campaign, and it is being tested in lawsuits and an Inspector General review.\n\nAt the same time the US assembled its largest naval force in the Caribbean in decades, aimed at the government of Nicolás Maduro, which Washington accused of running the 'Cartel de los Soles'. The USS Gerald R. Ford carrier group arrived in mid-November 2025, F-35s and electronic-warfare jets moved to Puerto Rico, and access deals were struck with the Dominican Republic, Trinidad and Tobago and El Salvador."
     year: "The campaign began with a strike off Venezuela on 2 September 2025 that killed 11 people; the administration later confirmed a follow-up strike that killed two survivors. From late October 2025 the strikes spread to the eastern Pacific, which became the main theatre. In December 2025 the US designated the Clan del Golfo a terrorist organization, declared fentanyl a weapon of mass destruction, began seizing oil tankers and announced its first strike on land, a CIA drone attack on a Venezuelan port with no reported casualties.\n\nOn 3 January 2026, Operation Absolute Resolve sent more than 150 aircraft from 20 bases against air defences and military sites around Caracas while Delta Force, flown in by 160th SOAR helicopters, seized Maduro and his wife Cilia Flores at Fuerte Tiuna. They were flown via the USS Iwo Jima to New York, where they pleaded not guilty to narco-terrorism charges. Cuba said 32 of its personnel died; Venezuela's defence minister counted 47 Venezuelan military dead; US officials estimated about 75 deaths in total. Seven US troops were wounded and none killed.\n\nVice President Delcy Rodríguez became acting president, restored relations with Washington (embassy reopened 30 March), opened the oil sector and released hundreds of political prisoners under an amnesty law. The Ford left for the Middle East in February 2026. In June 2026 a US strike, coordinated with Venezuelan intelligence, killed Tren de Aragua leader 'Niño Guerrero'. Boat strikes continued through the year: the death toll reached at least 199 by late May 2026 and 238 in 79 strikes by 5 October 2026, when a Caribbean strike killed four people."
-    updated: "2026-12-23"
-    situation: |
-      The boat strikes go on. Southern Command said it killed two people in the Caribbean on 22 December, the fourth strike in under a week by Al Jazeera's count. ABC News reported that several hundred Marines are being sent to Guantánamo for exercises that one source linked to pressure on Cuba.
+    updated: "2026-12-26"
+    situation: |-
+      The boat strikes go on. Southern Command said it killed two people in the Caribbean on 22 December, the fourth strike in under a week by Al Jazeera's count.
 
-      Venezuela is no longer the target: the interim government of Delcy Rodríguez shares intelligence with Washington, and Nicolás Maduro awaits trial in New York. The big naval build-up of 2025 has ended, but the legal claim of an armed conflict with the cartels stands and is now applied across the region. Joint operations in Ecuador are paused while the US reviews a September raid.
+      Cuba is now the sharper question. Several hundred Marines are being sent to Guantánamo, and the New York Times reported that officials are planning possible military or covert strikes, with no decision made. The warship Hershel "Woody" Williams was filmed off Cuba on 24 December. Trump said he would decide over the next couple of weeks, and Cuba has called for combat readiness to be stepped up.
+
+      Venezuela is no longer the target: the interim government of Delcy Rodríguez shares intelligence with Washington, and Nicolás Maduro awaits trial in New York. The legal claim of an armed conflict with the cartels stands and is applied across the region. Joint operations in Ecuador are paused while the US reviews a September raid.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of 23 December 2026 the boat strikes go on: Southern Command said it killed two people in the Caribbean on 22 December, the fourth strike in under a week by Al Jazeera's count. ABC News reported that several hundred Marines are being sent to Guantánamo for exercises that one source linked to pressure on Cuba."
@@ -94,6 +97,8 @@ conflicts:
       - {date: "2026-09-23", event: "Rodríguez promises elections at the UN General Assembly but gives no date."}
       - {date: "2026-10-04", event: "Strike on a boat in the Caribbean kills four, bringing the toll to about 238 in 79 strikes."}
       - {date: "2026-12-22", event: "A US strike on a boat in the Caribbean kills two, taking the toll to at least 259 (AP)."}
+      - date: "2026-12-24"
+        event: "A US warship is filmed about 12 km off Cuba, and Trump says he will decide on military action within a couple of weeks (Reuters)."
     outlook: "Watch whether strikes keep their current tempo now that the Venezuelan government cooperates, whether courts or Congress constrain the 'armed conflict' legal theory, and whether the model of joint strikes with partner governments, already used in Ecuador and Venezuela, extends to Colombia under President de la Espriella. Maduro's trial and any Venezuelan election timetable will shape whether US forces return to a larger posture."
     sources:
       - {label: "InSight Crime: Mapping Out US Alleged Drug Boat Strikes (updated 5 Oct 2026)", url: "https://insightcrime.org/news/mapping-out-us-alleged-drug-boat-strikes/"}
@@ -113,6 +118,14 @@ conflicts:
       - {label: "Al Jazeera: Venezuela's Delcy Rodríguez promises elections at UN, gives no date (24 Sep 2026)", url: "https://www.aljazeera.com/news/2026/9/24/venezuelas-delcy-rodriguez-promises-elections-at-un-gives-no-date"}
       - {label: "AP: US military kills 2 in strike on alleged drug boat in Caribbean", url: "https://apnews.com/article/boat-strike-drugs-pacific-ocean-trump-b6e7b963d696fb0104123cc40d60741d"}
       - {label: "ABC News: Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign", url: "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652"}
+      - label: "Reuters: US warship spotted off Cuba as fears of military strike mount"
+        url: "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26"
+      - label: "The Straits Times: Trump says he will decide within weeks on Cuba military action"
+        url: "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action"
+      - label: "Al Jazeera: US warship spotted off Cuban coast as fears of strike grow"
+        url: "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+      - label: "Philadelphia Inquirer (NYT): US military plans for possible strike on Cuba"
+        url: "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html"
   - id: mexico-cartel-war
     name: "Mexico's cartel war (CJNG succession fight and Sinaloa Cartel civil war)"
     type: criminal
@@ -580,7 +593,8 @@ conflicts:
       - {label: "HaitiLibre: Zapping of December 24", url: "https://www.haitilibre.com/en/news-49189-zapping-haiti-of-december-24-2026.html"}
       - {label: "Antigua News: Haiti police drones target Izo gang in Martissant", url: "https://antigua.news/2026/12/24/haiti-police-drones-izo-gang-martissant"}
   - id: brazil-rio-faction-war
-    updated: "2026-12-24"
+    checked: "2026-12-26"
+    updated: "2026-12-26"
     name: "Rio de Janeiro police war against Comando Vermelho"
     type: criminal
     intensity: medium
@@ -606,12 +620,12 @@ conflicts:
           - "Edgard Alves de Andrade 'Doca' (main leader, escaped Oct 2025 operation)"
         strength: "Not estimated in the sources consulted"
     summary: "Rio de Janeiro's state police are waging large armed raids on favelas controlled by the Comando Vermelho, Brazil's oldest criminal faction. Operation Containment on 28 October 2025 left between about 121 and 132 dead, the highest toll of any police operation in Brazil's history, and big raids continued in 2026. Supporters see the raids as reclaiming territory; critics, including the UN rights office and President Lula, see massacres."
-    background: "The Comando Vermelho controls dozens of favelas in Rio and has spread to other states, financed by drugs, extortion and control of local services. Rio's police have long relied on military-style incursions with armoured vehicles and helicopters, which produce high death tolls and periodic court-imposed limits. The debate matters nationally: the federal government favours a constitutional reform of public security, the US is weighing whether to designate the CV and the PCC as terrorist organizations, and Lula's government is lobbying against that designation."
+    background: "The Comando Vermelho controls dozens of favelas in Rio and has spread to other states, financed by drugs, extortion and control of local services. Rio's police have long relied on military-style incursions with armoured vehicles and helicopters, which produce high death tolls and periodic court-imposed limits. The debate matters nationally: the federal government favours a constitutional reform of public security, the United States designated the CV and the PCC as terrorist organizations in May 2026, effective 5 June."
     year: "On 28 October 2025 about 2,500 police with 32 armoured vehicles, BOPE demolition vehicles and two helicopters moved into the Alemão and Penha complexes and 26 surrounding communities. The CV answered with barricades, drones dropping bombs on special forces teams, and 71 hijacked buses used to block expressways. Residents recovered at least 70 bodies from woods near Penha the next morning. Police counted 117 suspects and 4 officers dead; the public defender counted 132. Police seized 93 rifles and about a tonne of drugs and arrested 133 people, but CV leader 'Doca' escaped and, per Reuters, none of the wanted men were killed.\n\nThe Supreme Court demanded explanations and the Senate opened an inquiry into organized crime. Raids continued: on 18 March 2026, about 150 BOPE officers in Santa Teresa killed at least eight people, including senior CV figure Claudio Augusto dos Santos and a resident taken hostage, and detained 116; a bus was burned in retaliation. In August 2026 another Military Police operation against the CV left four dead and 13 arrested."
-    situation: |
-      The Comando Vermelho is still trying to take ground, now in Rio's tourist south. On 22 December suspected members used a trail at Praia Vermelha, beside Sugarloaf, to try to seize hillside communities in Leme held by the rival Terceiro Comando Puro. Police arrested nine men, six of them as they fled by sea, and one suspect was killed; shooting resumed the next morning.
+    situation: |-
+      The Comando Vermelho is still trying to take ground, now in Rio's tourist south. On 22 December suspected members used a trail at Praia Vermelha, beside Sugarloaf, to try to seize hillside communities in Leme held by the rival Terceiro Comando Puro. Police arrested nine men, six of them as they fled by sea, and one suspect was killed. Shooting resumed on 23 December, and police reinforced.
 
-      The raid of October 2025, Brazil's deadliest, is reaching the courts. On 22 December prosecutors charged four elite officers with removing or blocking their body cameras during the operation, in which 122 people died, five of them police (Reuters).
+      The raid of October 2025, Brazil's deadliest, is reaching the courts. Prosecutors have charged four elite officers with removing or blocking their body cameras and five more with alleged torture, among 37 officers charged in all. It left 122 people dead, five of them police (Reuters).
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of late October 2026 the CV retains its core territories, and Rio's police continue periodic large raids. The October 2025 operation remains under judicial and parliamentary scrutiny, and the question of US terrorist designations for Brazilian factions remains open."
@@ -625,7 +639,7 @@ conflicts:
       - "Federal response: at least ten CV leaders moved to federal prisons after Oct 2025; a Senate inquiry into organized crime from Nov 2025."
       - "Public opinion was split from official criticism: an AtlasIntel poll found 87.6 percent of Rio favela residents supported Operation Containment, while President Lula and the UN human rights office condemned it (Wikipedia; Última Hora)."
       - "Regional spillover: Argentina labelled the CV and PCC terrorist groups and raised its border alert, and Paraguay reinforced its border after the operation (Wikipedia)."
-    casualties: "Operation Containment, 28 Oct 2025: 117 suspects and 4 police dead per police (Wikipedia infobox), with other counts of 122 (police, later) and 132 (public defender, 128 civilians plus 4 police). Santa Teresa, 18 Mar 2026: at least 8 dead (Última Hora). Aug 2026 operation: 4 dead (Agência Brasil headline). No 12-month statewide total of deaths in police operations was found."
+    casualties: "Operation Containment, 28 Oct 2025: 122 dead, five of them police (Reuters, 22 Dec 2026); earlier counts include 117 suspects and 4 police (police, at the time) and 132 (public defender). Santa Teresa, 18 Mar 2026: at least 8 dead (Última Hora). Aug 2026 operation: 4 dead (Agência Brasil headline). No 12-month statewide total of deaths in police operations was found."
     displaced: "No displacement figures found."
     zones:
       - {name: "Complexo do Alemão and Complexo da Penha", lat: -22.8510, lng: -43.2730, radius_km: 4, note: "CV stronghold in Rio's North Zone; site of Operation Containment."}
@@ -635,14 +649,21 @@ conflicts:
       - {date: "2025-11-04", event: "Senate inquiry into organized crime scheduled to begin."}
       - {date: "2026-03-18", event: "BOPE raid in Santa Teresa kills at least 8, including a senior CV figure."}
       - {date: "2026-12-22", event: "Suspected Comando Vermelho gunmen try to seize communities in Leme; prosecutors charge four officers over body cameras in the 2025 raid."}
-    outlook: "Watch for further mega-operations, court rulings on police lethality, and whether the US designates the CV and PCC as terrorist organizations, which would pull Brazil into Washington's regional 'narco-terrorism' framework."
+      - date: "2026-05-28"
+        event: "The United States designates the Comando Vermelho and the PCC as terrorist organisations, effective 5 June (Agência Brasil)."
+    outlook: "Watch for further mega-operations, court rulings on police lethality, and how Washington uses its May 2026 designation of the CV and PCC as terrorist organisations in its regional 'narco-terrorism' campaign."
     sources:
       - {label: "US News (Reuters): Brazil prosecutors charge four police officers over body camera violations", url: "https://usnews.com/news/world/articles/2026-12-22/brazil-prosecutors-charge-four-police-officers-over-body-camera-violations-during-deadly-raid"}
       - {label: "CBN: Comunidades do Leme voltam a registrar tiros após tentativa de invasão do Comando Vermelho", url: "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/23/comunidades-do-leme-voltam-a-registrar-tiros-apos-tentativa-de-invasao-do-comando-vermelho.ghtml"}
       - {label: "Wikipedia: Operation Containment", url: "https://en.wikipedia.org/wiki/Operation_Containment"}
       - {label: "Última Hora: Figura clave del Comando Vermelho muere en operación policial en Río de Janeiro (18 Mar 2026)", url: "https://www.ultimahora.com/figura-clave-del-comando-vermelho-muere-en-operacion-policial-realizado-en-rio-de-janeiro"}
       - {label: "Agência Brasil: PM do RJ prende 13 em ação contra Comando Vermelho; 4 morreram (Aug 2026)", url: "https://agenciabrasil.ebc.com.br/geral/noticia/2026-08/pm-do-rj-prende-13-em-acao-contra-comando-vermelho-4-morreram"}
-
+      - label: "CNN Brasil: second day of clashes between factions in Rio south zone communities"
+        url: "https://www.cnnbrasil.com.br/nacional/sudeste/rj/comunidades-da-zona-sul-do-rio-de-janeiro-tem-2-dia-consecutivo-de-confrontos-entre-faccoes/"
+      - label: "The Star (Reuters): Brazil prosecutors charge police officers over deadly raid"
+        url: "https://www.thestar.com.my/news/world/2026/12/23/brazil-prosecutors-charge-four-police-officers-over-body-camera-violations-during-deadly-raid"
+      - label: "Agência Brasil: US designates two Brazilian factions terrorist organisations"
+        url: "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2026-05/us-designates-two-brazilian-factions-terrorist-organizations"
   - id: guatemala-gang-violence
     updated: "2026-12-24"
     name: "Guatemala's confrontation with Barrio 18 and MS-13"

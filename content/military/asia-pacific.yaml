@@ -129,6 +129,7 @@ conflicts:
       - {label: "The Irrawaddy: Myanmar regime bombs kill 24 as coup leader preaches Christmas peace", url: "https://www.irrawaddy.com/news/burma/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace.html"}
       - {label: "Al Jazeera: Myanmar to pause offensives over Christmas as air strikes continue", url: "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue"}
   - id: pakistan-afghanistan-war
+    checked: "2026-12-26"
     name: "Pakistan-Afghanistan war (Pakistan vs Afghan Taliban)"
     type: interstate
     intensity: high
@@ -149,11 +150,13 @@ conflicts:
     summary: "Pakistan and the Taliban government it once backed have fought two rounds of open warfare since October 2025, culminating in Pakistan declaring 'open war' in February 2026 and bombing Kabul, Kandahar and Bagram. After a spring lull, Pakistani air strikes resumed on 21 September 2026 following a deadly militant assault on a police compound in Kohat, and have gone on into December with no ceasefire."
     background: "Pakistan accuses the Taliban of sheltering the Pakistani Taliban (TTP) and other groups behind a surge of attacks in Khyber Pakhtunkhwa and Balochistan; the Taliban deny this and call militancy Pakistan's internal problem. Relations collapsed in October 2025 when explosions in Kabul, believed to be a Pakistani strike aimed at TTP leaders, triggered Taliban retaliation along the border and a week of fighting that Qatar and Turkey halted with a Doha ceasefire on 19 October 2025.\n\nFollow-up talks in Istanbul failed in late October and November 2025, Pakistan closed the Torkham and Chaman crossings indefinitely and accelerated deportations of Afghans (over one million deported or pressured out by October 2025). This matters because the two economies are deeply linked: Afghan transit trade through Pakistan has collapsed to a trickle, and each round of fighting displaces tens of thousands of people on both sides of the Durand Line."
     year: "Late 2025: the Doha ceasefire nominally held but talks broke down on 8 November; after a suicide bombing in Islamabad on 11 November, Defence Minister Khawaja Asif declared a 'state of war'. Saudi mediation failed on 3 December.\n\nFebruary to March 2026: after an ISKP suicide bombing of a Shia mosque in Islamabad on 6 February killed 31 and attacks in Bajaur and Bannu, Pakistan struck seven sites in Nangarhar, Paktika and Khost on 21-22 February. The Taliban answered on 26 February with a 'retaliatory operation' against Pakistani border posts from Chitral to Kurram. Pakistan then launched Operation Ghazab lil Haq, bombing Kabul (an ammunition depot near Darulaman), Kandahar, Paktia and Nangarhar, and Asif declared 'open war'. Strikes widened to Jalalabad airport, Bagram, Panjshir, Kapisa, Badakhshan, Herat and Kandahar's 205 Corps. Pakistan claimed to seize about 32 square kilometres of Afghan territory south of Zhob. On 16 March a strike on Kabul's Omid addiction treatment hospital killed between 143 and 408 people depending on the source. A five-day Eid pause began on 18 March at the request of Saudi Arabia, Qatar and Turkey, and China hosted talks in Urumqi around 1 April.\n\nApril to October 2026: lower-level fighting continued (Pakistan struck eastern Afghanistan on 28 June after an attack on the Sindh Rangers headquarters in Karachi), followed by about three months of relative calm. After a 20-hour assault on a police compound in Kohat (claimed by Ittehad ul Mujahideen Pakistan) and a shootout in Hangu, Pakistani jets struck eastern Afghanistan on 21 September, hit 10 sites in Kandahar, Paktia and Khost on 24 September in response to an alleged eight-drone attack, and struck Kunar and Helmand on 30 September. Border clashes followed at Gulistan (25 September) and the Taliban accused Pakistan of sending fighters into Nuristan's Kamdesh district in early October."
-    updated: "2026-12-23"
-    situation: |
-      There is no ceasefire and no active peace track. Overnight into 23 December Pakistan bombed homes in Barmal district of Paktika. It says it killed 19 Pakistani Taliban fighters; Kabul says 12 people died, mostly women and children, and AFP reported a UN mission count of at least eight civilians killed. Pakistan's defence minister said the strikes would go on.
+    updated: "2026-12-26"
+    situation: |-
+      There is no ceasefire and no active peace track. Overnight into 23 December Pakistan bombed homes in Barmal district of Paktika. It first said it killed 19 Pakistani Taliban fighters; Kabul says 12 people died, mostly women and children, and the UN mission counted at least eight civilians killed. Kabul then said it had hit a Pakistani intelligence site at Datta Khel in North Waziristan, which Pakistan called baseless and nobody has verified.
 
-      Islamabad says it will keep hitting 'terrorist sanctuaries' until the Taliban act against the TTP and the Baloch BLA. The Taliban deny sheltering them and promise retaliation: on 9 December they claimed a strike on an intelligence site in Balochistan, which Pakistan called baseless and Reuters could not verify. Border crossings remain closed, while China, Turkey, Qatar and Saudi Arabia try to mediate.
+      A suicide bombing on 24 December killed at least 27 people at a funeral in Khyber district. Police blamed the Pakistani Taliban, which denied it, and Pakistan's information minister said early information linked the attackers to Afghan soil. The defence minister said prospects for talks with Kabul had diminished.
+
+      Islamabad says it will keep hitting 'terrorist sanctuaries' until the Taliban act against the TTP and the Baloch BLA. The Taliban deny sheltering them. Border crossings remain closed, while China, Turkey, Qatar and Saudi Arabia try to mediate.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of 23 December 2026 Pakistan has struck Afghanistan again, hitting homes in Barmal district of Paktika overnight. Pakistan says it killed 19 Pakistani Taliban fighters; Kabul says 12 people died, mostly women and children, and AFP reported a UN mission count of at least eight civilians killed. Pakistan's defence minister said strikes would continue."
@@ -207,6 +210,10 @@ conflicts:
       - {date: "2026-12-08", event: "Pakistan strikes a compound in Nimroz province in retaliation for the Reko Diq attack and claims more than 36 militants killed; Afghan officials say a security post was hit, killing three guards and wounding four (DW, Reuters)."}
       - {date: "2026-12-09", event: "Afghanistan says its air strikes in Balochistan killed or wounded 24 Pakistani personnel; Pakistan calls the claim baseless and says a drone was intercepted (Reuters, AFP)."}
       - {date: "2026-12-23", event: "Pakistan strikes Barmal district in Paktika; Pakistan claims 19 militants killed, Kabul reports 12 civilians dead."}
+      - date: "2026-12-23"
+        event: "Kabul claims a retaliatory air strike on a Pakistani intelligence site at Datta Khel; Pakistan calls the claim baseless (AP)."
+      - date: "2026-12-24"
+        event: "A suicide bombing at a funeral in Khyber district kills at least 27; police blame the TTP, which denies it (AP, Al Jazeera)."
     outlook: "The pattern is escalation after every mass-casualty militant attack inside Pakistan. Watch for further Pakistani strikes on Kandahar and Kabul, Taliban drone or cross-border retaliation, any revival of Chinese-hosted talks, and whether Pakistan backs Afghan anti-Taliban opposition groups more openly. Winter weather usually slows border fighting but not air strikes."
     sources:
       - {label: "DW: Pakistan attacks Afghan site after terror attack on mine project", url: "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675"}
@@ -230,6 +237,14 @@ conflicts:
       - {label: "Reuters via Jerusalem Post: Afghanistan, Pakistan say they launched strikes on each other (9 Dec 2026)", url: "https://www.jpost.com/international/article-917630"}
       - {label: "Al Jazeera: Pakistan launches deadly air raids on Afghanistan", url: "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"}
       - {label: "BSS (AFP): Multiple deaths after Pakistan strikes two Afghan sites", url: "https://www.bssnews.net/international/459721"}
+      - label: "AP: Afghanistan claims retaliatory strikes on a Pakistani intelligence site"
+        url: "https://www.wsls.com/news/world/2026/12/24/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site/"
+      - label: "Al Jazeera: Bomb at funeral in northwestern Pakistan"
+        url: "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+      - label: "The Defense Post: Pakistan says funeral bombing linked to Afghan soil"
+        url: "https://thedefensepost.com/2026/12/25/pakistan-says-deadly-funeral-bombing-linked-to-afghan-soil/"
+      - label: "Daily Pakistan: Khawaja Asif on talks with Kabul"
+        url: "https://en.dailypakistan.com.pk/26-Dec-2026/pakistan-india-military-confrontation-risk-could-rise-amid-terrorism-khawaja-asif-warns"
   - id: pakistan-insurgencies
     name: "Pakistan's insurgencies (TTP and allies in Khyber Pakhtunkhwa, BLA in Balochistan)"
     type: insurgency

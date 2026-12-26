@@ -11,6 +11,22 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-26"
+    where: {type: conflict, id: brazil-rio-faction-war}
+    what: "The Rio conflict page treated a US terrorist designation of two Brazilian factions as still undecided"
+    was: "Watch for whether the US designates the CV and PCC as terrorist organizations"
+    now: "The United States announced the designation on 28 May 2026, effective 5 June."
+    why: "The outlook text was written before the designation and not revisited."
+    sources:
+      - {label: "Agência Brasil: US designates two Brazilian factions terrorist organisations", url: "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2026-05/us-designates-two-brazilian-factions-terrorist-organizations"}
+  - date: "2026-12-26"
+    where: {type: country, id: AND}
+    what: "Andorra's profile gave the wrong timing for its referendum on the EU agreement"
+    was: "A binding referendum, expected around January"
+    now: "Head of Government Xavier Espot has left the referendum to the government elected in spring 2027."
+    why: "The profile had not picked up the announcement of early December."
+    sources:
+      - {label: "Bondia: Espot leaves the referendum to the next government", url: "https://www.bondia.ad/politica/espot-deixa-el-referendum-al-nou-govern-amb-energia-renovada"}
   - date: "2026-12-24"
     where: {type: conflict, id: ecuador-gang-war}
     what: "The Ecuador conflict page said joint military operations with the US were continuing"

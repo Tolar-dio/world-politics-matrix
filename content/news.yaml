@@ -2,16 +2,206 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2026-12-25 Christmas truce cuts long-range strikes"
-  - "2026-12-24 Two sailors are missing"
-  - "2026-12-25 Death toll from Peru"
-  - "2026-12-24 About 200,000 flee"
-  - "2026-12-25 Bangladesh braces"
-  - "2026-12-24 Suicide bomber kills at least 27"
-  - "2026-12-24 Trinidad and Tobago downgrades"
-  - "2026-12-24 Tripoli's main airport reopens"
+  - "2026-12-26 Russia strikes Kyiv"
+  - "2026-12-26 A US warship"
+  - "2026-12-25 Sudan says an RSF"
+  - "2026-12-26 Hasina's return"
+  - "2026-12-26 Congo's Ebola"
+  - "2026-12-25 Iraqi militia Kataib"
+  - "2026-12-24 Chad says"
+  - "2026-12-23 Mozambique pardons"
 
 news:
+- date: "2026-12-26"
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russia strikes Kyiv within hours of the Christmas truce ending"
+  summary: "The 48-hour truce expired late on 25 December and Russian missiles and drones soon hit Kyiv, killing one person, wounding 13 and cutting water and power. Ukraine's air force said it downed 56 of 73 drones and gave no figure for missiles intercepted. Each side accuses the other of thousands of truce violations; the next pause is due on 31 December."
+  sources:
+  - {label: "Al Jazeera: Russian missile attack hits Kyiv after Christmas truce ends", url: "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"}
+  - {label: "ABC (Australia): One killed, 13 wounded in Russian air strikes on Kyiv", url: "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"}
+  confidence: confirmed
+  thread: ukraine-talks
+- date: "2026-12-26"
+  countries: [USA, CUB]
+  category: military
+  conflict: us-caribbean-narco-campaign
+  headline: "A US warship is filmed off Cuba as Trump weighs military action"
+  summary: "Video verified by Reuters shows the US Navy's Hershel 'Woody' Williams about 12 km off Cuba's south coast on 24 December. Trump told NBC he would decide over the next couple of weeks whether military operations are needed, and President Diaz-Canel called for combat readiness to be stepped up. No strike has been ordered."
+  sources:
+  - {label: "Reuters: US warship spotted off Cuba as fears of military strike mount", url: "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26"}
+  - {label: "Al Jazeera: US warship spotted off Cuban coast as fears of strike grow", url: "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"}
+  - {label: "The Straits Times: Trump says he will decide within weeks on Cuba military action", url: "https://www.straitstimes.com/world/united-states/trump-tells-nbc-hell-decide-within-weeks-on-possible-cuba-military-action"}
+  confidence: confirmed
+- date: "2026-12-26"
+  countries: [PSE, ISR]
+  category: military
+  conflict: israel-hamas-gaza
+  headline: "Israeli fire kills at least four people in Gaza"
+  summary: "Health officials said two men were shot dead in Beit Lahiya and two people were killed in a strike on Shati camp; Israel said it targeted people who crossed the Yellow Line. Gaza's Health Ministry counts at least 1,820 dead since the October 2025 ceasefire."
+  sources:
+  - {label: "AP: Israeli fire kills at least four people in Gaza", url: "https://dailyjournal.net/2026/12/26/israeli-fire-kills-at-least-four-people-in-gaza-and-other-mideast-news/"}
+  confidence: confirmed
+- date: "2026-12-26"
+  countries: [COD]
+  category: humanitarian
+  headline: "Congo's Ebola death toll passes 7,000"
+  summary: "The health ministry reported 7,021 deaths and 13,946 confirmed cases, up from 6,635 deaths on 15 December. There is no approved vaccine or treatment for the Bundibugyo strain, and the outbreak is in the same eastern provinces as the war."
+  sources:
+  - {label: "Reuters: Congo says Ebola outbreak death toll tops 7,000", url: "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"}
+  - {label: "AP: Death toll in Congo's Ebola outbreak surpasses 7,000", url: "https://www.clickorlando.com/news/world/2026/12/26/death-toll-in-congos-ebola-outbreak-surpasses-7000-people/"}
+  confidence: confirmed
+- date: "2026-12-26"
+  countries: [BGD, IND]
+  category: political
+  headline: "Hasina's return slips to Monday as thousands of supporters face off with police in Bangladesh"
+  summary: "Sheikh Hasina, sentenced to death in absentia, had said she would cross from India on 26 December; her Awami League now says Monday 28 December. Police said about 15,000 supporters gathered in Faridpur, some throwing petrol bombs, while police and ruling-party activists guarded the Benapole crossing. The government says she will be arrested."
+  sources:
+  - {label: "Al Jazeera: Thousands protest in Bangladesh as ousted PM Hasina plans Monday return", url: "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"}
+  - {label: "Dawn (AFP): Thousands protest in Bangladesh as ousted ex-PM Hasina plans return", url: "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [IRQ, KWT, IRN]
+  category: military
+  conflict: iraq-militias-us-isis
+  headline: "Iraqi militia Kataib Hezbollah claims the drone attack on Kuwait"
+  summary: "Kataib Hezbollah said it sent the drones that reached Kuwait on 24 December, calling it retaliation for a strike blamed on the US. On 26 December Iraq sent a delegation led by Hadi al-Ameri to Tehran over drone attacks on tankers off Basra, which Baghdad says have cost more than 700 million dollars. The claim drags Iraq further into the Gulf stand-off."
+  sources:
+  - {label: "Al Arabiya: Iraq's Kataib Hezbollah claims attack on Kuwait", url: "https://english.alarabiya.net/News/gulf/2026/12/26/iraq-s-kataib-hezbollah-claims-attack-on-kuwait"}
+  - {label: "The National: Iraq sends pro-Iran politician to Tehran over oil tanker drone attacks", url: "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage"}
+  confidence: confirmed
+  thread: hormuz-shock
+- date: "2026-12-25"
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "A strike on a ship at Yemen's Ras Isa fuel port kills two"
+  summary: "A vessel unloading fuel at the Houthi-held Ras Isa port was struck, and Houthi media said two people were killed and 10 wounded, blaming Saudi Arabia. The Saudi-led coalition did not directly comment on the strike; on 19 December it had said it acted against three vessels it accused of smuggling."
+  sources:
+  - {label: "Al Jazeera: Air attack kills two at Yemen fuel port", url: "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"}
+  - {label: "Deccan Herald (Reuters): Air strike hits fuel vessel at Yemen's Ras Isa port", url: "https://www.deccanherald.com/world/west-asia/airstrike-hits-fuel-vessel-at-yemens-ras-isa-port-military-sources-say-4267954"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [LBN]
+  category: political
+  conflict: israel-hezbollah-lebanon
+  headline: "Clashes return to central Beirut after the Christmas pause"
+  summary: "Hezbollah supporters threw fireworks at security forces near the government headquarters, who answered with tear gas, and roads were blocked for a time. President Joseph Aoun said the government will not reverse its decisions on the group's weapons but is open to dialogue."
+  sources:
+  - {label: "Jerusalem Post: Hezbollah supporters clash with security forces in Beirut", url: "https://www.jpost.com/middle-east/article-919393"}
+  - {label: "Al Jazeera video: Clashes in Beirut after Christmas", url: "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [SDN, ETH]
+  category: military
+  conflict: sudan-saf-rsf
+  headline: "Sudan says an RSF attack from Ethiopia is a declaration of war"
+  summary: "Sudan's army said Rapid Support Forces fighters crossed from Ethiopia into Gedaref state, and a medical source told AFP drone strikes killed three in Gedaref city. Sudan's foreign minister said the attacks were repelled. Ethiopia denied that they came from its territory and called for a ceasefire. It is the sharpest sign yet that Sudan's war could pull in its neighbour."
+  sources:
+  - {label: "Al Jazeera: Sudan says Ethiopian aggression through RSF is a declaration of war", url: "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"}
+  - {label: "Reuters: Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory", url: "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26"}
+  - {label: "France 24 (AFP): Three dead as Sudan army says RSF attacked from Ethiopia", url: "https://www.france24.com/en/live-news/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"}
+  confidence: confirmed
+  thread: horn-of-africa
+- date: "2026-12-25"
+  countries: [COD]
+  category: humanitarian
+  headline: "Floods kill at least 115 people in Kinshasa"
+  summary: "Heavy rain since Monday killed at least 115 people in Congo's capital and affected at least 5,600 households, according to the health ministry and local authorities, with 12 people missing."
+  sources:
+  - {label: "Al Jazeera (AP, Reuters): Floods kill at least 115 in DR Congo's capital", url: "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [JPN, USA]
+  category: diplomatic
+  headline: "Japan agrees to pay much more to host US forces"
+  summary: "Japan will pay about 1.66 trillion yen, roughly 10 billion dollars, over five years from fiscal 2027, a rise of 57 percent, plus up to 225 billion yen for a US headquarters building. The deal settles one of the more sensitive money questions between Washington and an ally facing China."
+  sources:
+  - {label: "Japan Times: US and Japan agree on host-nation support for troops", url: "https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops"}
+  - {label: "Nippon.com: host-nation support agreement", url: "https://www.nippon.com/en/articles/-/59556"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [PAK]
+  category: political
+  headline: "Pakistan shuts Al Jazeera's Islamabad bureau"
+  summary: "The government ordered the bureau closed, citing expired permits; Reuters and Al Jazeera link the move to its coverage of an attack on the Reko Diq mine in Balochistan. Al Jazeera condemned the decision. Its television and website access had been disrupted since 5 December."
+  sources:
+  - {label: "AP: Pakistan orders Al Jazeera's Islamabad bureau shut", url: "https://apnews.com/article/pakistan-al-jazeera-permit-attack-coverage-islamabad-a431eee64d0350a861c3c2539b44e818"}
+  - {label: "Reuters: Pakistan shuts down Al Jazeera operations over mine attack coverage", url: "https://www.usnews.com/news/world/articles/2026-12-26/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [USA, CHN]
+  category: economic
+  headline: "China threatens countermeasures over a US chip export bill"
+  summary: "Trump said he will sign the Export Controls Modernization Act, and China's commerce ministry promised resolute countermeasures. It is the first sharp row since the two sides extended their trade truce to July."
+  sources:
+  - {label: "Korea JoongAng Daily: Trump plans tougher China AI chip curbs as Beijing threatens retaliation", url: "https://www.koreajoongangdaily.com/business/trump-plans-tougher-china-ai-chip-curbs-as-beijing-threatens-retaliation/13040738"}
+  - {label: "BBC: China threatens reprisals as Trump says he will sign chip controls law", url: "https://www.bbc.com/news/articles/c9x22ny8pjpno"}
+  confidence: confirmed
+  thread: china-pressure
+- date: "2026-12-25"
+  countries: [NGA]
+  category: humanitarian
+  headline: "A crush at a Christmas handout in Calabar kills at least 19"
+  summary: "Police said 15 women and four men, including a child, died and 12 people were hurt as crowds gathered expecting a Christmas handout. Such crushes have become a grim sign of how hard the cost of living has hit; Amnesty counts more than 180 deaths in them since May 2023."
+  sources:
+  - {label: "Al Jazeera (AP, Reuters): Stampede at Nigeria Christmas charity event kills 19", url: "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [ECU]
+  category: humanitarian
+  headline: "Floods and landslides kill at least 17 on Ecuador's coast"
+  summary: "Rains linked to El Nino killed at least 17 people in Esmeraldas and Atacames, and troops were sent in. The government counted 88 dead and more than 354,300 affected nationwide between 29 August and 22 December."
+  sources:
+  - {label: "Al Jazeera (AFP, Reuters): 17 dead in Ecuador after El Nino-linked floods and landslides", url: "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"}
+  confidence: confirmed
+- date: "2026-12-25"
+  countries: [UGA]
+  category: political
+  headline: "Uganda frees opposition leader Mugisha Muntu from military detention"
+  summary: "Muntu, a former army chief, was released after 10 days held on a subversion charge. A day earlier the ruling party endorsed the president's son, army chief Muhoozi Kainerugaba, to succeed Yoweri Museveni as its leader."
+  sources:
+  - {label: "RFI: Ugandan opposition leader and former army chief freed after subversion charge", url: "https://rfi.fr/en/africa/20261225-ugandan-opposition-leader-and-former-army-chief-freed-after-subversion-charge"}
+  confidence: reported
+- date: "2026-12-24"
+  countries: [TCD]
+  category: military
+  conflict: lake-chad-basin-cameroon-chad
+  headline: "Chad says Boko Haram killed 56 of its soldiers in a clash on Lake Chad"
+  summary: "Chad's army said 56 soldiers were killed and 145 wounded in a five-hour battle at Ligui 3 in Lac province, and claimed to have killed more than 200 fighters, which nobody has verified. It is among the army's heaviest losses to the group this year."
+  sources:
+  - {label: "Al Jazeera: Chad says 56 soldiers killed in Boko Haram attack", url: "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"}
+  - {label: "Alwihda Info: Lac Tchad, accrochage de cinq heures entre l'armée et Boko Haram", url: "https://www.alwihdainfo.com/lac-tchad-accrochage-de-cinq-heures-entre-larmee-et-boko-haram-plusieurs-victimes/"}
+  confidence: confirmed
+- date: "2026-12-24"
+  countries: [SRB]
+  category: political
+  headline: "Serbia falls silent before Sunday's vote for a new president"
+  summary: "Campaigning has stopped before the 27 December election to replace Aleksandar Vucic. Radomir Saicic, backed by the student movement, faces Ivica Dacic and Bogoljub Karic, and Vucic's own party is not fielding a candidate. A second round would follow on 10 January if nobody wins outright."
+  sources:
+  - {label: "N1: Campaign silence begins at midnight ahead of Serbia's presidential election", url: "https://n1info.rs/english/news/campaign-silence-begins-at-midnight-ahead-of-serbias-presidential-election/"}
+  - {label: "B92: Election campaign silence begins at midnight", url: "https://www.b92.net/english/politics/296308/election-campaign-silence-begins-at-midnight/vest"}
+  confidence: confirmed
+- date: "2026-12-23"
+  countries: [MOZ]
+  category: political
+  headline: "Mozambique pardons almost 3,000 prisoners for Christmas"
+  summary: "President Daniel Chapo pardoned 2,956 prisoners, with releases timed for Christmas, easing crowding in the country's jails."
+  sources:
+  - {label: "AllAfrica: Mozambique pardons prisoners", url: "https://allafrica.com/stories/202612240053.html"}
+  - {label: "Southafrica Today: Nearly 3,000 prisoners benefit from Chapo's pardon", url: "https://southafricatoday.net/africa-news/southern-africa/mozambique/mozambique-nearly-3000-prisoners-benefit-from-chapos-pardon"}
+  confidence: reported
+  good: true
+- date: "2026-12-21"
+  countries: [BHS, USA]
+  category: political
+  headline: "Protesters in the Bahamas demand that Davis resign over a US drug case"
+  summary: "Hundreds protested outside parliament after US charges against a former police commissioner and sanctions on 17 people and 6 entities over an alleged trafficking network. Prime Minister Philip Davis, who is not a named defendant, refused to step down and ordered a police inquiry. The former commissioner denies the charges."
+  sources:
+  - {label: "Caribbean360: Bahamas PM refuses to resign", url: "https://caribbean360.com/bahamas-pm-refuses-to-resign-i-am-on-the-wall-and-i-m-not-coming-down"}
+  - {label: "Rio Times: Nassau protesters demand Davis and ministers resign", url: "https://www.riotimesonline.com/nassau-protesters-demand-davis-ministers-resign/"}
+  confidence: confirmed
 - date: "2026-12-25"
   countries: [UKR, RUS]
   category: military
@@ -82,15 +272,6 @@ news:
   - {label: "Xinhua: Japan's Cabinet approves record 151.66 trillion yen draft budget", url: "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html"}
   - {label: "FMT (AFP): Japan govt approves record budget for fiscal 2027", url: "https://www.freemalaysiatoday.com/category/business/2026/12/25/japan-govt-approves-record-budget-request-for-fiscal-2027"}
   confidence: confirmed
-- date: "2026-12-25"
-  countries: [BGD, IND]
-  category: political
-  headline: "Bangladesh braces for Sheikh Hasina's promised return on Saturday"
-  summary: "An aide says the ousted prime minister, sentenced to death in absentia, plans to cross back from India on 26 December. The government says she will be arrested. Clashes around the announcement have already killed people, and her arrival would test the government of Prime Minister Tarique Rahman. Whether she will travel is not certain: she has put the date back before."
-  sources:
-  - {label: "India TV: Hasina plans comeback on December 26, says aide", url: "https://www.indiatvnews.com/news/world/sheikh-hasina-plans-comeback-in-bangladesh-on-december-26-after-two-years-in-exile-says-aide-2026-12-23-1062676"}
-  - {label: "HNGN: Hasina plans return despite death sentence", url: "https://www.hngn.com/articles/274236/20261224/hasina-plans-return-bangladesh-despite-death-sentence.htm"}
-  confidence: reported
 - date: "2026-12-24"
   countries: [LBY]
   category: humanitarian
@@ -8348,15 +8529,15 @@ news:
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 
 upcoming:
-- date: '2026-12-24'
+- date: '2026-12-31'
   countries: [UKR, RUS]
-  event: "First of three agreed holiday truces, from 24 to 26 December, followed by 31 December to 2 January and 6 to 8 January"
-- date: "2026-12-26"
-  countries: [BGD]
-  event: "Sheikh Hasina says, through an aide, that she will cross back into Bangladesh from India; the government says she will be arrested"
+  event: "Second agreed holiday truce, from 31 December to 2 January, with a third from 6 to 8 January"
 - date: '2026-12-27'
   countries: [SRB]
   event: "Serbia elects a president after Vučić's resignation: Radomir Saičić, Ivica Dačić and Bogoljub Karić are on the ballot, with a possible runoff on 10 January"
+- date: "2026-12-28"
+  countries: [BGD]
+  event: "Sheikh Hasina's new date to cross back into Bangladesh from India, according to her party; the government says she will be arrested"
 - date: '2026-12-28'
   countries: [LBY]
   event: "Saddam Haftar due to be sworn in as commander-in-chief of the eastern-based Libyan National Army, a parliamentary source says"
@@ -8399,9 +8580,9 @@ upcoming:
 - date: "2027-01-30"
   countries: [DEU]
   event: "Germany's Federal Assembly elects a new president"
-- date: "2027-02-06"
+- date: "2027-02-03"
   countries: [FJI]
-  event: "Latest date for Fiji's general election, with a referendum on the new constitution planned for the same day"
+  event: "Fiji's general election and referendum on the new constitution"
 - date: '2027-02-07'
   countries: [CMR]
   event: "Cameroon legislative and municipal elections"

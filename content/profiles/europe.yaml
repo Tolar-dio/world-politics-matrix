@@ -38,19 +38,13 @@ AND:
   religion: Catholic about 85%
   system: const-monarchy
   system_note: A co-principality whose co-princes are the French president and a Spanish bishop.
-  snapshot: >-
-    A Pyrenean microstate with two princes, France's president and the Bishop of Urgell, that is negotiating closer ties with the EU while managing a housing squeeze.
+  snapshot: "A Pyrenean microstate with two princes, France's president and the Bishop of Urgell, that has signed closer ties with the EU, still to be ratified, while managing a housing squeeze."
   tags: [Co-principality, Ski and shopping, Low taxes, EU association talks]
   culture: >-
     Andorra is the only country where Catalan is the sole official language. Romanesque churches dot its valleys, and its co-princes reflect a feudal arrangement dating to 1278. Skiing, hiking and duty-free shopping draw millions of visitors a year, many times the resident population.
   society: >-
     Low taxes have attracted wealthy residents, including YouTubers and athletes, pushing up housing costs and prompting limits on foreign investment. Most residents are not Andorran citizens; Spaniards and Portuguese are the largest groups. An EU association agreement has been negotiated but faces a referendum.
-  baseline: >-
-    Xavier Espot Zamora of the Democrats for Andorra has led the government since 2019. On 19
-    October 2026 he signed an association agreement in Brussels giving Andorra deeper access to the
-    EU single market while keeping border controls; it still needs European Parliament approval, and
-    under Andorran law a binding referendum, expected around January, and a two-thirds vote in
-    parliament. The next general election is due in 2027.
+  baseline: "Xavier Espot Zamora of the Democrats for Andorra has led the government since 2019. On 19 October 2026 he signed an association agreement in Brussels giving Andorra deeper access to the EU single market while keeping border controls. It still needs European Parliament approval, a referendum that Espot has left to the government elected in spring 2027, and a two-thirds vote in parliament."
   leaders: {state: "Co-princes Emmanuel Macron and Bishop Josep-Lluís Serrano Pentinat", gov: "Head of Government Xavier Espot Zamora, since 2019"}
   power: >-
     A parliamentary co-principality. The head of government is elected by the 28-seat General
@@ -58,6 +52,7 @@ AND:
     ceremonial.
   story: steady
   sources:
+    - {label: "Bondia: Espot leaves the referendum to the next government", url: "https://www.bondia.ad/politica/espot-deixa-el-referendum-al-nou-govern-amb-energia-renovada"}
     - {label: "Alto.ad: referendum plans", url: "https://www.alto.ad/politics/andorra-eu-association-agreement-referendum-260414"}
     - {label: "Catalan News: Andorra signs EU association deal to access single market while keeping border controls", url: "https://www.catalannews.com/politics/item/andorra-signs-eu-association-deal-to-access-single-market-while-keeping-border-controls"}
 
@@ -344,13 +339,14 @@ EST:
   society: >-
     Estonia runs almost all public services online, including voting, and produced Skype and many startups. About a quarter of the population is ethnic Russian, concentrated in Narva and Tallinn. Defence spending is among NATO's highest, reflecting fear of Russia. Tax rises to fund defence have hurt the government's popularity.
   baseline: >-
-    Kristen Michal of the Reform Party became prime minister in 2024 after Kaja Kallas left to become the EU's foreign policy chief. In September 2026, parliament elected Ülle Madise, the chancellor of justice, as president, succeeding Alar Karis; she was sworn in on 12 October. Michal's Reform-Eesti 200 coalition lost its majority in August 2026 and now holds 50 of 101 seats. On 30 November Estonia closed all its road crossings with Russia for at least six months, after an arson attempt on a drone maker that it blames on Russian military intelligence; Russia denies it. Rail freight still runs. A parliamentary election is due in March 2027, and on 14 December Michal said he would not seek a new term as prime minister in it, Reuters reported.
+    Kristen Michal of the Reform Party became prime minister in 2024 after Kaja Kallas left to become the EU's foreign policy chief. In September 2026, parliament elected Ülle Madise, the chancellor of justice, as president, succeeding Alar Karis; she was sworn in on 12 October. Michal's Reform-Eesti 200 coalition lost its majority in August 2026 and now holds 50 of 101 seats. On 30 November Estonia closed all its road crossings with Russia for at least six months, after an arson attempt on a drone maker that it blames on Russian military intelligence; Russia denies it. Rail freight still runs. A parliamentary election is due in March 2027, and on 14 December Michal said he would not seek a new term as prime minister in it, Reuters reported. His Reform Party named MEP and former foreign minister Urmas Paet as its candidate the same day.
   leaders: {state: "President Ülle Madise, since October 2026", gov: "Prime Minister Kristen Michal, since 2024"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 101-seat Riigikogu; the
     president is elected by parliament or an electoral college and is largely ceremonial.
   story: election
   sources:
+    - {label: "ERR: Isamaa leader rules out cooperation with Reform after 2027 election", url: "https://news.err.ee/1610224009/isamaa-leader-rules-out-cooperation-with-the-reform-party-after-2027-election"}
     - {label: "The Star (Reuters): Estonia's prime minister Michal says he won't seek new term as PM in 2027 election", url: "https://www.thestar.com.my/news/world/2026/12/14/estonia039s-prime-minister-michal-says-he-won039t-seek-new-term-as-pm-in-2027-election"}
     - {label: "Al Jazeera (AFP): Estonia closes border with Russia, alleging sabotage", url: "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"}
     - {label: "Euronews: Estonia to shut border with Russia over GRU-linked sabotage attack", url: "https://www.euronews.com/2026/11/20/estonia-to-shut-border-with-russia-over-gru-linked-sabotage-attack"}
@@ -717,8 +713,7 @@ MDA:
   religion: Orthodox Christian about 95%
   system: parliamentary
   story: steady
-  snapshot: >-
-    Maia Sandu's pro-EU government is pushing for membership by 2028, helped by Orbán's fall, while the Russian-backed region of Transnistria rations gas.
+  snapshot: "Maia Sandu's pro-EU government is pushing for membership by 2028, helped by Orbán's fall, while the Russian-backed region of Transnistria remains in an economic emergency over reduced energy supplies."
   tags: [EU candidate, Russian interference, Transnistria, Wine country]
   culture: >-
     Most Moldovans speak Romanian, and many hold Romanian passports. Moldova's wine cellars, including Mileștii Mici with some 200 kilometres of tunnels, are among the world's largest. Folk music, embroidered shirts and hospitality are central. A Russian-speaking minority and the Gagauz, a Turkic Christian people, add diversity.
@@ -728,6 +723,7 @@ MDA:
     The breakaway, Russian-backed region of Transnistria held a leadership vote on 13 December that Moldova and the EU do not recognise. Its election commission declared Deputy Prime Minister Vitalie Neagu the winner with 72.8%; he replaces Vadim Krasnoselsky and promises continuity, and Chisinau says talks with Tiraspol will go on. In Chisinau, Prime Minister Vasile Tofan, an investor approved by parliament on 21 July 2026 after Alexandru Munteanu resigned, has kept EU accession by 2028 as his government's central goal.
   update_date: "2026-12-17"
   sources_extra:
+    - {label: "Demócrata: Transnistria extends economic emergency", url: "https://www.democrata.es/en/international/transnistria-extends-by-another-30-days-the-emergency-measures-for-the-economic-crisis/"}
     - {label: "Moldpres: Deputy Prime Minister for Reintegration describes so-called elections in Transnistrian region as 'electoral farce'", url: "https://www.moldpres.md/eng/politics/deputy-prime-minister-for-reintegration-calls-so-called-elections-in-transnistrian-region-electoral-farce"}
     - {label: "RFI: La région séparatiste de Transnistrie élit Vitali Neagu président", url: "https://www.rfi.fr/fr/europe/20261214-la-r%C3%A9gion-s%C3%A9paratiste-de-transnistrie-%C3%A9lit-vitali-neagu-pr%C3%A9sident-et-poursuit-son-positionnement-prorusse"}
     - {label: "Al Jazeera: Moldova's prime minister quits, triggering government's resignation", url: "https://www.aljazeera.com/news/2026/7/3/moldovas-prime-minister-quits-triggering-governments-resignation"}
