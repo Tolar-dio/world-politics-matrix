@@ -1513,10 +1513,8 @@ conflicts:
   - {date: "2026-11-05", event: "ADF attack in Beni territory kills at least 30 civilians and destroys a health centre (OCHA via UN News)."}
   - {date: "2026-11-11", event: "ADF raids on eight communities in Mambasa territory over two days kill at least 22 civilians and abduct at least 10 (AP, Radio Okapi)."}
   - {date: "2026-12-05", event: "ADF fighters kill nine civilians at Lukaya on the RN44, including Ebola responders."}
-  - {date: "2026-12-24", event: "OCHA reports attacks in Mambasa territory killed at least 93 civilians and displaced more than 15,900, without attributing all of them to the ADF."}
   outlook: Watch the ADF's northward drift toward Haut-Uele and the Kibali mine, any change in Ugandan force posture, and the interaction of ADF attacks with the Ebola response in Ituri and North Kivu.
   sources:
-  - {label: "OCHA: Ituri humanitarian situation report, 12-24 December 2026", url: "https://www.unocha.org/publications/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026"}
   - {label: "Human Rights Watch: DR Congo, Islamist armed group's wave of killings (2 Dec 2026)", url: "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings"}
   - {label: "EWRAC: Weekly incident brief, 29 November to 6 December 2026", url: "https://ewrac.org/analysis/weekly-incident-brief-ism-iscap-29-november-6-december-2026"}
   - {label: "Radio Okapi: Crisis Group on five years of Uganda's deployment", url: "https://www.radiookapi.net/2026/12/22/actualite/securite/5-ans-apres-le-deploiement-de-lupdf-en-rdc-international-crisis-group"}
