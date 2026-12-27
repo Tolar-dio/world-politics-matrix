@@ -70,6 +70,7 @@ IRQ:
     parliament approved in May 2026, with most remaining posts, including defence and interior,
     filled on 15 October.
   sources_extra:
+    - {label: "The National: Kataib Hezbollah orders fighters to stand down", url: "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/"}
     - {label: "The Defense Post: Iraq takes control of Kataib Hezbollah stronghold south of Baghdad", url: "https://thedefensepost.com/2026/12/18/iraq-control-kataib-hezbollah-stronghold/"}
     - {label: "Al-Monitor (Reuters): Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades", url: "https://www.al-monitor.com/originals/2026/12/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades"}
     - {label: "Al Jazeera: parliament approves al-Zaidi government", url: "https://www.aljazeera.com/news/2026/5/14/iraqs-parliament-approves-new-ali-al-zaidi-government"}
@@ -83,9 +84,8 @@ IRQ:
     - {label: "Al Arabiya (Reuters): Iraq's top court says Baghdad can deploy troops to secure borders in Kurdistan", url: "https://english.alarabiya.net/News/middle-east/2026/11/25/iraq-s-top-court-says-baghdad-can-deploy-troops-to-secure-borders-in-kurdistan-state-tv"}
     - {label: "Anadolu: Iraq to hold national dialogue on constitutional dispute with Kurdish Regional Government", url: "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066"}
     - {label: "Al-Monitor (Reuters): Reformist Iraqi leader gains support of followers of influential cleric", url: "https://www.al-monitor.com/originals/2026/12/reformist-iraqi-leader-gains-support-followers-influential-cleric"}
-  update: >-
-    On 21 December a vehicle hit in Dhi Qar burned with four people inside; Iran's Revolutionary Guards called them pilgrims, while regional officials told Reuters three of the dead were Quds Force commanders. Iraq protested to the US envoy and Tehran promised a harsh response. It landed in the middle of Prime Minister Ali al-Zaidi's push against Iran-backed militias. He ordered three Kataib Hezbollah brigades disbanded on 15 December, and by 18 December Iraqi forces were reported to hold the group's old stronghold of Jurf al-Sakhar without a fight. Armed factions have until mid-2027 to give up their weapons. US forces finished withdrawing on 30 September. Al-Zaidi has also ordered federal control of the Kurdistan Region's border crossings and disputed oil fields after a smuggling inquiry, which the Kurdish government calls unconstitutional, and tens of thousands of Moqtada al-Sadr's followers rallied behind him in Baghdad on 4 December.
-  update_date: "2026-12-24"
+  update: "Baghdad and Kataib Hezbollah are in open confrontation. After security forces arrested members of the militia, it told residents on 26 December to keep clear of the US embassy, and the government put forces on highest alert; early on 27 December the group told fighters to hold off while mediators worked. Prime Minister Ali al-Zaidi ordered its three brigades disbanded on 15 December, federal forces took over its Jurf al-Sakhar stronghold, and armed factions have until mid-2027 to give up their weapons. A 21 December strike in Dhi Qar killed four, three of them Iranian Quds Force commanders according to regional officials; Tehran says they were pilgrims. US forces finished withdrawing on 30 September. Al-Zaidi has also ordered federal control of the Kurdistan Region's border crossings and disputed oil fields, which the Kurdish government calls unconstitutional."
+  update_date: "2026-12-27"
 
 ISR:
   pop: 10.0
@@ -200,9 +200,10 @@ LBN:
     Beirut has long been the Arab world's publishing, nightlife and fashion capital, and Lebanese cuisine, from mezze to manakish, is loved worldwide. Fairuz's songs play every morning across the region. The country's 18 recognised religious sects shape marriage, schooling and politics. The Lebanese diaspora, larger than the population at home, is a lifeline.
   society: >-
     A 2019 financial collapse wiped out savings and pushed most people into poverty, and the 2020 Beirut port explosion killed over 200 people. The state shares power by sect: the president is Maronite Christian, the prime minister Sunni and the speaker Shia. Lebanon hosts more than a million Syrian refugees.
-  update: "Hezbollah suspended its anti-government protests for 24 and 25 December and says they will resume. They began on 1 December, after the cabinet sent the seizure of hundreds of kilograms of the group's explosives to a special court, and on 23 December included roadblocks across Beirut. Prime Minister Nawaf Salam refuses to back down. On 18 December the UN Security Council voted for UNIFIL to withdraw in phases through 2027. Israeli troops remain in the south and Israeli strikes continue."
-  update_date: "2026-12-24"
+  update: "On 26 December an Israeli strike just outside Beirut killed Hezbollah's military chief, Mohammad Ali Sharaf, and two others, and Israel hit the Bekaa the next day; President Aoun called it a dangerous escalation. Hezbollah supporters had blocked the airport road for 18 hours before pausing for the funeral. Their protests began on 1 December, after the cabinet sent the seizure of hundreds of kilograms of the group's explosives to a special court, and Prime Minister Nawaf Salam refuses to back down. On 18 December the UN Security Council voted for UNIFIL to withdraw in phases through 2027. Israeli troops remain in the south."
+  update_date: "2026-12-27"
   sources_extra:
+    - {label: "Al-Monitor (AFP): Lebanon slams Israeli strike that killed Hezbollah commander", url: "https://www.al-monitor.com/originals/2026/12/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander"}
     - {label: "Channels TV (AFP): Hezbollah suspends anti-government protests for Christmas", url: "https://www.channelstv.com/2026/12/24/hezbollah-suspends-anti-government-protests-for-christmas/"}
     - {label: "Times of Israel: UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force", url: "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"}
     - {label: "Dawn (AFP): Hezbollah calls for strike, protests across Lebanon", url: "https://www.dawn.com/news/2050040/hezbollah-calls-for-strike-protests-across-lebanon"}
@@ -264,10 +265,11 @@ PSE:
   society: >-
     Palestinians have a young, highly educated population but live under Israeli occupation in the West Bank, where settlements and settler violence have expanded, and in a Gaza largely destroyed by war, where most people are displaced and dependent on aid. Millions of refugees and their descendants live in Jordan, Lebanon and Syria. Most countries now recognise Palestine as a state.
   sources_extra:
+    - {label: "Philstar (AFP): Israeli forces kill 11 in Gaza", url: "https://www.philstar.com/world/2026/12/27/2579403/israeli-forces-kill-11-gaza-including-top-hamas-official"}
     - {label: "ECFR: The power struggles remaking Hamas", url: "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas"}
     - {label: "TRT World: Gaza committee representatives, Israeli army officials meet in UAE", url: "https://www.trtworld.com/article/f6b0f39f0f1d"}
-  update: "Gaza's ceasefire is a ceasefire mostly in name. The Health Ministry counts at least 1,820 Palestinians killed since it began in October 2025, at least 70 of them since Gadi Eisenkot became Israel's prime minister on 10 December, and 74,956 since the war started. Israeli tanks pushed into eastern Deir el-Balah on 20 December, and Eisenkot has ruled out leaving the 'Yellow Line' that divides the strip any time soon. The next phase is inching forward: Israeli officers met Gaza's planned civilian administration for the first time on 14 December, Egypt agreed to train a new police force, and an international force says about 500 troops could deploy near Rafah early in 2027. Winter storms killed at least 15 people and flooded more than 100,000 tents. In the West Bank, settlers attacked two Catholic churches on 1 December, and Israel answered with a rare demolition of six outposts."
-  update_date: "2026-12-24"
+  update: "Gaza's ceasefire is a ceasefire mostly in name. Civil Defence counted at least 11 dead on 26 December, and the Health Ministry counts at least 1,833 Palestinians killed since it began in October 2025 and about 75,000 since the war started. Israeli tanks pushed into eastern Deir el-Balah on 20 December, and Eisenkot has ruled out leaving the 'Yellow Line' that divides the strip any time soon. The next phase is inching forward: Israeli officers met Gaza's planned civilian administration for the first time on 14 December, Egypt agreed to train a new police force, and an international force says about 500 troops could deploy near Rafah early in 2027. Winter storms killed at least 15 people and flooded more than 100,000 tents. In the West Bank, settlers attacked two Catholic churches on 1 December, and Israel answered with a rare demolition of six outposts."
+  update_date: "2026-12-27"
 
 QAT:
   pop: 3.1
@@ -300,6 +302,7 @@ SAU:
   society: >-
     Oil funds the state and most citizens' jobs. Vision 2030 aims to diversify into tourism, entertainment and industry, including the giant NEOM project, though some plans have been scaled back. Dissent is not tolerated, and executions have hit record levels. The kingdom won the right to host the 2034 World Cup.
   sources_extra:
+    - {label: "Al Jazeera: Missile debris kills two women in Riyadh", url: "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"}
     - {label: "Arab News: Saudi Arabia intercepts missiles as Houthis target Riyadh, energy sites", url: "https://www.arabnews.jp/en/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3001671"}
     - {label: "Merced Sun-Star (Reuters): Houthis threaten Saudi Red Sea ports as coalition mounts military response", url: "https://www.mercedsunstar.com/news/nation-world/world/article318301614.html"}
     - {label: "SCMP: Pakistan will send troops to support Saudi Arabia after Houthi attacks", url: "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"}
@@ -307,8 +310,8 @@ SAU:
     - {label: "Wikipedia: 2026 Houthi attacks on Saudi airports", url: "https://en.wikipedia.org/wiki/2026_Houthi_attacks_on_Saudi_airports"}
     - {label: "Reuters: UK to fly RAF missions defending Saudi Arabia", url: "https://www.reuters.com/business/aerospace-defense/uk-fly-raf-missions-defending-saudi-arabia-against-houthi-attacks-bloomberg-2026-10-20/"}
     - {label: "France 24: Egypt parliament authorises military support to Saudi Arabia", url: "https://www.france24.com/en/live-news/20261026-egypt-parliament-authorises-military-support-to-saudi-arabia"}
-  update: "The Houthi war has reached Saudi Arabia's cities. A blast woke Riyadh on 15 December as air defences shot down a ballistic missile, and strikes earlier that month wounded 13 people at Kingdom Tower and forced big public events to be cancelled. A projectile killed a Filipino worker at Jazan port on 20 December, and the Houthis claim almost daily attacks on refineries, ports and bases, most of which Riyadh says it intercepts. The Saudi-led coalition is bombing Houthi-held Yemen in return. Pakistan agreed in November to send troops under a defence pact signed in August. A civil nuclear deal with the US, due to take effect in December, is on hold: Washington wants the kingdom to join the Abraham Accords first, while Riyadh says recognition of Israel depends on a path to a Palestinian state."
-  update_date: "2026-12-24"
+  update: "The Houthi war has reached Saudi Arabia's cities. On 26 December debris from an intercepted missile killed two women in Riyadh and injured 24, after strikes earlier in the month wounded 13 people at Kingdom Tower and forced big public events to be cancelled. The Houthis claim almost daily attacks on refineries, ports and bases, most of which Riyadh says it intercepts, and the Saudi-led coalition is bombing Houthi-held Yemen in return. Pakistan agreed in November to send troops under a defence pact signed in August. A civil nuclear deal with the US, due to take effect in December, is on hold: Washington wants the kingdom to join the Abraham Accords first, while Riyadh says recognition of Israel depends on a path to a Palestinian state."
+  update_date: "2026-12-27"
 
 SYR:
   pop: 25.6
@@ -397,8 +400,9 @@ YEM:
   society: >-
     Yemen was the poorest Arab country before war began in 2014; since then the UN has called it one of the world's worst humanitarian crises, with millions facing hunger and cholera. The Houthis control the north and most of the population. Their attacks on Red Sea shipping since 2023 drew US and Israeli strikes.
   sources_extra:
+    - {label: "Cyprus Mail (Reuters): Drone strike on school in Taiz", url: "https://cyprus-mail.com/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says"}
     - {label: "Reuters (via AnewZ): Saudi-led coalition strikes Yemen's Ras Isa port", url: "http://anewz.tv/region/middle-east/27473/saudi-led-coalition-strikes-yemens-ras-isa-port/news"}
     - {label: "Gulf News: Houthis outline terms for ceasefire with Saudi Arabia", url: "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"}
     - {label: "Al Jazeera: Houthis target presidential palace in Aden", url: "https://www.aljazeera.com/news/2026/10/15/houthis-target-yemens-presidential-palace-in-aden-with-missiles"}
-  update: "The war is at its most intense since 2015, and the Houthis are advancing on Taiz. Government officials say they took the Al-Arous summit overlooking the besieged city on 23 December. They already hold Mocha, Perim Island and most of the coast down to Bab al-Mandeb. They fire missiles and drones at Saudi Arabia almost daily, and the Saudi-led coalition answers with air strikes. Civilians are paying for both. The Houthis say a strike on the Ahfad Bilal camp near Sanaa on 22 December killed 19 people, 12 of them children; the recognised government blames a Houthi missile, and Reuters could not verify either account. On 16 December an air strike on Bedouin tents in Ibb killed at least 13, according to Houthi-run health authorities."
-  update_date: "2026-12-24"
+  update: "The war is at its most intense since 2015, and the Houthis are advancing on Taiz. Government officials say they took the Al-Arous summit overlooking the besieged city on 23 December, and that a Houthi drone killed seven people at a school sheltering the displaced there on 26 December. The Houthis already hold Mocha, Perim Island and most of the coast down to Bab al-Mandeb. They fire missiles and drones at Saudi Arabia almost daily, and the Saudi-led coalition answers with air strikes. Civilians are paying for both. The Houthis say a strike on the Ahfad Bilal camp near Sanaa on 22 December killed 19 people, 12 of them children; the recognised government blames a Houthi missile, and Reuters could not verify either account."
+  update_date: "2026-12-27"

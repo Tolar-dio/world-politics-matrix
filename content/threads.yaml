@@ -137,7 +137,7 @@ threads:
       South Sudan in. Each war feeds the others, and together they make the region the world's largest humanitarian
       crisis.
     watch: >-
-      Whether RSF fighters said to be massing in Ethiopia attack Sudan's Gedaref state, the battle for
+      Whether the fighting on the Gedaref border spreads after the Security Council takes it up, the battle for
       Ed Damazin in Blue Nile, drone strikes launched across the border, and any Ethiopian move toward
       Eritrea's port of Assab.
     links:
@@ -159,6 +159,7 @@ threads:
       - {date: "2026-11-13", text: "Sudan's army retakes Al-Khuwei, its first major gain in West Kordofan.", news: "2026-11-13 Sudan's army and allied Darfur forces"}
       - {date: "2026-12-14", text: "Sudan asks the African Union and UN to stop what it calls an RSF build-up in Ethiopia, and the next day eight countries urge restraint.", news: "2026-12-14 Drones kill a woman in Khartoum"}
       - {date: "2026-12-16", text: "Drones attack Gedaref, until now largely untouched by the war, and the G7 warns of a build-up on the Ethiopian border.", news: "2026-12-16 Drones attack Sudan's eastern city of Gedaref"}
+      - {date: "2026-12-26", text: "Ethiopia denies Sudan's charge that the RSF attacked from its territory and urges a ceasefire.", news: "2026-12-26 Ethiopia denies Sudan's charge"}
 
   - id: sahel-new-order
     title: "The Sahel's new order"

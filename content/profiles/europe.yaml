@@ -365,14 +365,15 @@ FIN:
     Finland has more saunas than cars, and sauna culture is UNESCO-listed. Its design heritage, from Marimekko and Alvar Aalto to Nokia and Angry Birds, is famous. The Sámi people of Lapland have their own languages and reindeer herding traditions. Finns prize sisu, a stubborn perseverance, and silence is socially comfortable.
   society: >-
     Finland regularly tops world happiness rankings and has a celebrated school system. Its 1,340-kilometre border with Russia, now closed, shapes security policy, and it maintains large reserves through conscription. The economy has stagnated since Nokia's phone business collapsed, and unemployment is among the EU's highest.
-  baseline: >-
-    Petteri Orpo's National Coalition leads a coalition with the nationalist Finns Party that has cut benefits and spending. Alexander Stubb, a former prime minister, won the presidency in 2024 and has become a prominent voice on Ukraine and a golf partner of Trump. The next parliamentary election is due in April 2027.
+  baseline: "Petteri Orpo's National Coalition leads a coalition with the nationalist Finns Party that has cut benefits and spending. Alexander Stubb, a former prime minister, won the presidency in 2024 and has become a prominent voice on Ukraine and a golf partner of Trump. The next parliamentary election is due in April 2027. On 23 December the air force shot down what Stubb called very likely a Russian cruise missile over central Finland."
   leaders: {state: "President Alexander Stubb, since 2024", gov: "Prime Minister Petteri Orpo, since 2023"}
   power: >-
     A parliamentary republic. The prime minister leads a majority coalition in the 200-seat
     Eduskunta; the directly elected president leads foreign and security policy together with the
     government.
   story: steady
+  sources:
+    - {label: "Euronews: Finland says downed object was likely a Russian missile", url: "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"}
 
 FRA:
   pop: 68.6
@@ -437,9 +438,10 @@ DEU:
     Germany's culture spans Goethe and Beethoven, the Bauhaus, Berlin's techno clubs and a beer and sausage tradition with regional variations. Football, especially the Bundesliga, is the top sport. Remembrance of the Holocaust is built into schooling and public life. Christmas markets and Oktoberfest are global exports.
   society: >-
     Germany is Europe's largest economy, built on cars, machinery and chemicals, but it barely grew from 2023 to 2025 as cheap Russian gas vanished and Chinese competition rose. It took in more than a million refugees in 2015 to 2016 and again from Ukraine. The east, once communist, is poorer and older, and the AfD is strongest there.
-  update: "On 8 December the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt with 44 of 83 votes in a second round, at least five of them from other parties, making him the first far-right head of a German state government since the Second World War; Merz called it a 'profound turning point' and hundreds protested in Magdeburg. The AfD won the state election on 6 September but fell short of a majority, and the other parties' candidate, the CDU's Tamara Zieschang, got 25 votes. Merz's coalition trails in the polls, and on 31 October 'Gen Z' protests against cuts, living costs and conscription drew tens of thousands in more than 30 cities."
-  update_date: "2026-12-09"
+  update: "On 8 December the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt with 44 of 83 votes in a second round, at least five of them from other parties, making him the first far-right head of a German state government since the Second World War; Merz called it a 'profound turning point' and hundreds protested in Magdeburg. Merz's coalition trails in the polls, and on 31 October 'Gen Z' protests against cuts, living costs and conscription drew tens of thousands in more than 30 cities. Merz's coalition partner, the SPD, has nominated Manuela Schwesig and Hubertus Heil as new co-leaders, with a vote on 16 and 17 January."
+  update_date: "2026-12-27"
   sources_extra:
+    - {label: "SPD: Party executive nominates a new leadership team", url: "https://www.spd.de/service/pressemitteilungen/detail/news/parteivorstand-nominiert-neues-fuehrungsteam-fuer-eine-schlagkraeftige-spd/19/12/2026"}
     - {label: "Al Jazeera (DPA): Germany's AfD to lead first far-right state government since World War II", url: "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"}
     - {label: "Daily Sabah: riots and looting mar Gen Z protests", url: "https://www.dailysabah.com/world/europe/mass-riots-looting-in-germany-mar-nationwide-gen-z-protests"}
     - {label: "Oman Observer (Reuters): Germany's coalition hit by turmoil as labour minister quits", url: "https://www.omanobserver.om/article/1197678/world/europe/germanys-coalition-hit-by-turmoil-as-labour-minister-quits"}
@@ -785,14 +787,10 @@ NLD:
     The Dutch Golden Age gave the world Rembrandt and Vermeer, and Van Gogh followed. Cycling is the main way to get around, and King's Day turns the country orange. The Dutch are known for directness, pragmatism and early liberal laws on drugs, euthanasia and same-sex marriage, which it was first to legalise, in 2001.
   society: >-
     Rotterdam is Europe's largest port, and ASML, maker of the machines that print advanced chips, is one of Europe's most valuable companies. A severe housing shortage, nitrogen pollution limits on farming and migration fuelled the rise of Wilders and the farmers' party. A quarter of the country lies below sea level.
-  update: >-
-    Jetten's minority cabinet of D66, the VVD and the CDA survived a crisis in mid-November. D66 and
-    the CDA agreed with PRO and Volt to raise about 1 billion euros a year in wealth taxes to cut income
-    tax, VVD MPs voted against the tax plan on 12 November, and the VVD's Dilan Yesilgöz, a deputy prime minister, called the
-    minority cabinet a 'failed experiment'. On 16 November the three parties agreed to carry on, with
-    Council of State vice-president Sybrand Buma advising on budget deals with the opposition.
-  update_date: "2026-11-16"
+  update: "On 15 December the Senate passed the 2027 tax plan with the VVD's support, along with a revised tax on assets due from 2029. Jetten's minority cabinet of D66, the VVD and the CDA survived a crisis in mid-November. D66 and the CDA agreed with PRO and Volt to raise about 1 billion euros a year in wealth taxes to cut income tax, VVD MPs voted against the tax plan on 12 November, and the VVD's Dilan Yesilgöz, a deputy prime minister, called the minority cabinet a 'failed experiment'. On 16 November the three parties agreed to carry on, with Council of State vice-president Sybrand Buma advising on budget deals with the opposition."
+  update_date: "2026-12-27"
   sources_extra:
+    - {label: "NL Times: Dutch Senate approves 2027 tax plan", url: "https://nltimes.nl/2026/12/15/dutch-senate-approves-2027-tax-plan-revised-box-3-asset-tax"}
     - {label: "DutchNews: Jetten cabinet survives crisis as coalition agrees to carry on", url: "https://www.dutchnews.nl/2026/11/jetten-cabinet-survives-crisis-as-coalition-agrees-to-carry-on/"}
     - {label: "NL Times: PM Rob Jetten's cabinet survives for now", url: "https://nltimes.nl/2026/11/13/pm-rob-jettens-cabinet-survives-now-vvd-defecting-left-center-tax-deal"}
 
@@ -832,9 +830,10 @@ NOR:
     Norway's fjords, the northern lights and a love of friluftsliv, outdoor life, define identity. Constitution Day on 17 May sees children's parades in bunads, traditional costumes. Its cross-country skiers dominate the Winter Olympics. Ibsen, Munch and black metal are cultural exports.
   society: >-
     Oil and gas made Norway one of the world's richest countries, and its sovereign wealth fund, worth more than $1.8 trillion, owns about 1.5 percent of all listed shares worldwide. Nearly all new cars sold are electric. The Sámi, the Indigenous people of the north, have their own parliament.
-  update: "On 7 December Prime Minister Jonas Gahr Støre's minority Labour government averted a collapse by bringing the Greens into its 2027 budget deal with the Centre Party, the Socialist Left and the Red Party, in return for extending the area near the Barents Sea ice edge closed to future oil exploration; fields already open are unaffected. The Greens had refused to back the deal agreed on 25 November, leaving the government facing a possible confidence vote."
-  update_date: "2026-12-09"
+  update: "King Haakon VIII has reigned since his father, Harald V, died on 28 August. On 7 December Prime Minister Jonas Gahr Støre's minority Labour government averted a collapse by bringing the Greens into its 2027 budget deal with the Centre Party, the Socialist Left and the Red Party, in return for extending the area near the Barents Sea ice edge closed to future oil exploration; fields already open are unaffected. The Greens had refused to back the deal agreed on 25 November, leaving the government facing a possible confidence vote."
+  update_date: "2026-12-27"
   sources_extra:
+    - {label: "Al Jazeera: Norway's King Harald V dies, succeeded by son", url: "https://www.aljazeera.com/news/2026/8/28/norways-king-harald-v-dies-succeeded-by-son"}
     - {label: "Euronews: Norway expands Barents Sea drilling zone ban as part of budget compromise", url: "https://www.euronews.com/2026/12/07/norway-expands-barents-sea-drilling-zone-ban-as-part-of-budget-compromise"}
 
 POL:
@@ -960,10 +959,11 @@ SRB:
     Serbian Orthodox monasteries, the Cyrillic and Latin alphabets used side by side, and slava, the family patron saint's day, define Serbian tradition. Belgrade's nightlife is famous, as are its kafanas, taverns with live folk music. Novak Đoković is a national hero. Guča's trumpet festival draws hundreds of thousands.
   society: >-
     Serbia balances between the EU, which it hopes to join, and Russia and China, which back it on Kosovo and invest in its economy. The 2024 collapse of a railway station canopy in Novi Sad, which killed 16 people, set off the biggest protest movement in decades, led by students. Media freedom has declined under Vučić.
-  update: "On 21 December police detained former prime minister Miloš Vučević, a senior Progressive Party figure, and eight others in a corruption investigation into land expropriation while he was mayor of Novi Sad; former president Aleksandar Vučić confirmed the detention. A Novi Sad court ordered Vučević held for up to 30 days, and on 22 December Belgrade mayor Aleksandar Šapić was detained for up to 48 hours on suspicion of failing to declare all his assets. The Student List won the 25 October early election with 140 of 250 seats, ending 14 years of Progressive Party rule, and on 19 November parliament elected Student List MP Aleksandar Čupić as speaker, which makes him acting president. Three candidates are on the ballot for the 27 December presidential election, with a possible runoff on 10 January: the student movement's Radomir Saičić, the Socialists' Ivica Dačić and businessman Bogoljub Karić. On 12 December explosions at the Prva Iskra explosives plant in Barič near Belgrade killed 20 people by the interior minister's latest count; Serbia has not announced a cause. On 22 December the student movement chose former central bank governor Dejan Šoškić as its candidate for prime minister; a government must be formed by 15 February 2027."
-  update_date: "2026-12-23"
+  update: "Serbia voted for a president on 27 December: the student movement's Radomir Saičić, the Socialists' Ivica Dačić and businessman Bogoljub Karić, with a runoff on 10 January if nobody passes half. On 21 December police detained former prime minister Miloš Vučević, a senior Progressive Party figure, and eight others in a corruption investigation into land expropriation while he was mayor of Novi Sad; former president Aleksandar Vučić confirmed the detention. A Novi Sad court ordered Vučević held for up to 30 days, and on 22 December Belgrade mayor Aleksandar Šapić was detained for up to 48 hours on suspicion of failing to declare all his assets. The Student List won the 25 October early election with 140 of 250 seats, ending 14 years of Progressive Party rule, and on 19 November parliament elected Student List MP Aleksandar Čupić as speaker, which makes him acting president. On 12 December explosions at the Prva Iskra explosives plant in Barič near Belgrade killed 20 people by the interior minister's latest count; Serbia has not announced a cause. On 22 December the student movement chose former central bank governor Dejan Šoškić as its candidate for prime minister; a government must be formed by 15 February 2027."
+  update_date: "2026-12-27"
   holders: "Acting President Aleksandar Čupić, speaker of parliament, since 19 November 2026; a caretaker government serves until the Student List, which won 140 of 250 seats, forms one. Its candidate for prime minister is Dejan Šoškić."
   sources_extra:
+    - {label: "AFP (The Sun): Serbia votes for president", url: "https://thesun.my/news/world-news/serbia-votes-for-president-in-shadow-of-deadly-factory-blast-2/"}
     - {label: "Babel (citing Reuters): Former Serbian Prime Minister Vučević detained on suspicion of corruption (21 Dec 2026)", url: "https://babel.ua/en/news/132668-former-serbian-prime-minister-vucevic-detained-on-suspicion-of-corruption"}
     - {label: "B92: Media: Aleksandar Šapić arrested (22 Dec 2026)", url: "https://www.b92.net/english/society/295709/aleksandar-sapic-arrested/vest"}
     - {label: "Government of Serbia: Presidential election called for 27 December", url: "https://www.srbija.gov.rs/vest/en/291453/presidential-election-called-for-27-december.php"}
@@ -1136,9 +1136,10 @@ UKR:
     Ukrainian identity has strengthened sharply since 2014, and especially since 2022, with many people switching from Russian to Ukrainian. Embroidered vyshyvanka shirts, borscht, which is UNESCO-listed, and Cossack history are symbols of pride. Ukraine won Eurovision in 2016 and 2022. Kyiv's Saint Sophia Cathedral dates to the 11th century.
   society: >-
     Russia's full-scale invasion has killed tens of thousands of civilians and soldiers, displaced millions and occupied about a fifth of the country. Ukraine has become a world leader in drone warfare. The economy depends on Western aid. Corruption scandals, including one in the energy sector in 2025, remain sensitive.
-  update: "A 48-hour Christmas truce took effect on the night of 23 December, the first of three holiday ceasefires both sides say they will observe (24 to 26 December, 31 December to 2 January and 6 to 8 January), after a last Russian barrage that AP says killed 17. Both sides report violations: long-range strikes largely paused, but fire near the front did not. The two sides freed 1,002 prisoners each on 15 and 16 December, the largest exchange of the war, and provisionally agreed to swap about 700 more each. Zelensky told Reuters he would step aside if the war ends with security guarantees, and has said Ukraine is ready for a ceasefire on the current front line; Moscow still demands the rest of Donbas first. Russia keeps hitting the power grid, and in November Zelensky banned reporting on infrastructure damage."
-  update_date: "2026-12-25"
+  update: "The first of three holiday ceasefires ran out late on 25 December; long-range strikes largely paused, but fire near the front did not, and Russia struck Kyiv soon after. Officials counted at least 10 dead across Ukraine in the day to 27 December. The next pauses are due from 31 December and 6 January. The two sides freed 1,002 prisoners each on 15 and 16 December, the largest exchange of the war, and provisionally agreed to swap about 700 more each. Zelensky told Reuters he would step aside if the war ends with security guarantees, and has said Ukraine is ready for a ceasefire on the current front line; Moscow still demands the rest of Donbas first. Russia keeps hitting the power grid, and in November Zelensky banned reporting on infrastructure damage."
+  update_date: "2026-12-27"
   sources_extra:
+    - {label: "AP (KSAT): Russian attacks kill 10 in Ukraine", url: "https://www.ksat.com/news/world/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"}
     - {label: "Anadolu: Russia-Ukraine prisoner exchange enters 2nd day in Belarus", url: "https://mobile.aa.com.tr/en/russia-ukraine-war/russia-ukraine-prisoner-exchange-enters-2nd-day-in-belarus/4160954"}
     - {label: "Reuters: Zelenskiy says he is ready to step aside if Russia stops war", url: "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/"}
     - {label: "Kyiv Independent: Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway", url: "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"}

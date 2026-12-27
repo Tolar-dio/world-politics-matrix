@@ -14,15 +14,7 @@ DZA:
     Algerian identity was forged in the 1954 to 1962 war of independence against France, which still shapes politics, school curricula and relations with Paris. Arabic and Tamazight are both official, and Kabylie in the north-east is the heartland of Amazigh language and activism. Raï music came out of Oran's port bars, and football is close to a civic religion: the national team's matches double as political gatherings.
   society: >-
     Most Algerians live on the narrow Mediterranean strip; the Sahara covers more than four-fifths of the land. Oil and gas provide most export earnings and fund subsidised bread, fuel and housing. Youth unemployment is high, and many young people try to emigrate, often by boat to Spain. Women make up a majority of university graduates but a small share of the workforce.
-  baseline: >-
-    President Abdelmadjid Tebboune won a second term in September 2024 with an officially reported
-    84 percent on low turnout. In July 2026 Algerians elected a new parliament: the old ruling
-    party, the FLN, came first with 90 seats, but official turnout was just 21 percent, a measure of
-    how little most people expect from elected institutions since the Hirak protest movement was
-    suppressed. Gas sales to a Europe weaning itself off Russian supplies fund higher wages and
-    subsidies, while relations with France and Morocco remain frozen over Western Sahara and jailed
-    critics. In October 2026 parliament approved sending army units to Madama in northern Niger to
-    protect energy infrastructure, Algeria's first deployment abroad since 1973.
+  baseline: "President Abdelmadjid Tebboune won a second term in September 2024 with an officially reported 84 percent on low turnout. In July 2026 Algerians elected a new parliament: the old ruling party, the FLN, came first with 90 seats, but official turnout was just 21 percent, a measure of how little most people expect from elected institutions since the Hirak protest movement was suppressed. Gas sales to a Europe weaning itself off Russian supplies fund higher wages and subsidies, while relations with France and Morocco remain frozen over Western Sahara and jailed critics. In October 2026 parliament approved sending army units to Madama in northern Niger to protect energy infrastructure, Algeria's first deployment abroad since 1973. The army chief visited Niamey on 25 and 26 December to put a military agreement with Niger into effect."
   leaders: {state: "President Abdelmadjid Tebboune, re-elected in 2024", gov: "Prime Minister Sifi Ghrieb"}
   power: >-
     A presidential republic. The directly elected president appoints the prime minister and
@@ -30,6 +22,7 @@ DZA:
     scenes. Parliament has an elected lower house and a partly appointed upper house.
   story: election
   sources:
+    - {label: "RFI: Algeria's army chief visits Niger to strengthen military cooperation", url: "https://www.rfi.fr/fr/afrique/20261226-alg%C3%A9rie-le-chef-d-%C3%A9tat-major-en-visite-au-niger-pour-renforcer-la-coop%C3%A9ration-militaire-avec-niamey"}
     - {label: "Algérie Eco: legislative results", url: "https://algerie-eco.com/2026/07/06/legislatives-en-algerie-un-taux-de-participation-de-2124-le-fln-arrive-en-tete-avec-90-sieges/"}
     - {label: "International IDEA: Algeria, July 2026", url: "https://www.idea.int/democracytracker/report/algeria/july-2026"}
     - {label: "BBC: Algeria approves deployment to Niger", url: "https://www.bbc.com/news/articles/cm4g14n1e5wko"}
@@ -91,13 +84,7 @@ BWA:
     Botswana takes its name from the Tswana people, and Setswana is spoken by nearly everyone alongside English. The kgotla, a village assembly where elders and residents debate in public, is a living tradition that the state still uses for consultation. Cattle remain central to status and family wealth. The Okavango Delta and the Kalahari underpin a high-end safari industry that deliberately limits visitor numbers.
   society: >-
     At independence in 1966 Botswana was among the poorest countries on Earth; diamond revenue, managed through a joint venture with De Beers, built roads, schools and clinics. The country fought one of the world's worst HIV epidemics and now has high treatment coverage. Unemployment, especially among young people, is stubbornly high, and the slump in natural diamond prices has hit state finances hard.
-  baseline: >-
-    In October 2024 voters ended 58 years of Botswana Democratic Party rule, and Duma Boko of the
-    Umbrella for Democratic Change became president. He inherited a recession driven by collapsing
-    diamond sales as lab-grown stones undercut the market. In 2026 his government finalised a new
-    ten-year deal with De Beers giving Botswana a bigger share of the gems, and Debswana planned to
-    raise output by a fifth as demand showed signs of recovering, though the government ruled out
-    reckless spending to prop up the partnership.
+  baseline: "In October 2024 voters ended 58 years of Botswana Democratic Party rule, and Duma Boko of the Umbrella for Democratic Change became president. He inherited a recession driven by collapsing diamond sales as lab-grown stones undercut the market. In 2026 his government finalised a new ten-year deal with De Beers giving Botswana a bigger share of the gems, and Debswana planned to raise output by a fifth as demand showed signs of recovering, though the government ruled out reckless spending to prop up the partnership. The economy still shrank by 1.3 percent in the year to the third quarter of 2026 as diamond output fell."
   leaders: {state: "President Duma Boko (UDC), since November 2024", gov: "The president heads the government"}
   power: >-
     A parliamentary republic with an executive presidency: the National Assembly elects the
@@ -105,6 +92,7 @@ BWA:
     customary matters.
   story: shock
   sources:
+    - {label: "Semafor: Botswana's economy hit by diamond production slump", url: "https://www.semafor.com/article/12/23/2026/botswanas-economy-hit-by-diamond-production-slump"}
     - {label: "Mining.com: Debswana output plans", url: "https://www.mining.com/web/botswanas-debswana-plans-20-diamond-output-hike-in-2026/"}
     - {label: "Miningmx: no reckless De Beers spending", url: "https://miningmx.com/news/diamonds/2026-09-18-botswana-rules-out-reckless-de-beers-spending/"}
 
@@ -181,13 +169,7 @@ CPV:
     Cabo Verde's islands were uninhabited until the Portuguese settled them in the 15th century, and Kriolu, a Portuguese-based creole, grew out of the mix of settlers and enslaved West Africans. Morna, the melancholy song style made famous by Cesária Évora, the "barefoot diva", is on UNESCO's heritage list. Funaná and batuque are the faster, danced counterparts, once suppressed by the colonial authorities.
   society: >-
     More Cabo Verdeans live abroad, in the US, Portugal and elsewhere in Europe, than at home, and their remittances are vital. Tourism to Sal and Boa Vista beaches is the largest industry. Recurrent droughts and the lack of fresh water have shaped history, including deadly famines. The country scores well above the African average on press freedom and governance.
-  baseline: >-
-    Cabo Verde has alternated power peacefully between its two main parties since 1991. Ulisses Correia
-    e Silva of the centre-right MpD governed from 2016 until the 17 May 2026 legislative election, when
-    the PAICV won 37 of 72 seats and its leader, Francisco Carvalho, a former mayor of Praia, became
-    prime minister. On 15 November President José Maria Neves, from the PAICV, won a second five-year
-    term in the first round with 64 percent, against 31 percent for former justice minister Joana Rosa,
-    backed by the MpD, who conceded. More than two-thirds of registered voters stayed home, a record.
+  baseline: "Cabo Verde has alternated power peacefully between its two main parties since 1991. Ulisses Correia e Silva of the centre-right MpD governed from 2016 until the 17 May 2026 legislative election, when the PAICV won 37 of 72 seats and its leader, Francisco Carvalho, a former mayor of Praia, became prime minister. Prosecutors charged Carvalho in July 2026 with 26 alleged offences from his time as mayor, which he rejects. On 24 December they opened a separate inquiry into his conduct as prime minister, including remarks about judges and prosecutors, in which he has not been charged. He is presumed innocent. On 15 November President José Maria Neves, from the PAICV, won a second five-year term in the first round with 64 percent, against 31 percent for former justice minister Joana Rosa, backed by the MpD, who conceded. More than two-thirds of registered voters stayed home, a record."
   leaders: {state: "President José Maria Neves, since 2021, re-elected November 2026", gov: "Prime Minister Francisco Carvalho (PAICV), since 2026"}
   power: >-
     A semi-presidential republic. The prime minister, backed by a majority in the 72-seat National
@@ -195,6 +177,8 @@ CPV:
     veto. Power has alternated peacefully between the PAICV and MpD since 1991.
   story: election
   sources:
+    - {label: "Observador: Prosecutors open inquiry into the prime minister for suspected abuse of power", url: "https://observador.pt/2026/12/24/pgr-investiga-pm-cabo-verdiano-por-suspeita-de-abuso-de-poder-e-ofensa-a-pessoa-coletiva/"}
+    - {label: "Observador: Prosecutors charge Cape Verde's prime minister over alleged crimes as mayor", url: "https://observador.pt/2026/07/14/ministerio-publico-cabo-verdiano-acusa-primeiro-ministro-por-alegados-crimes-enquanto-autarca/"}
     - {label: "AP: Cape Verde's president is re-elected for a second five-year term", url: "https://apnews.com/article/cape-verde-election-802ba8d137d2cb30f96eca659a4167f6"}
     - {label: "France 24 (AFP): Cape Verde's President Jose Maria Neves re-elected", url: "https://www.france24.com/en/live-news/20261115-cape-verde-s-president-jose-maria-neves-re-elected-provisional-election-results"}
     - {label: "Wikipedia: 2026 parliamentary election", url: "https://en.wikipedia.org/wiki/2026_Cape_Verdean_parliamentary_election"}
@@ -238,16 +222,8 @@ CAF:
   tags: [Russian security partner, Armed groups, Diamonds and gold, UN peacekeeping]
   culture: >-
     Sango, a lingua franca that grew along the Ubangi River, is spoken by almost everyone and is official alongside French, giving the country an unusual common tongue. The Aka people of the south-western forests are known for complex polyphonic singing. Bangui's riverside nightlife and its music scene survived years of conflict, though much of the country remains hard to travel.
-  society: >-
-    Despite diamonds, gold, timber and uranium, the Central African Republic ranks near the bottom of the UN's human development index. Armed groups have controlled large areas since the 2013 civil war, which pitted the mostly Muslim Séléka against Christian anti-balaka militias. Russian Wagner fighters, now under Moscow's Africa Corps, protect the government and have been accused of abuses.
-  baseline: >-
-    Faustin-Archange Touadéra, president since 2016, pushed through a 2023 referendum that removed term
-    limits and won a third term in the December 2025 election, confirmed by the Constitutional Court in
-    January 2026, after leading opponents boycotted or were excluded. Russia's state-run Africa Corps
-    has replaced Wagner under a security deal finalised in Moscow in March 2026. On 12 November 2026 the
-    UN Security Council extended the MINUSCA peacekeeping mission for a year while cutting its troop
-    ceiling, and veteran opposition figure and former prime minister Nicolas Tiangaye died on 16
-    November.
+  society: "Despite diamonds, gold, timber and uranium, the Central African Republic ranks near the bottom of the UN's human development index. Armed groups have controlled large areas since the 2013 civil war, which pitted the mostly Muslim Séléka against Christian anti-balaka militias. Russian Wagner fighters protect the government and have been accused of abuses."
+  baseline: "Faustin-Archange Touadéra, president since 2016, pushed through a 2023 referendum that removed term limits and won a third term in the December 2025 election, confirmed by the Constitutional Court in January 2026, after leading opponents boycotted or were excluded. Russia's Wagner Group still operates there alongside an Africa Corps presence; Africa Corps has not replaced it, AFP reported in November 2026. On 12 November 2026 the UN Security Council extended the MINUSCA peacekeeping mission for a year while cutting its troop ceiling, and veteran opposition figure and former prime minister Nicolas Tiangaye died on 16 November."
   leaders: {state: "President Faustin-Archange Touadéra, since 2016", gov: "Prime Minister Félix Moloua"}
   power: >-
     A presidential republic. Since 2023 the president can serve unlimited seven-year terms and
@@ -255,6 +231,7 @@ CAF:
     peacekeepers.
   story: election
   sources:
+    - {label: "AFP: Russia's Wagner group muscles into daily life in the Central African Republic", url: "https://www.afp.com/en/cafrica-russias-wagner-group-muscles-daily-life"}
     - {label: "UN: Security Council extends mandate of stabilization mission in Central African Republic", url: "https://press.un.org/en/2026/sc16507.doc.htm"}
     - {label: "HRW: Rights defender in Central African Republic dies", url: "https://www.hrw.org/news/2026/11/18/rights-defender-in-central-african-republic-dies"}
     - {label: "Al Jazeera: Touadéra wins third term", url: "https://www.aljazeera.com/news/2026/1/5/central-african-republics-touadera-wins-third-presidential-term"}
@@ -295,19 +272,14 @@ COM:
     Comorian culture blends Bantu, Arab, Persian and Malagasy influences, and Shikomori, a Swahili relative, is spoken alongside French and Arabic. The grand mariage on Grande Comore is a lavish, years-in-the-making ceremony that confers social status and can cost a family its savings. Women commonly wear the colourful shiromani cloth and protect their skin with a yellow paste called msindzano.
   society: >-
     The islands produce much of the world's ylang-ylang, used in perfumes, plus vanilla and cloves. Many Comorians risk dangerous boat crossings to Mayotte, the fourth island of the archipelago, which stayed French and is claimed by the Comoros. Remittances from France are a big share of income.
-  baseline: >-
-    Azali Assoumani, who first took power in a 1999 coup, won a fourth term in January 2024 amid
-    opposition boycotts and deadly protests. In 2025 he gave his son, Nour El Fath Azali, wide
-    powers to coordinate government, widely read as preparation for succession; the move drew
-    opposition outrage, and Azali has since denied planning to hand over power. The rotating
-    presidency between the three islands, created to end separatist crises, was weakened by a 2018
-    referendum.
+  baseline: "Azali Assoumani, who first took power in a 1999 coup, won a fourth term in January 2024 amid opposition boycotts and deadly protests. In 2025 he gave his son, Nour El Fath Azali, wide powers to coordinate government, widely read as preparation for succession; the move drew opposition outrage, and Azali has since denied planning to hand over power. The rotating presidency between the three islands, created to end separatist crises, was weakened by a 2018 referendum. Strikes by teachers over unpaid salaries and by students over a fee rise have paralysed the public university since mid-December 2026."
   leaders: {state: "President Azali Assoumani, since 2016 (earlier 1999 to 2006)", gov: "The president heads the government"}
   power: >-
     A federal presidential republic of three islands. The directly elected president heads the
     government; the governors of each island have their own administrations.
   story: steady
   sources:
+    - {label: "RFI: Threat of a lost year still hangs over the University of the Comoros", url: "https://www.rfi.fr/fr/afrique/20261226-aux-comores-la-menace-d-une-ann%C3%A9e-blanche-plane-toujours-sur-l-universit%C3%A9-publique"}
     - {label: "Daily Monitor: Azali denies succession plan", url: "https://www.monitor.co.ug/uganda/news/comoros-president-assoumani-denies-he-intends-to-hand-power-to-son-4901522"}
 
 COD:
@@ -521,6 +493,7 @@ ETH:
   society: >-
     With some 135 million people, Ethiopia is Africa's second most populous country. State-led growth built roads, industrial parks and the Grand Ethiopian Renaissance Dam on the Blue Nile, inaugurated in 2025 over Egypt's objections. The 2020 to 2022 Tigray war killed hundreds of thousands. Inflation and a 2024 currency float have squeezed households.
   sources_extra:
+    - {label: "Reuters: Ethiopia calls Sudan border conflict alarming", url: "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26"}
     - {label: "Addis Standard: IRC puts Ethiopia third among countries most at risk in 2027", url: "https://addisstandard.com/renewed-conflict-tensions-with-eritrea-and-drought-put-ethiopia-third-among-countries-most-at-risk-of-worsening-humanitarian-crisis-in-2027-irc-warns"}
     - {label: "CNBC Africa (Reuters): Ethiopia's Prime Minister Abiy to become president following constitutional changes", url: "https://www.cnbcafrica.com/2026/ethiopias-prime-minister-abiy-to-become-president-following-constitutional-changes"}
     - {label: "Addis Standard: Constitutional amendment makes Abiy President", url: "https://addisstandard.com/constitutional-amendment-makes-abiy-president-merging-head-of-state-and-government-offices-under-six-year-term/"}
@@ -534,8 +507,8 @@ ETH:
     - {label: "Critical Threats: Ethiopia war security review, 6 October 2026", url: "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/october-6-2026"}
     - {label: "OCHA via ReliefWeb: Kenya, displaced people in Moyale, Flash Update No. 2", url: "https://reliefweb.int/report/kenya/kenya-humanitarian-situation-displaced-people-moyale-marsabit-county-flash-update-no-2-5-november"}
     - {label: "Addis Standard: More than 65 killed in armed attack in Benishangul-Gumuz's Assosa Zone, residents say", url: "https://addisstandard.com/more-than-65-killed-in-armed-attack-in-benishangul-gumuzs-assosa-zone-residents-say/"}
-  update: "Abiy Ahmed is about to become more powerful and less secure. Parliament approved constitutional changes on 3 December that merge the offices of president and prime minister, and Reuters reports he will be sworn in as president on 9 April 2027. Meanwhile three wars go on at once: raids by the TPLF in Tigray, the Fano revolt in Amhara, and a growing offensive against Oromo rebels north and west of the capital. The TPLF and Fano are now allies. Eritrean and Ethiopian troops face each other along the border, and Sudan accuses Ethiopia of letting drones be launched from its soil, which Ethiopia has denied. The International Rescue Committee ranks the country third most at risk of a worsening crisis in 2027."
-  update_date: "2026-12-24"
+  update: "Abiy Ahmed is about to become more powerful and less secure. Parliament approved constitutional changes on 3 December that merge the offices of president and prime minister, and Reuters reports he will be sworn in as president on 9 April 2027. Meanwhile three wars go on at once: raids by the TPLF in Tigray, the Fano revolt in Amhara, and a growing offensive against Oromo rebels north and west of the capital. The TPLF and Fano are now allies. Eritrean and Ethiopian troops face each other along the border, and Sudan says an RSF attack launched from Ethiopia on 25 December amounts to a declaration of war, which Ethiopia denies while urging a ceasefire. The International Rescue Committee ranks the country third most at risk of a worsening crisis in 2027."
+  update_date: "2026-12-27"
 
 GAB:
   pop: 2.6
@@ -747,9 +720,10 @@ LBY:
     Libya's coast holds some of the best-preserved Roman cities anywhere, at Leptis Magna and Sabratha, though war has kept tourists away. Tribal and family ties are central to identity and politics. Amazigh, Tebu and Tuareg minorities have revived their languages and culture since 2011 after decades of suppression under Gaddafi.
   society: >-
     Africa's largest proven oil reserves fund public salaries and subsidies for most Libyans, but militias, rival central bank claims and blockades disrupt income. Libya is a main departure point for migrants crossing to Italy, many held in abusive detention centres. Floods in Derna in 2023 killed thousands after dams burst.
-  update: "On 24 December Field Marshal Khalifa Haftar formally handed command of the eastern-based Libyan National Army to his son Saddam, whom parliament had named commander-in-chief on 21 December; a swearing-in is expected on 28 December. The Tripoli-based High Council of State rejects the move, while US envoy Massad Boulos welcomed it. The Guardian reports that a Tripoli government inquiry alleges plots by people under Saddam Haftar, putting a US unification deal at risk. Tripoli's international airport reopened after 12 years. The two sides still run separate governments and have discussed a joint committee to prepare elections."
-  update_date: "2026-12-25"
+  update: "On 24 December Field Marshal Khalifa Haftar formally handed command of the eastern-based Libyan National Army to his son Saddam, whom parliament had named commander-in-chief on 21 December; a swearing-in is expected on 28 December. Tripoli's prime minister, Abdul Hamid Dbeibah, on 26 December rejected sharing power without elections. The Tripoli-based High Council of State rejects the move, while US envoy Massad Boulos welcomed it. The Guardian reports that a Tripoli government inquiry alleges plots by people under Saddam Haftar, putting a US unification deal at risk. Tripoli's international airport reopened after 12 years. The two sides still run separate governments and have discussed a joint committee to prepare elections."
+  update_date: "2026-12-27"
   sources_extra:
+    - {label: "Arab News (AFP): Dbeibah rejects power-sharing without elections", url: "https://www.arabnews.com/middle-east/libyas-dbeibah-says-rejects-power-sharing-without-elections-3017882"}
     - {label: "Arab News (AFP): Saddam Haftar replaces father as commander-in-chief of eastern Libya's army (21 Dec 2026)", url: "https://www.arabnews.com/middle-east/saddam-haftar-replaces-father-as-commander-in-chief-of-eastern-libyas-army-3017274"}
     - {label: "Al Jazeera: Who is Saddam Haftar, eastern Libya's new military commander? (21 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya"}
     - {label: "DNE Africa: Libya speaker meets Russia's Duma chief in Moscow", url: "https://africa.dailynewsegypt.com/libya-speaker-moscow-volodin"}
@@ -915,22 +889,13 @@ MOZ:
   pop: 35.6
   religion: Christian about 60%, Muslim about 19%
   system: presidential
-  snapshot: >-
-    Frelimo, in power since independence in 1975, kept the presidency after a disputed 2024 election and months of deadly protests, while an insurgency simmers in the gas-rich north.
+  snapshot: "Frelimo, in power since independence in 1975, kept the presidency after a disputed 2024 election and months of deadly protests, while an insurgency is spreading in the gas-rich north."
   tags: [Frelimo rule since 1975, Cabo Delgado insurgency, LNG projects, Lusophone]
   culture: >-
     Mozambique's long coastline was part of the Swahili world before Portugal colonised it, and Island of Mozambique, the old colonial capital, is UNESCO-listed. Marrabenta music came out of Maputo's suburbs, and the timbila xylophone orchestras of the Chopi people are on UNESCO's heritage list. Mia Couto is among Africa's most celebrated novelists.
   society: >-
     A civil war from 1977 to 1992 killed around a million people. Huge offshore gas finds in Cabo Delgado drew TotalEnergies and ExxonMobil, but an Islamic State-linked insurgency since 2017 has displaced over a million people. A "hidden debts" scandal in 2016 tipped the country into crisis. Most people are poor farmers.
-  baseline: >-
-    Daniel Chapo of Frelimo was declared winner of the October 2024 election; challenger Venâncio
-    Mondlane called it fraud and led months of protests in which hundreds were killed, the worst
-    unrest since the civil war. Chapo took office in January 2025 and later signed a political
-    accord with opposition parties. In January 2026 TotalEnergies restarted its $20 billion LNG
-    project in Cabo Delgado, frozen since insurgents overran the nearby town of Palma in 2021, a bet
-    that Rwandan-backed security operations have contained the Islamic State-linked insurgency.
-    Mondlane went on trial at the Supreme Court on 17 November 2026 on five charges, including
-    incitement to terrorism, over the post-election protests; the court refused live broadcast.
+  baseline: "Daniel Chapo of Frelimo was declared winner of the October 2024 election; challenger Venâncio Mondlane called it fraud and led months of protests in which hundreds were killed, the worst unrest since the civil war. Chapo took office in January 2025 and later signed a political accord with opposition parties. In January 2026 TotalEnergies restarted its $20 billion LNG project in Cabo Delgado, frozen since insurgents overran the nearby town of Palma in 2021, a bet that Rwandan-backed security operations have contained the Islamic State-linked insurgency. Mondlane went on trial at the Supreme Court on 17 November 2026 on five charges, including incitement to terrorism, over the post-election protests; the court refused live broadcast. Violence has since risen in the north: the UN migration agency counted about 68,000 people displaced between 24 November and 11 December. For a 20 December attack in Niassa the Archbishop of Nampula reports 32 dead, the local parish priest three, and police at first none."
   leaders: {state: "President Daniel Chapo, since January 2025", gov: "Prime Minister Maria Benvinda Levi"}
   power: >-
     A presidential republic. The president is directly elected for five years, at most two terms,
@@ -938,6 +903,9 @@ MOZ:
     independence.
   story: steady
   sources:
+    - {label: "ACN: At least three Christians murdered days before Christmas", url: "https://acninternational.org/at-least-three-christians-murdered-and-dozens-kidnapped-in-mozambique-days-before-christmas/"}
+    - {label: "Vatican News: Bishops on the attack on a Christian community in Mozambique", url: "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.html"}
+    - {label: "NRC: Northern Mozambique, a humanitarian crisis growing faster than the response", url: "https://www.nrc.no/news/2026/northern-mozambique-a-humanitarian-crisis-growing-faster-than-the-response"}
     - {label: "RTP: Tribunal rejeita recurso de Mondlane para transmissão de julgamento", url: "https://www.rtp.pt/noticias/mundo/tribunal-mocambicano-rejeita-recurso-de-venancio-mondlane-para-transmissao-de-julgamento_n1771613"}
     - {label: "Rio Times: Mondlane trial starts Tuesday at Supreme Court in Maputo", url: "https://www.riotimesonline.com/mozambique-mondlane-trial-starts-tuesday-supreme-court-maputo/"}
     - {label: "Club of Mozambique: Mondlane trial in 45-seat courtroom", url: "https://clubofmozambique.com/news/mozambique-mondlane-trial-in-45-seat-courtroom-countrys-first-with-audio-and-video-recording-of-hearings/"}
@@ -1227,6 +1195,7 @@ SDN:
   society: >-
     More than 12 million people have been displaced by the war that began in April 2023, and famine has been confirmed in several areas. The RSF has been accused of genocide against the Masalit and other non-Arab groups in Darfur. Gold, much of it smuggled to the UAE, finances both sides. Khartoum was heavily destroyed before the army retook it.
   sources_extra:
+    - {label: "Reuters: Ethiopia calls Sudan border conflict alarming", url: "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26"}
     - {label: "Africanews (AFP): UAE withdraws from Sudan Quad peace talks as ceasefire efforts stall (2 Dec 2026)", url: "https://www.africanews.com/2026/12/02/uae-withdraws-from-sudan-quad-peace-talks-as-ceasefire-efforts-stall"}
     - {label: "CNBC Africa (Reuters): UAE withdraws from Quad grouping set up to end war in Sudan (2 Dec 2026)", url: "https://www.cnbcafrica.com/2026/uae-withdraws-from-quad-grouping-set-up-to-end-war-in-sudan"}
     - {label: "Radio Dabanga: Sudan's warring parties both claim control of Blue Nile territories (30 Nov 2026)", url: "https://allafrica.com/stories/202612010100.html"}
@@ -1236,8 +1205,8 @@ SDN:
     - {label: "Wikipedia: Sudanese civil war (2023 to present)", url: "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"}
     - {label: "Sudan Tribune: Sudan voices concern over RSF buildup on Ethiopian border", url: "https://sudantribune.com/article/322370"}
     - {label: "Anadolu: Türkiye, 7 other countries warn against military escalation in Sudan", url: "https://www.aa.com.tr/en/turkiye/turkiye-7-other-countries-warn-against-military-escalation-in-sudan/4159695"}
-  update: "Drones now decide much of Sudan's war, and they are pulling Ethiopia in. The army accuses the paramilitary RSF of launching them from Ethiopian soil at Gedaref, most recently on 22 and 23 December; Ethiopia has denied earlier accusations, and G7 countries have warned of a build-up on the border. The army strikes back the same way: on 14 December its drones killed at least 160 people at an RSF training camp near Nyala, officials on both sides told AP. Civilians die in between, among them at least nine people on a football pitch at a camp for the displaced in Nyala on 19 December. The army has pushed west into Kordofan since July, while the RSF presses in Blue Nile. No truce is in place, and the US-led mediation lost a member when the UAE quit on 2 December. Civilian groups meeting in Kigali called for an immediate humanitarian truce on 17 December."
-  update_date: "2026-12-24"
+  update: "Sudan's war is pulling Ethiopia in. The army says RSF fighters attacked Gedaref from Ethiopian soil on 25 December, and Khartoum calls it a declaration of war; Ethiopia denies the attacks came from its territory and has urged a ceasefire, and the United States voiced deep concern. Drones now decide much of the fighting: on 14 December army strikes killed at least 160 people at an RSF training camp near Nyala, officials on both sides told AP, and a strike on a football pitch at a camp for the displaced there on 19 December killed at least 43, according to Médecins Sans Frontières. The army has pushed west into Kordofan since July, while the RSF presses in Blue Nile. No truce is in place, and the US-led mediation lost a member when the UAE quit on 2 December. Civilian groups meeting in Kigali called for an immediate humanitarian truce on 17 December."
+  update_date: "2026-12-27"
 
 TZA:
   pop: 70.5

@@ -550,7 +550,7 @@ conflicts:
       - {label: "Wikipedia: 2026 in the Philippines", url: "https://en.wikipedia.org/wiki/2026_in_the_Philippines"}
 
   - id: taiwan-strait
-    updated: "2026-12-24"
+    updated: "2026-12-27"
     name: "Taiwan Strait military pressure"
     type: border-clash
     intensity: low
@@ -571,8 +571,8 @@ conflicts:
     summary: "No shots have been fired, but China keeps rehearsing a blockade of Taiwan. Its December 2025 'Justice Mission-2025' drill put live-fire zones inside Taiwan's territorial waters for the first time since 2022 and fired 27 rockets toward the island's approaches, and in June 2026 Chinese ships ran the first 'law enforcement patrols' off Taiwan's east coast, which analysts read as a quarantine rehearsal."
     background: "Since August 2022 the PLA has staged a series of large exercises around Taiwan (Joint Sword in 2023 and 2024, Strait Thunder-2025A in April 2025), each one practising blockade of ports such as Keelung and Kaohsiung, joint fire strikes and control of sea and air space, while daily air and naval patrols have eroded the median line. Beijing also uses its coast guard to assert 'law enforcement' around Kinmen and Matsu.\n\nThis matters because each drill brings PLA forces closer to Taiwan with shorter warning, blurring the line between exercise and the opening moves of a real blockade, while disrupting civilian air and sea traffic and testing US and Japanese responses."
     year: "In about 9 to 12 December 2025 China staged a drill with more than 90 ships that appeared aimed at the whole First Island Chain. After the US approved arms sales worth over $11 billion, the Eastern Theater Command launched Justice Mission-2025 on 29-30 December: ground, naval, air and rocket forces simulated blockading Keelung and Kaohsiung, an amphibious assault group of four ships operated east of Taiwan, rocket launchers on Pingtan fired 27 rockets into waters north and southwest of Taiwan, and 857 international flights were affected. Fishing-vessel formations of 2,000+ (25 December) and 1,400+ (8-13 January 2026) boats stretched 466 km in the East China Sea. From 27 February to 13 March 2026 Chinese warplanes almost disappeared from Taiwan's vicinity, a lull some analysts linked to a planned May 2026 Trump-Xi summit; patrols resumed on 14 March. China closed parts of the Yellow and East China seas for 40 days (27 March to 6 May). KMT chair Cheng Li-wun met Xi Jinping in April. From 6 to 10 June PLA Navy and coast guard ships conducted the first 'law enforcement patrols' east of Taiwan, with four large vessels coming within 32 nautical miles of the east coast and hailing civilian ships."
-    situation: |
-      China is pressing with coast guards as much as with jets. On 23 December it began its second 'special law enforcement operation' in waters east of Taiwan since June, a patrol combined with rescue drills. Beijing called it an answer to maritime boundary talks between Japan and the Philippines. Taiwan sent five coast guard vessels to shadow the ships, which stayed outside its restricted waters, and said China has no rights there.
+    situation: |-
+      China is pressing with coast guards as much as with jets. From 23 to 26 December it ran its second 'special law enforcement operation' in waters east of Taiwan since June, and said it inspected 205 passing vessels, a claim nobody has independently verified. Beijing called the operation an answer to maritime boundary talks between Japan and the Philippines. Taiwan sent coast guard vessels to shadow the ships and said China has no rights there.
 
       Air activity goes on daily: Taiwan counted 23 Chinese aircraft over one day to 24 December, 19 of them crossing the median line. There is no fighting. Taiwan is moving 52 patrol boats to regional commands so they can respond faster.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -610,8 +610,10 @@ conflicts:
       - {date: "2026-03-27", event: "40-day airspace closures in Yellow and East China seas begin (to 6 May)."}
       - {date: "2026-06-06", event: "First PLA Navy and coast guard 'law enforcement patrols' east of Taiwan (to 10 Jun)."}
       - {date: "2026-12-23", event: "China begins its second maritime 'law enforcement operation' east of Taiwan."}
+      - {date: "2026-12-26", event: "China says its operation east of Taiwan has ended after inspecting 205 vessels (Xinhua)."}
     outlook: "Watch whether coast guard patrols east of Taiwan turn into inspections of merchant ships, which would mark a shift from rehearsal to quarantine, and for the next named PLA exercise."
     sources:
+      - {label: "China Daily Asia (Xinhua): China concludes operation east of Taiwan", url: "https://www.chinadailyasia.com/hk/article/644836"}
       - {label: "Taipei Times: China has no rights over waters east of Taiwan, coast guard says", url: "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870062"}
       - {label: "Bloomberg: China stages maritime drills east of Taiwan to show jurisdiction", url: "https://www.bloomberg.com/news/articles/2026-12-24/china-stages-maritime-drills-east-of-taiwan-to-show-jurisdiction"}
       - {label: "SCMP: Taiwan overhauls coastal defence to counter PLA grey-zone strategy", url: "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy"}

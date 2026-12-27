@@ -275,3 +275,11 @@ BHS:
 BRB:
   leader:
     - {date: "2026-12-25", who: "Mia Mottley, Prime Minister, in her Christmas message", text: "“So much of what we are proud of in this country begins with people taking responsibility for each other.”", source: "Barbados Today", url: "https://barbadostoday.bb/2026/12/25/christmas-day-message-from-prime-minister-mia-mottley/"}
+
+IRQ:
+  leader:
+    - {date: "2026-12-24", who: "Ali al-Zaidi, prime minister", text: "Pledged to end uncontrolled weapons within six months, separate the armed factions from the Popular Mobilisation Forces and deploy security forces across the country.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country"}
+
+FIN:
+  leader:
+    - {date: "2026-12-25", who: "Alexander Stubb, president", text: "Said the object shot down over central Finland was very likely a Russian cruise missile, and that he saw no sign of a deliberate attack.", source: "Euronews", url: "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"}

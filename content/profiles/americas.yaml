@@ -262,9 +262,10 @@ CUB:
     Cuban music, from son and rumba to the Buena Vista Social Club and reggaeton, has shaped Latin sound worldwide. Santería blends Yoruba gods with Catholic saints. Baseball, classic American cars, cigars, and the faded colonial grandeur of Old Havana are global symbols of the island. Its ballet and medical schools are internationally respected.
   society: >-
     The 1959 revolution built free healthcare and education, but the economy has collapsed since the pandemic, with food, medicine and fuel shortages. More than a tenth of the population has emigrated since 2021. Cuba depended on Venezuelan oil, so the US move against Caracas hit it hard. Small private businesses have been allowed since 2021.
-  update: "Washington is openly weighing force against Cuba. Trump said in November that he wants to 'get Cuba done' before he leaves office. The New York Times reported on 11 December that the US had offered several Cuban leaders, including President Miguel D\u00edaz-Canel and Ra\u00fal Castro, exile in Turkey, and on 22 December that planning for possible strikes had quickened, though Trump has made no decision. Hundreds of US Marines are being sent to Guant\u00e1namo. On 24 December Trump said Secretary of State Marco Rubio is talking to Cuba and did not rule out regime change, and Trinidad and Tobago downgraded ties with Havana. The US has added sanctions, and Florida has charged Ra\u00fal Castro, 95, over the 1996 shootdown of exile planes. D\u00edaz-Canel warned on 19 December that an attack would mean 'hell on earth for any invader' while saying he was willing to talk, and China told the US to stop threatening the island."
-  update_date: "2026-12-25"
+  update: "Washington is openly weighing force against Cuba. Trump said in November that he wants to 'get Cuba done' before he leaves office. The New York Times reported on 11 December that the US had offered several Cuban leaders, including President Miguel Díaz-Canel and Raúl Castro, exile in Turkey, and on 22 December that planning for possible strikes had quickened, though Trump has made no decision. Hundreds of US Marines are being sent to Guantánamo, and on 26 December at least 22 US tanker aircraft moved to Florida, AFP flight tracking showed, as Díaz-Canel said there would be no surrender. On 24 December Trump said Secretary of State Marco Rubio is talking to Cuba and did not rule out regime change, and Trinidad and Tobago downgraded ties with Havana. The US has added sanctions, and Florida has charged Raúl Castro, 95, over the 1996 shootdown of exile planes. Díaz-Canel warned on 19 December that an attack would mean 'hell on earth for any invader' while saying he was willing to talk, and China told the US to stop threatening the island."
+  update_date: "2026-12-27"
   sources_extra:
+    - {label: "The Defense Post: US moves 22 tanker planes to Florida", url: "https://thedefensepost.com/2026/12/26/us-moves-22-tanker-planes-to-florida-amid-cuba-tensions-report/"}
     - {label: "US News (AP): Florida brings more charges against former Cuba president Raul Castro", url: "http://www.usnews.com/news/us/articles/2026-10-19/florida-brings-more-charges-against-former-cuba-president-raul-castro"}
     - {label: "Reuters: US issues new Cuba sanctions, takes aim at sectors of Cuban economy", url: "https://www.reuters.com/world/americas/us-issues-new-cuba-sanctions-takes-aim-sectors-cuban-economy-2026-11-05"}
     - {label: "Yahoo (dpa): Cuba preparing for possible US military attack, president says", url: "https://www.yahoo.com/news/world/articles/cuba-preparing-possible-us-military-040338599.html"}
@@ -558,8 +559,10 @@ NIC:
     Nicaragua calls itself the land of poets, and Rubén Darío, father of Spanish-language modernism, is a national hero. Its Caribbean coast is home to Miskito, Creole and Garifuna communities with their own languages and autonomy. The Masaya volcano, Granada's colonial streets and surf beaches draw visitors.
   society: >-
     Since 2018 protests in which some 300 people died, the government has closed thousands of NGOs, seized universities, expelled priests and stripped hundreds of critics of citizenship. Hundreds of thousands have emigrated. The economy relies on remittances, gold, coffee and trade with the US under a free trade agreement.
-  update: "Colombia broke off relations with Nicaragua and Cuba on 14 December and gave their diplomats 24 hours to leave, adding to the isolation of the government run by Daniel Ortega and his wife, Rosario Murillo."
-  update_date: "2026-12-24"
+  update: "Colombia broke off relations with Nicaragua and Cuba on 14 December and gave their diplomats 24 hours to leave, adding to the isolation of the government run by Daniel Ortega and his wife, Rosario Murillo. Daniel Ortega had not been seen in public since 9 November as of 26 December, La Prensa reported."
+  update_date: "2026-12-27"
+  sources_extra:
+    - {label: "La Prensa: Dora María Téllez says Ortega is unfit to govern", url: "https://www.laprensani.com/2026/12/26/english/3827220-dora-maria-tellez-says-ortega-is-unfit-to-govern-murillo-is-assuming-full-power"}
 
 PAN:
   pop: 4.6

@@ -11,6 +11,23 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-27"
+    where: {type: country, id: PNG}
+    what: "Bougainville's 1 September 2027 date was given as its independence target"
+    was: "Bougainville's parliament still targets 1 September 2027 for independence"
+    now: "1 September 2027 is the target for self-government; the target for independence is 1 September 2030."
+    why: "The two stages of Bougainville's roadmap were run together."
+    sources:
+      - {label: "Islands Business: Bougainville presses for self-government by 2027, independence by 2030", url: "https://islandsbusiness.com/news-break/bougainville-presses-for-self-government-by-2027-independence-by-2030/"}
+      - {label: "PINA: Bougainville leaders reaffirm 2030 independence roadmap", url: "https://pina.com.fj/2026/12/21/bougainville-leaders-reaffirm-2030-independence-roadmap-after-png-parliament-rejection/"}
+  - date: "2026-12-27"
+    where: {type: country, id: CAF}
+    what: "The Central African Republic profile said Russia's Africa Corps had replaced Wagner"
+    was: "Russia's state-run Africa Corps has replaced Wagner under a security deal finalised in Moscow in March 2026."
+    now: "Wagner still operates there alongside an Africa Corps presence."
+    why: "A reported deal was treated as carried out."
+    sources:
+      - {label: "AFP: In Central African Republic, Russia's Wagner group muscles into daily life", url: "https://www.afp.com/en/cafrica-russias-wagner-group-muscles-daily-life"}
   - date: "2026-12-26"
     where: {type: conflict, id: brazil-rio-faction-war}
     what: "The Rio conflict page treated a US terrorist designation of two Brazilian factions as still undecided"

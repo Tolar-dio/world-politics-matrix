@@ -2,16 +2,146 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2026-12-26 Russia strikes Kyiv"
-  - "2026-12-26 A US warship"
-  - "2026-12-25 Sudan says an RSF"
+  - "2026-12-26 Israel kills Hezbollah"
+  - "2026-12-26 Kataib Hezbollah threatens"
+  - "2026-12-26 Houthi missile debris"
+  - "2026-12-27 Russian attacks kill"
   - "2026-12-26 Hasina's return"
-  - "2026-12-26 Congo's Ebola"
-  - "2026-12-25 Iraqi militia Kataib"
-  - "2026-12-24 Chad says"
-  - "2026-12-23 Mozambique pardons"
+  - "2026-12-27 Serbia votes"
+  - "2026-12-26 Ethiopia denies"
+  - "2026-12-26 Mexico takes"
 
 news:
+- date: "2026-12-26"
+  countries: [LBN, ISR]
+  category: military
+  conflict: israel-hezbollah-lebanon
+  headline: "Israel kills Hezbollah's military chief in a strike near Beirut"
+  summary: "A strike at Dohat al-Hoss, just outside Beirut, killed Mohammad Ali Sharaf, whom Israel calls Bilal Abu Issa, and Hezbollah confirmed his death. Lebanon's health ministry counted three dead. Israel struck the Bekaa the next day, and President Joseph Aoun called it a dangerous escalation that violates Lebanon's sovereignty."
+  sources:
+  - {label: "Al-Monitor (AFP): Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander", url: "https://www.al-monitor.com/originals/2026/12/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander"}
+  - {label: "Asharq Al-Awsat: Lebanon says 3 dead in strike that killed Hezbollah commander", url: "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa"}
+- date: "2026-12-26"
+  countries: [IRQ, USA, IRN]
+  category: military
+  conflict: iraq-militias-us-isis
+  headline: "Kataib Hezbollah threatens the US embassy as Baghdad arrests its members"
+  summary: "The militia told residents to keep 250 metres from the embassy after arrests under Prime Minister Ali al-Zaidi's disarmament drive, and Iraq put its forces on highest alert. Early on 27 December the group told its fighters to hold off until further orders while mediators worked. No attack on the embassy had been reported."
+  sources:
+  - {label: "The National: Kataib Hezbollah orders fighters to stand down as mediation under way", url: "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/"}
+  - {label: "Al Jazeera: Iraq deploys forces as Kataib Hezbollah issues US embassy alert", url: "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know"}
+- date: "2026-12-26"
+  countries: [SAU, YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthi missile debris kills two women in Riyadh"
+  summary: "Saudi authorities said debris from an intercepted missile killed an Egyptian woman and a Syrian woman and injured 24 people. The war the kingdom is fighting in Yemen is now taking lives in its capital."
+  sources:
+  - {label: "Al Jazeera: Missile debris kills two women in Riyadh as Yemen fighting intensifies", url: "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"}
+  - {label: "AP: Saudi Arabia says debris from a Houthi missile killed two in Riyadh", url: "http://apnews.com/article/saudi-riyadh-attack-houthis-yemen-missile-dc0c56ad2f4e5d4f32a0f20ad4e88818"}
+- date: "2026-12-26"
+  countries: [YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Drone strike on a school shelter in Taiz kills seven"
+  summary: "Yemen's government said a Houthi drone hit a school sheltering displaced people, killing seven and wounding 60. Two medics confirmed the seven deaths to Reuters; who fired the drone has not been independently verified."
+  sources:
+  - {label: "Cyprus Mail (Reuters): Seven killed, 60 wounded in drone strike on school in Taiz", url: "https://cyprus-mail.com/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says"}
+  confidence: reported
+- date: "2026-12-27"
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian attacks kill at least 10 across Ukraine"
+  summary: "Officials reported four dead in Donetsk region, four in Kharkiv region and one each in Zaporizhzhia and Ivano-Frankivsk. President Zelensky said Russia had launched more than 1,750 attack drones and nearly 1,000 glide bombs in a week that included the Christmas truce."
+  sources:
+  - {label: "AP (KSAT): Russian attacks kill 10 in Ukraine as European nations report drone crashes", url: "https://www.ksat.com/news/world/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"}
+  - {label: "Kyiv Independent: Russian attacks kill 10, injure 36 across Ukraine", url: "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"}
+- date: "2026-12-26"
+  countries: [POL, MDA, FIN, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Drones from the war crash in Poland and Moldova"
+  summary: "A drone came down in southeastern Poland after about two and a half minutes in its airspace; the defence minister said it was probably Russian and pushed off course by Ukrainian defences. Moldova reported three drones over its territory, one of which crashed, and Finland said a Russian military aircraft may have crossed its border."
+  sources:
+  - {label: "AP (ClickOnDetroit): Drone that crashed in Poland was likely Russian, minister says", url: "https://www.clickondetroit.com/news/world/2026/12/27/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says/"}
+  - {label: "AP (KSAT): European nations report drone crashes and incursions", url: "https://www.ksat.com/news/world/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"}
+- date: "2026-12-27"
+  countries: [SRB]
+  category: political
+  headline: "Serbia votes for a president with the student movement's candidate seen ahead"
+  summary: "Radomir Saičić, backed by the student movement that won October's election, faces Socialist leader Ivica Dačić and businessman Bogoljub Karić. Turnout was about 5 percent in the first hours. Polls close at 20:00 local time, and a runoff follows if nobody passes half the vote."
+  sources:
+  - {label: "AFP (The Sun): Serbia votes for president in shadow of deadly factory blast", url: "https://thesun.my/news/world-news/serbia-votes-for-president-in-shadow-of-deadly-factory-blast-2/"}
+  - {label: "Report.az: Serbia records low turnout in presidential election", url: "https://report.az/en/other-countries/serbia-records-low-turnout-in-presidential-election"}
+- date: "2026-12-26"
+  countries: [SDN, ETH, USA]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "Ethiopia denies Sudan's charge and calls for a ceasefire on the border"
+  summary: "Ethiopia called the escalation alarming, denied that attacks on Sudan came from its territory and urged a ceasefire. The United States voiced deep concern over the RSF's attacks and called for an end to hostilities, without naming Ethiopia. A wider war between two large neighbours is the risk."
+  sources:
+  - {label: "Reuters: Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory", url: "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26"}
+  - {label: "Sudan Tribune: US statement on the RSF's cross-border attacks", url: "https://sudantribune.com/article/322773"}
+- date: "2026-12-26"
+  countries: [CMR]
+  category: humanitarian
+  headline: "Stadium crush before a Yaoundé concert kills at least nine"
+  summary: "At least nine people, most of them young women, died as crowds tried to get into a concert by a French rapper, according to state broadcaster CRTV and a forensic doctor. The interior minister gave no toll."
+  sources:
+  - {label: "France 24: At least nine killed in stadium crush before Cameroon concert", url: "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"}
+  - {label: "Reuters: Crush at rapper's concert in Cameroon results in casualties, minister says", url: "https://www.reuters.com/world/africa/crush-rappers-concert-cameroon-results-some-casualties-minister-says-2026-12-27/"}
+- date: "2026-12-26"
+  countries: [NGA]
+  category: humanitarian
+  headline: "A food handout crush in Bauchi kills at least 20"
+  summary: "A crowd surged at a Christmas food distribution at Bauchi's Government House, the governor said, killing at least 20 people; the local head of the Christian Association of Nigeria later counted 21. It was the second deadly holiday handout in two days, after Calabar."
+  sources:
+  - {label: "Economic Times: Nigeria stampede kills at least 20 as crowd surges for Christmas food", url: "https://economictimes.com/news/international/world-news/nigeria-stampede-at-least-20-women-killed-as-crowd-surges-for-christmas-food-in-bauchi/articleshow/137064965.cms"}
+  - {label: "Punch: Bauchi Christmas stampede kills 21", url: "https://punchng.com/bauchi-christmas-stampede-kills-21-over-60-hospitalised-can"}
+- date: "2026-12-25"
+  countries: [SSD]
+  category: military
+  headline: "A South Sudan army helicopter explodes, killing all 15 aboard"
+  summary: "The army spokesperson said the helicopter exploded in the air. The loss comes as campaigning is due to open for the general election on 11 February."
+  sources:
+  - {label: "Radio Tamazuj: 15 killed as SSPDF helicopter explodes mid-air", url: "https://www.radiotamazuj.org/en/news/article/15-killed-as-sspdf-helicopter-explodes-mid-air"}
+  confidence: confirmed
+- date: "2026-12-26"
+  countries: [LBY]
+  category: political
+  conflict: libya-militia-conflict
+  headline: "Libya's Tripoli prime minister rejects sharing power without elections"
+  summary: "Abdul Hamid Dbeibah said he would step down only if a direct path to elections were guaranteed. His stand complicates a US effort to unite the country's rival governments."
+  sources:
+  - {label: "Arab News (AFP): Libya's Dbeibah says he rejects power-sharing without elections", url: "https://www.arabnews.com/middle-east/libyas-dbeibah-says-rejects-power-sharing-without-elections-3017882"}
+- date: "2026-12-26"
+  countries: [CHN, TWN]
+  category: military
+  conflict: taiwan-strait
+  headline: "China ends its second enforcement operation east of Taiwan"
+  summary: "China said its coast guard operation of 23 to 26 December covered 1,075 nautical miles and inspected 205 passing vessels, a claim that has not been independently verified. Checks on passing ships would be a step from rehearsal toward quarantine."
+  sources:
+  - {label: "China Daily Asia (Xinhua): China concludes maritime law enforcement operation east of Taiwan", url: "https://www.chinadailyasia.com/hk/article/644836"}
+  confidence: reported
+- date: "2026-12-25"
+  countries: [PRY, BRA]
+  category: humanitarian
+  headline: "The Paraguay River hits a record as floods kill at least 28"
+  summary: "The river reached 9.02 metres at Asunción and storm deaths this month rose to at least 28. Brazil is sending a humanitarian mission."
+  sources:
+  - {label: "France 24 (AFP): El Niño rains push Paraguay River to record high", url: "https://www.france24.com/en/live-news/20261225-el-nino-rains-push-paraguay-river-to-record-high-as-storm-deaths-mount"}
+  - {label: "MercoPress: Brazil sends a humanitarian mission to Paraguay", url: "https://es.mercopress.com/2026/12/26/brasil-envia-una-mision-humanitaria-a-paraguay-donde-las-inundaciones-dejan-mas-de-25-muertos"}
+- date: "2026-12-26"
+  countries: [MEX]
+  category: humanitarian
+  headline: "Mexico takes the American bison off its endangered list"
+  summary: "Mexico moved the bison from endangered to the lower category of special protection. About 726 now live in four herds, up from 23 reintroduced in 2009, after a century of absence. The change takes effect in June 2027."
+  sources:
+  - {label: "SEMARNAT: Recovery of the American bison in Mexico", url: "https://www.gob.mx/semarnat/prensa/recuperacion-del-bisonte-americano-en-mexico-un-exito-de-conservacion-de-relevancia-mundial?idiom=es"}
+  - {label: "La Jornada: American bison leaves Mexico's endangered species list", url: "https://www.jornada.com.mx/noticia/2026/12/27/estados/tras-desaparecer-un-siglo-en-mexico-bisonte-americano-sale-de-la-lista-de-especies-en-peligro-de-extincion"}
+  confidence: confirmed
+  good: true
 - date: "2026-12-26"
   countries: [UKR, RUS]
   category: military
@@ -38,9 +168,10 @@ news:
   countries: [PSE, ISR]
   category: military
   conflict: israel-hamas-gaza
-  headline: "Israeli fire kills at least four people in Gaza"
-  summary: "Health officials said two men were shot dead in Beit Lahiya and two people were killed in a strike on Shati camp; Israel said it targeted people who crossed the Yellow Line. Gaza's Health Ministry counts at least 1,820 dead since the October 2025 ceasefire."
+  headline: "Israeli fire kills at least 11 people in Gaza"
+  summary: "Gaza's Civil Defence counted at least 11 dead on 26 December, including a 12-year-old. Israel said it killed Shakeeb Owewi, whom it calls a senior Hamas commander, and Hamas acknowledged his death. The Health Ministry counts at least 1,833 dead since the October 2025 ceasefire."
   sources:
+  - {label: "Philstar (AFP): Israeli forces kill 11 in Gaza including top Hamas official", url: "https://www.philstar.com/world/2026/12/27/2579403/israeli-forces-kill-11-gaza-including-top-hamas-official"}
   - {label: "AP: Israeli fire kills at least four people in Gaza", url: "https://dailyjournal.net/2026/12/26/israeli-fire-kills-at-least-four-people-in-gaza-and-other-mideast-news/"}
   confidence: confirmed
 - date: "2026-12-26"
@@ -56,8 +187,10 @@ news:
   countries: [BGD, IND]
   category: political
   headline: "Hasina's return slips to Monday as thousands of supporters face off with police in Bangladesh"
-  summary: "Sheikh Hasina, sentenced to death in absentia, had said she would cross from India on 26 December; her Awami League now says Monday 28 December. Police said about 15,000 supporters gathered in Faridpur, some throwing petrol bombs, while police and ruling-party activists guarded the Benapole crossing. The government says she will be arrested."
+  summary: "Sheikh Hasina's party says she will cross from India at Benapole on Monday 28 December, and the government says she will be arrested at once. Thousands of supporters rallied on 26 December, when one man was shot dead in Faridpur and three border guard vehicles were burned."
   sources:
+  - {label: "Al Jazeera: Why Sheikh Hasina wants to return to Bangladesh despite a death sentence", url: "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"}
+  - {label: "Dhaka Tribune: One dead as Bhanga turns into battleground", url: "https://www.dhakatribune.com/bangladesh/politics/428680/one-dead-as-bhanga-turns-into-battleground"}
   - {label: "Al Jazeera: Thousands protest in Bangladesh as ousted PM Hasina plans Monday return", url: "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"}
   - {label: "Dawn (AFP): Thousands protest in Bangladesh as ousted ex-PM Hasina plans return", url: "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile"}
   confidence: confirmed
@@ -3562,7 +3695,7 @@ news:
   countries: [PNG, CHN, TWN]
   category: diplomatic
   headline: "Papua New Guinea's Marape says he closed Taiwan's trade office to win China's backing at the UN over Bougainville"
-  summary: "Speaking at a conference in Sydney, Prime Minister James Marape said he shut Taiwan's representative office to secure Chinese support at the UN Security Council, telling Xi Jinping directly, because 'we have our own sovereignty contest back home' in Bougainville, which plans independence by 1 September 2027. Taiwan has responded by cutting its gas purchases from PNG. It matters because it is a rare open admission that a government downgraded ties with Taiwan in exchange for Beijing's support on the Security Council, and it signals how PNG intends to resist Bougainville's push to break away."
+  summary: "Speaking at a conference in Sydney, Prime Minister James Marape said he shut Taiwan's representative office to secure Chinese support at the UN Security Council, telling Xi Jinping directly, because 'we have our own sovereignty contest back home' in Bougainville, which targets self-government by 1 September 2027 and independence by 1 September 2030. Taiwan has responded by cutting its gas purchases from PNG. It matters because it is a rare open admission that a government downgraded ties with Taiwan in exchange for Beijing's support on the Security Council, and it signals how PNG intends to resist Bougainville's push to break away."
   sources:
   - {label: "Al Jazeera (AFP): PNG leader says he closed Taiwan office to win China's UN backing", url: "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing"}
   - {label: "Taiwan News: Papua New Guinea admits closing Taiwan office to win China's backing", url: "https://www.taiwannews.com.tw/en/news/6482579"}
@@ -8529,6 +8662,12 @@ news:
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 
 upcoming:
+- date: "2026-12-28"
+  countries: [SDN, ETH]
+  event: "UN Security Council expected to meet on Sudan's charge of attacks from Ethiopia"
+- date: "2027-01-16"
+  countries: [DEU]
+  event: "Germany's Social Democrats vote (16 to 17 January) on Manuela Schwesig and Hubertus Heil as co-leaders"
 - date: '2026-12-31'
   countries: [UKR, RUS]
   event: "Second agreed holiday truce, from 31 December to 2 January, with a third from 6 to 8 January"
@@ -8648,7 +8787,7 @@ upcoming:
   event: "Kenya's general election"
 - date: "2027-09-01"
   countries: [PNG]
-  event: "The date Bougainville has set for independence from Papua New Guinea"
+  event: "The date Bougainville leaders have set for self-government from Papua New Guinea, with independence targeted for 1 September 2030"
 - date: "2027-09-25"
   countries: [SVK]
   event: "Slovakia's parliamentary election is due"

@@ -87,7 +87,7 @@ IRN:
 IRQ:
   eat: ["Masgouf, carp grilled by the Tigris", "Dolma, stuffed vegetables", "Kleicha, date cookies"]
   listen: ["Maqam, Baghdad's classical vocal music", "Kadim Al Sahir, the Caesar of Arab song", "Kurdish folk in the north"]
-  argue: ["Militias and US forces trading fire", "Power cuts in the summer heat", "Water shortages from dams upstream"]
+  argue: ["Disarming the Iran-backed militias", "Power cuts in the summer heat", "Water shortages from dams upstream"]
   say: {lang: ar-IQ, name: Iraqi Arabic, phrases: [["Shlonak?", "How are you?", "SHLOH-nak"], ["Shukran", "Thank you", "SHOOK-ran"]]}
 
 ISR:
