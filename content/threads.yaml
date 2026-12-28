@@ -219,22 +219,22 @@ threads:
 
   - id: americas-campaign
     title: "Washington's war in its own hemisphere"
-    dek: "Since capturing Maduro in January, the US has used force across the Caribbean and Latin America, and now talks of Cuba."
+    dek: "Since capturing Maduro in January, the US has used force across the Caribbean and Latin America, and has now bombed Havana."
     status: escalating
     why: >-
       The US calls its campaign against drug cartels an armed conflict. It has sunk scores of boats, seized
-      Venezuela's president in a raid in January, helped Venezuela strike Colombian guerrillas, and Trump now says he
-      wants to 'get Cuba done'. Governments across the region are choosing sides, from El Salvador sending troops to
+      Venezuela's president in a raid in January, helped Venezuela strike Colombian guerrillas, and on 28 December
+      it bombed the port of Havana. Governments across the region are choosing sides, from El Salvador sending troops to
       Haiti to Colombia's new government ending peace talks with armed groups.
     watch: >-
-      Any US move against Cuba, Venezuela's transition, and boat strikes in the Caribbean and eastern Pacific.
+      Whether Cuba retaliates or the US strikes again, Venezuela's transition, and boat strikes in the Caribbean and eastern Pacific.
     links:
       - {from: USA, to: VEN, label: "Maduro captured in January; US-backed strikes on the ELN"}
-      - {from: USA, to: CUB, label: "Trump threatens force; arrest warrant for Raúl Castro"}
+      - {from: USA, to: CUB, label: "US bombs Havana port; arrest warrant for Raúl Castro"}
       - {from: VEN, to: COL, label: "Strike on an ELN camp in Apure near the border"}
       - {from: USA, to: MEX, label: "Pressure over cartels and the CIA's role in raids"}
       - {from: SLV, to: HTI, label: "Salvadoran troops lead raids on Haiti's gangs"}
-    conflicts: [us-caribbean-narco-campaign, colombia-armed-conflict, mexico-cartel-war, haiti-gang-war, ecuador-gang-war]
+    conflicts: [us-cuba-conflict, us-caribbean-narco-campaign, colombia-armed-conflict, mexico-cartel-war, haiti-gang-war, ecuador-gang-war]
     match:
       countries: [VEN, CUB, HTI]
       keywords: [strike, Cuba, Maduro, gang, ELN, cartel, Bukele]
@@ -246,6 +246,7 @@ threads:
       - {date: "2026-12-11", text: "The New York Times reports the US is pressing Cuba's leaders to accept exile in Turkey or risk invasion.", news: "2026-12-11 US presses Cuba's leaders"}
       - {date: "2026-12-14", text: "Colombia breaks off relations with Cuba and Nicaragua.", news: "2026-12-14 Colombia breaks off relations"}
       - {date: "2026-12-21", text: "The US is reported to be sending several hundred Marines to Guantánamo as pressure on Cuba grows.", news: "2026-12-21 US is reported to be sending several hundred Marines"}
+      - {date: "2026-12-28", text: "US aircraft bomb the port of Havana.", news: "2026-12-28 US bombs the port of Havana"}
 
   - id: europe-incumbents
     title: "Europe's incumbents under pressure"
@@ -258,7 +259,7 @@ threads:
       war next door and anger at entrenched elites, which also drive the protests in France, Germany, Spain and
       Albania.
     watch: >-
-      Feijóo's investiture vote in Spain, expected in the week of 11 January, and whether Vox takes cabinet posts; who can form a government in Belgium; Serbia's presidential election on 27 December; and the French presidential election on 18 April.
+      Feijóo's investiture vote in Spain, expected in the week of 11 January, and whether Vox takes cabinet posts; who can form a government in Belgium; how the new Serbian president works with a Student List government; and the French presidential election on 11 April.
     links:
       - {from: HUN, to: UKR, label: "Magyar's Hungary lifts its block on Ukraine's EU talks"}
       - {from: SRB, to: HUN, label: "Two strongmen voted out in one year"}

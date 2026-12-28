@@ -14,7 +14,7 @@
 #     forecasts: ids from content/forecasts.yaml
 #     sources:   {label, url}
 year: 2027
-as_of: "2026-12-24"
+as_of: "2026-12-28"
 title: "2027: what the year turns on"
 lead: |
   2026 broke things faster than anyone could mend them. A war in the Gulf shut the world's most important oil route. Voters threw out governments in Hungary, Serbia and Spain and handed Congress to Donald Trump's opponents. Wars in Sudan, Ethiopia, Yemen and Congo began to run into one another.
@@ -131,15 +131,15 @@ questions:
     short: "Washington"
     countries: [USA, CUB, VEN, COL, MEX, CAN, BRA]
     thread: trump-after-midterms
-    conflicts: [us-caribbean-narco-campaign]
+    conflicts: [us-cuba-conflict, us-caribbean-narco-campaign]
     read: |
-      From 3 January Democrats run both houses of Congress. They can hold back money, call witnesses and block laws. They cannot stop a president from giving orders abroad, and that is where Trump has been most active: he took Venezuela's president in a raid, brokered truces in Ukraine, and now has planners working on Cuba.
+      From 3 January Democrats run both houses of Congress. They can hold back money, call witnesses and block laws. They cannot stop a president from giving orders abroad, and that is where Trump has been most active: he took Venezuela's president in a raid, brokered truces in Ukraine, and on 28 December bombed Havana.
 
       So the question is less whether he will be constrained than where the constraint will push him. His last two years could be spent on deals, or on using force in the one region where it has seemed to work.
     chain:
       - {text: "The Iran war helps cost Republicans both houses.", open: "#USA"}
       - {text: "Blocked at home, the president has more reason to act where he needs no votes.", open: "#t/trump-after-midterms"}
-      - {text: "Cuba, short of fuel under US pressure, looks like the next Venezuela.", open: "#CUB"}
+      - {text: "US aircraft bomb Havana, after months of choking Cuba's fuel supply.", open: "#CUB"}
       - {text: "Colombia cuts ties with Havana, while Mexico warns against intervention.", open: "#COL"}
       - {text: "Canada, Mexico and Brazil build a partnership that does not include Washington.", open: "#BRA"}
     paths:
@@ -160,7 +160,7 @@ questions:
           - {text: "The US and Mexico sign an interim trade deal."}
           - {text: "A date is set for a summit on Iran or Ukraine."}
       - name: "Cuba"
-        text: "Exile offers fail and the pressure turns into strikes, a raid or a naval cordon. The government in Havana may fall, resist, or break up, and the refugees head for Florida and Mexico."
+        text: "The pressure has turned into strikes, and more could follow, or a raid or a naval cordon. The government in Havana may fall, resist, or break up, and the refugees head for Florida and Mexico."
         gains: []
         loses: [CUB, MEX, USA]
         signs:
@@ -223,7 +223,7 @@ questions:
     countries: [FRA, DEU, ESP, ITA, POL, HUN, ROU, SVK, BEL, SRB]
     thread: europe-incumbents
     read: |
-      The date to circle is 18 April. France votes for a president, Emmanuel Macron cannot run again, and Marine Le Pen has her best chance in four attempts. The runoff is on 2 May.
+      The date to circle is 11 April. France votes for a president, Emmanuel Macron cannot run again, and Marine Le Pen has her best chance in four attempts. The runoff is on 25 April.
 
       France matters most, but it is not alone. The far right already runs a German state, may enter Spain's government in January and leads the polls in Austria and Romania. It has also been beaten: Hungary's voters ended 16 years of Viktor Orbán, and Portugal's rejected a far-right president by two to one. What the results share is anger at whoever is in charge.
     chain:

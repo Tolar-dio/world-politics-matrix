@@ -257,3 +257,30 @@ corrections:
     sources:
       - {label: "Reuters: Chad's president pardons main rival and opposition leader in jail", url: "https://www.reuters.com/world/chads-president-pardons-main-rival-opposition-leader-jail-2026-08-14"}
       - {label: "France 24: Chadian President Déby pardons jailed main rival and 8 opposition leaders", url: "https://www.france24.com/en/africa/20260814-chadian-president-d%C3%A9by-pardons-jailed-main-rival-and-8-opposition-leaders"}
+
+  - date: "2026-12-28"
+    where: {type: country, id: FRA}
+    what: "French presidential election dates were out of date"
+    was: "18 April with a runoff on 2 May"
+    now: "11 April with a runoff on 25 April"
+    why: "The government's change, reported on 23 December, was missed."
+    sources:
+      - {label: "AA: France moves 2027 presidential election forward one week", url: "https://aa.com.tr/en/europe/france-moves-2027-presidential-election-forward-one-week/4168932"}
+
+  - date: "2026-12-28"
+    where: {type: country, id: KOR}
+    what: "South Korea summary gave a sentence that had been reduced on appeal"
+    was: "Yoon got 30 more years for a plot to provoke North Korea"
+    now: "The sentence was cut to 23 years on 4 December"
+    why: "The appeal ruling was missed."
+    sources:
+      - {label: "Al Jazeera: South Korean court lowers ex-President Yoon's sentence", url: "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions"}
+
+  - date: "2026-12-28"
+    where: {type: country, id: SOM}
+    what: "Somalia profile missed the annulment of the term ruling"
+    was: "The Supreme Court had ruled the president's extended term unlawful and ordered elections"
+    now: "The court annulled that ruling on 22 December without deciding the merits"
+    why: "The 22 December decision was missed."
+    sources:
+      - {label: "SONNA: Supreme Court dismisses petition and annuls November decision", url: "https://sonna.so/en/article/supreme-court-dismisses-sharif-sheikh-ahmeds-constitutional-petition-and-annuls-november-decision"}

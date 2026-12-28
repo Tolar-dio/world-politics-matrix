@@ -165,13 +165,13 @@ PER:
 KNA:
   eat: ["Stewed saltfish with spicy plantain and coconut dumplings", "Goat water stew", "Sugar cake"]
   listen: ["Soca and calypso at Sugar Mas", "String bands", "Big drum and fife bands"]
-  argue: ["Selling citizenship", "Crime", "Cost of living"]
+  argue: ["Life after selling citizenship", "Crime", "Cost of living"]
   say: {lang: en-KN, name: English, phrases: [["Hello", "Hello", "heh-LOH"], ["Thanks", "Thanks", "TANKS"]]}
 
 LCA:
   eat: ["Green fig and saltfish", "Bouyon, a hearty soup", "Accra, fried fish fritters"]
   listen: ["Kwéyòl music and jwé", "Soca and dennery segment", "Jazz at the St Lucia Jazz Festival"]
-  argue: ["Crime", "Citizenship sales", "Cost of living"]
+  argue: ["Crime", "Ending citizenship sales by 2030", "Cost of living"]
   say: {lang: en-LC, name: English (Kwéyòl is widely spoken), phrases: [["Bonjou", "Hello (Kwéyòl)", "bon-ZHOO"], ["Mèsi", "Thank you (Kwéyòl)", "meh-SEE"]]}
 
 VCT:

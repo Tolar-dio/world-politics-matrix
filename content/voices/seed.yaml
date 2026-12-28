@@ -34,6 +34,7 @@ BRA:
 
 USA:
   leader:
+    - {date: "2026-12-28", who: "Donald Trump, on Truth Social", text: "On Cuba after the strikes: “It was, and is, a brutal dictatorship that should not be allowed to stand.”", source: "The Guardian", url: "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"}
     - {date: "2026-11-09", who: "Donald Trump, on CBS's 60 Minutes", text: "Said Ukraine will likely “end up with a little bit different shape” once the war ends, a hint at territorial changes.", source: "Meduza", url: "https://meduza.io/en/news/2026/11/09/trump-says-ukraine-will-have-a-somewhat-different-shape-once-the-war-ends"}
   press:
     - {date: "2026-11-12", who: "ABC News", text: "Covered envoys Steve Witkoff and Jared Kushner arriving in Moscow to talk Ukraine with Putin.", source: "ABC News", url: "https://abcnews.com/International/witkoff-kushner-arrive-moscow-meet-putin-discuss-ukraine/story?id=138070892"}
@@ -252,6 +253,7 @@ AUS:
 
 CUB:
   leader:
+    - {date: "2026-12-28", who: "Cuban government declaration, also posted by President Miguel Díaz-Canel", text: "On the armed forces: they are “en completa disposición combativa, listas para repeler cualquier agresión”, fully combat ready to repel any aggression.", source: "Cubadebate", url: "http://www.cubadebate.cu/noticias/2026/12/28/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz"}
     - {date: "2026-12-19", who: "Miguel Díaz-Canel, president", text: "Warned that an attack would mean ‘hell on earth for any invader’.", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"}
 
 PAK:
@@ -283,3 +285,13 @@ IRQ:
 FIN:
   leader:
     - {date: "2026-12-25", who: "Alexander Stubb, president", text: "Said the object shot down over central Finland was very likely a Russian cruise missile, and that he saw no sign of a deliberate attack.", source: "Euronews", url: "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"}
+
+CYP:
+  leader:
+    - {date: "2026-12-25", who: "Sıla Usar İncirli, incoming Turkish Cypriot prime minister", text: "“This country no longer needs to move forward through conflict, but through consensus.”", source: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"}
+
+ARM:
+  leader:
+    - {date: "2026-12-22", who: "Nikol Pashinyan, prime minister, at the Eurasian Economic Union summit", text: "“Of course, we recognize that naturally Armenia cannot be a member of both the European Union and the Eurasian Economic Union simultaneously.”", source: "Prime Minister of Armenia", url: "https://www.primeminister.am/en/statements-and-messages/item/2026/12/22/Nikol-Pashinyan-EAEU-Meeting/"}
+  abroad:
+    - {date: "2026-12-22", who: "The Moscow Times", text: "Led with the Kremlin's warning that a vote to align with the EU would be a “point of no return” for Armenia's place in the Eurasian Economic Union.", source: "The Moscow Times", url: "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"}

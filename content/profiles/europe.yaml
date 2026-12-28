@@ -68,8 +68,8 @@ ARM:
     Armenia was the first country to adopt Christianity as a state religion, in 301, and its monasteries and unique alphabet, created in 405, are pillars of identity. Mount Ararat, now in Turkey, dominates the view from Yerevan and the national imagination. Duduk music, lavash bread and a huge global diaspora connect Armenians everywhere. The 1915 genocide is commemorated every 24 April.
   society: >-
     Armenia lost Nagorno-Karabakh to Azerbaijan in 2023, and more than 100,000 Armenians fled. Pashinyan has moved away from Russia, freezing membership of its military alliance. Remittances, IT and re-exports to Russia have powered growth. His feud with the Church's leadership led to arrests of senior clergy.
-  update: "On 23 November Pashinyan launched construction of the US-backed TRIPP corridor in Syunik and unveiled a draft constitution that drops the reference to the 1990 independence declaration, which Azerbaijan wants removed before it signs the peace treaty; he has promised to resign if voters reject it in a referendum. On 26 November he said Armenia would take over all border guarding from Russia's FSB in the coming years. In Moscow on 2 December Putin told him Armenia could not belong to both the EU and the Russian-led Eurasian Economic Union, a day after Trump hosted Azerbaijan's Aliyev and lifted the 1992 curbs on US aid to Baku. On 9 and 10 December Pashinyan said there would be no referendum on choosing between the EU and the Eurasian Economic Union in 2026, and proposed holding it on the same day as the constitutional referendum in 2027."
-  update_date: "2026-12-12"
+  update: "At the Eurasian Economic Union summit in Saint Petersburg on 22 December, Pashinyan conceded that Armenia cannot belong to both that bloc and the EU, and said he plans to put EU membership and a new constitution to voters together in 2027. On 23 November he launched construction of the US-backed TRIPP corridor in Syunik and unveiled a draft constitution that drops the reference to the 1990 independence declaration, which Azerbaijan wants removed before it signs the peace treaty; he has promised to resign if voters reject it. On 26 November he said Armenia would take over all border guarding from Russia's FSB in the coming years. Putin told him in Moscow on 2 December that Armenia could not be in both blocs."
+  update_date: "2026-12-28"
   sources_extra:
     - {label: "Turkiye Today (AFP): Putin hosts Pashinyan day after Aliyev meets Trump in Washington (3 Dec 2026)", url: "https://www.turkiyetoday.com/region/putin-hosts-pashinyan-a-day-after-aliyev-meets-trump-in-washington-3233729"}
     - {label: "Kyiv Independent: Armenia plans full withdrawal of Russian border guards in coming years", url: "https://kyivindependent.com/armenia-plans-full-withdrawal-of-russian-border-guards-in-coming-years-prime-minister-says"}
@@ -81,7 +81,8 @@ ARM:
     - {label: "JAM News: Armenian parliament ratifies TRIPP framework agreement", url: "https://jam-news.net/?p=237592"}
     - {label: "OC Media: Pashinyan and Aliyev meet in Dublin", url: "https://oc-media.org/pashinyan-and-aliyev-meet-in-dublin-to-discuss-trump-route-trade-and-water-cooperation/"}
     - {label: "RFE/RL: Pashinyan rules out EU-Russia referendum this year", url: "https://www.rferl.org/a/armenia-referendum-eu-russia-pashinyan/33917055.html"}
-
+  sources:
+  - {label: "OC Media: Pashinyan solidifies plans for EU referendum in 2027", url: "https://oc-media.org/pashinyan-solidifies-plans-for-eu-referendum-in-2027-following-eaeu-meeting/"}
 AUT:
   pop: 9.1
   religion: Catholic about 52%, Muslim about 8%, no religion about 22%
@@ -263,21 +264,15 @@ CYP:
     Cyprus is said to be Aphrodite's birthplace, and its culture blends Greek, Turkish, Venetian and British influences. Halloumi cheese, meze and village festivals are central. The island has been divided since 1974, when Turkey invaded after a Greek-backed coup, and the Green Line runs through Nicosia, the last divided capital in Europe.
   society: >-
     The Republic of Cyprus, in the south, is an EU member with an economy built on tourism, shipping and finance, including a history of hosting Russian money. The north, recognised only by Turkey, depends on Ankara. Reunification talks have been stalled since 2017. Migration across the Green Line has become a political issue.
-  update: >-
-    At Guterres's last Cyprus meeting before he leaves office, held at UN headquarters on 10 December,
-    President Christodoulides and Turkish Cypriot leader Tufan Erhurman agreed two new crossing points,
-    at Mia Milia and on a route linking Athienou, Pyroi and Aglandjia through the buffer zone, with
-    progress due within three months. No date was set to resume reunification talks, stalled since 2017;
-    Erhurman rejected an offer to return Varosha under UN administration and said the sides were "still
-    quite far from the start of negotiations". In the north's 6 December snap election his
-    pro-reunification CTP won 25 of 50 seats, one short of a majority.
-  update_date: "2026-12-11"
+  update: "On 25 December the pro-reunification CTP and the small TDP agreed a coalition in the north with 28 of 50 seats under Sıla Usar İncirli, due to present her cabinet on 29 December; it would be the first time since 2019 that both the Turkish Cypriot leader and prime minister back a federal solution. At a UN meeting on 10 December President Christodoulides and Turkish Cypriot leader Tufan Erhurman agreed two new crossing points, with progress due within three months. No date was set to resume reunification talks, stalled since 2017, and Erhurman said the sides were \"still quite far from the start of negotiations\"."
+  update_date: "2026-12-28"
   sources_extra:
     - {label: "Cyprus Mail: Leaders agree two new crossings at final Guterres meeting", url: "https://cyprus-mail.com/2026/12/11/leaders-agree-two-new-crossings-at-final-guterres-meeting"}
     - {label: "Cyprus Mail: Erhurman, new crossings a positive step, rejects Varosha proposal", url: "https://cyprus-mail.com/2026/12/11/erhurman-new-crossings-a-positive-step-rejects-varosha-proposal"}
     - {label: "Free Malaysia Today (AFP): North Cyprus pro-unification party wins most seats in election", url: "https://www.freemalaysiatoday.com/category/world/2026/12/07/north-cyprus-pro-unification-party-wins-most-seats-in-election"}
     - {label: "Daily Sabah (Anadolu): Opposition CTP wins Turkish Cypriot parliamentary elections", url: "https://www.dailysabah.com/politics/elections/opposition-ctp-wins-turkish-cypriot-parliamentary-elections"}
-
+  sources:
+  - {label: "Al Jazeera: Pro-unification parties agree to form Northern Cyprus government", url: "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"}
 CZE:
   pop: 10.9
   religion: No religion about 70%, Catholic about 9%
@@ -387,8 +382,8 @@ FRA:
     France has long been a global reference for food, wine, fashion, philosophy and cinema, and it is the world's most visited country. Laïcité, a strict separation of religion and state, shapes debates over headscarves in schools. The Tour de France, Cannes and the restored Notre-Dame, reopened in 2024, are national rituals.
   society: >-
     France has a large welfare state funded by Europe's highest tax burden, and a deficit and debt that markets watch nervously. Pension reform triggered huge protests in 2023. Tensions over immigration, Islam and the banlieues fuel support for the National Rally. It is the EU's only nuclear-armed state and gets most of its power from nuclear reactors.
-  update: "On 18 December Prime Minister Sébastien Lecornu's government survived four final no-confidence motions, so all parts of the 2027 budget are now adopted, Reuters reported; it aims to cut the deficit from a projected 5.4% of output this year to 5.0% in 2027 and needed costly concessions to the National Rally. It is the last budget of Emmanuel Macron's presidency before the April 2027 election."
-  update_date: "2026-12-20"
+  update: "The 2027 presidential election has been brought forward a week, to 11 and 25 April. On 18 December Prime Minister Sébastien Lecornu's government survived four final no-confidence motions, so all parts of the 2027 budget are now adopted, Reuters reported; it aims to cut the deficit from a projected 5.4% of output this year to 5.0% in 2027 and needed costly concessions to the National Rally. It is the last budget of Emmanuel Macron's presidency."
+  update_date: "2026-12-28"
   sources_extra:
     - {label: "Reuters via The Star: French government passes budget after surviving all no-confidence votes", url: "https://www.thestar.com.my/news/world/2026/12/19/french-government-passes-budget-after-surviving-all-no-confidence-votes"}
     - {label: "France 24 (AFP, Reuters): French PM forces social security bill through parliament without vote", url: "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote"}
@@ -400,7 +395,8 @@ FRA:
     - {label: "Euronext (Reuters): French PM brings forward hike in minimum wage to calm protesters", url: "https://live.euronext.com/en/financial-news/french-pm-brings-forward-hike-minimum-wage-calm-protesters"}
     - {label: "France 24: France accuses Iran of hacking supermarket fridges", url: "https://www.france24.com/en/europe/20261109-iran-revolutionary-guards-behind-cyberattacks-on-supermarket-fridges-says-french-fm-barrot"}
     - {label: "LCP: Budget de la Sécu, les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3", url: "https://lcp.fr/actualites/budget-de-la-securite-sociale-une-premiere-motion-de-censure-de-gauche-rejetee-par-l"}
-
+  sources:
+  - {label: "AA: France moves 2027 presidential election forward one week", url: "https://aa.com.tr/en/europe/france-moves-2027-presidential-election-forward-one-week/4168932"}
 GEO:
   pop: 3.7
   religion: Georgian Orthodox about 84%, Muslim about 10%
@@ -544,17 +540,17 @@ IRL:
   baseline: >-
     Micheál Martin of Fianna Fáil became Taoiseach again in January 2025 in a coalition with Fine
     Gael and independents. Catherine Connolly, a left-wing independent, won the presidential
-    election in October 2025 by a landslide. Ireland holds the rotating presidency of the Council of
-    the EU in the second half of 2026, while its economy, built on US multinationals, watches
+    election in October 2025 by a landslide. Ireland held the rotating presidency of the Council of the EU in the second half of 2026, while its economy, built on US multinationals, watches
     Washington's tariff threats against pharmaceuticals closely. On 9 December 2026 the Dáil voted
     89 to 76 to drop the UN mandate from the "triple lock" on sending troops abroad, over opposition
-    protests that it weakens neutrality; the bill goes to the Seanad.
+    protests that it weakens neutrality; the Seanad passed it on 18 December, and on 23 December President Connolly referred part of it to the Supreme Court, which hears it on 27 and 28 January.
   leaders: {state: "President Catherine Connolly, since November 2025", gov: "Taoiseach Micheál Martin, since January 2025"}
   power: >-
     A parliamentary republic. The Taoiseach leads the majority in the Dáil, elected by single
     transferable vote; the directly elected president is largely ceremonial.
   story: steady
   sources:
+    - {label: "Irish Times: President refers triple lock bill to Supreme Court", url: "https://www.irishtimes.com/politics/2026/12/23/president-decides-to-refer-triple-lock-bill-to-supreme-court"}
     - {label: "Irish Times: Triple lock, Dáil passes legislation to sever UN link to Defence Forces deployment abroad", url: "https://www.irishtimes.com/politics/oireachtas/2026/12/09/triple-lock-dail-passes-legislation-to-sever-un-link-to-defence-forces-deployment-abroad/"}
 
 ITA:
@@ -959,8 +955,8 @@ SRB:
     Serbian Orthodox monasteries, the Cyrillic and Latin alphabets used side by side, and slava, the family patron saint's day, define Serbian tradition. Belgrade's nightlife is famous, as are its kafanas, taverns with live folk music. Novak Đoković is a national hero. Guča's trumpet festival draws hundreds of thousands.
   society: >-
     Serbia balances between the EU, which it hopes to join, and Russia and China, which back it on Kosovo and invest in its economy. The 2024 collapse of a railway station canopy in Novi Sad, which killed 16 people, set off the biggest protest movement in decades, led by students. Media freedom has declined under Vučić.
-  update: "Serbia voted for a president on 27 December: the student movement's Radomir Saičić, the Socialists' Ivica Dačić and businessman Bogoljub Karić, with a runoff on 10 January if nobody passes half. On 21 December police detained former prime minister Miloš Vučević, a senior Progressive Party figure, and eight others in a corruption investigation into land expropriation while he was mayor of Novi Sad; former president Aleksandar Vučić confirmed the detention. A Novi Sad court ordered Vučević held for up to 30 days, and on 22 December Belgrade mayor Aleksandar Šapić was detained for up to 48 hours on suspicion of failing to declare all his assets. The Student List won the 25 October early election with 140 of 250 seats, ending 14 years of Progressive Party rule, and on 19 November parliament elected Student List MP Aleksandar Čupić as speaker, which makes him acting president. On 12 December explosions at the Prva Iskra explosives plant in Barič near Belgrade killed 20 people by the interior minister's latest count; Serbia has not announced a cause. On 22 December the student movement chose former central bank governor Dejan Šoškić as its candidate for prime minister; a government must be formed by 15 February 2027."
-  update_date: "2026-12-27"
+  update: "The student movement now holds the presidency as well as parliament. Radomir Saičić, its candidate, won the 27 December election with 84.7% in a near complete official count, against 8.5% for the Socialists' Ivica Dačić, on a turnout of about 33%; former president Aleksandar Vučić's Progressives boycotted. Its Student List won 140 of 250 seats on 25 October, ending 14 years of Progressive Party rule, and has chosen former central bank governor Dejan Šoškić for prime minister; a government must be formed by 15 February 2027. Since 21 December police have detained former prime minister Miloš Vučević in a corruption inquiry and Belgrade mayor Aleksandar Šapić over asset declarations. Explosions at the Prva Iskra plant near Belgrade on 12 December killed 20, and Saičić says responsibility will be established."
+  update_date: "2026-12-28"
   holders: "Acting President Aleksandar Čupić, speaker of parliament, since 19 November 2026; a caretaker government serves until the Student List, which won 140 of 250 seats, forms one. Its candidate for prime minister is Dejan Šoškić."
   sources_extra:
     - {label: "AFP (The Sun): Serbia votes for president", url: "https://thesun.my/news/world-news/serbia-votes-for-president-in-shadow-of-deadly-factory-blast-2/"}
@@ -986,7 +982,8 @@ SRB:
     - {label: "Balkan Insight: Serbia's Student List nominates ex-central bank governor for PM", url: "https://balkaninsight.com/2026/12/23/serbias-student-list-nominates-ex-central-bank-governor-for-pm/bi/"}
     - {label: "BBC: Serbia's student movement finally names PM choice Šoškić", url: "https://www.bbc.com/news/articles/cm4ggdqgv0e1o"}
     - {label: "AFP: Serbia factory blast toll rises as Russia denies role", url: "https://www.afp.com/en/serbia-factory-blast-toll-rises-russia-denies-role"}
-
+  sources:
+  - {label: "AP: Saicic won Serbia presidency", url: "https://www.clickondetroit.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"}
 SVK:
   pop: 5.4
   religion: Catholic about 56%, Lutheran about 5%, no religion about 24%

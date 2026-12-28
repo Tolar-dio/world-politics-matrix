@@ -2,23 +2,146 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2026-12-26 Israel kills Hezbollah"
-  - "2026-12-26 Kataib Hezbollah threatens"
-  - "2026-12-26 Houthi missile debris"
-  - "2026-12-27 Russian attacks kill"
-  - "2026-12-26 Hasina's return"
-  - "2026-12-27 Serbia votes"
-  - "2026-12-26 Ethiopia denies"
-  - "2026-12-26 Mexico takes"
+  - "2026-12-28 US bombs the port"
+  - "2026-12-27 Sudan declares Ethiopia"
+  - "2026-12-28 Hasina is turned back"
+  - "2026-12-28 Russian strikes kill four"
+  - "2026-12-27 The student movement's candidate"
+  - "2026-12-28 Iran confirms a US message"
+  - "2026-12-27 A Brazilian athlete"
 
 news:
+- date: "2026-12-28"
+  countries: [USA, CUB]
+  category: military
+  conflict: us-cuba-conflict
+  headline: "US bombs the port of Havana, saying Cuba was building attack drones"
+  summary: "US F-35s struck Havana's port before dawn, and Trump said a military facility and naval shipyard had been destroyed. Cuba said the site in Casablanca belongs to its military business system, one person was injured and the drone claim is false. Trump threatened a far heavier attack if Cuba moves against the US, and members of Congress asked why no authorization was sought."
+  sources:
+  - {label: "Reuters via US News: Trump says US military launched precision strike against Cuba", url: "https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-military-launched-precision-strike-against-cuba"}
+  - {label: "Cubadebate: Cuba's government says it will answer any aggression militarily (in Spanish)", url: "http://www.cubadebate.cu/noticias/2026/12/28/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz"}
+  - {label: "The Guardian: Cuban soldiers 'combat ready' as Trump claims offensive weapons destroyed", url: "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"}
+- date: "2026-12-28"
+  countries: [CUB, USA, CHN, RUS, FRA, BRA, MEX]
+  category: diplomatic
+  conflict: us-cuba-conflict
+  headline: "China, Russia, France and Latin American powers criticise the US strikes on Cuba"
+  summary: "China said it strongly condemns the strikes, a Kremlin aide called them blatant and unprovoked aggression, and French President Emmanuel Macron said they broke international law. Brazil condemned them and Mexico urged an immediate halt. The reaction shows how far Washington stands from partners as well as rivals on this."
+  sources:
+  - {label: "Al Jazeera: World reacts to US military attack on Cuba", url: "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"}
+  - {label: "Anadolu: China strongly condemns US strikes on Cuba", url: "https://www.aa.com.tr/en/americas/china-strongly-condemns-us-strikes-on-cuba-as-serious-violation-of-international-law/4173465"}
+  - {label: "Reuters via Express Tribune: World reacts to US strikes on Cuba", url: "https://tribune.com.pk/story/2647824/world-reacts-to-us-military-strikes-on-cuba-announced-by-trump"}
+- date: "2026-12-27"
+  countries: [SDN, ETH]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "Sudan declares Ethiopia an aggressor state and recalls its ambassador"
+  summary: "Sudan's Security and Defence Council also closed the border crossing, after the army said RSF fighters attacked from Ethiopian soil on 25 December with Ethiopian support. Ethiopia denied on 26 December that attacks came from its territory. About 4,975 people fled the border town of Gallabat, according to the UN migration agency, and a war between the two states is now openly discussed."
+  sources:
+  - {label: "Al Jazeera: Sudan declares Ethiopia an aggressor state as thousands flee Gallabat", url: "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"}
+  - {label: "The EastAfrican: Sudan labels Ethiopia aggressor, recalls envoy", url: "https://www.theeastafrican.co.ke/tea/news/north-africa/sudan-labels-ethiopia-aggressor-recalls-envoy-11262696"}
+- date: "2026-12-28"
+  countries: [BGD, IND]
+  category: political
+  headline: "Hasina is turned back at Bangladesh's border as clashes kill at least seven"
+  summary: "Sheikh Hasina reached the crossing from India at Benapole and said Bangladesh had barred her; a border guard commander said Indian forces escorted her back as crowds approached. At least seven people were killed and more than 60 injured near Gopalganj, a hospital official and police told Reuters. The government, which says it would have arrested her, and other parties condemned India's role."
+  sources:
+  - {label: "Reuters: Hasina says Bangladesh barred her entry as clashes kill seven", url: "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/"}
+  - {label: "Arab News (AFP, Reuters): Hasina reaches Indian side of border", url: "https://www.arabnews.com/world/ousted-bangladesh-pm-hasina-reaches-indian-side-of-border-for-risky-return-amid-unrest-3017980"}
+- date: "2026-12-27"
+  countries: [SRB]
+  category: political
+  headline: "The student movement's candidate wins Serbia's presidency in a landslide"
+  summary: "Radomir Saičić had 84.7% to 8.5% for the Socialists' Ivica Dačić in a near complete official count, on a turnout of about 33%, so no runoff is needed. Former president Aleksandar Vučić's Progressives boycotted the vote. The movement that grew out of the Novi Sad protests now holds the presidency as well as a parliamentary majority."
+  sources:
+  - {label: "AP: Early official tally confirms student candidate Saicic won Serbia presidency", url: "https://www.clickondetroit.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"}
+  - {label: "Government of Serbia: Saicic wins majority of votes", url: "https://www.srbija.gov.rs/vest/en/292578/saicic-wins-majority-of-votes-from-2456-polling-stations-processed.php"}
+- date: "2026-12-28"
+  countries: [UKR, RUS]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russian strikes kill four as Kyiv says it used its own ballistic missiles on Bryansk"
+  summary: "Overnight Russian attacks killed four people and brought new blackouts to Kyiv and its region, while Russia said it downed 198 drones. Zelensky said a day earlier that Ukraine hit an electronics plant in Karachev using only Ukrainian-made missiles, a first; the regional governor confirmed missiles struck the town. A home-made ballistic missile would free Ukraine from partners' limits on how to use theirs."
+  sources:
+  - {label: "AP via CP24: Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv", url: "https://www.cp24.com/news/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"}
+  - {label: "Reuters via The Standard: Ukraine strikes Russia using only domestic missiles for first time", url: "https://www.thestandard.com.hk/world/article/352436/Ukraine-strikes-Russia-using-only-domestic-missiles-for-first-time-Zelenskiy-says"}
+- date: "2026-12-28"
+  countries: [IRN, USA]
+  category: diplomatic
+  conflict: iran-war-2026
+  headline: "Iran confirms a US message but rules out talks until sanctions and the blockade end"
+  summary: "Foreign ministry spokesman Esmaeil Baghaei said the message arrived about three weeks ago and was not a letter. He said there would be no negotiations unless sanctions are lifted and the naval blockade ends. It is the clearest sign that Washington has sought a direct channel, and that the two sides remain far apart."
+  sources:
+  - {label: "Reuters via Business Recorder: Iran says it got message from US officials", url: "https://www.brecorder.com/news/40455636/iran-says-it-got-message-from-us-officials-3-weeks-ago-but-no-talks-unless-demands-met"}
+  - {label: "AFP via Malay Mail: Iran confirms receiving US message seeking direct talks", url: "https://www.malaymail.com/news/world/2026/12/28/iran-confirms-receiving-us-message-seeking-direct-talks/248777"}
+- date: "2026-12-28"
+  countries: [MYS]
+  category: political
+  headline: "Malaysia's king says Anwar's government stays until he asks to dissolve parliament"
+  summary: "The palace said the federal government continues unless the prime minister advises dissolution before the term ends, and approved ministers from Barisan Nasional resuming work and a small reshuffle due on 29 December. UMNO leader Ahmad Zahid Hamidi had said a day earlier that the king decreed an election by June 2027. The ruling defuses the immediate crisis but leaves Zahid's own post unsettled."
+  sources:
+  - {label: "Reuters: Malaysia's government to stay after king intervenes", url: "https://www.reuters.com/world/asia-pacific/malaysias-anwar-meet-king-amid-political-crisis-2026-12-28/"}
+  - {label: "Straits Times: Malaysia's King moves to end political crisis", url: "https://www.straitstimes.com/asia/se-asia/malaysias-king-moves-to-end-political-crisis-orders-status-quo-after-audience-with-anwar"}
+- date: "2026-12-28"
+  countries: [THA]
+  category: political
+  headline: "Thailand's Supreme Court suspends 25 senators over alleged collusion"
+  summary: "The court accepted an Election Commission petition against 77 people over the 2024 Senate selection and suspended 25 sitting senators until it rules. It has set a case conference for 18 January. The senators are reported to be close to Prime Minister Anutin's Bhumjaithai party, so the case touches the government's base in the upper house."
+  sources:
+  - {label: "Reuters: Thai court suspends 25 senators in vote manipulation case", url: "https://www.reuters.com/world/asia-pacific/thai-court-suspends-25-senators-vote-manipulation-case-2026-12-28/"}
+  - {label: "The Nation: Thai Supreme Court suspends 25 senators", url: "https://www.nationthailand.com/news/politics/40075166"}
+- date: "2026-12-27"
+  countries: [USA, TWN, CHN]
+  category: diplomatic
+  headline: "Trump calls Taiwan part of China and says he will let a chip export bill become law"
+  summary: "In a social media post Trump wrote that almost all chips are made in \"China (Taiwan!)\" and said he would let the export control bill become law without his signature. Taiwan rejected the remarks as erroneous, while China repeated that it would take countermeasures over the bill. Words from a US president on Taiwan's status are watched closely because Washington's policy is not to endorse Beijing's claim."
+  sources:
+  - {label: "Al Jazeera: Taiwan rejects 'erroneous remarks' after Trump calls it part of China", url: "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"}
+  - {label: "Reuters: Trump will let China AI chip bill become law", url: "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"}
+- date: "2026-12-28"
+  countries: [JPN]
+  category: political
+  headline: "Japan's education minister resigns over fundraising parties"
+  summary: "Yoshihiro Seki resigned after it emerged that bureaucrats had been invited to his fundraising events. He is the second minister to leave Prime Minister Sanae Takaichi's cabinet, after the farm minister in October. It is a test for a government that has been popular."
+  sources:
+  - {label: "Reuters: Japanese education minister resigns over fundraising scandal", url: "https://www.reuters.com/world/japanese-education-minister-seki-submits-resignation-2026-12-28/"}
+- date: "2026-12-27"
+  countries: [COL]
+  category: military
+  conflict: colombia-armed-conflict
+  headline: "Colombia bombs a road it says FARC dissidents built"
+  summary: "President Abelardo de la Espriella said the air force and army destroyed the roughly 14 km Naya road between Cauca and Valle del Cauca, which he says the Jaime Martínez faction used for cocaine and illegal mining. Indigenous leaders say communities built it and about 10,000 people depend on it. The human rights ombudsman questioned whether a road is a lawful military target."
+  sources:
+  - {label: "Presidency of Colombia: order to bomb the illegal Naya road (in Spanish)", url: "https://presidencia.gov.co/prensa/Paginas/Presidente-De-La-Espriella-ordeno-bombardeo-y-desmantelamiento-de-carretera-ilegal-del-Naya-construida-20261227.aspx"}
+  - {label: "AP: De la Espriella orders bombing of a southwestern corridor (in Spanish)", url: "http://apnews.com/article/colombia-de-la-espriella-bombardeo-naya-a010b90df4c37237ede2319150fbc563"}
+- date: "2026-12-27"
+  countries: [SAU, YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthis damage a Jeddah power station and report 11 dead in a Saudi strike on Taiz"
+  summary: "The Saudi-led coalition said a Houthi attack damaged a transformer at a transmission station in Jeddah and that it intercepted drones. Houthi television said a Saudi strike on a market in Taiz killed 11 and wounded 21, a figure nobody has independently confirmed and Saudi Arabia has not addressed. The attack brings the war to the kingdom's main Red Sea city."
+  sources:
+  - {label: "Express Tribune: Yemen's Houthis target power station in Jeddah", url: "https://tribune.com.pk/story/2647733/yemens-houthis-target-power-station-in-jeddah"}
+  - {label: "The Nation: 11 killed in reported Saudi strike on Yemen market", url: "https://www.nation.com.pk/28-Dec-2026/11-killed-reported-saudi-strike-yemen-market"}
+  confidence: reported
+- date: "2026-12-27"
+  countries: [BRA, RUS]
+  category: diplomatic
+  headline: "A Brazilian athlete held in Russia flies home in a prisoner swap"
+  summary: "Beach soccer player Letícia Villar, held since July 2025, was released and flown to Brazil, which handed over Sergei Cherkasov, a man Brazilian police and the FBI identify as a Russian intelligence officer; he denies it. Brazilian media report that five other Brazilians were freed with her."
+  sources:
+  - {label: "Gazeta do Povo: Russia frees player and five other Brazilians in swap (in Portuguese)", url: "https://www.gazetadopovo.com.br/republica/russia-liberta-jogadora-e-mais-5-brasileiros-em-troca-de-espiao-preso-no-brasil/"}
+  - {label: "Terra: Who is Sergei Cherkasov (in Portuguese)", url: "https://www.terra.com.br/noticias/quem-e-sergei-cherkasov-espiao-russo-trocado-por-lele-villar,838c9286075df61f4866f2487897238dkcklv5u8.html"}
+  confidence: reported
+  good: true
 - date: "2026-12-26"
   countries: [LBN, ISR]
   category: military
   conflict: israel-hezbollah-lebanon
   headline: "Israel kills Hezbollah's military chief in a strike near Beirut"
-  summary: "A strike at Dohat al-Hoss, just outside Beirut, killed Mohammad Ali Sharaf, whom Israel calls Bilal Abu Issa, and Hezbollah confirmed his death. Lebanon's health ministry counted three dead. Israel struck the Bekaa the next day, and President Joseph Aoun called it a dangerous escalation that violates Lebanon's sovereignty."
+  summary: "A strike at Dohat al-Hoss, just outside Beirut, killed Mohammad Ali Sharaf, Hezbollah's military chief, with three dead by Lebanon's health ministry count. Israel struck the Bekaa hard the next day, and at the funeral Hezbollah said all options were on the table. President Joseph Aoun called it a dangerous escalation that violates Lebanon's sovereignty."
   sources:
+  - {label: "SBS (Reuters, AFP): Israeli strikes in Lebanon escalate, Hezbollah warns of retaliation", url: "https://www.sbs.com.au/news/article/israeli-strikes-in-lebanon-escalate-hezbollah-warns-of-retaliation/duue56m1h"}
   - {label: "Al-Monitor (AFP): Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander", url: "https://www.al-monitor.com/originals/2026/12/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander"}
   - {label: "Asharq Al-Awsat: Lebanon says 3 dead in strike that killed Hezbollah commander", url: "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa"}
 - date: "2026-12-26"
@@ -793,8 +916,10 @@ news:
   category: military
   conflict: mozambique-cabo-delgado-insurgency
   headline: "Insurgents raid a church service in Mozambique's Niassa province, a day after killing ten soldiers"
-  summary: "Gunmen surrounded worshippers at Manliha in Nipepe district. Police first reported no deaths, while a local priest said three people were killed and up to 50 may have been abducted. On 19 December an attack on an army post in Macomia killed ten soldiers, military sources told the Mozambique Times, and Islamic State claimed it. It matters because the insurgency is spreading west from Cabo Delgado."
+  summary: "Gunmen surrounded worshippers at Manliha in Nipepe district on 20 December. Police confirmed the attack a week later, and the Bishop of Pemba, in a toll carried by state news agency AIM, puts it at 34 dead, while other accounts give between 3 and 32. On 19 December an attack on an army post in Macomia killed ten soldiers, military sources told the Mozambique Times. It matters because the insurgency is spreading west from Cabo Delgado."
   sources:
+  - {label: "Brussels Signal: Jihadists behead 34 in raid on Mozambique chapel", url: "https://brusselssignal.eu/2026/12/jihadists-behead-34-in-raid-on-mozambique-chapel"}
+  - {label: "allAfrica: Police confirm church attack in Niassa", url: "https://allafrica.com/stories/202612280037.html"}
   - {label: "Rio Times (Carta de Moçambique, Mozambique Times): Islamic State claims Mozambique base attack", url: "https://www.riotimesonline.com/islamic-state-claims-ten-soldiers-killed-macomia-mozambique"}
   - {label: "Il Sole 24 Ore: Three Christians killed and fifty abducted in northern Mozambique", url: "https://en.ilsole24ore.com/art/jihadist-attack-in-northern-mozambique-three-christians-killed-and-fifty-abducted-AJxukFvC"}
   - {label: "RFI: Violência armada alastra para a província do Niassa", url: "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261223-viol%C3%AAncia-armada-atribu%C3%ADda-a-insurgentes-alastra-para-a-prov%C3%ADncia-do-niassa"}
@@ -8662,6 +8787,18 @@ news:
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 
 upcoming:
+- date: "2026-12-29"
+  countries: [MYS]
+  event: "Anwar Ibrahim due to announce a minor cabinet reshuffle"
+- date: "2026-12-29"
+  countries: [CYP]
+  event: "Sıla Usar İncirli due to present her Turkish Cypriot coalition cabinet"
+- date: "2026-12-29"
+  countries: [CIV, HTI]
+  event: "First of 750 Ivorian soldiers due to deploy to Haiti"
+- date: "2027-01-18"
+  countries: [THA]
+  event: "Supreme Court case conference on the suspended senators"
 - date: "2026-12-28"
   countries: [SDN, ETH]
   event: "UN Security Council expected to meet on Sudan's charge of attacks from Ethiopia"
@@ -8671,12 +8808,6 @@ upcoming:
 - date: '2026-12-31'
   countries: [UKR, RUS]
   event: "Second agreed holiday truce, from 31 December to 2 January, with a third from 6 to 8 January"
-- date: '2026-12-27'
-  countries: [SRB]
-  event: "Serbia elects a president after Vučić's resignation: Radomir Saičić, Ivica Dačić and Bogoljub Karić are on the ballot, with a possible runoff on 10 January"
-- date: "2026-12-28"
-  countries: [BGD]
-  event: "Sheikh Hasina's new date to cross back into Bangladesh from India, according to her party; the government says she will be arrested"
 - date: '2026-12-28'
   countries: [LBY]
   event: "Saddam Haftar due to be sworn in as commander-in-chief of the eastern-based Libyan National Army, a parliamentary source says"
@@ -8764,9 +8895,9 @@ upcoming:
 - date: "2027-04-15"
   countries: [SOM]
   event: "Somalia's parliamentary election, on a timetable the opposition rejects; the presidential vote is set for 15 May"
-- date: "2027-04-18"
+- date: "2027-04-11"
   countries: [FRA]
-  event: "First round of France's presidential election; the runoff is on 2 May"
+  event: "First round of France's presidential election, brought forward a week; the runoff is on 25 April"
 - date: "2027-04-18"
   countries: [FIN]
   event: "Finland's parliamentary election"

@@ -101,7 +101,7 @@ EGY:
 GNQ:
   eat: ["Succotash of fish and cassava", "Pepesup, a peppery fish soup", "Grilled meat with plantains"]
   listen: ["Balélé dance and drums of the Bubi", "Spanish-language pop", "Afro-pop from Cameroon and Gabon"]
-  argue: ["The Obiang family's 45 years in power", "Oil wealth next to poverty", "The president's son, Teodorín, and his luxury spending"]
+  argue: ["The Obiang family's 47 years in power", "Oil wealth next to poverty", "The president's son, Teodorín, and his luxury spending"]
   say: {lang: es-GQ, name: Spanish, phrases: [["Hola", "Hello", "OH-la"], ["Gracias", "Thank you", "GRAH-syas"]]}
 
 ERI:
@@ -269,7 +269,7 @@ SLE:
 SOM:
   eat: ["Bariis iskukaris, spiced rice with goat or camel", "Canjeero, spongy pancake for breakfast", "Pasta with suugo sauce, a legacy of Italian rule"]
   listen: ["Somali oral poetry, still a national art", "Waaberi-era golden age songs", "K'naan and diaspora artists"]
-  argue: ["Al-Shabaab and whether the government can beat it", "One-person-one-vote elections versus clan selection", "Somaliland and Ethiopia's port deal"]
+  argue: ["Al-Shabaab and whether the government can beat it", "One-person-one-vote elections versus clan selection", "Somaliland's independence bid and Israel's recognition"]
   say: {lang: so, name: Somali, phrases: [["Iska warran", "Hello, what's new?", "IS-ka WAR-ran"], ["Mahadsanid", "Thank you", "ma-HAD-sa-nid"]]}
 
 ZAF:

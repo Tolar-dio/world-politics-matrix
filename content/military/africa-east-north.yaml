@@ -23,17 +23,18 @@ conflicts:
     summary: "Sudan's army and the paramilitary Rapid Support Forces have fought since April 2023 in what the UN calls the world's largest humanitarian crisis. After the RSF captured El Fasher in October 2025 and completed its hold on Darfur, the war moved into Kordofan, where the army counterattacked from July 2026 and broke the RSF ring around El Obeid. Both sides now rely heavily on drones, which the UN says caused most civilian deaths in 2026."
     background: "The war began on 15 April 2023 when a power struggle between army chief Abdel Fattah al-Burhan and RSF commander Mohamed Hamdan Dagalo (Hemedti) over integrating the RSF into the army turned into fighting in Khartoum. The RSF grew out of the Janjaweed militias that the Bashir government armed in Darfur, and it was formalized in 2013. In March 2025 the army retook the presidential palace and declared Khartoum liberated, and the RSF consolidated in the west.\n\nIn February 2025 the RSF and the SPLM-N faction of Abdelaziz al-Hilu signed a charter in Nairobi for a rival 'Government of Peace and Unity', whose leadership was named in July 2025 with Hemedti as chair and headquarters in Nyala. That split matters because it gives the de facto east/west division of the country a political shape, and because both governments now compete for aid channels, currency and recognition."
     year: "On 26 October 2025 the RSF overran the army's 6th Infantry Division headquarters in El Fasher after an 18-month siege. Senior officers had left two days earlier; many of those left behind were killed while fleeing. Sudan War Monitor estimated at least 3,000 dead in the first days, the WHO cited reports of more than 460 people killed at the Saudi Maternity Hospital, and a UN mission later said the assault bore 'hallmarks of genocide'. The fall gave the RSF all five Darfur state capitals.\n\nThe RSF then pushed east into Kordofan. It retook Bara in late October 2025, overran the army's 22nd Infantry Division at Babanusa on 1 December, and seized the Heglig oilfield on 8 December, after which South Sudanese troops deployed to guard it under a three-way arrangement. A drone strike blamed on the RSF killed at least 116 people, including 43 children, in Kalogi on 4 December. The army answered by breaking the sieges of Dilling (late January 2026) and Kadugli (early February), though the RSF re-encircled Kadugli within weeks. Bara changed hands again in March.\n\nThrough mid-2026 the RSF tried to strangle El Obeid, the army's main base in Kordofan, with ground pressure from Bara, Umm Sumeima and Kazgil and record drone strikes on its power and water systems. It also opened a southeastern front in Blue Nile with the SPLM-N, taking Kurmuk in March, losing it in July and retaking it in August. In late July the army seized Bara, Um Sayala and the RSF depot at Gebrat al-Sheikh, opening a direct road from El Obeid to Khartoum. ACLED called it the start of a 'third phase' of the war. By early October the army had pushed west through Hamrat al-Wiz and Sodari to Al-Mazroub.\n\nThe air war intensified on both sides. The UN counted more than 1,000 civilians killed by drones from January to May 2026 and at least 306 from 1 to 21 October. On 18 October a double-tap strike on a truck in Dibab, West Kordofan killed at least 139, and on 19 October a strike on Amiet market in the disputed Abyei area killed 153 according to local officials. South Sudan blamed the army, which denied involvement."
-    updated: "2026-12-27"
+    updated: "2026-12-28"
     situation: |-
-      Sudan is split in two, and the war is now fought by drone as much as on the ground. The army holds Khartoum, the Nile valley, the east and most of North Kordofan. The Rapid Support Forces hold Darfur and much of West Kordofan, where the army has retaken the road hub of Al-Khuwei and is pushing toward En Nahud.
+      Sudan is split in two, and the war is now fought by drone as much as on the ground. The army holds Khartoum, the Nile valley, the east and most of North Kordofan. The Rapid Support Forces hold Darfur and much of West Kordofan, where the army has retaken Al-Khuwei and is pushing toward En Nahud.
 
-      The new danger is in the southeast. An RSF offensive with allied SPLM-N rebels has come within about 40 km of Ed Damazin in Blue Nile, where the UN says more than 257,000 people have been displaced this year. On 25 December the army said RSF fighters had also crossed from Ethiopia into Gedaref, and Khartoum called it a declaration of war. Ethiopia denies the attacks came from its territory and has urged a ceasefire. The United States voiced deep concern without naming Ethiopia.
+      The war is spilling into a confrontation with Ethiopia. On 27 December Sudan's Security and Defence Council declared Ethiopia an aggressor state, recalled its ambassador and closed the border crossing, after what the army says was an RSF attack from Ethiopian soil on 25 December. Ethiopia has denied that attacks come from its territory. The UN Security Council was due to discuss it on 28 December.
 
-      Civilians are the main victims of the drones: the UN human rights office had counted at least 1,630 killed this year by early December. A strike on a football pitch at a displacement camp near Nyala on 19 December killed at least 43 people, 10 of them children, according to Médecins Sans Frontières. A rights group blamed the army.
+      In Blue Nile, an RSF offensive with allied SPLM-N rebels has come within about 40 km of Ed Damazin. Civilians are the main victims of the drones: the UN human rights office had counted at least 1,630 killed this year by early December.
 
       Peace efforts have thinned out. The UAE, which denies arming the RSF, left the US-led Quad on 2 December, and neither army nor RSF joined the civilian talks in Kigali that called for a humanitarian truce.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
+      - text: "A strike on a football pitch at a displacement camp near Nyala on 19 December killed at least 43 people, 10 of them children, according to Médecins Sans Frontières; a rights group blamed the army. The UN says more than 257,000 people have been displaced in Blue Nile this year."
       - text: "As of 24 December 2026 the army says drones from Ethiopia struck Gedaref state on 22 and 23 December, and an RSF-aligned ministry says an army drone killed 16 civilians in North Darfur; neither claim is independently confirmed."
       - text: "As of 23 December 2026 the toll from the 19 December drone strike near Nyala has risen to at least 43, including 10 children, with more than 150 wounded, according to Médecins Sans Frontières. A UN official told the Security Council on 21 December that the war risks spreading across the region."
       - text: "As of 20 December 2026 drone strikes keep hitting Darfur and civilians are paying for them. A drone hit a football pitch at a displacement camp near RSF-held Nyala on 19 December, killing at least nine people including children according to AFP sources, or 13 according to the rights group Emergency Lawyers, which blamed the army. At talks in Kigali that ended by 18 December, Sudanese civilian parties convened by the AU, IGAD, the Arab League, the EU and the UN called for an immediate humanitarian truce; the army and the RSF were not among the participants."
@@ -155,8 +156,11 @@ conflicts:
       - date: "2026-12-25"
         event: "The army says the RSF attacked Gedaref from Ethiopia; a medical source says drones killed three in Gedaref city. Ethiopia denies the attacks came from its territory (AFP, Reuters)."
       - {date: "2026-12-26", event: "Ethiopia denies attacks came from its territory and urges a ceasefire; the US voices deep concern over the RSF's attacks (Reuters, Sudan Tribune)."}
+      - {date: "2026-12-27", event: "Sudan declares Ethiopia an aggressor state, recalls its ambassador and closes the border crossing."}
     outlook: "Watch whether the SAF pushes from North Kordofan into West Kordofan toward En Nahud and Babanusa before the RSF can regroup, and whether the RSF answers with a renewed push on El Obeid, Kadugli or Blue Nile. The drone war on cities and markets is likely to keep rising. Diplomatically, the Quad and Quintet are pursuing a humanitarian truce and a prisoner exchange, but sticking points include RSF withdrawal from cities, rival aid bodies and oil transit revenue. The Ethiopian war in Tigray adds a new risk: Addis Ababa accuses Sudan of backing the TPLF, while Khartoum accuses Ethiopia of backing the RSF."
     sources:
+      - {label: "Al Jazeera: Sudan declares Ethiopia an aggressor state as thousands flee Gallabat", url: "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"}
+      - {label: "The EastAfrican: Sudan labels Ethiopia aggressor, recalls envoy and shuts key crossing", url: "https://www.theeastafrican.co.ke/tea/news/north-africa/sudan-labels-ethiopia-aggressor-recalls-envoy-11262696"}
       - {label: "Sudan Tribune: US statement on the RSF's cross-border attacks", url: "https://sudantribune.com/article/322773"}
       - {label: "Akhbar (Asharq Al-Awsat, AFP): RSF drones target Sudan city near Ethiopia", url: "https://akhbar.com/en/news/rsf-drones-target-sudan-city-near-ethiopia/"}
       - {label: "Antigua News (citing Reuters and Radio Dabanga): Sudan governor says drones targeting Gedaref came from Ethiopia", url: "https://antigua.news/2026/12/16/g7-eu-sweden-sudan-ethiopia-border-deescalation"}
@@ -420,6 +424,7 @@ conflicts:
       - {label: "Kuwait Times / AFP: In Tigray, Ethiopians welcome departure of Eritrean troops (18 Oct 2026)", url: "https://kuwaittimes.com/article/51864/world/in-tigray-ethiopians-welcome-departure-of-eritrean-troops/"}
 
   - id: ethiopia-amhara-fano
+    checked: "2026-12-28"
     name: "Fano insurgency in Amhara"
     type: insurgency
     intensity: high
@@ -440,13 +445,16 @@ conflicts:
     summary: "Fano, a loose network of Amhara militias that fought alongside the government in the 2020 to 2022 Tigray war, has been in revolt since 2023. In 2026 it disrupted the national election, joined a coalition with the TPLF and OLA, and attacked federal supply lines as the army fought in Tigray."
     background: "Fano turned on the federal government after being sidelined in the Pretoria peace process and over disputed land in western and southern Tigray that Amhara nationalists claim. Its fighters control or contest much of the Amhara countryside and repeatedly cut the main roads linking Addis Ababa to the north.\n\nIts alliance with the TPLF, its former enemy, is pragmatic and fragile because the two still dispute the same land. That matters because any Fano advance on the A2 and B30 highways threatens the army's supply lines into Tigray."
     year: "A late-2025 Fano offensive took towns around Lalibela and along the A2 and B22 roads before ENDF drone counterattacks cleared them. In February 2026 Fano seized key towns and roads as army units were redeployed toward Tigray. On election day, 1 June 2026, the AFNM launched 'Operation Ayisha Seid', with ACLED recording at least 90 clashes, the most on any single day since 2023, after 108 clashes in all of May. In mid-August leader Zemene Kassie confirmed a coalition with the TPLF and OLA. During the September to October Tigray fighting, the AFNM pushed down the A2 with the TDF, captured Wurgessa (3 Oct) and Mehal Meda (7 Oct), attacked Dabat north of Gondar and fought around Lalibela and Mekane Selam."
-    updated: "2026-12-24"
-    situation: |
-      Fano is still contesting the A2, the main road north. Its largest group, the Amhara Fano National Movement, fought the army around Mersa, south of Woldia, from 9 to 11 December, and the two sides also clashed near the Sudanese border north of Metema (Critical Threats). A pro-Fano monitor recorded fighting in more than 20 districts in the week of 7 to 13 December and army drone activity in five.
+    updated: "2026-12-28"
+    situation: |-
+      Fano is still contesting the A2, the main road north. Its largest group, the Amhara Fano National Movement, fought the army around Mersa, south of Woldia, from 9 to 11 December, and on 21 December attacked an army training centre at Bir Sheleko in West Gojjam, where the losses are unverified (Critical Threats).
 
       The movement is split over its alliance with the Tigrayan TPLF, an old enemy. Eskinder Nega, one of its best-known figures, told the BBC in an interview published on 21 December that he had left its structures over the deal.
+
+      Sudan's confrontation with Ethiopia adds a new front to watch, since Fano has voiced support for Sudan's army.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
+      - text: "The army and Fano also clashed near the Sudanese border north of Metema in December, and a pro-Fano monitor recorded fighting in more than 20 districts in the week of 7 to 13 December (Critical Threats)."
       - text: "As of October 2026 Fano is active across North Wollo, North Shewa, Gondar and Gojjam, cutting the A2, B21 and B30 roads and holding some towns, while federal forces are concentrated in Tigray. The government relies heavily on drones: on 29 October four strikes hit a camp for displaced people in Amhara, killing 14 to 15 people including children, according to witnesses quoted by AFP and Reuters; the army did not respond to requests for comment. On 2 November WHO chief Tedros confirmed children were among the dead at the Jaari 2 camp and warned that drone strikes were becoming more frequent and that northern Ethiopia's health system was near collapse."
     technical:
       - "ACLED recorded 108 Fano clashes in May 2026 and at least 90 on 1 June 2026, the busiest day of the insurgency."
@@ -475,8 +483,11 @@ conflicts:
       - date: "2026-11-02"
         event: "WHO chief warns northern Ethiopia's health system is near collapse and confirms children among the dead in the Jaari 2 camp strikes."
       - {date: "2026-12-11", event: "Fano and the army fight around Mersa on the A2 highway."}
+      - {date: "2026-12-21", event: "The Amhara Fano National Movement attacks an army training centre at Bir Sheleko in West Gojjam."}
     outlook: "Watch whether Fano exploits the army's focus on Tigray to take and hold district towns or cut the A2 for longer, and whether land disputes with the TPLF break the alliance."
     sources:
+      - {label: "Critical Threats: Ethiopia war security review", url: "https://www.criticalthreats.org/briefs/ethiopia-war-security-review"}
+      - {label: "Al Jazeera: Could Sudan's eastern front trigger a wider regional conflict?", url: "https://aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict"}
       - {label: "Critical Threats: Ethiopia War Security Review, 15 December 2026", url: "http://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026"}
       - {label: "Amhara Association of America (advocacy group): War updates, 7 to 13 December 2026", url: "https://www.amharaamerica.org/post/war-updates-from-amhara-region-ethiopia-december-7-to-13-2026"}
       - {label: "Daily News Egypt (BBC Amharic): Eskinder Nega on Fano split over TPLF coalition", url: "https://africa.dailynewsegypt.com/eskinder-nega-fano-coalition"}
@@ -490,6 +501,7 @@ conflicts:
       - {label: "Critical Threats: Ethiopia War Security Review (6 Oct 2026)", url: "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/october-6-2026"}
 
   - id: ethiopia-oromia-ola
+    checked: "2026-12-28"
     name: "OLA insurgency in Oromia"
     type: insurgency
     intensity: medium
@@ -510,9 +522,11 @@ conflicts:
     summary: "The Oromo Liberation Army fights a long-running insurgency in Oromia, Ethiopia's most populous region. In 2026 it imposed road closures around the election and joined the TPLF-Fano 'Alliance for Survival', though some OLA factions reportedly work with the government."
     background: "The OLA, which the government calls OLF-Shane, operates mostly in western Oromia (Wollega) and parts of central and southern Oromia. Peace talks with the government have repeatedly failed. Violence in Oromia has included killings of civilians by several armed actors, and the Arsi zone has seen repeated attacks on Orthodox Christian residents since 2023.\n\nThe OLA matters to the wider picture because its participation in the Alliance for Survival makes the 2026 crisis a multi-front challenge to Addis Ababa rather than a single regional rebellion."
     year: "The OLA imposed a road closure from 29 May to 4 June 2026 and fought security forces eight times on election day, mostly in East Wollega. On 31 May an attack in Aseko woreda, Arsi, burned the 101-year-old Teleta St. Gebrael church, and more than 200 Orthodox Christian properties were destroyed in Arsi on election day (ACLED attributes the Arsi attack to OLA/OLF-Shane). In August OLA and Fano factions clashed in Oromia. In September the OLA was named as a member of the Alliance for Survival."
-    updated: "2026-12-24"
+    updated: "2026-12-28"
     situation: |
       Fighting has moved closer to the capital. Clashes between government forces and the Oromo Liberation Army grew this month in four districts north and west of Addis Ababa: Meta Robi, Jaldu, Dera and Hidabu Abote. The Dera administrator said on 15 December that operations had been stepped up and would go on until the area was secure. Residents report civilian deaths, burned crops and communications blackouts, and each side's casualty claims are unverified.
+
+      To the southeast, attacks on civilians in the Arsi zone continued in December; on 24 December residents said gunmen killed at least five in Shirka, which a church official, quoted by the BBC, blamed on the OLA.
 
       In western Ethiopia, regional police blamed the OLA for an attack on Dalati in Benishangul-Gumuz on 5 and 6 November that killed 52 people by their count.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -533,8 +547,11 @@ conflicts:
       - {date: "2026-06-01", event: "Eight OLA clashes on election day."}
       - {date: "2026-11-05", event: "Two-day attack on Dalati, Assosa zone, Benishangul-Gumuz; regional police say 52 killed and blame the OLA ('OLF-Shene'), residents say more than 65 (Addis Standard)."}
       - {date: "2026-12-15", event: "Dera district officials confirm an expanded offensive against the OLA in central Oromia."}
+      - {date: "2026-12-24", event: "Gunmen kill at least five people in Shirka, Arsi, residents say; a church official quoted by the BBC blames the OLA, which had not commented."}
     outlook: "Watch whether the OLA opens a real front in support of the TPLF and Fano or continues to fragment, with some factions cooperating with the government."
     sources:
+      - {label: "Abay Times: Residents say gunmen killed five in renewed attack in Arsi", url: "https://abaytimes.com/conflict/residents-say-gunmen-killed-five-in-renewed-attack-in-arsi"}
+      - {label: "Mereja (citing BBC): Gunmen kill residents in Arsi (in Amharic)", url: "https://mereja.com/index/840839"}
       - {label: "Mereja: Central Oromia fighting intensifies across Meta Robi, Jaldu, Dera and Hidabu Abote", url: "https://mereja.com/index/840571"}
       - {label: "ACLED: Did Ethiopia's elections worsen existing conflicts? (10 Jun 2026)", url: "https://acleddata.com/expert-comment/did-ethiopias-elections-worsen-existing-conflicts"}
       - {label: "Critical Threats: Ethiopia War Security Review (29 Sep 2026)", url: "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/ethiopia-war-security-review-september-29-2026"}
@@ -542,6 +559,7 @@ conflicts:
       - {label: "Addis Standard: More than 65 killed in armed attack in Benishangul-Gumuz's Assosa Zone, residents say", url: "https://addisstandard.com/more-than-65-killed-in-armed-attack-in-benishangul-gumuzs-assosa-zone-residents-say/"}
 
   - id: ethiopia-eritrea-standoff
+    checked: "2026-12-28"
     name: "Ethiopia-Eritrea confrontation (Assab and Tigray)"
     type: interstate
     intensity: low
@@ -562,7 +580,7 @@ conflicts:
     summary: "Ethiopia and Eritrea broke diplomatic relations on 1 October 2026 amid Ethiopia's war in Tigray. Eritrean troops were reported briefly near Adigrat and hit by Ethiopian drones, and Eritrea says Ethiopia is building a pretext to seize the Red Sea port of Assab."
     background: "Ethiopia lost its coastline when Eritrea became independent in 1993, and the two fought a border war in 1998 to 2000. They allied against the TPLF in 2020 to 2022, but Eritrea was left out of the Pretoria agreement. Since 2023 Abiy Ahmed has called Red Sea access an existential 'natural right', which Asmara reads as a threat to Assab.\n\nEgypt, which opposes Ethiopia's Nile dam, has built a bloc with Eritrea, Somalia and Sudan. That matters because a Tigray war on Eritrea's border can now trigger an interstate war with regional backers on both sides."
     year: "In August 2026 Eritrean officers appeared in Tigray and Eritrea reportedly moved tanks and artillery into southern Tigray. On 25 September Ethiopia's army chief accused Eritrea of financing the TPLF. On 1 October Ethiopia expelled ten Eritrean diplomats and closed its embassy, and Eritrea cut ties, calling it a declaration of war. On 4 October Egypt, Eritrea, Somalia and Sudan issued the El Alamein declaration, and Egyptian officials told Reuters the four would coordinate militarily if the conflict threatened their borders. On 7 October Eritrean forces were reported moving south of Adigrat; an Ethiopian drone destroyed a truck there, Ethiopia told the UN Security Council it faced an 'all-out invasion', and by 8 October the Eritrean forces had pulled back north."
-    updated: "2026-12-24"
+    updated: "2026-12-28"
     situation: |
       Both armies are massed along the border, and Eritrea is reported to have ordered a nationwide mobilisation. The Critical Threats Project says Ethiopia has been seeking US and European diplomatic support for commercial access to the sea through Eritrea. Prime Minister Abiy Ahmed says he wants a port by negotiation, not invasion.
 
@@ -611,8 +629,10 @@ conflicts:
       - {date: "2026-11-26", event: "ACLED says federal forces and the Tigray Peace Force take Gual Gemhalo near Badme and advance toward Sembel; not independently confirmed (ACLED)."}
       - {date: "2026-11-26", event: "Eritrea's information minister tells UN officials Ethiopia is set to launch 'a massive war of aggression' (Dawan Africa)."}
       - {date: "2026-12-13", event: "Eritrea's information minister says Ethiopia's acts call for 'meaningful deterrent measures'."}
+      - {date: "2026-12-22", event: "Eritrea's foreign ministry publishes its minister's remark that an appropriate response has been given to an agenda of war against the country."}
     outlook: "The key signals are any federal assault on the Adwa and Adigrat area, Eritrean mobilization along the border or toward Afar, Ethiopian moves near Assab, and whether Egypt turns its coordination pledge into military support."
     sources:
+      - {label: "Shabait: Eritrea's foreign ministry annual activity assessment", url: "https://shabait.com/2026/12/22/ministry-of-foreign-affairs-conducts-annual-activity-assessment-meeting"}
       - {label: "The Africa Report: Why is Asmara preparing for a war Abiy says he does not want?", url: "https://www.theafricareport.com/440166/ethiopia-eritrea-why-is-asmara-preparing-for-a-war-abiy-says-he-does-not-want"}
       - {label: "Critical Threats: Ethiopia War Security Review, 15 December 2026", url: "http://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026"}
       - {label: "Horn Review (Addis Ababa think tank): Weekly report, 14 to 20 December 2026", url: "https://hornreview.org/wp-content/uploads/2026/12/Weekly-Geopolitical-Report-Issue-No-51.pdf"}
@@ -790,7 +810,7 @@ conflicts:
 
   - id: libya-militia-conflict
     checked: "2026-12-25"
-    updated: "2026-12-25"
+    updated: "2026-12-28"
     name: "Libya: western militia clashes and east-west rivalry"
     type: civil-war
     intensity: low
@@ -812,7 +832,7 @@ conflicts:
     background: "Since the 2020 ceasefire Libya has had rival governments in Tripoli and the east. In the west, armed groups funded by the state compete for territory, smuggling routes and access to oil infrastructure; in the east, Khalifa Haftar's LNA controls Cyrenaica and much of the south and has grown close to Russia.\n\nThis matters for the wider region because southeastern Libya is a reported supply route for Sudan's RSF, and because Russia's position in Libya supports its operations across the Sahel."
     year: "Saif al-Islam Gaddafi was shot dead in Zintan on 3 February 2026. In late February dozens of soldiers were killed on the Niger and Chad borders in an LNA-affiliated operation. On 5 to 10 May rival Zawiya militias fought around the refinery: the security directorate announced a campaign against criminal groups, mortars and artillery hit the refinery and nearby homes, and one side used improvised one-way attack drones on a scale not seen before in Libyan urban fighting. The refinery shut for two days. On 10 and 11 August drones struck the refinery three times in two days, and on 12 August an attack on a substation knocked out over 700 MW. The same day as the first drone attack, the LNA's intelligence chief Fawzi al-Mansouri was killed by a car bomb in Benghazi. On 21 August Putin met Saddam Haftar, and on 25 August the rival governments reached an initial agreement on overhauling the electoral system."
     situation: |-
-      The eastern camp has completed a handover between generations. The House of Representatives named Saddam Haftar commander-in-chief of the Libyan National Army on 21 December, and his 83-year-old father Khalifa formally handed him command on 24 December. A swearing-in is expected on 28 December. The Tripoli-based High Council of State rejects the appointment as unilateral.
+      The eastern camp has completed a handover between generations. The House of Representatives named Saddam Haftar commander-in-chief of the Libyan National Army on 21 December, and his 83-year-old father Khalifa formally handed him command on 24 December. On 28 December he arrived at parliament in Benghazi to be sworn in. The Tripoli-based High Council of State rejects the appointment as unilateral.
 
       The Guardian reports that an internal inquiry by the Tripoli government alleges people under Saddam Haftar planned sabotage and assassinations in August, an untested claim that puts a US unification deal at risk.
 
@@ -845,8 +865,10 @@ conflicts:
       - {date: "2026-12-21", event: "House of Representatives names Saddam Haftar LNA commander-in-chief, replacing his father Khalifa; swearing-in expected on 28 December (AFP via Arab News)."}
       - {date: "2026-12-22", event: "The Tripoli-based High Council of State rejects Saddam Haftar's appointment (Al-Monitor)."}
       - {date: "2026-12-24", event: "Khalifa Haftar formally hands command to Saddam (Reuters), and Tripoli International Airport reopens (The National)."}
-    outlook: "Watch the 28 December oath, any legal challenge by the High Council of State, whether the US unification deal survives the sabotage allegations, Zawiya and Tripoli militia rivalries, and Russia's response."
+      - {date: "2026-12-28", event: "Saddam Haftar arrives at the House of Representatives in Benghazi to be sworn in as commander-in-chief."}
+    outlook: "Watch any legal challenge by the High Council of State, whether the US unification deal survives the sabotage allegations, Zawiya and Tripoli militia rivalries, and Russia's response."
     sources:
+      - {label: "Al-Wasat: Saddam Haftar arrives at parliament to take the oath (in Arabic)", url: "https://alwasat.ly/news/489938"}
       - {label: "Arab News (AFP): Saddam Haftar replaces father as commander-in-chief of eastern Libya's army (21 Dec 2026)", url: "https://www.arabnews.com/middle-east/saddam-haftar-replaces-father-as-commander-in-chief-of-eastern-libyas-army-3017274"}
       - {label: "The National: Saddam Haftar replaces father as eastern Libya's army chief (21 Dec 2026)", url: "https://www.thenationalnews.com/news/mena/2026/12/21/saddam-haftar-replaces-father-as-eastern-libyas-army-chief/"}
       - {label: "Libya Analysis: Heavy fighting in Zawiyya (13 May 2026)", url: "https://libyaanalysis.substack.com/p/13-may-2026-heavy-fighting-between"}

@@ -47,15 +47,16 @@ conflicts:
     summary: "Since September 2025 the United States has waged a lethal air and naval campaign against small boats it says carry drugs for designated 'narco-terrorist' groups, killing at least 259 people by late December 2026. On 3 January 2026 a raid on Caracas captured Nicolás Maduro, and the acting government that replaced him now cooperates with Washington. The boat strikes continue, mostly in the eastern Pacific."
     background: "In 2025 the Trump administration began treating Latin American drug trafficking groups as terrorist organizations and military targets. On 2 October 2025 it told Congress that the US was in a 'non-international armed conflict' with designated cartels, whose members it called 'unlawful combatants', and that drug smuggling amounted to an 'armed attack' on the US. Congress has passed no authorization for this use of force, and former government lawyers and rights groups say the strikes amount to extrajudicial killings, while the White House says it acts within the law of armed conflict. This matters because it is the legal basis for every strike in the campaign, and it is being tested in lawsuits and an Inspector General review.\n\nAt the same time the US assembled its largest naval force in the Caribbean in decades, aimed at the government of Nicolás Maduro, which Washington accused of running the 'Cartel de los Soles'. The USS Gerald R. Ford carrier group arrived in mid-November 2025, F-35s and electronic-warfare jets moved to Puerto Rico, and access deals were struck with the Dominican Republic, Trinidad and Tobago and El Salvador."
     year: "The campaign began with a strike off Venezuela on 2 September 2025 that killed 11 people; the administration later confirmed a follow-up strike that killed two survivors. From late October 2025 the strikes spread to the eastern Pacific, which became the main theatre. In December 2025 the US designated the Clan del Golfo a terrorist organization, declared fentanyl a weapon of mass destruction, began seizing oil tankers and announced its first strike on land, a CIA drone attack on a Venezuelan port with no reported casualties.\n\nOn 3 January 2026, Operation Absolute Resolve sent more than 150 aircraft from 20 bases against air defences and military sites around Caracas while Delta Force, flown in by 160th SOAR helicopters, seized Maduro and his wife Cilia Flores at Fuerte Tiuna. They were flown via the USS Iwo Jima to New York, where they pleaded not guilty to narco-terrorism charges. Cuba said 32 of its personnel died; Venezuela's defence minister counted 47 Venezuelan military dead; US officials estimated about 75 deaths in total. Seven US troops were wounded and none killed.\n\nVice President Delcy Rodríguez became acting president, restored relations with Washington (embassy reopened 30 March), opened the oil sector and released hundreds of political prisoners under an amnesty law. The Ford left for the Middle East in February 2026. In June 2026 a US strike, coordinated with Venezuelan intelligence, killed Tren de Aragua leader 'Niño Guerrero'. Boat strikes continued through the year: the death toll reached at least 199 by late May 2026 and 238 in 79 strikes by 5 October 2026, when a Caribbean strike killed four people."
-    updated: "2026-12-27"
+    updated: "2026-12-28"
     situation: |-
-      Cuba is now the sharp question. Several hundred Marines are being sent to Guantánamo, and the New York Times reported that officials are planning possible military or covert strikes, with no decision made. On 26 December AFP flight tracking showed at least 22 US tanker aircraft moving to Florida within a day, and some South Florida flights were rerouted over unspecified special operations. President Díaz-Canel said there would be no surrender. Lawmakers of both parties have warned Trump against using force without Congress.
+      The campaign against alleged drug boats goes on. Southern Command said it killed two people in the Caribbean on 22 December, the fourth strike in under a week by Al Jazeera's count.
 
-      The boat strikes go on. Southern Command said it killed two people in the Caribbean on 22 December, the fourth strike in under a week by Al Jazeera's count.
+      Washington has now also used force against Cuba: on 28 December it bombed the port of Havana, a separate confrontation that has its own page.
 
-      Venezuela is no longer the target: the interim government of Delcy Rodríguez shares intelligence with Washington, and Nicolás Maduro awaits trial in New York. The legal claim of an armed conflict with the cartels stands and is applied across the region. Joint operations in Ecuador are paused while the US reviews a September raid.
+      Venezuela is no longer the target: the interim government of Delcy Rodríguez shares intelligence with Washington, and Nicolás Maduro awaits trial in New York. The legal claim of an armed conflict with the cartels stands and is applied across the region. Joint operations in Ecuador are under review after a September raid.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
+      - text: "As of 26 December 2026 several hundred Marines were being sent to Guantánamo, at least 22 US tanker aircraft had moved to Florida within a day by AFP flight tracking, and the New York Times reported that officials were planning possible strikes on Cuba."
       - text: "As of 23 December 2026 the boat strikes go on: Southern Command said it killed two people in the Caribbean on 22 December, the fourth strike in under a week by Al Jazeera's count. ABC News reported that several hundred Marines are being sent to Guantánamo for exercises that one source linked to pressure on Cuba."
       - text: "As of late October 2026 the boat strikes continue at a lower tempo than their late-2025 peak, with two deadly strikes and seven non-lethal ones in September 2026 and a lethal Caribbean strike on 4 October. Venezuela is no longer an adversary: the interim government of Delcy Rodríguez shares intelligence with the US, and she promised elections at the UN in September 2026 but set no date. Maduro awaits trial in New York. The large naval build-up has ended, but the legal claim of an armed conflict with cartels remains in force and is now applied across the region, including joint strikes in Ecuador."
     technical:
@@ -100,8 +101,10 @@ conflicts:
       - date: "2026-12-24"
         event: "A US warship is filmed about 12 km off Cuba, and Trump says he will decide on military action within a couple of weeks (Reuters)."
       - {date: "2026-12-26", event: "US tankers move to Florida and flights are rerouted as Díaz-Canel says Cuba will not surrender (DW, Al Jazeera)."}
+      - {date: "2026-12-28", event: "The US bombs the port of Havana; the confrontation with Cuba is now tracked separately."}
     outlook: "Watch whether strikes keep their current tempo now that the Venezuelan government cooperates, whether courts or Congress constrain the 'armed conflict' legal theory, and whether the model of joint strikes with partner governments, already used in Ecuador and Venezuela, extends to Colombia under President de la Espriella. Maduro's trial and any Venezuelan election timetable will shape whether US forces return to a larger posture."
     sources:
+      - {label: "Reuters via US News: Trump says US military launched precision strike against Cuba", url: "https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-military-launched-precision-strike-against-cuba"}
       - {label: "DW: Cuba's president vows no surrender", url: "https://www.dw.com/en/cubas-president-vows-no-surrender-as-us-tensions-rise/a-80299523"}
       - {label: "The Defense Post: US moves 22 tanker planes to Florida", url: "https://thedefensepost.com/2026/12/26/us-moves-22-tanker-planes-to-florida-amid-cuba-tensions-report/"}
       - {label: "InSight Crime: Mapping Out US Alleged Drug Boat Strikes (updated 5 Oct 2026)", url: "https://insightcrime.org/news/mapping-out-us-alleged-drug-boat-strikes/"}
@@ -294,7 +297,7 @@ conflicts:
     summary: "Colombia's government is fighting several armed groups at once: the ELN guerrilla, rival FARC dissident factions and the Clan del Golfo trafficking army. Since taking office on 7 August 2026, President Abelardo de la Espriella has abandoned negotiations in favour of air strikes and a hunt for the groups' leaders. In Catatumbo, on the Venezuelan border, an ELN war against FARC dissidents has displaced more than 80,000 people since January 2025."
     background: "The 2016 peace deal with the FARC left gaps that the ELN, FARC dissidents who rejected or abandoned the deal, and the Clan del Golfo moved to fill, competing for coca, mining and smuggling routes. President Gustavo Petro (2022 to 2026) pursued 'Total Peace' talks with most groups, with limited results. In January 2025 the ELN launched an offensive against FARC dissident Front 33 in Catatumbo, killing at least 80 people in the first days and causing one of Colombia's largest displacement crises in decades.\n\nThe US designated the Clan del Golfo a terrorist organization in December 2025, linking Colombia's conflict to Washington's wider 'narco-terrorism' campaign. The 2026 election became a referendum on security: de la Espriella, a hard-line right-wing lawyer, narrowly beat leftist senator Iván Cepeda in the 21 June runoff, 49.66 percent to 48.70 percent."
     year: "Under Petro, the military continued selective bombing. A strike in Calamar, Guaviare, in November 2025 killed 20 members of Mordisco's faction, seven of them forcibly recruited minors, prompting military and disciplinary inquiries. In January 2026, 26 bodies, four of them minors, were recovered in El Retorno, Guaviare, after fighting between the Mordisco and Calarcá factions. The ELN pressed its war in Catatumbo, using explosive drones and mines; by July 2026 local authorities counted more than 200 dead and more than 80,000 displaced.\n\nDe la Espriella took office in Cali on 7 August 2026 and declared dialogue 'completely exhausted'. In his first weekend, troops and the air force killed a 28th Front commander and three others near the Meta, Guaviare and Vichada border, and five Carlos Patiño fighters in El Tambo, Cauca, while a vehicle bomb exploded near Santander de Quilichao. On 11 August the first bombing of his term hit El Sinaí in San Calixto, Catatumbo, killing two alleged ELN members and injuring three civilians. The ELN answered with a roughly 80 kg car bomb at the Los Patios police station on 31 August (one civilian killed, eleven injured) and an explosive-drone attack on the El Trapiche military base in early September that killed an army captain and two soldiers. In mid-September the army reported killing five ELN fighters in Morales, sur de Bolívar."
-    updated: "2026-12-25"
+    updated: "2026-12-28"
     situation: |-
       President Abelardo de la Espriella has replaced his predecessor's "total peace" talks with an all-out offensive, and the violence is rising on both sides. Two police officers were killed at El Tambo, Cauca, on 23 December, which the president blames on a FARC dissident front. A massacre in Quinchía killed eight on 20 December, and gunmen killed at least 13 people in Yarumales, Cauca, on 14 December. Two days earlier a drone swarm killed six soldiers in Ábrego, an attack military intelligence linked to the ELN.
 
@@ -353,8 +356,11 @@ conflicts:
       - {date: "2026-12-20", event: "Gunmen kill eight people in Quinch\u00eda, Risaralda (AP)."}
       - {date: "2026-12-22", event: "The president says an air strike in Guain\u00eda killed five Segunda Marquetalia members (Presidencia)."}
       - {date: "2026-12-23", event: "Two police officers are killed at El Tambo, Cauca (El Heraldo)."}
+      - {date: "2026-12-27", event: "The government bombs the Naya road between Cauca and Valle del Cauca, which it says a FARC dissident front built for trafficking."}
     outlook: "Watch for holiday violence with no ceasefire announced, more air strikes on named leaders and whether they split the groups as Crisis Group warns, ELN drone attacks in Norte de Santander and Arauca, the fight with dissidents in Cauca, and possible US involvement in strikes on Colombian soil."
     sources:
+      - {label: "Presidency of Colombia: order to bomb the illegal Naya road (in Spanish)", url: "https://presidencia.gov.co/prensa/Paginas/Presidente-De-La-Espriella-ordeno-bombardeo-y-desmantelamiento-de-carretera-ilegal-del-Naya-construida-20261227.aspx"}
+      - {label: "AP: De la Espriella orders bombing of a southwestern corridor (in Spanish)", url: "http://apnews.com/article/colombia-de-la-espriella-bombardeo-naya-a010b90df4c37237ede2319150fbc563"}
       - {label: "Al Jazeera: Thirteen killed in Colombia's Cauca region amid wave of attacks", url: "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"}
       - {label: "Colombia Reports: At least 13 killed in southwest Colombia massacre", url: "https://colombiareports.com/at-least-13-killed-in-southwest-colombia-massacre/"}
       - {label: "El Tiempo: Ataques con drones dejan seis militares muertos y 52 heridos en dos días", url: "https://www.eltiempo.com/colombia/otras-ciudades/ataques-con-drones-dejan-seis-militares-muertos-y-52-heridos-en-5-departamentos-en-menos-de-48-horas-ellos-son-los-cabecillas-detras-del-terrorismo-3609025"}
@@ -384,7 +390,8 @@ conflicts:
       - {label: "AP: massacre in Quinchia", url: "http://apnews.com/article/colombia-violencia-masacre-8623ac46ccb0a4560ea31e8974508071"}
       - {label: "Infobae: more than 60 hurt in blast at Inza fair", url: "https://www.infobae.com/colombia/2026/12/15/mas-de-60-heridos-dejo-atentado-con-explosivos-durante-ferias-y-fiestas-en-inza-cauca-esto-es-lo-que-se-conoce/"}
   - id: ecuador-gang-war
-    updated: "2026-12-24"
+    checked: "2026-12-28"
+    updated: "2026-12-28"
     name: "Ecuador's war on gangs and the Colombia border dispute"
     type: criminal
     intensity: high
@@ -418,13 +425,13 @@ conflicts:
         leaders:
           - "Johnathan Alfredy Tole Collazos 'Mono Tole' (commander linked to the bombed camp)"
         strength: "Not estimated; one bombed camp could hold about 50 fighters (Ecuador Defence Ministry via AP)"
-    summary: "Ecuador, once one of South America's safer countries, recorded 8,847 homicides in 2025, its deadliest year, as gangs fought over cocaine export routes through its Pacific ports. Homicides fell 6.4 percent in January to August 2026, mainly in Guayaquil, while violence spread to Machala and dozens of smaller cantons. From March 2026 US forces joined Ecuadorian strikes on Colombian guerrilla-trafficker camps on the border, feeding a tariff war and a war of words with Colombia; those joint operations are now paused."
+    summary: "Ecuador, once one of South America's safer countries, recorded its deadliest year in 2025 as gangs fought over cocaine export routes through its Pacific ports. Homicides were down 11 percent in January to November 2026, while violence spread to Machala and dozens of smaller cantons. From March 2026 US forces joined Ecuadorian strikes on Colombian guerrilla-trafficker camps on the border; those joint operations are under review."
     background: "Ecuador borders Colombia, the world's largest cocaine producer, and its Pacific ports, above all Guayaquil, became major exit points for cocaine. Gangs such as Los Choneros and Los Lobos, the country's two largest, fought for control of prisons, ports and neighbourhoods. In early 2024 President Daniel Noboa declared an 'internal armed conflict' and labelled the gangs terrorists, giving the military a lead role. Despite this, homicides rose to a record in 2025.\n\nThe Colombian border in Sucumbíos and Carchi is home to Colombian armed groups such as the Comandos de la Frontera. Noboa blamed Colombia for not controlling it, which is why the security relationship turned into a trade dispute in 2026."
     year: "Violence peaked in 2025: by 19 December police counted 8,847 homicides, with Guayas province accounting for nearly half, and May the worst month. A state of exception covered Guayas, Los Ríos, Manabí and El Oro from November 2025. In January 2026 Noboa imposed a 30 percent 'security' tariff on Colombian imports, raised to 50 percent from 1 March.\n\nOn 3 March 2026 Ecuadorian aircraft, helicopters, river boats and drones, with US intelligence, bombed a Comandos de la Frontera camp in Santa Rosa, Cascales canton, Sucumbíos. US Southern Command called the operation 'Exterminio Total' a success and the start of Ecuador's 'lethal kinetic operations'; the Pentagon said US forces acted at Ecuador's request. No casualties were disclosed. On 17 March Colombian President Petro accused Ecuador of bombing near the border and said 27 charred bodies had been found; Noboa said Ecuador acted only on its own territory. In April Ecuador recalled its ambassador and raised the tariff to 100 percent, Colombia cut electricity sales, and Petro later walked back his own retaliatory tariffs.\n\nFrom January to August 2026 national homicides fell to 5,676 from 6,067 a year earlier. Guayaquil fell 18 percent and Durán 42 percent, but Machala nearly doubled and 81 cantons saw increases."
-    situation: |
-      Ecuador is still one of the most violent countries in the Americas. The government counted 7,549 violent deaths between January and November, on course to finish below 2025's record of more than 9,000, but the gangs are getting bolder on the coast: 404 people were murdered in seven provinces in 23 days to 7 December. President Daniel Noboa put those provinces under a new 60-day state of emergency from 15 December.
+    situation: |-
+      Ecuador is still one of the most violent countries in the Americas. The government counted 7,548 homicides between January and November, 11% fewer than a year earlier, but El Oro province was up 41% and gunmen killed four people, three of them minors, at a Christmas party in Guayaquil, the newspaper Extra reported. President Daniel Noboa put seven coastal provinces under a new 60-day state of emergency from 15 December.
 
-      His partnership with Washington has stumbled. The US has paused joint military operations while it investigates a raid on 23 September in which Ecuadorian forces killed a gang leader (New York Times). Quito first denied the pause; its foreign minister said on 9 December that the operations are under review, while intelligence and police work go on.
+      His military partnership with Washington has stumbled. The US paused joint operations while it investigates a raid on 23 September in which Ecuadorian forces killed a gang leader (New York Times). Noboa said on 21 December that work with US Southern Command continues but is now more police work.
 
       In the Amazon province of Sucumbíos, on the Colombian border, murders are at their highest since records began.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -461,8 +468,13 @@ conflicts:
       - {date: "2026-09-22", event: "Data show homicides down 6.4 percent in Jan to Aug 2026, with sharp falls in Guayaquil and Durán but rises in Machala."}
       - {date: "2026-11-24", event: "The New York Times reports that the US has paused joint military operations with Ecuador."}
       - {date: "2026-12-15", event: "A new 60-day state of emergency takes effect in seven coastal provinces."}
+      - {date: "2026-12-21", event: "Noboa says work with US Southern Command continues but is now more police than military."}
+      - {date: "2026-12-25", event: "Gunmen kill four people, three of them minors, at a Christmas party in Guayaquil, the newspaper Extra reports."}
     outlook: "Watch what the US inquiry into the September raid finds and whether joint operations resume, whether the emergency slows the killing on the coast, and the spread of armed groups in Sucumbíos."
     sources:
+      - {label: "La Prensa: Intentional homicides in Ecuador fall 11% (in Spanish)", url: "https://laprensa.com.ec/homicidios-intencionales-ecuador-bajan-11"}
+      - {label: "EFE: Noboa on the Shield of the Americas and US cooperation (in Spanish)", url: "https://efe.com/mundo/2026-12-21/escudo-de-las-americas-reunion-trump-florida-presidentes-diciembre"}
+      - {label: "Extra: Three minors killed at a Christmas party in Guayaquil (in Spanish)", url: "https://www.extra.ec/noticia/guayaquil/tres-menores-asesinados-fiesta-navidad-sur-guayaquil-171989.html"}
       - {label: "US News (Reuters): Trump administration pauses joint military operations with Ecuador, NYT says", url: "https://usnews.com/news/world/articles/2026-11-24/trump-administration-pauses-joint-military-operations-with-ecuador-nyt-says"}
       - {label: "Notimundo: Foreign minister Kury says military cooperation with the US is under review (9 Dec 2026)", url: "https://fmmundo.com/notimundo/politica/la-cooperacion-militar-estados-unidos-esta-revision-porque-quieren-salir-dudas-explica-canciller-roberto-kury-n90389"}
       - {label: "Latin Times: Seven coastal provinces under 60-day state of emergency after 404 killings in 23 days", url: "https://www.latintimes.com/ecuador-state-emergency-seven-coastal-provinces-602883"}
@@ -520,7 +532,7 @@ conflicts:
     summary: "Haiti's armed gangs, united since 2024 in the Viv Ansanm coalition, control most of Port-au-Prince and are expanding into the Artibonite and Centre departments. More than 5,915 people were killed in 2025 and over 3,000 in the first half of 2026, many of them in government operations using explosive drones with help from a US private military company. A UN-authorized Gang Suppression Force began deploying in April 2026, and nearly 1.5 million Haitians are displaced."
     background: "Haiti's state has been weakening for years. On 29 February 2024 rival gang federations G9 and G-Pèp joined forces as Viv Ansanm ('Living Together') and went on to take control of most of the capital. A Kenyan-led Multinational Security Support mission, authorized by the UN in 2023, arrived in 2024 but lacked troops, money and equipment.\n\nIn 2025 the government turned to explosive drones operated with the help of Vectus Global, a firm led by Blackwater founder Erik Prince, and the US designated Viv Ansanm a terrorist organization. In late 2025 the UN Security Council (Resolution 2793) replaced the Kenyan mission with a larger Gang Suppression Force of up to 5,500 personnel. These choices matter because they shape who is doing the killing: in some quarters most of the dead were killed in state operations rather than by gangs."
     year: "In the last quarter of 2025 the UN recorded 1,523 killings, bringing 2025 to more than 5,915. Drone use nearly doubled between November 2025 and January 2026; Human Rights Watch counted 1,243 people killed by drones between March 2025 and January 2026, including 17 children. On 14 January 2026 FPV drones destroyed three homes belonging to gang leader Jimmy Chérizier, who survived. In the first quarter of 2026, 1,642 people were killed, more than 69 percent of casualties occurring during security operations. Police retook the Carrefour Aéroport area in February, but gangs struck back in the countryside: on 29 to 31 March they attacked 16 localities around the capital and in Lower Artibonite, killing at least 83, and Gran Grif attacks in Artibonite killed at least 70 more.\n\nThe first 400 Chadian troops of the Gang Suppression Force arrived on 1 April 2026 as Kenyan police withdrew. In the second quarter, 1,408 people were killed; this time gangs caused 55 percent of casualties, with clashes between rival gangs in Cité Soleil and the Plaine du Cul-de-Sac killing 463 people and displacing more than 18,000. Gangs carried out their first raids in Séguin, in the South-East. In September the IOM counted nearly 1.5 million displaced. Sri Lankan and Bangladeshi contingents began arriving in October 2026, and on 18 October gangs destroyed a GSF armoured vehicle with explosives in Croix-des-Bouquets and took four Salvadoran air force technicians hostage."
-    updated: "2026-12-25"
+    updated: "2026-12-28"
     situation: |-
       The biggest offensive yet against Haiti's gangs has emptied a suburb. Since 2 December police, a government drone unit and Salvadoran troops have fought to retake Carrefour, south of Port-au-Prince, which gangs had held since 2024. The UN counted at least 297 killed by 10 December and said the true toll is probably higher. By 23 December more than 39,000 people had fled, and the UN says about 340,000 need urgent help.
 
@@ -575,8 +587,11 @@ conflicts:
       - {date: "2026-12-14", event: "A gang kills more than a dozen people in Gros-Morne, Artibonite."}
       - {date: "2026-12-23", event: "The UN launches a 60 million dollar emergency plan as the number displaced from Carrefour passes 39,000."}
       - {date: "2026-12-23", event: "Police and Salvadoran troops move against the 5 Segond gang in Village de Dieu and Martissant (HaitiLibre, Antigua News)."}
+      - {date: "2026-12-24", event: "Ivory Coast holds a send-off for 750 soldiers joining the Gang Suppression Force, due to start deploying on 29 December."}
     outlook: "Watch whether the state can hold Carrefour once the fighting stops, whether violence keeps spreading into Artibonite, the civilian toll of drone strikes, and whether July's elections are still possible."
     sources:
+      - {label: "3News: Côte d'Ivoire sends 750 soldiers to Haiti", url: "https://3news.com/news/world/cote-divoire-750-soldiers-haiti-gangs"}
+      - {label: "Diario Libre (EFE): Haiti to receive 750 African soldiers (in Spanish)", url: "https://www.diariolibre.com/mundo/america-latina/2026/12/27/intervencion-militar-en-haiti-contra-pandillas/3759310"}
       - {label: "Outre-mer la 1ère (AFP): 340 000 personnes ont besoin d'une aide urgente en Haïti", url: "https://la1ere.franceinfo.fr/haiti-340-000-personnes-ont-besoin-d-une-aide-urgente-alerte-l-onu-1770323.html"}
       - {label: "OHCHR: Türk decries high death toll in operation against gangs", url: "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs"}
       - {label: "International Rescue Committee: Violence spreads beyond Port-au-Prince", url: "https://www.rescue.org/press-release/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince"}
@@ -731,7 +746,65 @@ conflicts:
       - {label: "El País (Cali)/AFP: Guatemala decreta estado de sitio tras asesinato de policías y motines en cárceles (19 Jan 2026)", url: "https://www.elpais.com.co/mundo/guatemala-decreta-estado-de-sitio-tras-asesinato-de-policias-y-motines-en-carceles-1800.html"}
       - {label: "El Nuevo Diario/EFE: Guatemala registra 20 policías asesinados en servicio durante 2026 (27 Jul 2026)", url: "https://elnuevodiario.com.do/guatemala-registra-20-policias-asesinados-en-servicio-durante-2026-en-medio-del-repunte-de-violencia/"}
 
+  - id: us-cuba-conflict
+    name: "US strikes on Cuba"
+    type: air-missile-campaign
+    intensity: low
+    status: active
+    started: "2026-12-28 (first US air strikes, on the port of Havana)"
+    countries: [USA, CUB]
+    sides:
+      - name: "United States"
+        members: ["US Southern Command", "US Air Force F-35 fighters"]
+        leaders: ["Donald Trump (President)", "Pete Hegseth (Secretary of War)", "Marco Rubio (Secretary of State)"]
+        strength: "Tanker aircraft moved to Florida and several hundred Marines were being sent to Guantánamo before the strikes."
+      - name: "Cuba"
+        members: ["Revolutionary Armed Forces (FAR)"]
+        leaders: ["Miguel Díaz-Canel (President)"]
+        strength: "The government says its forces are fully combat ready."
+    summary: "On 28 December 2026 US aircraft bombed the port of Havana. Washington says it destroyed a military facility and naval shipyard that built attack drones; Cuba calls that pretext false and says it will answer further aggression by force."
+    background: "Pressure built through 2026, after the US captured Venezuela's president in January and cut off the oil Cuba relied on. Trump said in November that he wanted to 'get Cuba done'. In December the New York Times reported that Washington had offered Cuban leaders exile and that planning for strikes had quickened, Marines were sent to Guantánamo, and US tankers moved to Florida."
+    situation: |-
+      US F-35s struck the port of Havana in the early hours of 28 December. Trump said a military facility and naval shipyard were destroyed to eliminate a Cuban offensive drone and missile programme, and warned of a much more powerful attack if Cuba moves against the United States. He told the Wall Street Journal he was not looking for further strikes.
+
+      Cuba says a military enterprise installation in Casablanca, in the Regla district, was hit, that one person was injured and a small fire was put out. It denies building offensive weapons, says its armed forces are ready to repel aggression, and says it will try to avoid escalation. No retaliation had been reported by early morning, Havana time.
+
+      The US claim about the drones and the extent of the damage have not been independently checked. China, Russia and Brazil condemned the strikes, and some members of Congress asked why no authorization was sought.
+    casualties: "One person injured (Cuban government, 28 Dec 2026). No deaths reported so far."
+    displaced: "No displacement reported."
+    zones:
+      - {name: "Port of Havana", lat: 23.1425, lng: -82.3409, radius_km: 10, note: "Site of the 28 December strike at Casablanca, Regla."}
+    timeline:
+      - {date: "2026-12-24", event: "A US warship is filmed off Cuba and Trump says he will decide on military action within a couple of weeks (Reuters)."}
+      - {date: "2026-12-28", event: "US F-35s strike the port of Havana; Cuba reports one injured and says it will answer any further aggression by force."}
+    outlook: "Watch whether Cuba retaliates, whether the US strikes again or moves to a cordon or no-fly zone, what the UN Security Council does, and whether Congress, which Democrats control from 3 January, challenges the strikes."
+    sources:
+      - {label: "Reuters via US News: Trump says US military launched precision strike against Cuba", url: "https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-military-launched-precision-strike-against-cuba"}
+      - {label: "Cubadebate: Cuba's government says it will answer any aggression militarily (in Spanish)", url: "http://www.cubadebate.cu/noticias/2026/12/28/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz"}
+      - {label: "The Guardian: Cuban soldiers 'combat ready' as Trump claims offensive weapons destroyed", url: "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"}
+      - {label: "CNN: Live updates on the US strike on Cuba", url: "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"}
+    updated: "2026-12-28"
+
 battles:
+  - id: havana-port-strike-dec-2026
+    name: "US strike on the port of Havana"
+    conflict: us-cuba-conflict
+    tier: major
+    start: "2026-12-28"
+    end: "2026-12-28"
+    place: "Casablanca, Regla, Havana harbour, Cuba"
+    lat: 23.1425
+    lng: -82.3409
+    sides: ["United States (Southern Command)", "Cuba"]
+    outcome: "Washington says a military facility and naval shipyard were destroyed; Cuba calls it a limited blow on a military enterprise installation."
+    forces: "US F-35 fighters (Secretary of War Hegseth)."
+    losses: "One person injured (Cuban government)."
+    significance: "US air strikes on the Cuban capital, ordered without a congressional authorization."
+    sources:
+      - {label: "Reuters via US News: Trump says US military launched precision strike against Cuba", url: "https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-military-launched-precision-strike-against-cuba"}
+      - {label: "Cubadebate: Cuba's government says it will answer any aggression militarily (in Spanish)", url: "http://www.cubadebate.cu/noticias/2026/12/28/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz"}
+      - {label: "The Guardian: Cuban soldiers 'combat ready' as Trump claims offensive weapons destroyed", url: "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"}
+
   - id: carrefour-offensive-dec-2026
     name: "Carrefour offensive"
     conflict: haiti-gang-war

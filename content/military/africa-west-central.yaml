@@ -1163,7 +1163,7 @@ conflicts:
   type: civil-war
   intensity: high
   status: active
-  updated: "2026-12-27"
+  updated: "2026-12-28"
   started: 2025-01-27 (M23 capture of Goma; M23 resurgence began in late 2021)
   countries:
   - COD
@@ -1350,8 +1350,10 @@ conflicts:
   - {date: "2026-12-17", event: "Congo's army says Rwanda has sent about 3,000 troops into the Ruzizi Plain; Rwanda denies it (Actualite.cd, Kivu Media)."}
   - {date: "2026-12-24", event: "Doctors Without Borders says Sange is under rebel control and, citing UN figures, that about 200,000 people are displaced (MSF)."}
   - {date: "2026-12-23", event: "Doctors Without Borders says about 2,500 people have crossed into Burundi to escape the South Kivu fighting (Actualite.cd)."}
+  - {date: "2026-12-26", event: "The army strikes rebel positions in the Uvira highlands (RFI)."}
   outlook: "Watch whether Uvira holds, whether the proposed US humanitarian pause takes effect, what comes of Kinshasa's mission to mediator Qatar, whether Washington presses Rwanda harder, the Burundi border, and the effect of the fighting on the Ebola response."
   sources:
+  - {label: "RFI: Fighting disrupts supplies to Uvira (in French)", url: "https://www.rfi.fr/fr/afrique/20261227-est-de-la-rdc-%C3%A0-uvira-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-et-font-flamber-les-prix"}
   - {label: "Actualite.cd: About 2,500 people crossed into Burundi", url: "https://actualite.cd/2026/12/27/guerre-dans-lest-pres-de-2-500-personnes-ont-traverse-la-frontiere-pour-se-refugier-au"}
   - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}
   - {label: "Nile Post (Reuters): Rebels capture key town in eastern DR Congo in renewed push", url: "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push"}
@@ -1638,7 +1640,7 @@ conflicts:
     url: https://en.wikipedia.org/wiki/Azande_Ani_Kpi_Gbe
 
 - id: mozambique-cabo-delgado-insurgency
-  updated: "2026-12-24"
+  updated: "2026-12-28"
   name: Cabo Delgado insurgency (Islamic State Mozambique), Mozambique
   type: insurgency
   intensity: medium
@@ -1678,7 +1680,7 @@ conflicts:
   situation: |
     The insurgents are hitting bases and moving west. On 19 December they attacked an army post at Namabo in Macomia district; military sources told the Mozambique Times that ten soldiers died, a major and a lieutenant among them, and Islamic State claimed the attack.
 
-    The next day gunmen raided a church service at Manliha in Nipepe district, in neighbouring Niassa province. Accounts differ sharply: police at first reported no deaths, while a local priest says three worshippers were killed, and as many as 50 people may have been abducted. It was the third attack on communities in the area that month, according to the priest.
+    The next day gunmen raided a church service at Manliha in Nipepe district, in neighbouring Niassa province. Police have since confirmed the attack, and the Bishop of Pemba, in a toll carried by state news agency AIM, puts it at 34 dead, though other accounts give between 3 and 32; as many as 50 people may have been abducted. It was the third attack on communities in the area that month, according to the priest.
 
     Rwandan troops still guard the gas coast around Palma and Mocímboa da Praia, where TotalEnergies has restarted its LNG project.
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -1756,8 +1758,11 @@ conflicts:
     event: Niassa hostages released for about US$53,000.
   - {date: "2026-12-19", event: "An attack on an army post at Namabo, Macomia, kills ten soldiers, military sources say."}
   - {date: "2026-12-20", event: "Gunmen raid a church service in Nipepe, Niassa province; a priest says three worshippers are killed."}
+  - {date: "2026-12-27", event: "Police confirm the 20 December church attack in Niassa; the Bishop of Pemba, in a toll carried by state news agency AIM, puts it at 34 dead, which other accounts put lower."}
   outlook: Watch the rainy season (from about December), which usually reduces ISM mobility, whether ISM keeps expanding into Niassa and Nangade, the scale of abductions for ransom, Rwanda's commitment as Kigali faces pressure over DRC, and security around the accelerating LNG build-out.
   sources:
+  - {label: "Brussels Signal: Jihadists behead 34 in raid on Mozambique chapel", url: "https://brusselssignal.eu/2026/12/jihadists-behead-34-in-raid-on-mozambique-chapel"}
+  - {label: "allAfrica: Police confirm church attack in Niassa", url: "https://allafrica.com/stories/202612280037.html"}
   - {label: "Rio Times (Carta de Moçambique, Mozambique Times): Islamic State claims Mozambique base attack", url: "https://www.riotimesonline.com/islamic-state-claims-ten-soldiers-killed-macomia-mozambique"}
   - {label: "Il Sole 24 Ore: Three Christians killed and fifty abducted in northern Mozambique", url: "https://en.ilsole24ore.com/art/jihadist-attack-in-northern-mozambique-three-christians-killed-and-fifty-abducted-AJxukFvC"}
   - {label: "Rio Times: Insurgents raid church in Mozambique (police account)", url: "https://www.riotimesonline.com/mozambique-insurgents-raid-church-nipepe-niassa"}
