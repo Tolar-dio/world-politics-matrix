@@ -14,7 +14,7 @@
 #     forecasts: ids from content/forecasts.yaml
 #     sources:   {label, url}
 year: 2027
-as_of: "2026-12-28"
+as_of: "2026-12-29"
 title: "2027: what the year turns on"
 lead: |
   2026 broke things faster than anyone could mend them. A war in the Gulf shut the world's most important oil route. Voters threw out governments in Hungary, Serbia and Spain and handed Congress to Donald Trump's opponents. Wars in Sudan, Ethiopia, Yemen and Congo began to run into one another.
@@ -186,7 +186,7 @@ questions:
       - {text: "Djibouti, Ethiopia's only big port, sees a tanker sunk off its coast.", open: "#DJI"}
       - {text: "Landlocked Ethiopia looks harder at Eritrea's port of Assab.", open: "#c/ethiopia-eritrea-standoff"}
       - {text: "Eritrea and Egypt back Ethiopia's enemies, inside the country and out.", open: "#ERI"}
-      - {text: "Sudan's war crosses the border, with drones falling on Gedaref.", open: "#c/sudan-saf-rsf"}
+      - {text: "Sudan's war crosses the border, and Sudan declares Ethiopia an aggressor.", open: "#c/sudan-saf-rsf"}
       - {text: "South Sudan, squeezed between them, heads for famine and an election at once.", open: "#c/south-sudan-civil-conflict"}
     paths:
       - name: "Separate fires"

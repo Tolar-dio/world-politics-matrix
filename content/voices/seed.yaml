@@ -295,3 +295,15 @@ ARM:
     - {date: "2026-12-22", who: "Nikol Pashinyan, prime minister, at the Eurasian Economic Union summit", text: "“Of course, we recognize that naturally Armenia cannot be a member of both the European Union and the Eurasian Economic Union simultaneously.”", source: "Prime Minister of Armenia", url: "https://www.primeminister.am/en/statements-and-messages/item/2026/12/22/Nikol-Pashinyan-EAEU-Meeting/"}
   abroad:
     - {date: "2026-12-22", who: "The Moscow Times", text: "Led with the Kremlin's warning that a vote to align with the EU would be a “point of no return” for Armenia's place in the Eurasian Economic Union.", source: "The Moscow Times", url: "https://www.themoscowtimes.com/2026/12/22/armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin-says-a812598"}
+
+LTU:
+  leader:
+    - {date: "2026-12-28", who: "Mindaugas Sinkevičius, prime minister, on LRT TV", text: "Backing Finland's president on talking to Putin: “Earlier or later, we will have to talk to Russia, because we probably cannot expect Russia to capitulate in the near future.”", source: "LRT", url: "https://www.lrt.lt/en/news-in-english/19/3159076/lithuanian-pm-backs-finnish-president-s-call-for-talks-with-putin-to-end-ukraine-war"}
+  abroad:
+    - {date: "2026-12-29", who: "Ukrainska Pravda", text: "Reported that Sinkevičius agreed talks with Putin will sooner or later be needed to end the war, while saying security threats are not decreasing.", source: "Yahoo News (Ukrainska Pravda)", url: "https://www.yahoo.com/news/world/articles/lithuanian-pm-agrees-sooner-later-102600653.html"}
+
+MDV:
+  leader:
+    - {date: "2026-12-26", who: "The office of President Mohamed Muizzu, on a circular restricting Christmas celebrations", text: "“The Government's position is clear: tourism policy remains unchanged, festive celebrations at tourist resorts continue as usual, and the Maldives continues to welcome visitors from around the world.”", source: "Big News Network (ANI)", url: "https://www.bignewsnetwork.com/news/279526517/maldives-president-office-issues-clarification-over-christmas-ban-notice-row"}
+  press:
+    - {date: "2026-12-26", who: "SunOnline, a Maldivian news site", text: "Led with the Islamic Ministry saying its circular went out without the required approval during a change of minister, and the former minister denying he had ordered any circular aimed at resorts.", source: "SunOnline", url: "https://english.sun.mv/111626"}

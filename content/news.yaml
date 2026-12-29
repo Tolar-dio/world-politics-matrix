@@ -2,15 +2,172 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2026-12-28 US bombs the port"
-  - "2026-12-27 Sudan declares Ethiopia"
-  - "2026-12-28 Hasina is turned back"
-  - "2026-12-28 Russian strikes kill four"
-  - "2026-12-27 The student movement's candidate"
-  - "2026-12-28 Iran confirms a US message"
-  - "2026-12-27 A Brazilian athlete"
+  - "2026-12-28 Cuba breaks off relations"
+  - "2026-12-28 Gaza's death toll reaches 75,000"
+  - "2026-12-28 The UN Security Council takes up"
+  - "2026-12-28 A Qatari gas carrier"
+  - "2026-12-29 Bangladesh summons India's envoy"
+  - "2026-12-29 Anwar reshuffles"
+  - "2026-12-28 Mexico, Brazil and Canada offer"
+  - "2026-12-29 A pro-reunification coalition"
 
 news:
+- date: "2026-12-28"
+  countries: [CUB, USA]
+  category: diplomatic
+  conflict: us-cuba-conflict
+  headline: "Cuba breaks off relations with the United States after the Havana strike"
+  summary: "Foreign Minister Bruno Rodríguez announced the break after the overnight bombing, and President Miguel Díaz-Canel vowed to respond forcefully to any further aggression. Trump said Cuba faces crippling consequences if it retaliates. With ties cut, the two governments have lost their formal channel just as the risk of escalation is highest."
+  sources:
+  - {label: "Al Jazeera: Cuba cuts ties with US after attack, vows to respond forcefully", url: "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"}
+  - {label: "Rio Times: Latin American Pulse for 29 December 2026", url: "https://www.riotimesonline.com/latin-american-pulse-for-tuesday-december-29-2026/"}
+- date: "2026-12-28"
+  countries: [MEX, BRA, CAN, CUB, USA]
+  category: diplomatic
+  conflict: us-cuba-conflict
+  headline: "Mexico, Brazil and Canada offer to help broker talks between Cuba and the US"
+  summary: "Presidents Claudia Sheinbaum and Luiz Inácio Lula da Silva and Prime Minister Mark Carney voiced deep concern, called for respect for Cuba's sovereignty and offered to help start a dialogue with UN backing. They also pledged urgent humanitarian aid. The UN Security Council is due to meet on 29 December."
+  sources:
+  - {label: "Proceso: Sheinbaum, Lula and Carney call for respect for Cuba's sovereignty (in Spanish)", url: "https://proceso.com.mx/nacional/2026/12/28/sheinbaum-lula-y-carney-fijan-postura-comun-y-exigen-respetar-soberania-de-cuba-386286.html"}
+  - {label: "Rio Times: Mexico, Brazil, Canada offer Cuba-US talks", url: "https://riotimesonline.com/mexico-brazil-canada-offer-cuba-us-talks"}
+- date: "2026-12-28"
+  countries: [QAT, IRN, OMN]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "A Qatari gas carrier is damaged in the Strait of Hormuz"
+  summary: "Qatar's shipping company Nakilat said its LNG carrier Bu Samra was struck by unidentified objects and that no crew were hurt. It did not say who was responsible. Qatar is one of the world's largest gas exporters and its ships have to pass through the strait."
+  sources:
+  - {label: "Al Arabiya: Qatari LNG carrier hit by unidentified objects in Strait of Hormuz", url: "https://english.alarabiya.net/News/middle-east/2026/12/29/qatari-lng-carrier-hit-by-unidentified-objects-in-strait-of-hormuz"}
+  - {label: "Arab News: Qatari Gas Transport company confirms tanker hit in Strait of Hormuz", url: "https://www.arabnews.pk/middle-east/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday-3011340"}
+- date: "2026-12-28"
+  countries: [PSE, ISR]
+  category: humanitarian
+  conflict: israel-hamas-gaza
+  headline: "Gaza's death toll reaches 75,000, its Health Ministry says"
+  summary: "The ministry, part of the Hamas-led government, does not separate civilians from fighters. It and AP count 1,850 Palestinians and five Israeli soldiers killed since the October 2025 ceasefire, and hospital generators have been failing. The milestone shows how much killing has continued under a truce."
+  sources:
+  - {label: "AP via Ideastream: Palestinian death toll from the Israel-Hamas war has reached 75,000", url: "https://www.ideastream.org/2026-12-29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000"}
+  - {label: "Al Jazeera: Israeli attacks on Gaza kill one person as hospital generators fail", url: "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"}
+- date: "2026-12-28"
+  countries: [SDN, ETH]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "The UN Security Council takes up Sudan's complaint against Ethiopia behind closed doors"
+  summary: "The session was moved from a public briefing to a closed one and announced no outcome; Sudan's ambassador protested. Secretary-General António Guterres called for an immediate halt to hostilities. Ethiopia denies that attacks were launched from its territory, while France said afterwards that they were."
+  sources:
+  - {label: "Addis Standard: France says RSF attacks in eastern Sudan were launched from Ethiopia", url: "https://addisstandard.com/news-alert-france-says-rsf-attacks-in-eastern-sudan-were-launched-from-ethiopia-following-closed-door-un-security-council-meeting"}
+  - {label: "Sudan Tribune: Sudan criticises UN Security Council over closed-door border meeting", url: "https://sudantribune.com/article/322883"}
+  - {label: "The Defense Post: UN Security Council meets behind closed doors on Sudan-Ethiopia border", url: "https://thedefensepost.com/2026/12/29/un-sudan-ethiopia-meeting/"}
+- date: "2026-12-27"
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Yemen's government launches a counteroffensive to relieve besieged Taiz"
+  summary: "Government forces say they advanced in Taiz and Lahij provinces. Separately, the Taiz command claims at least 260 Houthi fighters were killed while it repelled an attack east of the city, a figure nobody has confirmed. About a million residents are under siege, so the outcome decides whether the city can be supplied."
+  sources:
+  - {label: "Xinhua: Yemeni government launches Taiz offensive", url: "http://english.news.cn/20261228/6e1818f8b4b74ada93a4c4e98e731013/c.html"}
+  - {label: "Al Jazeera: Yemeni government forces advance in Taiz, Lahij", url: "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"}
+  - {label: "Tafs: Yemeni army reports 260 Houthi fighters killed in battles for Taiz", url: "https://tafs.uz/en/2026/12/29/yemeni-army-reports-260-houthi-fighters-killed-in-battles-for-taiz"}
+  confidence: reported
+- date: "2026-12-28"
+  countries: [LBY]
+  category: political
+  conflict: libya-militia-conflict
+  headline: "Saddam Haftar is sworn in as commander of eastern Libya's army"
+  summary: "He took the oath before the eastern parliament in Benghazi, succeeding his 83-year-old father Khalifa, and pledged support for a US initiative to unify the executive and hold elections. The handover keeps the army in the family as outside powers push for a unity deal."
+  sources:
+  - {label: "Arab News (AFP): New commander-in-chief of eastern Libya's army sworn in", url: "https://www.arabnews.com/middle-east/new-commander-in-chief-of-eastern-libyas-army-sworn-in-3018078"}
+  - {label: "Al Jazeera: Eastern Libya's new military commander Saddam Haftar takes oath", url: "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath"}
+- date: "2026-12-29"
+  countries: [CYP, TUR]
+  category: political
+  headline: "A pro-reunification coalition takes office in northern Cyprus"
+  summary: "Turkish Cypriot leader Tufan Erhurman approved a cabinet of the CTP and TDP under Sıla Usar İncirli, with 28 of the 50 seats and a confidence vote set for 9 January. Both the leader and the government in the north now favour a federal settlement, which may help restart talks stalled since 2017."
+  sources:
+  - {label: "Yeni Ankara: New Turkish Cypriot government takes office (in Turkish)", url: "https://www.yeniankara.com.tr/dunya/kktcde-yeni-hukumet-goreve-basladi-incirli-kabinesini-acikladi-195519"}
+  - {label: "Politis: New cabinet takes shape in the north", url: "https://en.politis.com.cy/news/1090389/new-cabinet-takes-shape-in-the-north-who-gets-the-key-posts"}
+- date: "2026-12-29"
+  countries: [MYS]
+  category: political
+  headline: "Anwar reshuffles Malaysia's cabinet and does not restore UMNO's leader as deputy premier"
+  summary: "Lukanisman Awang Sauni takes over higher education, Fadillah Yusof is now the only deputy prime minister, and UMNO leader Ahmad Zahid Hamidi is offered a post in the prime minister's department. UMNO ministers have until 31 December to confirm they are staying. The party meets on 9 January to decide its course."
+  sources:
+  - {label: "Malay Mail: Zahid offered PM's Department post, Lukanisman named higher education minister", url: "https://www.malaymail.com/news/malaysia/2026/12/29/cabinet-reshuffle-zahid-offered-pms-department-post-lukanisman-named-higher-education-minister/248824"}
+  - {label: "The Star: Anwar unveils latest cabinet line-up", url: "https://www.thestar.com.my/news/nation/2026/12/29/anwar-unveils-latest-cabinet-line-up-lukanisman-awang-appointed-higher-education-minister"}
+- date: "2026-12-29"
+  countries: [BGD, IND]
+  category: diplomatic
+  headline: "Bangladesh summons India's envoy over Hasina's attempted return"
+  summary: "The foreign ministry handed High Commissioner Dinesh Trivedi a protest, and a junior foreign minister said Dhaka will take Sheikh Hasina back only under the extradition treaty. India says the extradition request is under legal review. The episode strains ties between the neighbours again."
+  sources:
+  - {label: "Saudi Gazette: Bangladesh summons Indian high commissioner over Hasina's attempted return", url: "https://saudigazette.com.sa/article/667297/world/bangladesh-summons-indian-high-commissioner-over-sheikh-hasinas-attempted-return"}
+  - {label: "The Week: Bangladesh will not take Hasina back without extradition treaty, minister says", url: "https://www.theweek.in/news/world/2026/12/29/wont-take-back-terrorist-hasina-without-extradition-treaty-with-india-bangladesh-minister-says.html"}
+- date: "2026-12-28"
+  countries: [SSD]
+  category: political
+  headline: "Kiir opens the campaign for South Sudan's first national election"
+  summary: "President Salva Kiir, 75, launched his campaign in Juba ahead of the 11 February vote, with nine candidates provisionally approved. His rival Riek Machar is absent: he has been confined since March 2025 and faces treason charges, which he denies. The country has never held a national election since independence."
+  sources:
+  - {label: "Africanews: South Sudan's Salva Kiir launches election campaign", url: "https://www.africanews.com/2026/12/29/south-sudan-president-salva-kiir-launches-election-campaign-ahead-of-historic-vote/"}
+  - {label: "The Star: President Kiir launches campaign in South Sudan's first national election", url: "https://www.thestar.com.my/news/world/2026/12/29/president-kiir-launches-campaign-in-south-sudan039s-first-national-election"}
+- date: "2026-12-27"
+  countries: [NGA]
+  category: military
+  conflict: nigeria-northwest-banditry-and-jihadists
+  headline: "Gunmen kill at least 18 villagers in Nigeria's Zamfara state"
+  summary: "The attack on Tungar Sakke in Bukkuyum district lasted about five hours. The village chief told AFP that at least 21 people were buried, while AP reported at least 18. It adds to a run of mass killings in the northwest three weeks before the 16 January election."
+  sources:
+  - {label: "Al Jazeera: Gunmen kill at least 21 in Nigeria's northwest ahead of election rally", url: "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"}
+  - {label: "ABC News (AP): Gunmen kill at least 18 people in northwestern Nigeria", url: "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"}
+- date: "2026-12-29"
+  countries: [NER, NGA, TCD]
+  category: humanitarian
+  headline: "Tens of thousands of Arabs flee Niger ahead of an expulsion deadline"
+  summary: "Niger's junta has given Mahamid Arabs until 31 December to leave, accusing some of supplying jihadists. AFP reports that tens of thousands have fled, including about 27,000 to Nigeria and 10,000 to Chad. Human Rights Watch gave a lower figure of up to 14,000 on 24 December and condemned the expulsions."
+  sources:
+  - {label: "Africanews (AFP): Thousands of Arabs risk statelessness as they flee Niger ahead of deadline", url: "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/"}
+  - {label: "Eurasia Review (HRW): Niger's Arab community faces mass expulsion", url: "https://www.eurasiareview.com/24122026-niger-arab-community-faces-mass-expulsion/"}
+- date: "2026-12-27"
+  countries: [USA, SOM]
+  category: economic
+  headline: "Trump says he will ban money transfers to Somalia"
+  summary: "Trump announced that he would bar people in the US from sending money to Somalia, and Somalia's disaster agency chief warned it could worsen the humanitarian crisis. Remittances were about $3.13bn in 2025, nearly a quarter of the economy, though only part comes from the US."
+  sources:
+  - {label: "Citizen Digital (AFP): Somalis deeply concerned by Trump plan to bar remittances", url: "https://citizen.digital/article/somalis-deeply-concerned-by-trump-plan-to-bar-remittances-n396271"}
+  - {label: "The Star: Trump seeks to ban Somalis from sending money from the US", url: "https://www.thestar.com.my/news/world/2026/12/28/trump-seeks-to-ban-somalis-from-sending-money-from-us-to-somalia"}
+- date: "2026-12-28"
+  countries: [RUS, FIN]
+  category: diplomatic
+  headline: "Putin tells Finland's president a malfunction sent a Russian missile over Finland"
+  summary: "Putin phoned President Alexander Stubb about the Kh-101 cruise missile that Finland shot down on 23 December. Stubb demanded a full account and cooperation with investigators. It is a rare direct call between Moscow and a NATO neighbour over a military incident."
+  sources:
+  - {label: "Kyiv Independent: Putin tells Finnish president Russian missile entered its airspace by mistake", url: "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"}
+  - {label: "Meduza: Putin admits missile over Finland was Russian, Helsinki says", url: "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says"}
+- date: "2026-12-28"
+  countries: [SVK, RUS]
+  category: diplomatic
+  headline: "Slovakia's Fico meets Putin and attacks EU sanctions and the gas ban"
+  summary: "It was Prime Minister Robert Fico's fourth visit to Moscow since 2022. Slovakia's opposition said he had no mandate for the trip. The visit puts an EU government openly at odds with the bloc's policy on Russian energy."
+  sources:
+  - {label: "Euronews: Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow", url: "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"}
+  - {label: "Kyiv Independent: Slovak PM Fico meets Putin, criticizes EU plans to ban Russian gas", url: "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/"}
+- date: "2026-12-28"
+  countries: [IRQ, IRN]
+  category: political
+  conflict: iraq-militias-us-isis
+  headline: "Iraq moves against a second Iran-backed militia, Nujaba"
+  summary: "Prime Minister Ali al-Zaidi ordered two Popular Mobilisation Forces units to cut their ties with Harakat al-Nujaba. It widens the disarmament drive beyond Kataib Hezbollah, the group at the centre of the past week's standoff."
+  sources:
+  - {label: "964media: Zaidi orders PMF brigade and Baghdad command to cut ties with Nujaba", url: "https://en.964media.com/57913/"}
+  - {label: "Iran International: Live updates on Iraq's directive on Nujaba", url: "https://www.iranintl.com/en/liveblog/202612267802"}
+- date: "2026-12-29"
+  countries: [ESP]
+  category: political
+  headline: "Spain's king ends consultations with Feijóo expected to be nominated"
+  summary: "People's Party leader Alberto Núñez Feijóo can count on his own 133 deputies, Vox's 52 and one from a small Navarrese party, more than the 176 needed. Vox has not said whether it wants a place in the cabinet. A vote is hoped for in the week of 11 January."
+  sources:
+  - {label: "Ultima Hora (EFE): The king ends consultations with Feijóo, the expected candidate (in Spanish)", url: "https://www.ultimahora.es/noticias/nacional/2026/12/29/2778695/rey-acaba-consultas-feijoo-previsible-candidato-cita-alvarez-toledo.html"}
+  - {label: "El Español: Vox says its 52 deputies will back Feijóo (in Spanish)", url: "https://www.elespanol.com/espana/politica/20261229/ultima-hora-politica-directo-rey-cierra-abascal-armengol-feijoo-ronda-consultas-previa-investidura/1003744509645_10.html"}
 - date: "2026-12-28"
   countries: [USA, CUB]
   category: military
@@ -8788,35 +8945,32 @@ news:
 
 upcoming:
 - date: "2026-12-29"
-  countries: [MYS]
-  event: "Anwar Ibrahim due to announce a minor cabinet reshuffle"
-- date: "2026-12-29"
+  countries: [CUB, USA]
+  event: "UN Security Council emergency meeting on the US strikes on Cuba"
+- date: "2026-12-30"
+  countries: [UKR, RUS]
+  event: "Exchange of about 700 prisoners on each side due, Ukraine's negotiator says"
+- date: "2026-12-31"
+  countries: [MWI]
+  event: "President Peter Mutharika due to address the nation after weeks out of public view"
+- date: "2026-12-31"
+  countries: [NER]
+  event: "Deadline set by Niger's junta for Mahamid Arabs to leave"
+- date: "2027-01-09"
   countries: [CYP]
-  event: "Sıla Usar İncirli due to present her Turkish Cypriot coalition cabinet"
+  event: "Confidence vote for the new Turkish Cypriot coalition"
 - date: "2026-12-29"
   countries: [CIV, HTI]
   event: "First of 750 Ivorian soldiers due to deploy to Haiti"
 - date: "2027-01-18"
   countries: [THA]
   event: "Supreme Court case conference on the suspended senators"
-- date: "2026-12-28"
-  countries: [SDN, ETH]
-  event: "UN Security Council expected to meet on Sudan's charge of attacks from Ethiopia"
 - date: "2027-01-16"
   countries: [DEU]
   event: "Germany's Social Democrats vote (16 to 17 January) on Manuela Schwesig and Hubertus Heil as co-leaders"
 - date: '2026-12-31'
   countries: [UKR, RUS]
   event: "Second agreed holiday truce, from 31 December to 2 January, with a third from 6 to 8 January"
-- date: '2026-12-28'
-  countries: [LBY]
-  event: "Saddam Haftar due to be sworn in as commander-in-chief of the eastern-based Libyan National Army, a parliamentary source says"
-- date: "2026-12-28"
-  countries: [ESP]
-  event: "King Felipe VI begins two days of talks with party leaders before naming a candidate for prime minister"
-- date: "2026-12-31"
-  countries: [UKR, RUS]
-  event: "Target date for a further exchange of about 700 prisoners on each side, provisionally agreed on 16 December"
 - date: "2027-01-01"
   countries: [GUY]
   event: "Catherine Pollard becomes caretaker secretary-general of the United Nations, until 28 February"

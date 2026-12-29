@@ -11,6 +11,44 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-29"
+    where: {type: conflict, id: india-maoist-insurgency}
+    what: "India's two last senior Maoist commanders were said to be still at large"
+    was: "Two senior commanders remain at large and vowed to keep fighting"
+    now: "Misir Besra was arrested on 28 July and Asim Mandal was taken into custody on 17 September"
+    why: "The arrests were missed."
+    sources:
+      - {label: "The Daily Pioneer: Top Maoist Misir Besra arrested in Jharkhand", url: "https://dailypioneer.com/news/top-maoist-misir-besra-arrested-in-jharkhand"}
+      - {label: "Asia News Network: Top Indian Maoist Asim Mandal surrenders in Bengal", url: "https://asianews.network/after-40-years-underground-top-indian-maoist-asim-mandal-surrenders-in-bengal/"}
+
+  - date: "2026-12-29"
+    where: {type: country, id: MCO}
+    what: "Monaco's removal from the money-laundering grey list was missed"
+    was: "The profile said Monaco was placed on the grey list in 2024, without saying it had left"
+    now: "It was removed on 30 October 2026"
+    why: "The October decision was missed."
+    sources:
+      - {label: "Malay Mail (AFP): Monaco exits global money laundering watchlist", url: "https://www.malaymail.com/news/money/2026/10/31/monaco-exits-global-money-laundering-watchlist-the-playground-for-the-rich-is-officially-less-grey/241380"}
+
+  - date: "2026-12-29"
+    where: {type: country, id: MUS}
+    what: "Mauritius was said to have already received the Chagos Islands"
+    was: "A 2025 treaty transferred the islands to Mauritius"
+    now: "The treaty agreed a transfer, but Britain has not ratified it"
+    why: "The summary text had not been matched to the dated account on the same page."
+    sources:
+      - {label: "JusticeInfo: A second sell-off of the Chagos Islands", url: "https://www.justiceinfo.net/en/170617-this-is-second-sell-off-of-the-chagos-islands.html"}
+      - {label: "ThePrint (Reuters): Mauritius PM says roadmap agreed for Chagos solution", url: "https://theprint.in/world/mauritius-pm-says-roadmap-agreed-for-chagos-solution-within-two-months/3130665/"}
+
+  - date: "2026-12-29"
+    where: {type: country, id: LSO}
+    what: "Lesotho's duty-free access to the US was said to be uncertain"
+    was: "Duty-free access to the US market remains uncertain"
+    now: "AGOA was extended in September 2026 to the end of 2028"
+    why: "The extension was missed."
+    sources:
+      - {label: "LENA: Lesotho secures duty-free US market access until 2028 under AGOA", url: "https://www.lena.gov.ls/lesotho-secures-duty-free-u-s-market-access-until-2028-under-agoa/"}
+
   - date: "2026-12-27"
     where: {type: country, id: PNG}
     what: "Bougainville's 1 September 2027 date was given as its independence target"

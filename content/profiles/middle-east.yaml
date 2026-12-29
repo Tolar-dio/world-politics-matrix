@@ -266,12 +266,14 @@ PSE:
   society: >-
     Palestinians have a young, highly educated population but live under Israeli occupation in the West Bank, where settlements and settler violence have expanded, and in a Gaza largely destroyed by war, where most people are displaced and dependent on aid. Millions of refugees and their descendants live in Jordan, Lebanon and Syria. Most countries now recognise Palestine as a state.
   sources_extra:
+    - {label: "AP via Ideastream: Palestinian death toll from the Israel-Hamas war has reached 75,000", url: "https://www.ideastream.org/2026-12-29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000"}
+    - {label: "The National: Gazans fear new bloodshed as Israel sets deadline for Hamas to disarm", url: "https://www.thenationalnews.com/news/mena/2026/12/29/gazans-fear-new-bloodshed-as-israel-increases-pressure-on-hamas/"}
     - {label: "Philstar (AFP): Israeli forces kill 11 in Gaza", url: "https://www.philstar.com/world/2026/12/27/2579403/israeli-forces-kill-11-gaza-including-top-hamas-official"}
     - {label: "ECFR: The power struggles remaking Hamas", url: "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas"}
     - {label: "TRT World: Gaza committee representatives, Israeli army officials meet in UAE", url: "https://www.trtworld.com/article/f6b0f39f0f1d"}
-  update: "Gaza's ceasefire is a ceasefire mostly in name. Civil Defence counted at least 11 dead on 26 December, and the Health Ministry counts at least 1,833 Palestinians killed since it began in October 2025 and about 75,000 since the war started. Israeli tanks pushed into eastern Deir el-Balah on 20 December, and Eisenkot has ruled out leaving the 'Yellow Line' that divides the strip any time soon. The next phase is inching forward: Israeli officers met Gaza's planned civilian administration for the first time on 14 December, Egypt agreed to train a new police force, and an international force says about 500 troops could deploy near Rafah early in 2027. Winter storms killed at least 15 people and flooded more than 100,000 tents. In the West Bank, settlers attacked two Catholic churches on 1 December, and Israel answered with a rare demolition of six outposts."
-  update_date: "2026-12-27"
-
+  update: >-
+    Gaza's ceasefire is a ceasefire mostly in name. The Health Ministry, part of the Hamas-led government, says 1,850 Palestinians have been killed since it began in October 2025, and on 28 December its count for the whole war reached 75,000. Israeli media report that Hamas has been given until 15 April to disarm, with a return to fighting possible. Israeli tanks pushed into eastern Deir el-Balah on 20 December, and Eisenkot has ruled out leaving the 'Yellow Line' that divides the strip any time soon. Some planning continues: Israeli officers have met Gaza's planned civilian administration, Egypt agreed to train a new police force, and an international force says about 500 troops could deploy near Rafah early in 2027. Winter storms have killed at least 15 people and flooded more than 100,000 tents. In the West Bank, settler violence is at its highest level in 20 years of UN records.
+  update_date: "2026-12-29"
 QAT:
   pop: 3.1
   religion: Muslim about 65%, Christian and Hindu expatriate communities

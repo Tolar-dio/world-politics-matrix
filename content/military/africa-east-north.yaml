@@ -23,11 +23,11 @@ conflicts:
     summary: "Sudan's army and the paramilitary Rapid Support Forces have fought since April 2023 in what the UN calls the world's largest humanitarian crisis. After the RSF captured El Fasher in October 2025 and completed its hold on Darfur, the war moved into Kordofan, where the army counterattacked from July 2026 and broke the RSF ring around El Obeid. Both sides now rely heavily on drones, which the UN says caused most civilian deaths in 2026."
     background: "The war began on 15 April 2023 when a power struggle between army chief Abdel Fattah al-Burhan and RSF commander Mohamed Hamdan Dagalo (Hemedti) over integrating the RSF into the army turned into fighting in Khartoum. The RSF grew out of the Janjaweed militias that the Bashir government armed in Darfur, and it was formalized in 2013. In March 2025 the army retook the presidential palace and declared Khartoum liberated, and the RSF consolidated in the west.\n\nIn February 2025 the RSF and the SPLM-N faction of Abdelaziz al-Hilu signed a charter in Nairobi for a rival 'Government of Peace and Unity', whose leadership was named in July 2025 with Hemedti as chair and headquarters in Nyala. That split matters because it gives the de facto east/west division of the country a political shape, and because both governments now compete for aid channels, currency and recognition."
     year: "On 26 October 2025 the RSF overran the army's 6th Infantry Division headquarters in El Fasher after an 18-month siege. Senior officers had left two days earlier; many of those left behind were killed while fleeing. Sudan War Monitor estimated at least 3,000 dead in the first days, the WHO cited reports of more than 460 people killed at the Saudi Maternity Hospital, and a UN mission later said the assault bore 'hallmarks of genocide'. The fall gave the RSF all five Darfur state capitals.\n\nThe RSF then pushed east into Kordofan. It retook Bara in late October 2025, overran the army's 22nd Infantry Division at Babanusa on 1 December, and seized the Heglig oilfield on 8 December, after which South Sudanese troops deployed to guard it under a three-way arrangement. A drone strike blamed on the RSF killed at least 116 people, including 43 children, in Kalogi on 4 December. The army answered by breaking the sieges of Dilling (late January 2026) and Kadugli (early February), though the RSF re-encircled Kadugli within weeks. Bara changed hands again in March.\n\nThrough mid-2026 the RSF tried to strangle El Obeid, the army's main base in Kordofan, with ground pressure from Bara, Umm Sumeima and Kazgil and record drone strikes on its power and water systems. It also opened a southeastern front in Blue Nile with the SPLM-N, taking Kurmuk in March, losing it in July and retaking it in August. In late July the army seized Bara, Um Sayala and the RSF depot at Gebrat al-Sheikh, opening a direct road from El Obeid to Khartoum. ACLED called it the start of a 'third phase' of the war. By early October the army had pushed west through Hamrat al-Wiz and Sodari to Al-Mazroub.\n\nThe air war intensified on both sides. The UN counted more than 1,000 civilians killed by drones from January to May 2026 and at least 306 from 1 to 21 October. On 18 October a double-tap strike on a truck in Dibab, West Kordofan killed at least 139, and on 19 October a strike on Amiet market in the disputed Abyei area killed 153 according to local officials. South Sudan blamed the army, which denied involvement."
-    updated: "2026-12-28"
+    updated: "2026-12-29"
     situation: |-
       Sudan is split in two, and the war is now fought by drone as much as on the ground. The army holds Khartoum, the Nile valley, the east and most of North Kordofan. The Rapid Support Forces hold Darfur and much of West Kordofan, where the army has retaken Al-Khuwei and is pushing toward En Nahud.
 
-      The war is spilling into a confrontation with Ethiopia. On 27 December Sudan's Security and Defence Council declared Ethiopia an aggressor state, recalled its ambassador and closed the border crossing, after what the army says was an RSF attack from Ethiopian soil on 25 December. Ethiopia has denied that attacks come from its territory. The UN Security Council was due to discuss it on 28 December.
+      The war is spilling into a confrontation with Ethiopia. On 27 December Sudan's Security and Defence Council declared Ethiopia an aggressor state, recalled its ambassador and closed the border crossing, after what the army says was an RSF attack from Ethiopian soil on 25 December. Ethiopia has denied that attacks come from its territory. The UN Security Council met behind closed doors on 28 December and announced no outcome; France said afterwards that the attacks were launched from Ethiopia.
 
       In Blue Nile, an RSF offensive with allied SPLM-N rebels has come within about 40 km of Ed Damazin. Civilians are the main victims of the drones: the UN human rights office had counted at least 1,630 killed this year by early December.
 
@@ -157,8 +157,13 @@ conflicts:
         event: "The army says the RSF attacked Gedaref from Ethiopia; a medical source says drones killed three in Gedaref city. Ethiopia denies the attacks came from its territory (AFP, Reuters)."
       - {date: "2026-12-26", event: "Ethiopia denies attacks came from its territory and urges a ceasefire; the US voices deep concern over the RSF's attacks (Reuters, Sudan Tribune)."}
       - {date: "2026-12-27", event: "Sudan declares Ethiopia an aggressor state, recalls its ambassador and closes the border crossing."}
+      - {date: "2026-12-28", event: "The UN Security Council meets in closed session; Guterres calls for an immediate halt, and IOM figures show 3,550 more people displaced on the Gedaref border over 26 and 27 December."}
     outlook: "Watch whether the SAF pushes from North Kordofan into West Kordofan toward En Nahud and Babanusa before the RSF can regroup, and whether the RSF answers with a renewed push on El Obeid, Kadugli or Blue Nile. The drone war on cities and markets is likely to keep rising. Diplomatically, the Quad and Quintet are pursuing a humanitarian truce and a prisoner exchange, but sticking points include RSF withdrawal from cities, rival aid bodies and oil transit revenue. The Ethiopian war in Tigray adds a new risk: Addis Ababa accuses Sudan of backing the TPLF, while Khartoum accuses Ethiopia of backing the RSF."
     sources:
+      - {label: "Addis Standard: France says RSF attacks in eastern Sudan were launched from Ethiopia", url: "https://addisstandard.com/news-alert-france-says-rsf-attacks-in-eastern-sudan-were-launched-from-ethiopia-following-closed-door-un-security-council-meeting"}
+      - {label: "Sudan Tribune: Sudan criticises UN Security Council over closed-door border meeting", url: "https://sudantribune.com/article/322883"}
+      - {label: "The Defense Post: UN Security Council meets behind closed doors on Sudan-Ethiopia border", url: "https://thedefensepost.com/2026/12/29/un-sudan-ethiopia-meeting/"}
+      - {label: "Al Jazeera: Thousands flee Sudan border fighting as Ethiopia tensions rise", url: "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"}
       - {label: "Al Jazeera: Sudan declares Ethiopia an aggressor state as thousands flee Gallabat", url: "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"}
       - {label: "The EastAfrican: Sudan labels Ethiopia aggressor, recalls envoy and shuts key crossing", url: "https://www.theeastafrican.co.ke/tea/news/north-africa/sudan-labels-ethiopia-aggressor-recalls-envoy-11262696"}
       - {label: "Sudan Tribune: US statement on the RSF's cross-border attacks", url: "https://sudantribune.com/article/322773"}
@@ -242,7 +247,7 @@ conflicts:
       - label: "France 24 (AFP): Three dead as Sudan army says RSF attacked from Ethiopia"
         url: "https://www.france24.com/en/live-news/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
   - id: south-sudan-civil-conflict
-    updated: "2026-12-27"
+    updated: "2026-12-29"
     name: "South Sudan conflict (government vs SPLA-IO)"
     type: civil-war
     intensity: high
@@ -310,8 +315,10 @@ conflicts:
       - {date: "2026-12-20", event: "At least 115 people are killed in a cattle raid and ambush in Bor County, Jonglei, officials tell AFP."}
       - {date: "2026-12-21", event: "A UN-backed panel projects famine in three counties of Jonglei by the end of March 2027."}
       - {date: "2026-12-25", event: "An army helicopter explodes in flight, killing all 15 aboard (army spokesperson, Radio Tamazuj)."}
+      - {date: "2026-12-28", event: "President Salva Kiir opens his campaign for the 11 February 2027 election."}
     outlook: "Watch whether offensives stop before the 11 February 2027 vote, the Supreme Court's ruling on the election date, a verdict in the Machar trial, and whether aid can reach the three Jonglei counties before famine takes hold."
     sources:
+      - {label: "Africanews: South Sudan's Salva Kiir launches election campaign", url: "https://www.africanews.com/2026/12/29/south-sudan-president-salva-kiir-launches-election-campaign-ahead-of-historic-vote/"}
       - {label: "Radio Tamazuj: 15 killed as SSPDF helicopter explodes", url: "https://www.radiotamazuj.org/en/news/article/15-killed-as-sspdf-helicopter-explodes-mid-air"}
       - {label: "AP: South Sudan faces threat of famine as peace deal falters (21 Dec 2026)", url: "https://apnews.com/article/south-sudan-famine-ipc-898dec56712d0e53019284ee2389dc8a"}
       - {label: "Antigua News (AFP): South Sudan cattle raid and ambush leave 115 dead, officials say", url: "http://antigua.news/2026/12/24/south-sudan-jonglei-bor-cattle-raid-ambush"}
@@ -328,6 +335,7 @@ conflicts:
       - {label: "Arab News / AP: Death toll from Sudan army strike in disputed territory rises to 153", url: "https://www.arabnews.pk/middle-east/death-toll-from-sudan-army-strike-in-disputed-territory-rises-to-153-local-authority-3004842"}
 
   - id: ethiopia-tigray-war
+    checked: "2026-12-29"
     name: "Tigray war (Ethiopia vs TPLF, 2026)"
     type: civil-war
     intensity: high
@@ -348,9 +356,9 @@ conflicts:
     summary: "The 2022 Pretoria peace deal that ended Ethiopia's Tigray war unravelled in 2026. After months of clashes, a TPLF-led coalition launched offensives in late September; the federal army and an allied Tigrayan militia counterattacked, took Mekelle on 3 October without a fight and advanced to the edge of Adigrat near the Eritrean border."
     background: "The 2020 to 2022 Tigray war killed hundreds of thousands and ended with the Pretoria agreement of 2 November 2022. The TPLF never fully disarmed and split: in March 2025 the faction led by Debretsion Gebremichael ousted the federally appointed interim administration of Getachew Reda, and in May 2025 the election board revoked the TPLF's registration. Several thousand fighters broke away to form the Tigray Peace Force, which Addis Ababa backs.\n\nRelations between Ethiopia and Eritrea, allies during the last war, collapsed over Abiy Ahmed's demand for Red Sea access, and Eritrea moved closer to the TPLF. That realignment matters because it turns a regional insurgency into a possible interstate war."
     year: "Ethiopian drones struck Tigrayan forces for the first time since the war in November 2025. On 29 January 2026 fighting broke out in Tselemti in western Tigray, and Tigrayan forces briefly took Alamata and Korem before pulling back on 1 February. In April Addis Ababa extended the interim administration's mandate; in May the TPLF restored its pre-war regional council and reinstated Debretsion as president, and in June it enacted conscription. Tigray was excluded from the 1 June national election.\n\nOn 1 August the army and Amhara militia fought TPLF units near Humera, with both sides using artillery and drones. Clashes, strikes on Mekelle and AU mediation by Olusegun Obasanjo followed through August. Fano leader Zemene Kassie confirmed a coalition with the TPLF and the OLA, and Eritrea reportedly moved armour into southern Tigray.\n\nAround 22 September the 'Alliance for Survival' attacked into Afar (Abala, Erebti) and down the A2 highway into Amhara (Kobo, Sekota). On 27 September strikes hit the Ethiopian Air Force headquarters at Bishoftu and Kombolcha airport. The army halted the push, retook Sekota and Alamata, then on 3 October entered Mekelle after the TDF withdrew. By 9 October federal forces held Wukro, Hagere Selam, Abiy Addi and Shire and had reached the outskirts of Adigrat. Ethiopia and Eritrea broke relations on 1 October, and Eritrean troops reported near Adigrat on 7 October pulled back after Ethiopian drone strikes.\n\nThe TDF then gave up the north almost without a fight. Federal forces entered Adigrat on the night of 9 to 10 October, Adwa and Enticho on 11 October and Axum on 12 October, and pushed about 23 miles north from Adigrat to the Eritrean border at Zalambessa. Ethiopian drones struck suspected Eritrean and TDF forces near Adigrat again on 10 October. On 12 October former interim president Tadesse Werede and other TPLF dissidents escaped TDF custody near Rama and reached Mekelle. Addis Ababa announced that Tigray will be run by a federal command post and interim administration for six months, followed by elections."
-    updated: "2026-12-24"
+    updated: "2026-12-29"
     situation: |
-      The war has turned into raids. Federal troops and an allied Tigrayan force hold Mekelle and the main towns, while the TPLF's fighters ambush convoys and probe the edges. The Critical Threats Project reported a clash at Inda Mikael near the Afar border on 12 December and a claimed TPLF ambush west of Rama, near Eritrea, later in the month. The casualty claims are unverified.
+      The war has turned into raids. Federal troops and an allied Tigrayan force hold Mekelle and the main towns, while the TPLF's fighters ambush convoys and probe the edges. The Critical Threats Project reported a clash at Inda Mikael near the Afar border on 12 December and Tigrayan forces have claimed ambushes near Rama on 19 December and in Tahtay Adiyabo on 27 December. The casualty claims are unverified.
 
       The TPLF has joined an alliance of armed groups against the federal government, which includes Amhara's Fano, and the International Rescue Committee says fighting has spread from Tigray into Amhara and Afar. Hunger is growing: the TPLF warns of famine linked to El Niño, and eastern districts report deaths.
 
@@ -399,8 +407,11 @@ conflicts:
       - date: "2026-10-30"
         event: "Two drone strikes near Rama kill 11 civilians, hitting a grain vehicle and then people collecting the spilled grain (AFP); the army does not comment."
       - {date: "2026-12-12", event: "TPLF fighters attack federal positions at Inda Mikael near the Tigray-Afar border, the Critical Threats Project reports."}
+      - {date: "2026-12-17", event: "Human Rights Watch says the 30 October drone strike near Rama alone killed at least 14 civilians and wounded at least 18."}
     outlook: "The conventional phase looks largely over, so watch whether the TDF shifts to guerrilla war from the border districts as it did in 2021, whether the federal interim administration and the TPF can restore policing and aid, and whether Eritrea, which still has troops at Zalambessa and Badme, escalates. Tensions between the TPF and Amhara militias over disputed land could break the federal coalition."
     sources:
+      - {label: "Mereja: Tigray forces claim ambush on army convoy in Tahtay Adiyabo", url: "https://mereja.com/index/840923"}
+      - {label: "Addis Standard: HRW confirms 14 civilians killed in Rama drone strike", url: "https://addisstandard.com/hrw-confirms-14-civilians-killed-in-rama-drone-strike-calls-for-war-crime-investigation/"}
       - {label: "Critical Threats: Ethiopia War Security Review, 15 December 2026", url: "http://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026"}
       - {label: "Critical Threats: Ethiopia War Security Review, 22 December 2026", url: "https://criticalthreats.org/briefs/ethiopia-war-security-review/december-22-2026"}
       - {label: "Mereja: Tigray forces claim ambush near Rama as TPLF warns of famine", url: "https://mereja.com/index/840756"}
@@ -810,7 +821,7 @@ conflicts:
 
   - id: libya-militia-conflict
     checked: "2026-12-25"
-    updated: "2026-12-28"
+    updated: "2026-12-29"
     name: "Libya: western militia clashes and east-west rivalry"
     type: civil-war
     intensity: low
@@ -832,7 +843,7 @@ conflicts:
     background: "Since the 2020 ceasefire Libya has had rival governments in Tripoli and the east. In the west, armed groups funded by the state compete for territory, smuggling routes and access to oil infrastructure; in the east, Khalifa Haftar's LNA controls Cyrenaica and much of the south and has grown close to Russia.\n\nThis matters for the wider region because southeastern Libya is a reported supply route for Sudan's RSF, and because Russia's position in Libya supports its operations across the Sahel."
     year: "Saif al-Islam Gaddafi was shot dead in Zintan on 3 February 2026. In late February dozens of soldiers were killed on the Niger and Chad borders in an LNA-affiliated operation. On 5 to 10 May rival Zawiya militias fought around the refinery: the security directorate announced a campaign against criminal groups, mortars and artillery hit the refinery and nearby homes, and one side used improvised one-way attack drones on a scale not seen before in Libyan urban fighting. The refinery shut for two days. On 10 and 11 August drones struck the refinery three times in two days, and on 12 August an attack on a substation knocked out over 700 MW. The same day as the first drone attack, the LNA's intelligence chief Fawzi al-Mansouri was killed by a car bomb in Benghazi. On 21 August Putin met Saddam Haftar, and on 25 August the rival governments reached an initial agreement on overhauling the electoral system."
     situation: |-
-      The eastern camp has completed a handover between generations. The House of Representatives named Saddam Haftar commander-in-chief of the Libyan National Army on 21 December, and his 83-year-old father Khalifa formally handed him command on 24 December. On 28 December he arrived at parliament in Benghazi to be sworn in. The Tripoli-based High Council of State rejects the appointment as unilateral.
+      The eastern camp has completed a handover between generations. The House of Representatives named Saddam Haftar commander-in-chief of the Libyan National Army on 21 December, and his 83-year-old father Khalifa formally handed him command on 24 December. He took the oath before parliament in Benghazi on 28 December and pledged support for a US initiative to unify the government and hold elections. The Tripoli-based High Council of State rejects the appointment as unilateral.
 
       The Guardian reports that an internal inquiry by the Tripoli government alleges people under Saddam Haftar planned sabotage and assassinations in August, an untested claim that puts a US unification deal at risk.
 
@@ -866,8 +877,10 @@ conflicts:
       - {date: "2026-12-22", event: "The Tripoli-based High Council of State rejects Saddam Haftar's appointment (Al-Monitor)."}
       - {date: "2026-12-24", event: "Khalifa Haftar formally hands command to Saddam (Reuters), and Tripoli International Airport reopens (The National)."}
       - {date: "2026-12-28", event: "Saddam Haftar arrives at the House of Representatives in Benghazi to be sworn in as commander-in-chief."}
+      - {date: "2026-12-28", event: "Saddam Haftar takes the oath as commander-in-chief before the House of Representatives in Benghazi (AFP)."}
     outlook: "Watch any legal challenge by the High Council of State, whether the US unification deal survives the sabotage allegations, Zawiya and Tripoli militia rivalries, and Russia's response."
     sources:
+      - {label: "Arab News (AFP): New commander-in-chief of eastern Libya's army sworn in", url: "https://www.arabnews.com/middle-east/new-commander-in-chief-of-eastern-libyas-army-sworn-in-3018078"}
       - {label: "Al-Wasat: Saddam Haftar arrives at parliament to take the oath (in Arabic)", url: "https://alwasat.ly/news/489938"}
       - {label: "Arab News (AFP): Saddam Haftar replaces father as commander-in-chief of eastern Libya's army (21 Dec 2026)", url: "https://www.arabnews.com/middle-east/saddam-haftar-replaces-father-as-commander-in-chief-of-eastern-libyas-army-3017274"}
       - {label: "The National: Saddam Haftar replaces father as eastern Libya's army chief (21 Dec 2026)", url: "https://www.thenationalnews.com/news/mena/2026/12/21/saddam-haftar-replaces-father-as-eastern-libyas-army-chief/"}

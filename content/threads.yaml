@@ -137,11 +137,11 @@ threads:
       South Sudan in. Each war feeds the others, and together they make the region the world's largest humanitarian
       crisis.
     watch: >-
-      Whether the fighting on the Gedaref border spreads after the Security Council takes it up, the battle for
+      Whether the fighting on the Gedaref border spreads, the battle for
       Ed Damazin in Blue Nile, drone strikes launched across the border, and any Ethiopian move toward
       Eritrea's port of Assab.
     links:
-      - {from: SDN, to: ETH, label: "Drone accusations and expelled consular staff"}
+      - {from: SDN, to: ETH, label: "Sudan calls Ethiopia an aggressor and recalls its ambassador"}
       - {from: ETH, to: ERI, label: "Relations cut on 1 October; troops face off at the border"}
       - {from: ARE, to: SDN, label: "Reported backing for the RSF"}
       - {from: EGY, to: ERI, label: "Egypt's bloc with Eritrea, Somalia and Sudan"}
@@ -160,6 +160,7 @@ threads:
       - {date: "2026-12-14", text: "Sudan asks the African Union and UN to stop what it calls an RSF build-up in Ethiopia, and the next day eight countries urge restraint.", news: "2026-12-14 Drones kill a woman in Khartoum"}
       - {date: "2026-12-16", text: "Drones attack Gedaref, until now largely untouched by the war, and the G7 warns of a build-up on the Ethiopian border.", news: "2026-12-16 Drones attack Sudan's eastern city of Gedaref"}
       - {date: "2026-12-26", text: "Ethiopia denies Sudan's charge that the RSF attacked from its territory and urges a ceasefire.", news: "2026-12-26 Ethiopia denies Sudan's charge"}
+      - {date: "2026-12-27", text: "Sudan declares Ethiopia an aggressor state and recalls its ambassador.", news: "2026-12-27 Sudan declares Ethiopia"}
 
   - id: sahel-new-order
     title: "The Sahel's new order"
@@ -227,7 +228,7 @@ threads:
       it bombed the port of Havana. Governments across the region are choosing sides, from El Salvador sending troops to
       Haiti to Colombia's new government ending peace talks with armed groups.
     watch: >-
-      Whether Cuba retaliates or the US strikes again, Venezuela's transition, and boat strikes in the Caribbean and eastern Pacific.
+      Whether Cuba retaliates or the US strikes again, what the UN Security Council does, Venezuela's transition, and boat strikes in the Caribbean and eastern Pacific.
     links:
       - {from: USA, to: VEN, label: "Maduro captured in January; US-backed strikes on the ELN"}
       - {from: USA, to: CUB, label: "US bombs Havana port; arrest warrant for Raúl Castro"}
@@ -319,14 +320,14 @@ threads:
     why: >-
       The 3 November midterms gave Democrats the House and the Senate, and Vice President Vance blamed the Iran war.
       From January, Congress can block funding and investigate. Trump, now questioning results he first accepted, is
-      leaning on foreign policy where he acts alone: Iran, Ukraine talks, summits with Xi and Putin, threats against Cuba and a permanent base in Poland.
+      leaning on foreign policy where he acts alone: Iran, Ukraine talks, summits with Xi and Putin, strikes on Cuba and a permanent base in Poland.
     watch: >-
       The new Democratic Congress, which sits from January; a decision on new Iran strikes; how far Washington goes on Cuba; and whether the holiday truces in Ukraine become something longer.
     links:
       - {from: USA, to: IRN, label: "The war that cost Republicans at the polls"}
       - {from: USA, to: CHN, label: "Tariff pause extended; Shenzhen summit"}
       - {from: USA, to: POL, label: "Pentagon backs a permanent US base"}
-      - {from: USA, to: CUB, label: "Threats of force"}
+      - {from: USA, to: CUB, label: "US strikes on Havana, 28 December"}
     conflicts: []
     match:
       countries: [USA]

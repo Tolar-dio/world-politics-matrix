@@ -703,7 +703,7 @@ conflicts:
     url: https://en.wikipedia.org/wiki/2025_in_Nigeria
 
 - id: nigeria-northwest-banditry-and-jihadists
-  updated: "2026-12-24"
+  updated: "2026-12-29"
   name: Northwest Nigeria banditry, Lakurawa and the Kainji-Borgu jihadist belt
   type: criminal
   intensity: high
@@ -748,8 +748,10 @@ conflicts:
 
     Why it matters: the merging of criminal and jihadist networks gives jihadists cash and local reach, links the Sahel insurgency to Nigeria''s heartland, and puts Abuja''s capital region within reach. Mass school abductions keep the crisis in the national and international spotlight.'
   year: 'The window opened with JNIM''s first claimed Nigerian attack (Nuku, Kwara, 28 Oct 2025) and a wave of abductions: 25 schoolgirls from a boarding school in Kebbi (15 Nov 2025), 38 worshippers in Eruku, Kwara (18 Nov) and 303 students and 12 teachers from St Mary''s Catholic School, Papiri, Niger state (21 Nov), all later freed by 21 Dec. On 25 Dec US forces fired more than a dozen missiles at Lakurawa/IS targets in Sokoto. Attacks in 2026 included Kasuwan-Daji, Borgu (50 killed, 3 Jan), the abduction of about 177 worshippers in Kurmin Wali, Kaduna (18 Jan), the Woro and Nuku massacre in Kwara (3-4 Feb, 162 to 200+ killed), three Borgu villages (46 killed, 14 Feb), Lakurawa raids in Arewa LGA, Kebbi (34 killed, 18-19 Feb) and Tungan Dutse, Zamfara (50+ killed, 19 Feb). ISSP claimed attacks in Kebbi (24 Mar, 10 soldiers) and Sokoto (16 May, 7 soldiers), its first in Nigeria since 2019. An air strike at Tumfa, Zamfara killed at least 72 civilians on 10 May. June 2026 was the deadliest month on record in Sokoto. Lakurawa clashed with the Mahmuda group in Niger state in August.'
-  situation: |
+  situation: |-
     Mass killings by armed gangs continue. Around 19 to 21 December gunmen attacked villagers at Kuncin Kalgo in Tsafe, Zamfara state. Amnesty International counts 28 dead and at least 59 abducted, while residents say more than 30 were killed. On 21 December gunmen took guests from a wedding in Mariga, Niger state.
+
+    On 27 December gunmen attacked Tungar Sakke in Bukkuyum, also in Zamfara, killing at least 18 by AP's count; the village chief put the burials at 21.
 
     Further west, jihadists and bandits overlap in the forests around Kainji lake. On 30 November and 1 December gunmen killed more than 40 people in three villages in Borgu and abducted many others, residents told Reuters.
 
@@ -821,8 +823,11 @@ conflicts:
     event: Lakurawa and Mahmuda clash around Dikera and Binzi, Niger state.
   - {date: "2026-12-01", event: "Gunmen kill more than 40 people in three villages in Borgu, Niger state."}
   - {date: "2026-12-21", event: "Gunmen kill at least 28 villagers around Kuncin Kalgo in Zamfara and abduct dozens, Amnesty International says."}
+  - {date: "2026-12-27", event: "Gunmen kill at least 18 people in Tungar Sakke, Zamfara (AP); the village chief tells AFP 21 were buried."}
   outlook: Watch whether Lakurawa and ISSP keep expanding along the Niger border, whether JNIM deepens its presence in Kainji-Borgu, whether US strikes resume, and further mass school kidnappings. Peace deals with bandit leaders have repeatedly broken down.
   sources:
+  - {label: "Al Jazeera: Gunmen kill at least 21 in Nigeria's northwest ahead of election rally", url: "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"}
+  - {label: "ABC News (AP): Gunmen kill at least 18 people in northwestern Nigeria", url: "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"}
   - {label: "Anadolu: Nigeria, plus de 30 villageois tués dans une nouvelle attaque armée (23 Dec 2026)", url: "https://www.aa.com.tr/fr/afrique/nigeria-plus-de-30-villageois-tu%C3%A9s-dans-une-nouvelle-attaque-arm%C3%A9e-dans-le-nord-ouest-du-pays/4168022"}
   - {label: "The Nigerian Inquirer: Over 30 killed in bandits' attack on Zamfara villages", url: "https://inquirer.ng/2026/12/23/over-30-killed-in-bandits-attack-on-zamfara-villages"}
   - {label: "Daily Post: Bandits abduct wedding guests in Niger", url: "http://dailypost.ng/2026/12/22/bandits-abduct-wedding-guests-in-niger"}

@@ -683,6 +683,7 @@ conflicts:
       - label: "Agência Brasil: US designates two Brazilian factions terrorist organisations"
         url: "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2026-05/us-designates-two-brazilian-factions-terrorist-organizations"
   - id: guatemala-gang-violence
+    checked: "2026-12-29"
     updated: "2026-12-24"
     name: "Guatemala's confrontation with Barrio 18 and MS-13"
     type: criminal
@@ -765,11 +766,11 @@ conflicts:
     summary: "On 28 December 2026 US aircraft bombed the port of Havana. Washington says it destroyed a military facility and naval shipyard that built attack drones; Cuba calls that pretext false and says it will answer further aggression by force."
     background: "Pressure built through 2026, after the US captured Venezuela's president in January and cut off the oil Cuba relied on. Trump said in November that he wanted to 'get Cuba done'. In December the New York Times reported that Washington had offered Cuban leaders exile and that planning for strikes had quickened, Marines were sent to Guantánamo, and US tankers moved to Florida."
     situation: |-
-      US F-35s struck the port of Havana in the early hours of 28 December. Trump said a military facility and naval shipyard were destroyed to eliminate a Cuban offensive drone and missile programme, and warned of a much more powerful attack if Cuba moves against the United States. He told the Wall Street Journal he was not looking for further strikes.
+      US F-35s struck the port of Havana in the early hours of 28 December. Trump said a military facility and naval shipyard were destroyed to eliminate a Cuban offensive drone and missile programme. He warned of a much more powerful attack if Cuba moves against the United States, and told the Wall Street Journal he was not looking for further strikes.
 
-      Cuba says a military enterprise installation in Casablanca, in the Regla district, was hit, that one person was injured and a small fire was put out. It denies building offensive weapons, says its armed forces are ready to repel aggression, and says it will try to avoid escalation. No retaliation had been reported by early morning, Havana time.
+      Cuba broke off diplomatic relations with Washington the same day. It says a military enterprise site in Casablanca, in the Regla district, was hit and one person injured, denies building offensive weapons and vows to answer further aggression.
 
-      The US claim about the drones and the extent of the damage have not been independently checked. China, Russia and Brazil condemned the strikes, and some members of Congress asked why no authorization was sought.
+      The US drone claim and the extent of the damage have not been independently checked. China, Russia and Brazil condemned the strikes. Mexico, Brazil and Canada offered to help broker talks, and the UN Security Council is due to meet on 29 December. Some members of Congress asked why no authorization was sought.
     casualties: "One person injured (Cuban government, 28 Dec 2026). No deaths reported so far."
     displaced: "No displacement reported."
     zones:
@@ -777,14 +778,17 @@ conflicts:
     timeline:
       - {date: "2026-12-24", event: "A US warship is filmed off Cuba and Trump says he will decide on military action within a couple of weeks (Reuters)."}
       - {date: "2026-12-28", event: "US F-35s strike the port of Havana; Cuba reports one injured and says it will answer any further aggression by force."}
+      - {date: "2026-12-28", event: "Cuba breaks off diplomatic relations with the United States; Mexico, Brazil and Canada offer to mediate."}
     outlook: "Watch whether Cuba retaliates, whether the US strikes again or moves to a cordon or no-fly zone, what the UN Security Council does, and whether Congress, which Democrats control from 3 January, challenges the strikes."
     sources:
+      - {label: "Al Jazeera: Cuba cuts ties with US after attack, vows to respond forcefully", url: "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"}
+      - {label: "Proceso: Sheinbaum, Lula and Carney call for respect for Cuba's sovereignty (in Spanish)", url: "https://proceso.com.mx/nacional/2026/12/28/sheinbaum-lula-y-carney-fijan-postura-comun-y-exigen-respetar-soberania-de-cuba-386286.html"}
+      - {label: "Security Council Report: Emergency meeting on the US military strike in Cuba", url: "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"}
       - {label: "Reuters via US News: Trump says US military launched precision strike against Cuba", url: "https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-military-launched-precision-strike-against-cuba"}
       - {label: "Cubadebate: Cuba's government says it will answer any aggression militarily (in Spanish)", url: "http://www.cubadebate.cu/noticias/2026/12/28/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz"}
       - {label: "The Guardian: Cuban soldiers 'combat ready' as Trump claims offensive weapons destroyed", url: "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"}
       - {label: "CNN: Live updates on the US strike on Cuba", url: "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"}
-    updated: "2026-12-28"
-
+    updated: "2026-12-29"
 battles:
   - id: havana-port-strike-dec-2026
     name: "US strike on the port of Havana"

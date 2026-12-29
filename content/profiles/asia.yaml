@@ -14,16 +14,12 @@ AFG:
   society: >-
     Since retaking power in 2021, the Taliban have barred girls from school beyond sixth grade and women from universities, most jobs, parks and gyms, a system the UN calls gender apartheid. Foreign aid cuts in 2025 closed clinics, and millions of Afghans have been forced back from Iran and Pakistan. Opium poppy cultivation fell sharply after a Taliban ban.
   update: >-
-    Overnight on 7 to 8 December Pakistan struck what it called a terrorist planning and facilitation
-    complex in Zaranj, capital of Nimroz province on the Iranian border, saying it killed more than three
-    dozen militants including the alleged organiser of the 4 December attack that killed eight people at
-    the Reko Diq mine in Balochistan; the Taliban said three Afghan security personnel were killed and
-    four wounded, and said they struck back at a Pakistani intelligence facility in Nushki, which Pakistani
-    officials said was a drone they brought down. In mid-November supreme leader Hibatullah Akhundzada made
-    a rare visit to Kabul, demanding obedience after Interior Minister Sirajuddin Haqqani publicly warned
-    against making the whole system depend on one man.
-  update_date: 2026-12-08
+    Fighting with Pakistan goes on while talks stall. Pakistan struck Barmal district in Paktika on 23 December: Afghan officials said at least 12 people were killed, the UN mission counted at least eight civilians, and Pakistan said it killed 19 militants. The Taliban said it struck back in North Waziristan. On 27 December Foreign Minister Amir Khan Muttaqi said Kabul had not left the talks but called Pakistan's demands unacceptable; Pakistan says progress depends on action against militants. In mid-November supreme leader Hibatullah Akhundzada made a rare visit to Kabul, demanding obedience after Interior Minister Sirajuddin Haqqani publicly warned against making the whole system depend on one man.
+  update_date: "2026-12-29"
   sources_extra:
+    - {label: "Arab News: Pakistan says progress in Afghanistan talks hinges on action against militants", url: "https://www.arabnews.pk/pakistan/pakistan-says-progress-in-afghanistan-talks-hinges-on-action-against-militants-3011309"}
+    - {label: "Al Jazeera: Afghanistan claims attacks on Pakistan after deadly air raids in Paktika", url: "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"}
+    - {label: "Al Jazeera: Afghan foreign minister says Pakistan's demands unacceptable", url: "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable"}
     - {label: "Al Jazeera: Pakistani air strike kills three Afghan soldiers in Nimroz, official says", url: "https://aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"}
     - {label: "Qatar Tribune (dpa): Pakistan strikes Afghanistan, says it killed mine attack leader", url: "https://www.qatar-tribune.com/article/268704/world/pakistan-strikes-afghanistan-says-it-killed-mine-attack-leader"}
     - {label: "Afghanistan International: Taliban must lift restrictions on Afghan women and girls, says UN", url: "https://www.afintl.com/en/202612102554"}
@@ -43,9 +39,13 @@ BGD:
     Bangladesh was born from the Bengali language movement: on 21 February 1952 students died defending Bangla against Urdu, a day now marked worldwide as International Mother Language Day. Rabindranath Tagore wrote its national anthem. Pohela Boishakh, the Bengali new year, is a huge secular festival, and Dhaka's rickshaw art is a vivid folk tradition.
   society: >-
     Bangladesh is the world's second-largest garment exporter, and millions of women work in its factories. Microcredit and NGOs helped cut poverty sharply. It is one of the most densely populated countries on Earth and among the most exposed to floods, cyclones and sea-level rise. It hosts about a million Rohingya refugees from Myanmar.
-  update: "Sheikh Hasina, sentenced to death in absentia, tried to return from India on 28 December and was turned back at the Benapole crossing. She said Bangladesh barred her; a border guard commander said Indian forces escorted her back as crowds approached. At least seven people were killed and more than 60 injured near Gopalganj, a hospital official and police told Reuters. Her son said another attempt is unlikely until the government changes. Prime Minister Tarique Rahman's government, which had said she would be arrested, and other parties condemned India's role. India says a voluntary return is separate from Dhaka's extradition request, which it is still examining. Police shot dead party supporters during protests on 19 December, and one man was shot dead on 26 December."
-  update_date: "2026-12-28"
+  update: >-
+    Sheikh Hasina, sentenced to death in absentia, tried to return from India on 28 December and was turned back at the Benapole crossing. At least seven people were killed and more than 60 injured near Gopalganj, a hospital official and police told Reuters. On 29 December Prime Minister Tarique Rahman's government summoned India's high commissioner to protest, and said it will take Hasina back only under the extradition treaty. India says the extradition request is under legal review. Her son said another attempt is unlikely until the government changes. Police shot dead party supporters during protests on 19 December, and one man was shot dead on 26 December.
+  update_date: "2026-12-29"
   sources_extra:
+    - {label: "The Hindu: Bangladesh summons Indian envoy over Hasina's attempt to return", url: "https://www.thehindu.com/news/national/bangladesh-summons-indian-envoy-over-hasinas-unsuccessful-attempt-to-return-home/article71867721.ece"}
+    - {label: "Saudi Gazette: Bangladesh summons Indian high commissioner over Hasina's attempted return", url: "https://saudigazette.com.sa/article/667297/world/bangladesh-summons-indian-high-commissioner-over-sheikh-hasinas-attempted-return"}
+    - {label: "The Week: Bangladesh will not take Hasina back without extradition treaty, minister says", url: "https://www.theweek.in/news/world/2026/12/29/wont-take-back-terrorist-hasina-without-extradition-treaty-with-india-bangladesh-minister-says.html"}
     - {label: "Al Jazeera: Why Sheikh Hasina wants to return to Bangladesh", url: "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"}
     - {label: "Al Jazeera: Thousands protest as Hasina plans Monday return", url: "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"}
     - {label: "Al Jazeera: Seven killed as Hasina's supporters clash with Bangladeshi security forces (19 Dec 2026)", url: "https://aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"}
@@ -290,9 +290,12 @@ MYS:
     Malaysia's Malay, Chinese and Indian communities each keep their own festivals, cuisines and languages, and "open house" visits during Hari Raya, Chinese New Year and Deepavali bring them together. Hawker food, from nasi lemak to char kway teow, is a shared passion. Its king is chosen every five years from nine hereditary sultans.
   society: >-
     Malaysia is a major hub for chip packaging and testing, and exports palm oil and gas. Policies favouring ethnic Malays, known as bumiputera, have shaped politics since 1971. The 1MDB scandal, in which billions were looted from a state fund, sent former prime minister Najib Razak to prison.
-  update: "Malaysia's king has ended the immediate crisis in Anwar Ibrahim's favour. On 28 December the palace said the federal government stays until the prime minister advises dissolving parliament before its term ends, and approved ministers from Barisan Nasional resuming work and a small reshuffle due on 29 December. A day earlier UMNO leader Ahmad Zahid Hamidi said he would return as deputy prime minister and that the king had decreed an election by June 2027; the palace gave no dissolution date, and his post is unresolved. UMNO had said its ministers resigned after Barisan Nasional withdrew support on 21 December, and it holds a special assembly on 9 January."
-  update_date: "2026-12-28"
+  update: >-
+    Anwar Ibrahim reshuffled his cabinet on 29 December after the king ruled on 28 December that the government stays until the prime minister advises dissolving parliament. Fadillah Yusof is now the only deputy prime minister, and UMNO leader Ahmad Zahid Hamidi, who had held that job, is offered a post in the prime minister's department. UMNO ministers have until 31 December to confirm they are staying, and the party holds a special assembly on 9 January. Zahid had said the king decreed an election by June 2027; the palace gave no dissolution date.
+  update_date: "2026-12-29"
   sources_extra:
+    - {label: "Malay Mail: Zahid offered PM's Department post, Lukanisman named higher education minister", url: "https://www.malaymail.com/news/malaysia/2026/12/29/cabinet-reshuffle-zahid-offered-pms-department-post-lukanisman-named-higher-education-minister/248824"}
+    - {label: "The Star: Anwar unveils latest cabinet line-up", url: "https://www.thestar.com.my/news/nation/2026/12/29/anwar-unveils-latest-cabinet-line-up-lukanisman-awang-appointed-higher-education-minister"}
     - {label: "The Star: King orders all ministers, deputy ministers to stay on", url: "https://www.thestar.com.my/news/nation/2026/12/24/king-orders-all-ministers-deputy-ministers-to-stay-on-to-preserve-political-stability"}
     - {label: "Malay Mail: Umno declares itself part of Opposition bloc", url: "https://www.malaymail.com/news/malaysia/2026/12/24/umno-declares-itself-part-of-opposition-bloc-insists-seven-ministers-and-five-deputies-have-formally-resigned/248346"}
     - {label: "The Rakyat Post: Mohamed Khaled resigns as defence minister", url: "https://www.therakyatpost.com/news/2026/12/23/mohamed-khaled-resigns-as-defence-minister-after-skipping-deputy-pm-swearing-in/"}

@@ -712,6 +712,7 @@ conflicts:
       - {label: "Al Jazeera (Reuters): North Korea spends second day launching ballistic missiles (10 Dec 2026)", url: "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"}
 
   - id: india-pakistan-rivalry
+    checked: "2026-12-29"
     updated: "2026-12-24"
     name: "India-Pakistan confrontation (Kashmir and the post-May 2025 standoff)"
     type: border-clash
@@ -772,7 +773,8 @@ conflicts:
       - {label: "Crisis Group CrisisWatch", url: "https://www.crisisgroup.org/crisiswatch"}
 
   - id: india-maoist-insurgency
-    updated: "2026-12-24"
+    checked: "2026-12-29"
+    updated: "2026-12-29"
     name: "Naxalite-Maoist insurgency (India)"
     type: insurgency
     intensity: low
@@ -788,11 +790,11 @@ conflicts:
       - name: "Communist Party of India (Maoist)"
         members: ["People's Liberation Guerrilla Army remnants"]
         backers: []
-        leaders: ["Two senior commanders reported at large after Mar 2026 (names not given in source)"]
+        leaders: ["Senior commanders Misir Besra and Asim Mandal taken into custody in July and September 2026"]
         strength: "Residual; affected area shrank to three districts by early 2026 (Wikipedia)."
-    summary: "India declared victory over its decades-old Maoist insurgency on 30 March 2026, after a two-year offensive killed the movement's top leader and pushed thousands to surrender. Violence has fallen to a trickle, though two senior commanders remain at large and vowed to keep fighting."
+    summary: "India declared victory over its decades-old Maoist insurgency on 30 March 2026, after a two-year offensive killed the movement's top leader and pushed thousands to surrender. Violence has fallen to a trickle, and senior commanders Misir Besra and Asim Mandal, still at large then, were taken into custody in July and September."
     background: "The Maoist insurgency once spread across a 'Red Corridor' of forested tribal districts in central and eastern India. A sustained offensive in Chhattisgarh's Bastar region killed CPI (Maoist) general secretary Nambala Keshava Rao and 26 others on 21 May 2025, and Home Minister Amit Shah set a 31 March 2026 deadline to end the insurgency. This matters because the campaign is a test of whether a heavy security approach can end a rural insurgency rooted in land and mining disputes; critics say the crackdown has extended to treating urban dissent as insurgency."
-    year: "Fatalities fell from 477 in 2025 (390 of them Maoists) to 39 in 2026 by the time of the latest data compiled (37 Maoists, 2 civilians, no security forces). In February 2026 Amit Shah vowed the insurgency would end by March, and on 30 March India declared it over; Chhattisgarh's Vijay Sharma said all insurgents had been killed or had surrendered except two commanders, who pledged to fight on. In September a special NIA court convicted and sentenced to death ten accused in the 2013 Darbha valley attack."
+    year: "Fatalities fell from 477 in 2025 (390 of them Maoists) to 39 in 2026 by the time of the latest data compiled (37 Maoists, 2 civilians, no security forces). In February 2026 Amit Shah vowed the insurgency would end by March, and on 30 March India declared it over; Chhattisgarh's Vijay Sharma said all insurgents had been killed or had surrendered except two commanders, who pledged to fight on; both were in custody by September. In September a special NIA court convicted and sentenced to death ten accused in the 2013 Darbha valley attack."
     situation: |
       What remains is mostly clearing up. In the week of 20 December security forces, guided by fighters who had surrendered, dug up two large arms dumps in the Bastar forests of Chhattisgarh, with 292 grenade-launcher shells and nearly 1,000 rounds.
 
@@ -811,10 +813,14 @@ conflicts:
       - {name: "Bastar region (Bijapur, Sukma, Narayanpur)", lat: 18.90, lng: 81.20, radius_km: 110, note: "Last Maoist stronghold in Chhattisgarh's forests."}
     timeline:
       - {date: "2026-03-30", event: "India declares the Naxalite insurgency ended."}
+      - {date: "2026-07-28", event: "Police arrest politburo member Misir Besra in Dhanbad district (Daily Pioneer)."}
       - {date: "2026-09-16", event: "Ten accused in the 2013 Darbha valley attack sentenced to death."}
+      - {date: "2026-09-17", event: "Senior commander Asim Mandal is taken into custody in West Bengal (Asia News Network)."}
       - {date: "2026-12-15", event: "Tens of thousands of Adivasis march on the Chhattisgarh assembly over land and forest rights."}
-    outlook: "Watch how the state answers the Adivasi marchers' demands on land, forests and prisoners, and whether violence returns around mining projects in tribal areas."
+    outlook: "Watch how the state answers the Adivasi marchers' demands on land, forests and prisoners, the cases against those held, and whether violence returns around mining projects in tribal areas."
     sources:
+      - {label: "The Daily Pioneer: Top Maoist Misir Besra arrested in Jharkhand", url: "https://dailypioneer.com/news/top-maoist-misir-besra-arrested-in-jharkhand"}
+      - {label: "Asia News Network: Top Indian Maoist Asim Mandal surrenders in Bengal", url: "https://asianews.network/after-40-years-underground-top-indian-maoist-asim-mandal-surrenders-in-bengal/"}
       - {label: "Organiser: Security forces unearth two Maoist arms dumps in Bastar", url: "https://organiser.org/2026/12/23/434142/bharat/chhattisgarh/chhattisgarh-security-forces-unearth-two-major-maoist-arms-dump-in-bastar-recover-292-bgl-shells-and-976-live-rounds"}
       - {label: "The Hindu (opinion): Address the demands of Adivasis", url: "https://www.thehindu.com/opinion/op-ed/address-the-demands-of-adivasis/article71842577.ece"}
       - {label: "Wikipedia: Naxalite-Maoist insurgency", url: "https://en.wikipedia.org/wiki/Naxalite%E2%80%93Maoist_insurgency"}

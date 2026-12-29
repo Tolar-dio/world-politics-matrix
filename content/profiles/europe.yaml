@@ -160,9 +160,10 @@ BEL:
   society: >-
     Brussels hosts the EU institutions and NATO. Politics is fragmented along language lines, and forming governments can take more than a year. The economy is rich but carries high public debt, which De Wever's coalition is trying to cut. Flemish nationalism has grown, and Wallonia has struggled since its heavy industry declined.
   update: >-
-    Bart De Wever's five-party government fell on 12 December, when King Philippe accepted its resignation after budget talks broke down again (AP, AFP, Reuters). It stays on as a caretaker without a 2027 budget. On 17 December De Wever told the Chamber that early elections are needed if the current parliament cannot produce a majority, and said he favours first declaring articles of the constitution open to revision, which dissolves both houses. The date being discussed is 14 March 2027, and a Chamber committee takes up the declaration on 6 January (Reuters, Brussels Times). The break came over about 10 billion euros of savings by 2029: four parties backed his plan, while the Flemish socialists of Vooruit refused to touch wage indexation without a bigger contribution from the wealthiest, and unions held repeated national strikes. The European Commission forecasts a deficit of 5.5 percent of GDP in 2027.
-  update_date: "2026-12-20"
+    Bart De Wever's five-party government fell on 12 December and stays on as a caretaker without a 2027 budget. On 17 December De Wever said early elections are needed if the current parliament cannot produce a majority, and favoured first declaring articles of the constitution open to revision, which dissolves both houses; a Chamber committee takes that up on 6 January, with 14 March 2027 the date discussed. That route is now in doubt: the French-speaking PS and MR have all but ruled out reopening the constitution. MR opposes early elections and wants the coalition revived, while PS wants a snap vote. The break came over about 10 billion euros of savings by 2029.
+  update_date: "2026-12-29"
   sources_extra:
+    - {label: "Brussels Signal: French-speaking parties rule out Belgian state reform amid deadlock", url: "https://brusselssignal.eu/2026/12/french-speaking-parties-rule-out-belgian-state-reform-amid-deadlock/"}
     - {label: "The Star (Reuters): Outgoing Belgian PM opens way to early elections after government collapse (18 Dec 2026)", url: "https://www.thestar.com.my/news/world/2026/12/18/outgoing-belgian-pm-opens-way-to-early-elections-after-government-collapse"}
     - {label: "Brussels Times: Government experts meet on Monday to explore early elections (20 Dec 2026)", url: "https://www.brusselstimes.com/2458977/government-experts-meet-on-monday-to-explore-early-elections"}
     - {label: "ABC News (AP): Belgian prime minister Bart De Wever resigns after failing to break budget deadlock", url: "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"}
@@ -264,9 +265,12 @@ CYP:
     Cyprus is said to be Aphrodite's birthplace, and its culture blends Greek, Turkish, Venetian and British influences. Halloumi cheese, meze and village festivals are central. The island has been divided since 1974, when Turkey invaded after a Greek-backed coup, and the Green Line runs through Nicosia, the last divided capital in Europe.
   society: >-
     The Republic of Cyprus, in the south, is an EU member with an economy built on tourism, shipping and finance, including a history of hosting Russian money. The north, recognised only by Turkey, depends on Ankara. Reunification talks have been stalled since 2017. Migration across the Green Line has become a political issue.
-  update: "On 25 December the pro-reunification CTP and the small TDP agreed a coalition in the north with 28 of 50 seats under Sıla Usar İncirli, due to present her cabinet on 29 December; it would be the first time since 2019 that both the Turkish Cypriot leader and prime minister back a federal solution. At a UN meeting on 10 December President Christodoulides and Turkish Cypriot leader Tufan Erhurman agreed two new crossing points, with progress due within three months. No date was set to resume reunification talks, stalled since 2017, and Erhurman said the sides were \"still quite far from the start of negotiations\"."
-  update_date: "2026-12-28"
+  update: >-
+    A pro-reunification coalition took office in the north on 29 December: Turkish Cypriot leader Tufan Erhurman approved Sıla Usar İncirli's CTP-TDP cabinet, which holds 28 of 50 seats and faces a confidence vote on 9 January. It is the first time since 2019 that both the Turkish Cypriot leader and prime minister back a federal solution. At a UN meeting on 10 December President Christodoulides and Erhurman agreed two new crossing points, with progress due within three months. No date is set to resume reunification talks, stalled since 2017.
+  update_date: "2026-12-29"
   sources_extra:
+    - {label: "Yeni Ankara: New Turkish Cypriot government takes office (in Turkish)", url: "https://www.yeniankara.com.tr/dunya/kktcde-yeni-hukumet-goreve-basladi-incirli-kabinesini-acikladi-195519"}
+    - {label: "Politis: New cabinet takes shape in the north", url: "https://en.politis.com.cy/news/1090389/new-cabinet-takes-shape-in-the-north-who-gets-the-key-posts"}
     - {label: "Cyprus Mail: Leaders agree two new crossings at final Guterres meeting", url: "https://cyprus-mail.com/2026/12/11/leaders-agree-two-new-crossings-at-final-guterres-meeting"}
     - {label: "Cyprus Mail: Erhurman, new crossings a positive step, rejects Varosha proposal", url: "https://cyprus-mail.com/2026/12/11/erhurman-new-crossings-a-positive-step-rejects-varosha-proposal"}
     - {label: "Free Malaysia Today (AFP): North Cyprus pro-unification party wins most seats in election", url: "https://www.freemalaysiatoday.com/category/world/2026/12/07/north-cyprus-pro-unification-party-wins-most-seats-in-election"}
@@ -741,7 +745,7 @@ MCO:
   culture: >-
     Monaco's Grand Prix, run through its streets since 1929, and the Monte Carlo Casino define its glamour. The Grimaldi family has ruled almost continuously since 1297, and Grace Kelly's marriage to Prince Rainier in 1956 made it famous worldwide. Monégasque, a Ligurian dialect, is taught in schools though French is official.
   society: >-
-    Citizens are a small minority among residents, who pay no income tax. Land reclamation has expanded the territory. The economy rests on finance, property, tourism and the super-rich. In 2024 Monaco was placed on an international grey list for money laundering risks.
+    Citizens are a small minority among residents, who pay no income tax. Land reclamation has expanded the territory. The economy rests on finance, property, tourism and the super-rich. Monaco was on an international grey list for money laundering risks from 2024 until 30 October 2026.
   baseline: >-
     Prince Albert II has reigned since 2005. Christophe Mirmand, a French official, became Minister of State, the head of government, in 2025.
   leaders: {state: "Prince Albert II, since 2005", gov: "Minister of State Christophe Mirmand, since 2025"}
@@ -749,25 +753,29 @@ MCO:
     A constitutional monarchy in which the prince holds executive power and appoints the Minister of
     State to run the government; the elected National Council passes laws and the budget.
   story: steady
+  sources_extra:
+    - {label: "Malay Mail (AFP): Monaco exits global money laundering watchlist", url: "https://www.malaymail.com/news/money/2026/10/31/monaco-exits-global-money-laundering-watchlist-the-playground-for-the-rich-is-officially-less-grey/241380"}
 
 MNE:
   pop: 0.62
   religion: Orthodox Christian about 72%, Muslim about 19%, Catholic about 3%
   system: parliamentary
   snapshot: >-
-    The frontrunner to become the EU's next member, aiming to close talks by 2026, in a small country still divided over its ties to Serbia.
+    The frontrunner to become the EU's next member, with 27 of 33 chapters closed but Croatia blocking the finish, in a small country still divided over its ties to Serbia.
   tags: [EU accession frontrunner, Adriatic coast, Serbia identity debate, Uses the euro]
   culture: >-
     Montenegro's Bay of Kotor, with its walled town and fjord-like inlet, is UNESCO-listed. Identity is contested: about a third of citizens call themselves Serbs, and the Serbian Orthodox Church is influential. Water polo is a national passion. The country uses the euro without being an EU member.
   society: >-
     Montenegro split from Serbia in a 2006 referendum and joined NATO in 2017. Tourism dominates the economy. A Chinese loan for a motorway has weighed on public finances. A mass shooting in Cetinje on New Year's Day 2025 led to calls for tighter gun laws.
-  baseline: "Milojko Spajić of Europe Now became prime minister in 2023 at the head of a broad coalition. Montenegro is the EU's accession frontrunner: on 20 November 2026 it provisionally closed the taxation and regional policy chapters, bringing it to 25 of 33, and it aims to close the remaining eight by the end of the year, which needs the agreement of every member state."
+  baseline: >-
+    Milojko Spajić of Europe Now became prime minister in 2023 at the head of a broad coalition. Montenegro is the EU's accession frontrunner, with 27 of 33 chapters provisionally closed after the financial services and transport chapters on 15 December 2026. Croatia alone is blocking four of the remaining six over disputes dating from the 1990s and the Prevlaka border, so the aim of finishing talks in 2026 is set to be missed.
   leaders: {state: "President Jakov Milatović, since 2023", gov: "Prime Minister Milojko Spajić, since 2023"}
   power: >-
     A parliamentary republic. The prime minister leads the majority in the 81-seat Parliament; the
     directly elected president is largely ceremonial.
   story: steady
   sources:
+    - {label: "BNE IntelliNews: Croatia alone blocks four of Montenegro's last six EU accession chapters", url: "https://www.intellinews.com/croatia-alone-blocks-four-of-montenegros-last-six-eu-accession-chapters/"}
     - {label: "European Western Balkans: 18 of 33 chapters closed", url: "https://europeanwesternbalkans.com/2026/07/14/montenegro-closes-two-more-chapters-with-eu-reaches-18-out-of-33/"}
     - {label: "Brussels Times: Montenegro nears EU accession goal as two more negotiation chapters closed", url: "https://www.brusselstimes.com/2416184/montenegro-nears-eu-accession-goal-as-two-more-negotiation-chapters-closed"}
 
@@ -1036,6 +1044,8 @@ ESP:
     Alberto Núñez Feijóo's People's Party and the far-right Vox won an absolute majority in the 29 November snap election, ending eight years of Pedro Sánchez's Socialist government.
   tags: [Right-wing majority, Housing crisis, Fast growth, Regional nationalism]
   sources_extra:
+    - {label: "Ultima Hora (EFE): The king ends consultations with Feijóo, the expected candidate (in Spanish)", url: "https://www.ultimahora.es/noticias/nacional/2026/12/29/2778695/rey-acaba-consultas-feijoo-previsible-candidato-cita-alvarez-toledo.html"}
+    - {label: "El Español: Vox says its 52 deputies will back Feijóo (in Spanish)", url: "https://www.elespanol.com/espana/politica/20261229/ultima-hora-politica-directo-rey-cierra-abascal-armengol-feijoo-ronda-consultas-previa-investidura/1003744509645_10.html"}
     - {label: "RTVE: La nueva legislatura echa a andar con las Cortes en manos de PP y Vox", url: "https://www.rtve.es/noticias/20261223/constitucion-cortes-generales-2026/17371979.shtml"}
     - {label: "Catalan News: PP and Vox secure control of Spanish Congress", url: "https://www.catalannews.com/politics/item/pp-and-vox-secure-control-of-spanish-congress-as-new-parliamentary-term-begins"}
     - {label: "Antena 3: Los próximos pasos para formar un Gobierno", url: "https://www.antena3.com/noticias/espana/constitucion-cortes-investidura-proximos-pasos-formar-gobierno_202612246b2d0e05ca3ee244ee0b0656.html"}
@@ -1053,9 +1063,9 @@ ESP:
     Spain's regions have strong identities and languages, including Catalan, Basque and Galician. Flamenco, the Running of the Bulls, Semana Santa and late dinners shape the world's image of it, along with Picasso, Goya and Gaudí. Football rivalries between Real Madrid and Barcelona are fierce, and the national team won Euro 2024 and the 2026 World Cup.
   society: >-
     Spain has been the EU's fastest-growing large economy, driven by tourism, immigration and renewable energy. But rents have soared, especially in Madrid, Barcelona and the islands, and youth unemployment is high. Catalonia's 2017 independence push still shapes politics, and Sánchez depends on Catalan and Basque parties.
-  update: "Spain has a new parliament but not yet a new government. On 23 December Congress elected Cayetana Álvarez de Toledo of the People's Party as speaker with 186 votes, those of her own party, the far-right Vox and a small Navarrese ally. King Felipe VI meets the parties on 28 and 29 December, and Alberto Núñez Feijóo hopes to be voted in as prime minister in the week of 11 January. Vox is not making it easy: its leader Santiago Abascal has cooled talk of a deal before the new year and will not say whether he wants cabinet posts. If he does, the far right would enter central government for the first time since Franco. Pedro Sánchez, beaten in the 29 November election, stays on as caretaker."
-  update_date: "2026-12-24"
-
+  update: >-
+    Spain has a new parliament but not yet a new government. King Felipe VI ended two days of talks with party leaders on 29 December, with Alberto Núñez Feijóo of the People's Party expected to be nominated. Vox says its 52 deputies will back him, which with the PP's 133 and one Navarrese ally gives 186, above the 176 needed. The two parties are still negotiating a programme, and Vox has not said whether it wants cabinet posts; if it does, the far right would enter central government for the first time since Franco. A vote is hoped for in the week of 11 January. Pedro Sánchez, beaten on 29 November, stays on as caretaker.
+  update_date: "2026-12-29"
 SWE:
   pop: 10.6
   religion: Lutheran church members about 52%, largely secular
