@@ -420,6 +420,8 @@ PRK:
   religion: Officially atheist; the state cult of the Kim family dominates
   system: one-party
   story: steady
+  sources:
+  - {"label": "PBS (AP): Kim condemns US over Cuba strike and vows to expand nuclear arsenal", "url": "https://pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"}
   snapshot: >-
     South Korean intelligence said in 2026 that Kim Jong Un's daughter had been designated his successor, as troops and shells sent to Russia brought the regime cash and combat experience.
   tags: [Kim dynasty, Nuclear weapons, Russia alliance, Isolation]
@@ -436,8 +438,8 @@ PRK:
     - {label: "Yonhap: N. Korea fires unidentified projectile toward East Sea (4 November)", url: "https://en.yna.co.kr/view/AEN20261029008100315"}
     - {label: "NK News: North Korea fires 'several missiles' east into the sea", url: "https://www.nknews.org/?p=981710"}
     - {label: "Yonhap: N. Korea tests cluster bomb mountable on tactical ballistic missiles", url: "https://en.yna.co.kr/view/AEN20261101000451315"}
-  update: "Kim Jong Un made his first state visit to China at the start of December, invited by Xi Jinping, and days later his army fired ballistic missiles on two days running. State media said on 15 December that North Korea will revise its nuclear buildup goals at a party meeting at the end of the year, and named Japan as an important target. Pyongyang is deepening its military ties with Russia at the same time, and Donald Trump is still seeking a meeting that Kim has not taken up."
-  update_date: "2026-12-24"
+  update: "Kim Jong Un closed 2026 by telling the Supreme People's Assembly that mobile and underground intercontinental missile systems are deployed and that two new strategic missile units go on combat duty in January. He condemned the US strikes on Cuba, spoke of good feelings toward Donald Trump and said talks require Washington to drop denuclearisation. Earlier in December he made his first state visit to China, and days later his army fired ballistic missiles. Pyongyang is deepening its military ties with Russia at the same time."
+  update_date: "2026-12-30"
 
 PAK:
   pop: 255

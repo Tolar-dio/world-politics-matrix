@@ -62,11 +62,7 @@ threads:
       are firing record numbers of drones: Russia at Ukraine's power stations as winter starts, Ukraine at Russian
       refineries and Baltic ports. Every strike is also a message to the negotiators, and the talks now reach into
       US-China-Russia summitry.
-    watch: >-
-      Whether a further exchange of about 700 prisoners each happens by the end of the year, whether
-      the three holiday truces (24 to 26 December, 31 December to 2 January, 6 to 8 January) hold
-      and can be extended, and whether Putin's demands over Kyiv's legitimacy ease after Zelensky's
-      offer to step aside.
+    watch: "Whether the swap of 700 prisoners each is completed, whether the holiday truces from 31 December and from early January hold and can be extended, and whether Putin's demands over Kyiv's legitimacy ease after Zelensky's offer to step aside."
     links:
       - {from: USA, to: RUS, label: "Witkoff and Kushner carry US proposals to Putin"}
       - {from: USA, to: UKR, label: "US mediates and sells Patriot missiles to Kyiv"}
@@ -161,6 +157,7 @@ threads:
       - {date: "2026-12-16", text: "Drones attack Gedaref, until now largely untouched by the war, and the G7 warns of a build-up on the Ethiopian border.", news: "2026-12-16 Drones attack Sudan's eastern city of Gedaref"}
       - {date: "2026-12-26", text: "Ethiopia denies Sudan's charge that the RSF attacked from its territory and urges a ceasefire.", news: "2026-12-26 Ethiopia denies Sudan's charge"}
       - {date: "2026-12-27", text: "Sudan declares Ethiopia an aggressor state and recalls its ambassador.", news: "2026-12-27 Sudan declares Ethiopia"}
+      - {"date": "2026-12-29", "text": "The Arab League accuses Ethiopia of attacking Sudan; Addis Ababa rejects it.", "news": "2026-12-29 The Arab League backs"}
 
   - id: sahel-new-order
     title: "The Sahel's new order"

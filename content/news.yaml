@@ -2,16 +2,201 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2026-12-28 Cuba breaks off relations"
-  - "2026-12-28 Gaza's death toll reaches 75,000"
-  - "2026-12-28 The UN Security Council takes up"
-  - "2026-12-28 A Qatari gas carrier"
-  - "2026-12-29 Bangladesh summons India's envoy"
-  - "2026-12-29 Anwar reshuffles"
-  - "2026-12-28 Mexico, Brazil and Canada offer"
-  - "2026-12-29 A pro-reunification coalition"
+  - "2026-12-30 Russia bombards Kyiv"
+  - "2026-12-29 Kim Jong Un says new missile"
+  - "2026-12-29 Security Council meets on"
+  - "2026-12-30 Houthis claim strikes"
+  - "2026-12-29 The Arab League backs"
+  - "2026-12-28 Seven Tangkhul Nagas"
+  - "2026-12-29 A winter storm floods"
+  - "2026-12-30 Russia and Ukraine begin"
 
 news:
+- date: "2026-12-30"
+  countries: [RUS, UKR]
+  category: military
+  conflict: russia-ukraine-strike-war
+  headline: "Russia bombards Kyiv hours before the New Year truce"
+  summary: "Ukraine's air force counted 15 ballistic missiles, 40 cruise missiles and 350 drones overnight. One person was killed near Kyiv and at least four were injured in the city, and Zelensky said about 420,000 families lost power. Russia's governor in Kursk region separately said a Ukrainian strike on Lgov killed at least 10, which has not been independently verified."
+  confidence: "confirmed"
+  sources:
+  - {label: "ABC News: Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire", url: "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932"}
+  - {label: "Korea Times (AFP): Russia, Ukraine exchange deadly strikes hours before New Year truce", url: "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"}
+  - {label: "The Moscow Times: At least 10 killed in Ukrainian strike on Kursk region", url: "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"}
+- date: "2026-12-30"
+  countries: [UKR, RUS, BLR]
+  category: humanitarian
+  conflict: russia-ukraine-war
+  headline: "Russia and Ukraine begin the last stage of their largest prisoner exchange"
+  summary: "The two sides are due to swap 700 prisoners each in Belarus on 30 and 31 December, completing an agreement reached in Abu Dhabi. Belarusian state media reported on 30 December that the first handover was under way. A 48-hour truce, the second of three, is due to start that night."
+  confidence: "reported"
+  good: true
+  thread: "ukraine-talks"
+  sources:
+  - {label: "Charter97 (citing BelTA): Ukraine and Russia have begun a new prisoner exchange in Belarus", url: "https://charter97.org/en/news/2026/12/30/710547"}
+  - {label: "Liga.net: Trump announces final stage of the largest prisoner exchange", url: "https://news.liga.net/en/war/news/trump-announces-final-stage-of-the-largest-prisoner-exchange-since-the-start-of-the-full-scale-war"}
+- date: "2026-12-29"
+  countries: [CUB, USA, RUS, CHN, FRA, GBR]
+  category: diplomatic
+  conflict: us-cuba-conflict
+  headline: "Security Council meets on the Havana strike and takes no action"
+  summary: "UN Secretary-General António Guterres told the emergency meeting that the strike violated international law. Russia and China condemned it, France deplored it and Britain said it had seen no evidence justifying it. US ambassador Mike Waltz defended the attack and Colombia backed it."
+  sources:
+  - {label: "Al Jazeera: UN Security Council members spar over US strike on Cuba", url: "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"}
+  - {label: "AP: Trump defends Cuba attack before Latin American group", url: "https://apnews.com/live/cuba-us-strike-attack-trump-protests-12-29-2026"}
+- date: "2026-12-29"
+  countries: [USA, CUB, ARG]
+  category: political
+  conflict: us-cuba-conflict
+  headline: "Trump tells Latin American allies he wants a 'free Cuba' and keeps more strikes open"
+  summary: "At a Mar-a-Lago summit of allied leaders, Trump said US patience was not unlimited and did not rule out further action. He said Secretary of State Marco Rubio was holding good talks with Cuba, though Cuba's UN envoy said there had been none. The leaders signed a declaration recognising US security concerns."
+  sources:
+  - {label: "CNBC: US, Cuba, Trump and the UN", url: "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"}
+  - {label: "Reuters: Trump vows 'free Cuba' as he defends attack at summit of Latin American allies", url: "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"}
+  - {label: "JNS: Trump, regional leaders sign joint declaration on Cuba", url: "https://www.jns.org/news/world/trump-regional-leaders-sign-joint-declaration-on-cuba-following-us-strikes"}
+- date: "2026-12-29"
+  countries: [USA, CUB]
+  category: political
+  conflict: us-cuba-conflict
+  headline: "House Democrats plan a war powers vote on Cuba"
+  summary: "Hakeem Jeffries, in line to be speaker, pledged a resolution to limit the president's power to strike Cuba, and Gregory Meeks said the House aims to vote on 5 January, two days after the new Congress convenes. The timing of any Senate vote is unclear."
+  sources:
+  - {label: "Forbes: Congress plans to rebuke Trump's Cuba strike in vote next week", url: "https://www.forbes.com/sites/alisondurkee/2026/12/29/congress-plans-to-vote-against-trumps-cuba-strike-next-week/"}
+  - {label: "PBS: The latest on US strikes on Cuba", url: "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"}
+- date: "2026-12-29"
+  countries: [PRK, USA, KOR]
+  category: military
+  conflict: korean-peninsula
+  headline: "Kim Jong Un says new missile units able to reach far will go on alert in January"
+  summary: "In a speech to the Supreme People's Assembly published on 30 December, Kim said mobile and underground intercontinental missile systems had been deployed in three places and two new strategic missile units would start combat duty in January. He condemned the Cuba strikes, spoke warmly of Trump and said talks require Washington to drop demands for denuclearisation. The deployment has not been independently checked."
+  sources:
+  - {label: "PBS (AP): North Korean leader condemns US over Cuba strike and vows to expand nuclear arsenal", url: "https://pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"}
+  - {label: "WHTC (Reuters): Key points from Kim Jong Un's year-end policy speech", url: "https://whtc.com/2026/12/29/key-points-from-north-korean-leader-kim-jong-uns-year-end-policy-speech/"}
+- date: "2026-12-28"
+  countries: [IND]
+  category: military
+  conflict: manipur-ethnic-conflict
+  headline: "Seven Tangkhul Nagas are killed in an ambush in Manipur"
+  summary: "Gunmen ambushed two vehicles in Kamjong district, killing seven people and injuring two, police said. A Tangkhul body blames Kuki militants and accuses the Assam Rifles of complicity; neither charge is proven and no arrests have been reported. It risks deepening the conflict between Nagas and Kukis, which has added to Manipur's older ethnic divide."
+  sources:
+  - {label: "NDTV: Seven from Naga community killed in ambush in Kamjong", url: "https://www.ndtv.com/india-news/7-from-naga-community-killed-in-ambush-in-manipurs-kamjong-2-injured-12523578"}
+  - {label: "Arab News (AFP): Seven killed as ethnic violence flares in India's Manipur", url: "https://www.arabnews.com/world/seven-killed-as-ethnic-violence-flares-in-indias-manipur-3018117"}
+  - {label: "NE Now: Naga council seeks inquiry after Kamjong ambush", url: "https://nenow.in/north-east-news/manipur/manipur-unc-seeks-probe-assam-rifles-withdrawal-after-seven-killed-in-kamjong-ambush.html"}
+- date: "2026-12-29"
+  countries: [USA, CHN, TWN]
+  category: military
+  conflict: taiwan-strait
+  headline: "Pentagon says China's warhead stockpile is still in the 600s as blockade drills grow"
+  summary: "The annual US report on China's military says the warhead count grew only slightly in 2025. It says the People's Liberation Army expanded patrols and blockade-style exercises around Taiwan, raising the potential for a crisis."
+  sources:
+  - {label: "ClickOnDetroit (AP): Pentagon says China has advanced its military capabilities", url: "https://www.clickondetroit.com/news/world/2026/12/30/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/"}
+  - {label: "The Defense Post: China's nuclear warhead stockpile still in the 600s", url: "https://thedefensepost.com/2026/12/30/china-nuclear-warhead-stockpile/"}
+- date: "2026-12-30"
+  countries: [CHN, PHL]
+  category: military
+  conflict: south-china-sea-philippines-china
+  headline: "China patrols by sea and air around Scarborough Shoal"
+  summary: "China's Southern Theatre Command said its naval and air forces patrolled around the disputed shoal to tighten control and counter what it called illegitimate and provocative acts. The Philippine embassy in Beijing had not responded to a request for comment."
+  sources:
+  - {label: "WTAQ (Reuters): China holds naval, air patrols around disputed Scarborough Shoal", url: "https://wtaq.com/2026/12/29/china-holds-naval-air-patrols-around-disputed-scarborough-shoal/"}
+- date: "2026-12-29"
+  countries: [IRQ, IRN]
+  category: political
+  conflict: iraq-militias-us-isis
+  headline: "Iraq's prime minister meets the Kataib Hezbollah chief to defuse their stand-off"
+  summary: "Ali al-Zaidi met Abu Hussein al-Hamidawi, and the militia then reaffirmed the weapons agreement it made with the government in September. It eases a crisis that followed arrests of its members and its threat near the US embassy."
+  sources:
+  - {label: "Arab News (Reuters): Kataib Hezbollah reaffirms commitment to weapons agreement", url: "https://www.arabnews.com/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-3018229"}
+  - {label: "The National: Iraqi PM meets Kataib Hezbollah chief", url: "https://www.thenationalnews.com/news/mena/2026/12/29/iraqi-pm-meets-kataib-hezbollah-chief-in-bid-to-defuse-stand-off-with-government/"}
+- date: "2026-12-30"
+  countries: [YEM, SAU]
+  category: military
+  conflict: yemen-civil-war
+  headline: "Houthis claim strikes on Saudi oil sites and tell seven Red Sea ports to evacuate"
+  summary: "The Houthis said they hit storage sites in Najran and Jazan, a pumping station east of Yanbu and Abha airport, and warned people to leave seven ports including Jeddah and Yanbu. Saudi authorities had not confirmed the hits. The coalition said it intercepted two cruise missiles and two drones."
+  confidence: "reported"
+  sources:
+  - {label: "Saudi Gazette: Coalition intercepts drones and cruise missiles", url: "https://saudigazette.com.sa/article/667322/saudi-arabia/coalition-intercepts-two-drones-and-two-cruise-missiles-launched-by-houthis"}
+  - {label: "Al Jazeera: Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports", url: "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"}
+- date: "2026-12-28"
+  countries: [YEM]
+  category: military
+  conflict: yemen-civil-war
+  headline: "A top Yemeni government commander is killed in the battle for Taiz"
+  summary: "Yemen's presidency announced that Major General Hamdi Shukri, commander of the Fourth Military Region, was killed while leading the fight to break the Houthi siege. His death is a blow to the counteroffensive begun a day earlier."
+  confidence: "confirmed"
+  sources:
+  - {label: "Al Jazeera: Yemeni army commander leading troops against Houthis killed in Taiz", url: "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"}
+  - {label: "Yemen presidency: Presidency mourns Major General Hamdi Shukri", url: "https://presidentalalimi.net/en/news2179.html"}
+- date: "2026-12-30"
+  countries: [IRN, SAU, IND]
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: "More tankers are hit as Iran says mines struck ships in Hormuz"
+  summary: "The British maritime agency UKMTO reported a tanker hit by an unknown projectile in the Strait of Hormuz and another off Jazan, with both crews safe. Iran's navy said tankers had struck mines and caught fire, which has not been independently verified."
+  confidence: "reported"
+  sources:
+  - {label: "The Defense Post: Iran's navy says four tankers hit mines in Hormuz", url: "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"}
+  - {label: "Gulf News: Tanker attacks spread", url: "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"}
+- date: "2026-12-29"
+  countries: [SDN, ETH]
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: "The Arab League backs Sudan against Ethiopia, which rejects the charge"
+  summary: "The Arab League Council adopted a resolution accusing Ethiopia of attacks on Sudan. Ethiopia answered on 30 December that no such attacks had occurred and accused Sudan's army of arming rebels. The resolution puts the Arab League on Sudan's side in the border crisis."
+  sources:
+  - {label: "Capital Ethiopia: Ethiopia rejects Arab League resolution", url: "https://capitalethiopia.com/2026/12/30/ethiopia-rejects-arab-league-resolution-denies-attacks-against-sudan/"}
+  - {label: "Al Jazeera: Thousands flee Sudan border fighting as Ethiopia tensions rise", url: "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"}
+- date: "2026-12-29"
+  countries: [PSE, ISR]
+  category: humanitarian
+  conflict: israel-hamas-gaza
+  headline: "A winter storm floods Gaza's tent camps"
+  summary: "A local emergency committee said 230,000 families are at risk of flooding and 22 people, five of them children, have died since the winter storms began. The Health Ministry puts the number killed since the October 2025 truce at 1,851."
+  sources:
+  - {label: "Al Jazeera: Gaza tents flooded as officials warn storm poses extreme danger", url: "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger"}
+- date: "2026-12-28"
+  countries: [COD]
+  category: humanitarian
+  conflict: eastern-drc-m23-war
+  headline: "Congo's Ebola outbreak passes 14,000 confirmed cases"
+  summary: "Government figures for 27 December showed 14,141 confirmed cases and 7,139 deaths. Ebola has also been confirmed on Kisanga island near Kisangani."
+  sources:
+  - {label: "NPR: Confirmed Ebola cases in Congo top 14,000, government says", url: "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"}
+  - {label: "Ebola Tracker: situation report 227", url: "https://ebola-tracker.org/en/letter/227"}
+- date: "2026-12-29"
+  countries: [COG]
+  category: political
+  headline: "Congo-Brazzaville frees two former presidential candidates after nearly ten years"
+  summary: "President Denis Sassou Nguesso pardoned Jean-Marie Michel Mokoko and André Okombi Salissa, who both ran against him in 2016. Their convictions stand."
+  good: true
+  sources:
+  - {label: "AFREEQUE: Sassou Nguesso grants pardon to Mokoko and Okombi Salissa", url: "https://afreeque.com/en/news/sassou-n-guesso-grants-pardon-to-opposition-figures-mokoko-and-okombi-salissa"}
+  - {label: "KOACI: Sassou Nguesso pardons two former candidates (in French)", url: "https://www.koaci.com/article/2026/12/29/congo/politique/congo-denis-sassou-nguesso-accorde-sa-grace-a-deux-anciens-candidats-a-la-presidentielle_204239.html"}
+- date: "2026-12-28"
+  countries: [AZE, ARM]
+  category: humanitarian
+  headline: "Families visit Armenian prisoners in Baku for the first time since the 2020 war"
+  summary: "Azerbaijan's human rights commissioner said relatives visited Melikset Pashayan and Garik Martirosyan. OC Media counts 19 Armenian prisoners still held in Azerbaijan."
+  good: true
+  sources:
+  - {label: "OC Media: Families of Armenian prisoners are allowed to visit for first time since 2020", url: "https://oc-media.org/families-of-armenian-prisoners-in-azerbaijan-are-allowed-to-visit-for-first-time-since-2020/"}
+- date: "2026-12-29"
+  countries: [KOR, IRN]
+  category: diplomatic
+  conflict: strait-of-hormuz-shipping-war
+  headline: "Iran warns South Korea over widening its navy's mission near Hormuz"
+  summary: "South Korea's National Assembly voted 215 to 14 to extend its anti-piracy unit's area to waters south of Oman until the end of 2027. Iran's foreign ministry spokesman said Seoul would be held responsible."
+  sources:
+  - {label: "The Defense Post: Iran warns South Korea over expanded naval mission", url: "https://thedefensepost.com/2026/12/30/iran-warns-south-korea-over-expanded-naval-mission-near-strait-of-hormuz/"}
+- date: "2026-12-29"
+  countries: [CMR, NGA, TCD]
+  category: military
+  conflict: lake-chad-basin-cameroon-chad
+  headline: "Cameroon says jihadists killed 12 of its soldiers near Lake Chad"
+  summary: "The defence ministry said the soldiers died in an ambush on 26 December and that about 50 attackers were killed. It came within days of Chad reporting 56 soldiers killed by Boko Haram."
+  sources:
+  - {label: "ABC News (AP): Cameroon says 12 soldiers killed in ambush near Lake Chad", url: "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862"}
 - date: "2026-12-28"
   countries: [CUB, USA]
   category: diplomatic
@@ -163,10 +348,10 @@ news:
 - date: "2026-12-29"
   countries: [ESP]
   category: political
-  headline: "Spain's king ends consultations with Feijóo expected to be nominated"
-  summary: "People's Party leader Alberto Núñez Feijóo can count on his own 133 deputies, Vox's 52 and one from a small Navarrese party, more than the 176 needed. Vox has not said whether it wants a place in the cabinet. A vote is hoped for in the week of 11 January."
+  headline: "Spain's king nominates Feijóo to form a government"
+  summary: "King Felipe VI asked People's Party leader Alberto Núñez Feijóo to form a government. His 134 deputies and Vox's 52 are more than the 176 needed, and Vox has pledged support while cabinet terms remain open. A vote is expected in the week of 11 January."
   sources:
-  - {label: "Ultima Hora (EFE): The king ends consultations with Feijóo, the expected candidate (in Spanish)", url: "https://www.ultimahora.es/noticias/nacional/2026/12/29/2778695/rey-acaba-consultas-feijoo-previsible-candidato-cita-alvarez-toledo.html"}
+  - {label: "The Olive Press: King Felipe asks Feijóo to form Spain's next government", url: "https://www.theolivepress.es/spain-news/2026/12/30/king-felipe-asks-pp-leader-feijoo-to-form-spains-next-government/"}
   - {label: "El Español: Vox says its 52 deputies will back Feijóo (in Spanish)", url: "https://www.elespanol.com/espana/politica/20261229/ultima-hora-politica-directo-rey-cierra-abascal-armengol-feijoo-ronda-consultas-previa-investidura/1003744509645_10.html"}
 - date: "2026-12-28"
   countries: [USA, CUB]
@@ -8944,12 +9129,9 @@ news:
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 
 upcoming:
-- date: "2026-12-29"
-  countries: [CUB, USA]
-  event: "UN Security Council emergency meeting on the US strikes on Cuba"
-- date: "2026-12-30"
+- date: "2026-12-31"
   countries: [UKR, RUS]
-  event: "Exchange of about 700 prisoners on each side due, Ukraine's negotiator says"
+  event: "Second day of the exchange of 700 prisoners on each side, due on 30 and 31 December"
 - date: "2026-12-31"
   countries: [MWI]
   event: "President Peter Mutharika due to address the nation after weeks out of public view"
@@ -9085,3 +9267,5 @@ upcoming:
 - date: '2027-11-08'
   countries: [ETH]
   event: "COP32 UN climate conference opens in Addis Ababa, Ethiopia (8 to 19 November)"
+- {"date": "2027-01-05", "countries": ["USA", "CUB"], "event": "House Democrats aim to vote on a war powers resolution on Cuba"}
+- {"date": "2027-02-05", "countries": ["MMR"], "event": "Myanmar's government-run Union Peace Conference (5 to 9 February), without the main armed groups"}

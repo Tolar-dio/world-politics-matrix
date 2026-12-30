@@ -307,3 +307,15 @@ MDV:
     - {date: "2026-12-26", who: "The office of President Mohamed Muizzu, on a circular restricting Christmas celebrations", text: "“The Government's position is clear: tourism policy remains unchanged, festive celebrations at tourist resorts continue as usual, and the Maldives continues to welcome visitors from around the world.”", source: "Big News Network (ANI)", url: "https://www.bignewsnetwork.com/news/279526517/maldives-president-office-issues-clarification-over-christmas-ban-notice-row"}
   press:
     - {date: "2026-12-26", who: "SunOnline, a Maldivian news site", text: "Led with the Islamic Ministry saying its circular went out without the required approval during a change of minister, and the former minister denying he had ordered any circular aimed at resorts.", source: "SunOnline", url: "https://english.sun.mv/111626"}
+
+BLR:
+  leader:
+    - {date: "2026-12-22", who: "Alexander Lukashenko, president, to reporters in St Petersburg", text: "On ending the war in Ukraine: “We need to sit down at the negotiating table right now and decide how we will act going forward.”", source: "BelTA", url: "https://eng.belta.by/president/view/lukashenko-on-conditions-for-peace-in-ukraine-ukraines-president-is-the-problem-190935-2026"}
+
+BOL:
+  leader:
+    - {date: "2026-12-29", who: "Rodrigo Paz, president, at Donald Trump's Mar-a-Lago dinner", text: "Said Bolivia celebrates anything that advances freedom, peace and democracy in Cuba, because it has lived through this itself (translated from Spanish).", source: "El Deber", url: "https://eldeber.com.bo/pais/todo-avance-paz-democracia-cuba-celebramos-dice-presidente-paz-frente-donald-trump_1798593563"}
+
+PRY:
+  abroad:
+    - {date: "2026-12-25", who: "AFP", text: "Reported the Paraguay River at a record high in Asunción, beating its 1983 mark, with at least 28 people dead across the country in December.", source: "AFP", url: "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"}

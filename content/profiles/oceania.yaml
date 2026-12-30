@@ -160,6 +160,11 @@ PLW:
   pop: 0.018
   religion: Catholic about 45%, Protestant about 35%, Modekngei
   system: presidential
+  update: "President Surangel Whipps Jr. visited Japan from 20 to 22 December. The two countries agreed to co-chair a Pacific islands summit in Yokohama in July 2027, and Japan is giving Palau port security equipment worth 660 million yen, its first military aid to the country."
+  update_date: "2026-12-30"
+  sources:
+  - {"label": "PINA: Japan and Palau vow to strengthen ties", "url": "https://pina.com.fj/2026/12/21/japan-palau-vow-to-strengthen-ties-ahead-of-palm11/"}
+  - {"label": "PACNEWS, 23 December", "url": "https://islandsbusiness.com/pacnews/pacnews-one-23-december-2026/"}
   snapshot: >-
     A small, US-aligned island nation that recognises Taiwan and has offered to host more US military facilities.
   tags: [Taiwan ally, US security partner, Marine sanctuary, Rock Islands]

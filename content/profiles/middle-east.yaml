@@ -59,6 +59,8 @@ IRQ:
   system: parliamentary
   system_note: Posts are informally shared among Shia, Sunni and Kurdish blocs.
   story: war
+  sources:
+  - {"label": "Arab News (Reuters): Kataib Hezbollah reaffirms weapons commitment", "url": "https://www.arabnews.com/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-3018229"}
   snapshot: >-
     Iraq became a battlefield again as Iran-aligned militias traded fire with US forces, and it took until April to elect a president and pick a prime minister after the 2025 election.
   tags: [Caught between US and Iran, Oil state, Militias, Kurdistan region, Mesopotamia]
@@ -85,8 +87,8 @@ IRQ:
     - {label: "Al Arabiya (Reuters): Iraq's top court says Baghdad can deploy troops to secure borders in Kurdistan", url: "https://english.alarabiya.net/News/middle-east/2026/11/25/iraq-s-top-court-says-baghdad-can-deploy-troops-to-secure-borders-in-kurdistan-state-tv"}
     - {label: "Anadolu: Iraq to hold national dialogue on constitutional dispute with Kurdish Regional Government", url: "https://www.aa.com.tr/en/politics/iraq-to-hold-national-dialogue-on-constitutional-dispute-with-kurdish-regional-government/4138066"}
     - {label: "Al-Monitor (Reuters): Reformist Iraqi leader gains support of followers of influential cleric", url: "https://www.al-monitor.com/originals/2026/12/reformist-iraqi-leader-gains-support-followers-influential-cleric"}
-  update: "Baghdad and Kataib Hezbollah are in open confrontation. After security forces arrested members of the militia, it told residents on 26 December to keep clear of the US embassy, and the government put forces on highest alert; early on 27 December the group told fighters to hold off while mediators worked. Prime Minister Ali al-Zaidi ordered its three brigades disbanded on 15 December, federal forces took over its Jurf al-Sakhar stronghold, and armed factions have until mid-2027 to give up their weapons. A 21 December strike in Dhi Qar killed four, three of them Iranian Quds Force commanders according to regional officials; Tehran says they were pilgrims. US forces finished withdrawing on 30 September. Al-Zaidi has also ordered federal control of the Kurdistan Region's border crossings and disputed oil fields, which the Kurdish government calls unconstitutional."
-  update_date: "2026-12-27"
+  update: "The stand-off with Kataib Hezbollah eased after Prime Minister Ali al-Zaidi met its leader on 29 December, and the next day the group reaffirmed its weapons agreement. Days earlier, after arrests of its members, it had told residents to keep clear of the US embassy. Prime Minister Ali al-Zaidi ordered its three brigades disbanded on 15 December, federal forces took over its Jurf al-Sakhar stronghold, and armed factions have until mid-2027 to give up their weapons. A 21 December strike in Dhi Qar killed four, three of them Iranian Quds Force commanders according to regional officials; Tehran says they were pilgrims. US forces finished withdrawing on 30 September. Al-Zaidi has also ordered federal control of the Kurdistan Region's border crossings and disputed oil fields, which the Kurdish government calls unconstitutional."
+  update_date: "2026-12-30"
 
 ISR:
   pop: 10.0
@@ -370,6 +372,9 @@ ARE:
   system: exec-monarchy
   system_note: A federation of seven hereditary monarchies.
   story: war
+  sources:
+  - {"label": "UAE foreign ministry: Call with Iran's foreign minister", "url": "http://www.mofa.gov.ae/en/MediaHub/News/2026/12/30/UAE-Iran"}
+  - {"label": "Euronews: Iran accuses UAE after ex-commander's claims", "url": "https://www.euronews.com/2026/12/21/iran-accuses-uae-of-interference-after-ex-commanders-strike-claims"}
   snapshot: >-
     Iran fired more missiles and drones at the UAE than at any other country, hitting Dubai landmarks and shaking the region's safe-harbour reputation.
   tags: [Gulf safe harbour tested, Dubai and Abu Dhabi, Foreign majority, AI ambitions]
@@ -386,8 +391,8 @@ ARE:
     - {label: "The National: UAE ship attacked and damaged in Arabian Gulf", url: "https://www.thenationalnews.com/business/energy/2026/11/10/uae-ship-attacked-and-damaged-in-arabian-gulf/"}
     - {label: "Insurance Journal (Reuters): Vessel on fire after being struck off UAE's Ras Al-Khaimah", url: "https://www.insurancejournal.com/news/international/2026/11/12/892460.htm"}
     - {label: "The National: Iran attacks Bahrain in 'blatant challenge' to peace push", url: "https://www.thenationalnews.com/news/gulf/2026/11/16/iran-attacks-bahrain-in-blatant-challenge-to-peace-push/"}
-  update: "The war at sea has moved to the UAE's own doorstep. Three tankers were hit off its east coast in two days in early December, outside the Strait of Hormuz, and debris fell on ships anchored off Fujairah on 16 December, the port built to bypass the strait. Iran has fired more missiles and drones at the UAE than at any other country in this war. Abu Dhabi is also under fire over Sudan. It quit the US-led mediation on 2 December, and Human Rights Watch said days later that it had trained Colombian contractors and RSF fighters. The UAE denies arming the RSF. Its candidate to lead the UN, Lana Nusseibeh, was blocked by a veto."
-  update_date: "2026-12-24"
+  update: "The UAE said on 30 December that its foreign minister had spoken with Iran's, days after Tehran seized on a former Emirati air force chief's claim, since withdrawn by the podcast that aired it, that UAE jets had struck inside Iran; the UAE has not confirmed it. The war at sea has moved to the UAE's own doorstep. Three tankers were hit off its east coast in two days in early December, outside the Strait of Hormuz, and debris fell on ships anchored off Fujairah on 16 December, the port built to bypass the strait. Iran has fired more missiles and drones at the UAE than at any other country in this war. Abu Dhabi is also under fire over Sudan. It quit the US-led mediation on 2 December, and Human Rights Watch said days later that it had trained Colombian contractors and RSF fighters. The UAE denies arming the RSF."
+  update_date: "2026-12-30"
 
 YEM:
   pop: 41.8

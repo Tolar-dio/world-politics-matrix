@@ -846,6 +846,7 @@ conflicts:
   - *id016
 
 - id: nigeria-middle-belt-violence
+  checked: "2026-12-30"
   name: Middle Belt communal and herder-farmer violence (Plateau, Benue, southern Kaduna)
   type: intercommunal
   intensity: high
@@ -876,13 +877,8 @@ conflicts:
 
     Why it matters: religious framing of the killings drove the US to designate Nigeria a ''country of particular concern'' in late 2025 and fed the Christmas strikes debate, while ACLED and other monitors find that both Christians and Muslims are victims and that most jihadist victims in the northeast are Muslim.'
   year: 'Attacks continued through the window: at least 12 killed at a Plateau mining site (16 Dec 2025); about 20 killed in an ambush on security forces at Kanam, Plateau (13 Mar 2026); 30 killed in Jos North on 29 Mar (ACLED cites 33 in a Palm Sunday Jos attack); at least 20 killed over several hours in Kwatas ward, Bokkos (9 Apr) with no security response; 20 at Kawel, Bokkos (21 Jun); and attacks around Otukpo in Benue (13 and 28 Jul, 8 and 14 killed) and Naridon, Kauru, Kaduna (27 Jul, 30 killed). April 2026 recorded the most political violence incidents in Plateau since ACLED coverage began in 1997, almost 60% of them attacks on civilians. Nine people were charged in Feb 2026 for a 2025 massacre that killed 150.'
-  updated: "2026-12-24"
-  situation: |
-    Reinforcements have not stopped the killing in Plateau. At least 14 people have died there since the army and police announced more forces for Barkin Ladi on 7 December, Daily Trust reports. Six of them were killed as they slept in a night raid on Fan district on 21 December.
-
-    The troops were sent after the worst attack in months. Between 3 and 5 December armed men hit eight villages around Barkin Ladi. The local council's president counted 80 dead, a Berom community group 98, and police at first confirmed five. Berom leaders blame Fulani gunmen; the Fulani herders' association calls it a communal clash with dead on both sides. France 24 says the attackers have not been identified.
-
-    There is no peace process, and the dry season, when herds move south and clashes rise, runs until April. It overlaps with a presidential election on 16 January.
+  updated: "2026-12-30"
+  situation: "Reinforcements have not stopped the killing in Plateau. At least 14 people have died there since the army and police announced more forces for Barkin Ladi on 7 December, Daily Trust reports. Six of them were killed as they slept in a night raid on Fan district on 21 December.\n\nThe troops were sent after the worst attack in months. Between 3 and 5 December armed men hit eight villages around Barkin Ladi. The local council's president counted 80 dead, a Berom community group 98, and police at first confirmed five. Berom leaders blame Fulani gunmen; the Fulani herders' association calls it a communal clash with dead on both sides. France 24 says the attackers have not been identified.\n\nBenue has been hit too. Gunmen raided Ipom in Otukpo on 26 December; police counted four dead and the council chairman eight.\n\nThere is no peace process, and the dry season, when herds move south and clashes rise, runs until April. It overlaps with a presidential election on 16 January.\n"
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
   log:
     - text: "As of 7 December 2026 violence remains endemic in Plateau's Bokkos, Bassa, Mangu, Barkin Ladi and Jos areas, Benue's Otukpo and Guma areas and southern Kaduna, with state-backed militias growing and federal forces stretched. No overarching peace process exists. From the night of 3 December into 5 December gunmen attacked villages in the Gashish and Ropp districts of Barkin Ladi and parts of Riyom, Bassa and Bokkos. The Berom Youth Moulders Association put the dead at 62 on 5 December, then said on 6 December that 98 victims had been buried in a mass grave, 11 people were missing and more than 2,000 homes destroyed; police confirmed only five deaths. Berom groups blame armed Fulani herders, while the Plateau chairman of Miyetti Allah called it a communal clash and said more than 10 Fulani were killed. Governor Caleb Mutfwang suspended political activity, banned motorcycles after 5pm and stopped jerrycan fuel sales, and President Tinubu ordered extra troops and police and the arrest of the attackers (Punch, Leadership, New Telegraph)."
@@ -928,6 +924,7 @@ conflicts:
   - date: '2026-12-04'
     event: "Coordinated attacks on villages in Barkin Ladi and Riyom, Plateau, run into 5 December; Berom community leaders say 98 were buried in a mass grave, police confirm five deaths, and Tinubu orders reinforcements (Punch, Leadership, New Telegraph)."
   - {date: "2026-12-21", event: "Six people are killed in a night raid on Fan district, Barkin Ladi, two weeks after reinforcements were announced."}
+  - {"date": "2026-12-26", "event": "Gunmen raid Ipom in Otukpo, Benue; police count four dead and the council chairman eight."}
   outlook: "Watch the weeks around the 16 January election, whether troops stay in Barkin Ladi after it, and the rest of the dry season to April, when clashes usually peak."
   sources:
   - {label: "France 24: Violence in Nigeria's Plateau state (24 Dec 2026)", url: "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised"}
@@ -938,9 +935,11 @@ conflicts:
   - *id017
   - *id014
   - *id015
+  - {"label": "Vanguard: Eight killed as suspected herdsmen attack another Benue community", "url": "https://www.vanguardngr.com/2026/12/eight-killed-as-suspected-herdsmen-attack-another-benue-community/"}
+  - {"label": "AllAfrica: Benue, Ipom attack", "url": "https://allafrica.com/stories/202612280066.html"}
 
 - id: lake-chad-basin-cameroon-chad
-  updated: "2026-12-26"
+  updated: "2026-12-30"
   name: Lake Chad Basin insurgency outside Nigeria (Cameroon Far North, Chad Lac, Niger Diffa)
   type: insurgency
   intensity: medium
@@ -979,10 +978,7 @@ conflicts:
 
     In Cameroon the Far North (Mayo-Sava, Mayo-Tsanaga, Logone-et-Chari) sees frequent raids, kidnappings for ransom and attacks on vigilance committees. Why it matters: the four states'' cooperation has frayed (Niger''s junta has cooled on Western partners) while the US is exploring new security ties with Cameroon.'
   year: Violence continued at a lower but steady level. In Chad, Boko Haram attacked a garrison on Barka Tolorom island on 4 May 2026, killing 23 soldiers. In Cameroon's Far North, insurgents targeted civilians, looted and kidnapped for ransom; June 2026 recorded the most violence in Mayo-Tsanaga since July 2025, and the US explored expanded military cooperation after an AFRICOM meeting with President Biya in May and an envoy visit in June (ACLED). In Niger's Diffa region, a separate rebel group, the Patriotic Liberation Movement for Justice, sabotaged the Niger-Benin oil pipeline near Agadem with an IED on 16 Nov 2025 and followed up with IEDs on patrols (ACLED). Cameroon's disputed October 2025 election, with protests in Garoua and Maroua in the north, added political stress.
-  situation: |-
-    The army posts and villages around the lake are both under attack. On 24 December Chad lost 56 soldiers, with 145 wounded, in a five-hour clash with Boko Haram at Ligui 3 in Lac province; the army claims to have killed more than 200 fighters, which nobody has verified. On 19 December gunmen on motorcycles shot dead 17 villagers, five of them women, as they set out to fish near Ngouboua. The local commander blamed Boko Haram (EFE); nobody has independently confirmed it.
-
-    In all three countries the usual pattern is raids, kidnappings and attacks on island garrisons rather than captured territory. Chad is also stretched by the war in Sudan on its eastern border, and Cameroon by its separatist conflict. Niger has added a new pressure by expelling thousands of Mahamid Arabs, many of them into Nigeria's side of the lake region.
+  situation: "The army posts and villages around the lake are both under attack. On 24 December Chad lost 56 soldiers, with 145 wounded, in a five-hour clash with Boko Haram at Ligui 3 in Lac province; the army claims to have killed more than 200 fighters, which nobody has verified. Cameroon says an ambush on 26 December killed 12 of its soldiers and about 50 attackers. On 19 December gunmen on motorcycles shot dead 17 villagers, five of them women, as they set out to fish near Ngouboua. The local commander blamed Boko Haram (EFE); nobody has independently confirmed it.\n\nIn all three countries the usual pattern is raids, kidnappings and attacks on island garrisons rather than captured territory. Chad is also stretched by the war in Sudan on its eastern border, and Cameroon by its separatist conflict. Niger has added a new pressure by expelling thousands of Mahamid Arabs, many of them into Nigeria's side of the lake region."
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
   log:
     - text: "As of late October 2026 the jihadist threat in the three countries is chronic rather than escalating: small-unit raids, kidnappings and periodic attacks on island garrisons. Chad is also stretched by Sudan war spillover on its eastern border, and Cameroon by the Anglophone conflict."
@@ -1028,6 +1024,7 @@ conflicts:
   - {date: "2026-12-19", event: "Gunmen kill 17 people heading out to fish near Ngouboua in western Chad."}
   - date: "2026-12-24"
     event: "Boko Haram attack at Ligui 3 kills 56 Chadian soldiers and wounds 145, the army says (Al Jazeera, Alwihda)."
+  - {"date": "2026-12-26", "event": "An ambush near Lake Chad kills 12 Cameroonian soldiers and about 50 attackers, Cameroon's defence ministry says (AP)."}
   outlook: Watch the dry season (lake levels fall and mobility rises), ISWAP-JAS fighting on the islands, the shape of any new US-Cameroon security cooperation, and whether Chad's attention is diverted further by the Sudan war.
   sources:
   - {label: "Antigua News (EFE): Gunmen kill 17 in attack on Lake Chad fishing community", url: "https://antigua.news/2026/12/20/lake-chad-ngouboua-attack-fishing-community-boko-haram"}
@@ -1048,6 +1045,7 @@ conflicts:
     url: "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
   - label: "Alwihda Info: Lac Tchad, accrochage de cinq heures entre l'armée et Boko Haram"
     url: "https://www.alwihdainfo.com/lac-tchad-accrochage-de-cinq-heures-entre-larmee-et-boko-haram-plusieurs-victimes/"
+  - {"label": "ABC News (AP): Cameroon says 12 soldiers killed in ambush", "url": "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862"}
 - id: cameroon-anglophone-crisis
   checked: "2026-12-27"
   updated: "2026-12-27"

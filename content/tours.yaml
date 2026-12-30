@@ -117,3 +117,67 @@ tours:
         countries: [UKR, RUS]
         at: [48.8, 33.5]
         open: "#t/ukraine-talks"
+  - id: "2027-q1"
+    title: "Ten places to watch in early 2027"
+    dek: "Ten stops through the votes, deadlines and wars that are already on the calendar for January to March."
+    stops:
+      - date: "3 January"
+        title: "A new Congress meets a president at war"
+        text: "Democrats take control of both houses. House Democrats aim to vote on 5 January on limiting further strikes on Cuba, and government funding runs out on 19 March unless there is a new deal."
+        countries: [USA, CUB]
+        at: [38.9, -77.0]
+        open: "#USA"
+      - date: "January"
+        title: "Cuba after the strike"
+        text: "US aircraft bombed the port of Havana on 28 December and Cuba broke off relations. Trump has not ruled out more strikes, and Cuba says it will answer any further attack."
+        countries: [CUB, USA]
+        at: [23.1, -82.4]
+        open: "#c/us-cuba-conflict"
+      - date: "6 to 8 January"
+        title: "Can the truces in Ukraine grow?"
+        text: "The third of the holiday pauses is agreed for early January. Moscow still demands the rest of Donbas before any lasting ceasefire."
+        countries: [UKR, RUS]
+        at: [48.8, 33.5]
+        open: "#t/ukraine-talks"
+      - date: "Week of 11 January"
+        title: "Spain and a possible first for the far right"
+        text: "Alberto Núñez Feijóo has been asked to form a government with Vox's backing. If Vox takes cabinet posts, the far right would enter central government for the first time since Franco."
+        countries: [ESP]
+        at: [40.4, -3.7]
+        open: "#ESP"
+      - date: "16 January"
+        title: "Africa's most populous country votes"
+        text: "Nigeria elects a president and parliament. Armed groups are active in the north and killings continue in the centre."
+        countries: [NGA]
+        at: [9.1, 7.5]
+        open: "#NGA"
+      - date: "January"
+        title: "North Korea's new missile units"
+        text: "Kim Jong Un says two new strategic missile units will start combat duty in January. He says talks with Washington require it to drop denuclearisation."
+        countries: [PRK, KOR, USA]
+        at: [39.0, 125.7]
+        open: "#c/korean-peninsula"
+      - date: "11 February"
+        title: "South Sudan's first national election"
+        text: "The vote, moved from December 2026, would be the first national election since independence. The war across the border in Sudan and a humanitarian crisis at home hang over it."
+        countries: [SSD]
+        at: [4.85, 31.6]
+        open: "#SSD"
+      - date: "February"
+        title: "A border crisis in the Horn"
+        text: "Sudan has declared Ethiopia an aggressor state and the Arab League has taken its side. Ethiopia denies any attacks."
+        countries: [SDN, ETH]
+        at: [12.96, 36.15]
+        open: "#t/horn-of-africa"
+      - date: "28 February"
+        title: "The UN needs a leader"
+        text: "Catherine Pollard of Guyana runs the United Nations as caretaker from 1 January, after the Security Council failed to agree on a secretary-general. Her term ends on 28 February."
+        countries: [GUY, USA]
+        at: [40.75, -73.97]
+        open: "#GUY"
+      - date: "Before April"
+        title: "France chooses, and Europe waits"
+        text: "France votes on 11 April, with a runoff on 25 April, and Emmanuel Macron cannot run again. The campaign will shape Europe's first months of the year."
+        countries: [FRA]
+        at: [48.85, 2.35]
+        open: "#FRA"

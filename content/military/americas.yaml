@@ -133,6 +133,7 @@ conflicts:
       - label: "Philadelphia Inquirer (NYT): US military plans for possible strike on Cuba"
         url: "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html"
   - id: mexico-cartel-war
+    checked: "2026-12-30"
     name: "Mexico's cartel war (CJNG succession fight and Sinaloa Cartel civil war)"
     type: criminal
     intensity: high
@@ -186,13 +187,8 @@ conflicts:
     summary: "Mexico's war against and among drug cartels entered a new phase when the army killed CJNG leader 'El Mencho' on 22 February 2026, setting off about 250 to 280 burning roadblocks across some 20 states. In Sinaloa, the civil war between Los Chapitos and Los Mayos is in its third year, with 4,419 murders by one newspaper's count and thousands of people disappeared. Official national homicide figures have nonetheless fallen by roughly half since 2024."
     background: "Mexico has fought organized crime with the armed forces since 2006, and the National Guard created in 2019 was placed under the Defense Ministry by a 2022 reform. Two developments define the current phase. First, in July 2024 Sinaloa Cartel co-founder Ismael 'El Mayo' Zambada was taken to the US, and on 9 September 2024 open war broke out between his faction (Los Mayos) and Los Chapitos, the sons of 'El Chapo' Guzmán, turning Culiacán into a battlefield. Second, the US designated the CJNG and Sinaloa Cartel as terrorist organizations in 2025 and threatened unilateral strikes, which President Sheinbaum has rejected. Since then Mexico has tried to show results on its own terms: transfers of jailed bosses to the US, more troops in hot spots and, in 2026, a raid that killed the country's most wanted man with US intelligence help.\n\nThese dynamics matter beyond Mexico because the CJNG holds the largest share of the US fentanyl and methamphetamine markets, and because the question of whether US forces strike inside Mexico is one of the most consequential security issues in the hemisphere."
     year: "In late 2025 the Sinaloa war ground on, with 1,654 homicides in the state in 2025 against 993 in 2024. In Michoacán, CJNG fought local groups for Tierra Caliente using drone-dropped explosives and buried mines; SEDENA says it has found 625 such devices since November 2025. In January 2026 ten workers from a Canadian mining company disappeared near Concordia, Sinaloa; five bodies were later identified, and the security secretary said they were mistaken for Mayos members.\n\nOn 22 February 2026, Army special forces and paratroopers backed by helicopters raided a gated estate in Tapalpa, Jalisco, using US intelligence. El Mencho was badly wounded and died en route to Mexico City. CJNG responded with about 250 roadblocks of burning vehicles, a car bomb in San Juan de los Lagos that killed an army captain, attacks on National Guard bases and a prison break near Puerto Vallarta. At least 25 National Guard members were killed in the following days; one account puts police and Guard deaths at 50 or more. Most roadblocks were cleared within 48 hours. His stepson 'El Pelón' was reported as the new leader by April, and rival contender 'El Jardinero' was captured on 27 April.\n\nThrough mid-2026 the government reported steep falls in homicides: 42.2 per day in September 2026 against 86.9 in September 2024, the lowest September since 2015. In Sinaloa, however, the war reached its second anniversary on 9 September 2026 with about 3,724 murders, around 4,000 people disappeared and about 7,000 businesses closed."
-    updated: "2026-12-24"
-    situation: |
-      The civil war inside the Sinaloa Cartel is in its third year and flaring again. The newspaper Noroeste counted 50 violent deaths in the state in the week to 20 December, two-thirds more than the week before, and 4,419 murders since the split began in September 2024. Federal prosecutors' preliminary counts are lower.
-
-      The government points to its captures. The leader of the Jalisco cartel, 'El Mencho', was killed this year, and special forces caught 'Chapo Isidro', head of the Beltrán Leyva group, on 20 November with help from US intelligence. The Jalisco cartel fights on: a clash in Michoacán on 20 December killed a soldier and three suspected members.
-
-      Washington keeps pressing for direct action. No US strike on Mexican soil has been reported in the sources checked.
+    updated: "2026-12-30"
+    situation: "The civil war inside the Sinaloa Cartel is in its third year and flaring again. The newspaper Noroeste counted 50 violent deaths in the state in the week to 20 December, two-thirds more than the week before, and 4,419 murders since the split began in September 2024. Federal prosecutors' preliminary counts are lower.\n\nThe violence then surged in Mazatlán. Excélsior, citing police reports, counted at least 35 killed across Sinaloa in 48 hours to 29 December, 25 of them in the city, and the army sent 100 special forces.\n\nThe government points to its captures. The leader of the Jalisco cartel, 'El Mencho', was killed this year, and special forces caught 'Chapo Isidro', head of the Beltrán Leyva group, on 20 November with help from US intelligence. The Jalisco cartel fights on: a clash in Michoacán on 20 December killed a soldier and three suspected members.\n\nTrump said on 28 December the US would start working on land against cartels, without saying how. President Sheinbaum answered that Mexico seeks coordination without subordination.\n"
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of 21 November 2026 Mexico reports its lowest homicide rates in a decade, but the Sinaloa civil war continues at about five killings a day, Sinaloa is the fourth-deadliest state, and Michoacán remains a mined and drone-contested front between CJNG and local groups. The CJNG has not visibly broken apart since El Mencho's death, but its leadership is contested. US pressure for direct action continues; no US strike on Mexican soil was found in the sources consulted. On the night of 20 November Army and National Guard special forces captured Fausto Isidro Meza Flores, 'Chapo Isidro', leader of the Beltran Leyva organisation allied to the Mayos and one of the FBI's ten most wanted, in Guasave, with his cousin and second-in-command and his brother-in-law and financial operator; seven gunmen and four soldiers were killed and cartel roadblocks went up across northern Sinaloa. Mexico credited US intelligence, and the US Justice Department said a US task force supported the raid (AFP, Reuters, US Justice Department)."
@@ -231,6 +227,7 @@ conflicts:
       - {date: "2026-10-13", event: "Government reports 42.2 homicides per day in September 2026, the lowest September since 2015."}
       - {date: "2026-11-20", event: "Special forces capture Beltran Leyva leader Fausto Isidro Meza Flores 'Chapo Isidro' in Guasave, Sinaloa, with US intelligence help; 7 gunmen and 4 soldiers killed and roadblocks set up across northern Sinaloa (SEDENA via AFP, Reuters)."}
       - {date: "2026-12-20", event: "A clash with suspected CJNG gunmen in Indaparapeo, Michoacán, kills a soldier and three suspects."}
+      - {"date": "2026-12-29", "event": "The army sends special forces to Mazatlán after a two-day surge of killings (Excélsior)."}
     outlook: "Watch for a CJNG split or an internal purge as the succession settles, and for spillover into Guanajuato, Zacatecas and Colima. In Sinaloa, look for a decisive win by one faction or another high-level arrest. Spread of drone bombs and mines in Michoacán is the main tactical trend. The biggest wildcard is US action: Washington has designated both cartels as terrorist organizations and could push for direct strikes, which Mexico's government rejects."
     sources:
       - {label: "Noroeste: Cierra semana con 50 muertes violentas en Sinaloa (21 Dec 2026)", url: "https://www.noroeste.com.mx/seguridad/informe-diario-cierra-semana-con-50-muertes-violentas-67-mas-que-la-anterior-tambien-se-robaron-103-vehiculos-14-7-diarios-AT1272617"}
@@ -246,6 +243,9 @@ conflicts:
       - {label: "El Imparcial: Sedena ha localizado 625 narcominas y explosivos lanzados con drones en Michoacán (3 Jul 2026)", url: "https://www.elimparcial.com/mexico/2026/07/03/la-sedena-ha-localizado-625-narcominas-y-explosivos-lanzados-con-drones-en-michoacan-desde-noviembre-de-2025-la-disputa-entre-el-cjng-y-grupos-locales-por-el-control-de-tepalcatepec-coalcoman-y-apatzingan-es-la-causa-de-la-siembra-de-explosivos/"}
       - {label: "Wikipedia: National Guard (Mexico)", url: "https://en.wikipedia.org/wiki/National_Guard_(Mexico)"}
       - {label: "Mexico News Daily: US bombing of Mexican cartels won't happen, Sheinbaum says (22 Aug 2025)", url: "https://mexiconewsdaily.com/politics/us-bombing-mexico-sheinbaum-friday-mananera-recap/"}
+      - {"label": "Excélsior: Sinaloa adds 35 killings in 48 hours (in Spanish)", "url": "https://www.excelsior.com.mx/nacional/sinaloa-35-asesinatos-48-horas-mazatlan"}
+      - {"label": "The Defense Post: Trump says US will start working on land against cartels", "url": "https://thedefensepost.com/2026/12/29/trump-mexico-cartels-land"}
+      - {"label": "Expreso: Sheinbaum answers Trump on drug trafficking (in Spanish)", "url": "https://expreso.com.mx/noticias/mexico/claudia-sheinbaum-responde-a-trump-sobre-narcotrafico-en-mexico/271253"}
 
   - id: colombia-armed-conflict
     checked: "2026-12-25"
@@ -765,12 +765,7 @@ conflicts:
         strength: "The government says its forces are fully combat ready."
     summary: "On 28 December 2026 US aircraft bombed the port of Havana. Washington says it destroyed a military facility and naval shipyard that built attack drones; Cuba calls that pretext false and says it will answer further aggression by force."
     background: "Pressure built through 2026, after the US captured Venezuela's president in January and cut off the oil Cuba relied on. Trump said in November that he wanted to 'get Cuba done'. In December the New York Times reported that Washington had offered Cuban leaders exile and that planning for strikes had quickened, Marines were sent to Guantánamo, and US tankers moved to Florida."
-    situation: |-
-      US F-35s struck the port of Havana in the early hours of 28 December. Trump said a military facility and naval shipyard were destroyed to eliminate a Cuban offensive drone and missile programme. He warned of a much more powerful attack if Cuba moves against the United States, and told the Wall Street Journal he was not looking for further strikes.
-
-      Cuba broke off diplomatic relations with Washington the same day. It says a military enterprise site in Casablanca, in the Regla district, was hit and one person injured, denies building offensive weapons and vows to answer further aggression.
-
-      The US drone claim and the extent of the damage have not been independently checked. China, Russia and Brazil condemned the strikes. Mexico, Brazil and Canada offered to help broker talks, and the UN Security Council is due to meet on 29 December. Some members of Congress asked why no authorization was sought.
+    situation: "US F-35s struck the port of Havana in the early hours of 28 December. Trump said a military facility and naval shipyard were destroyed to eliminate a Cuban offensive drone and missile programme. Cuba says a military enterprise site in Casablanca was hit and one person injured, denies building offensive weapons, and has broken off diplomatic relations. The US drone claim and the extent of the damage have not been independently checked.\n\nWashington is not ruling out more. At a Mar-a-Lago summit on 29 December Trump said he wants a free Cuba and that US patience is not unlimited. He said Marco Rubio was holding good talks with Cuba; Cuba's UN envoy said there had been none.\n\nAbroad the reaction is split. A Security Council meeting on 29 December ended without action, with Guterres saying the strike broke international law. Argentina and Colombia back it, while Brazil and Mexico condemn it. At home, House Democrats aim to vote on a war powers resolution on 5 January."
     casualties: "One person injured (Cuban government, 28 Dec 2026). No deaths reported so far."
     displaced: "No displacement reported."
     zones:
@@ -779,7 +774,9 @@ conflicts:
       - {date: "2026-12-24", event: "A US warship is filmed off Cuba and Trump says he will decide on military action within a couple of weeks (Reuters)."}
       - {date: "2026-12-28", event: "US F-35s strike the port of Havana; Cuba reports one injured and says it will answer any further aggression by force."}
       - {date: "2026-12-28", event: "Cuba breaks off diplomatic relations with the United States; Mexico, Brazil and Canada offer to mediate."}
-    outlook: "Watch whether Cuba retaliates, whether the US strikes again or moves to a cordon or no-fly zone, what the UN Security Council does, and whether Congress, which Democrats control from 3 January, challenges the strikes."
+      - {"date": "2026-12-29", "event": "The UN Security Council meets on the strike and takes no action (Al Jazeera)."}
+      - {"date": "2026-12-29", "event": "Trump tells a summit of Latin American allies he wants a free Cuba and does not rule out more strikes (Reuters)."}
+    outlook: "Watch whether Cuba retaliates, whether the US strikes again or moves to a cordon or no-fly zone, and whether the war powers resolution due in the House on 5 January passes either chamber."
     sources:
       - {label: "Al Jazeera: Cuba cuts ties with US after attack, vows to respond forcefully", url: "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"}
       - {label: "Proceso: Sheinbaum, Lula and Carney call for respect for Cuba's sovereignty (in Spanish)", url: "https://proceso.com.mx/nacional/2026/12/28/sheinbaum-lula-y-carney-fijan-postura-comun-y-exigen-respetar-soberania-de-cuba-386286.html"}
@@ -788,7 +785,11 @@ conflicts:
       - {label: "Cubadebate: Cuba's government says it will answer any aggression militarily (in Spanish)", url: "http://www.cubadebate.cu/noticias/2026/12/28/cuba-advierte-que-respondera-militarmente-cualquier-agresion-y-llama-a-movilizarse-en-defensa-de-la-paz"}
       - {label: "The Guardian: Cuban soldiers 'combat ready' as Trump claims offensive weapons destroyed", url: "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"}
       - {label: "CNN: Live updates on the US strike on Cuba", url: "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"}
-    updated: "2026-12-29"
+      - {"label": "Al Jazeera: UN Security Council members spar over US strike on Cuba", "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"}
+      - {"label": "Reuters: Trump vows 'free Cuba' at summit of Latin American allies", "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"}
+      - {"label": "MercoPress: Argentina and Colombia back strike, Brazil and Mexico condemn it", "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"}
+      - {"label": "Forbes: Congress plans to vote against Cuba strike", "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/congress-plans-to-vote-against-trumps-cuba-strike-next-week/"}
+    updated: "2026-12-30"
 battles:
   - id: havana-port-strike-dec-2026
     name: "US strike on the port of Havana"

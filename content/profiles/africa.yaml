@@ -316,6 +316,8 @@ COG:
   system: presidential
   system_note: A dominant executive in place since 1997.
   story: election
+  sources:
+  - {"label": "AFREEQUE: Pardon for Mokoko and Okombi Salissa", "url": "https://afreeque.com/en/news/sassou-n-guesso-grants-pardon-to-opposition-figures-mokoko-and-okombi-salissa"}
   snapshot: >-
     Denis Sassou Nguesso, in power for most of the past four decades, won another term in 2026 in an election held with the internet switched off.
   tags: [Long-serving ruler, Oil exporter, Debt crisis, Rainforest]
@@ -323,8 +325,8 @@ COG:
     Brazzaville sits across the Congo River from Kinshasa, the world's closest pair of capitals, and the two cities share rumba, Lingala and the dandy culture of the sapeurs. The Poto-Poto school of painting, founded in 1951, gave the country an influential modern art tradition. French is official, with Lingala and Kituba as national languages.
   society: >-
     Oil makes up most exports and most state revenue, and the country has gone through repeated debt crises and IMF programmes. Most people live in Brazzaville and the oil city of Pointe-Noire, leaving the vast forest north thinly populated. Civil wars in the 1990s, which brought Sassou back to power in 1997, still shape politics and the security forces.
-  update: "Denis Sassou Nguesso has the fifth term he won in March and a public that does not believe in the system that gave it to him. An Afrobarometer survey published on 18 December, taken before the vote, found that 78 percent of Congolese want leaders chosen in regular elections, only 9 percent are satisfied with how democracy works, and just one in five trusts the electoral commission. Parliamentary elections are expected in 2027. On 20 December Sassou received the FIFA president, Gianni Infantino, in Brazzaville to talk about the national stadium."
-  update_date: "2026-12-24"
+  update: "On 29 December Sassou pardoned Jean-Marie Michel Mokoko and André Okombi Salissa, rivals from the 2016 election who had spent nearly ten years in prison; their convictions stand. Denis Sassou Nguesso has the fifth term he won in March and a public that does not believe in the system that gave it to him. An Afrobarometer survey published on 18 December, taken before the vote, found that 78 percent of Congolese want leaders chosen in regular elections, only 9 percent are satisfied with how democracy works, and just one in five trusts the electoral commission. Parliamentary elections are expected in 2027."
+  update_date: "2026-12-30"
   sources_extra:
     - {label: "DNE Africa: Congo-Brazzaville elections, 78% back them, 9% satisfied", url: "https://africa.dailynewsegypt.com/congo-brazzaville-elections-survey"}
     - {label: "Camer Press Agency: Gianni Infantino reçu à Brazzaville", url: "https://camerpressagency.com/congo-gianni-infantino-recu-par-denis-sassou-nguesso-a-brazzaville"}
@@ -335,6 +337,9 @@ CIV:
   religion: Muslim about 42%, Christian about 40%, traditional faiths
   system: presidential
   story: election
+  sources:
+  - {"label": "RFI: PDCI activities suspended by court (in French)", "url": "https://www.rfi.fr/fr/afrique/20261225-c%C3%B4te-d-ivoire-les-activit%C3%A9s-du-pdci-rda-provisoirement-suspendues-par-la-justice"}
+  - {"label": "Le Monde: Court suspends the main opposition party (in French)", "url": "https://www.lemonde.fr/afrique/article/2026/12/26/cote-d-ivoire-la-justice-suspend-provisoirement-les-activites-du-principal-parti-d-opposition_6825511_3212.html"}
   snapshot: >-
     The world's biggest cocoa producer began 2026 with Alassane Ouattara starting a fourth term at 84, after his strongest challengers were kept off the ballot.
   tags: [Cocoa superpower, Fourth term, Fast growth, Coupé-décalé, Francophone]
@@ -342,8 +347,8 @@ CIV:
     Abidjan is French-speaking West Africa's cultural capital, where coupé-décalé dance music was born in the diaspora clubs of Paris and exported back home. Zouglou, a student-born style, voices social complaint with humour. Nouchi, a street slang mixing French with local languages, is the city's lingua franca. The national football team, the Elephants, won the Africa Cup of Nations as host in 2024.
   society: >-
     Côte d'Ivoire grows around 40 percent of the world's cocoa, much of it on small farms where child labour remains a concern. The economy has been one of Africa's fastest-growing since the 2010 to 2011 post-election war ended. The divide between a mainly Muslim north and Christian south, and disputes over who counts as "truly Ivorian", fuelled past conflicts.
-  update: "On 16 December the government adopted a bill for a new electoral code under which the administration would organise elections and a commission led by judges would tally the votes. Lawmakers also ratified May's dissolution of the Independent Electoral Commission. Opposition groups, including those of Simone Ehivet Gbagbo and Pascal Affi N'Guessan, rejected the bill on 22 December as a democratic step backward."
-  update_date: "2026-12-23"
+  update: "On 24 December a court provisionally suspended the activities of the PDCI, the main opposition party in parliament, days after annulling Tidjane Thiam's election as its leader; the party's lawyers say they will appeal. On 29 December the first of 750 Ivorian soldiers were sent to Haiti. On 16 December the government adopted a bill for a new electoral code under which the administration would organise elections and a commission led by judges would tally the votes. Lawmakers also ratified May's dissolution of the Independent Electoral Commission. Opposition groups, including those of Simone Ehivet Gbagbo and Pascal Affi N'Guessan, rejected the bill on 22 December as a democratic step backward."
+  update_date: "2026-12-30"
   sources_extra:
     - {label: "Agence Ecofin: réorganisation de la gestion électorale", url: "https://www.agenceecofin.com/actualites/1812-144592-cote-d-ivoire-le-gouvernement-reorganise-le-dispositif-de-gestion-du-processus-electoral"}
     - {label: "Yeclo: l'opposition rejette le projet de code électoral", url: "https://www.yeclo.com/code-electoral-ivoirien-lopposition-rejette-le-projet-du-gouvernement/"}
@@ -983,6 +988,8 @@ RWA:
   pop: 14.6
   religion: Christian about 93%, Muslim about 2%
   system: presidential
+  update: "Congo's army said on 21 December that Rwandan troops, with tanks and drones, had crossed to fight alongside the FRN, the rebel alliance that includes M23, as it pushed toward Uvira; the claim has not been independently verified. Rwanda denies backing the rebels, and the United States told it on 9 December to pull out."
+  update_date: "2026-12-30"
   snapshot: >-
     A tightly controlled, fast-modernising state under Paul Kagame, put under US sanctions in 2026
     for its army's role alongside the M23 rebels in Congo.
@@ -1003,11 +1010,14 @@ RWA:
     - {label: "The Standard: US sanctions Rwanda's military", url: "https://www.thestandard.ke/business/amp/africa/article/2001542117/us-slaps-sanctions-on-rwanda-military-over-dr-congo-violation"}
     - {label: "US Treasury: sanctions on Rwandan Ministry of Defence", url: "https://home.treasury.gov/news/press-releases/sb0668"}
     - {label: "ClickOnDetroit (AP): Kagame promotes mining chief despite EU sanctions", url: "https://www.clickondetroit.com/business/2026/12/15/kagame-promotes-rwandas-mining-chief-to-cabinet-despite-eu-sanctions/"}
+    - {"label": "Africanews: Kinshasa accuses Rwanda (in French)", "url": "https://fr.africanews.com/2026/12/22/kinshasa-accuse-le-rwanda-de-deployer-des-mercenaires-blancs-en-rdc"}
 
 STP:
   pop: 0.24
   religion: Catholic about 55%, Protestant and other Christian
   system: semi-presidential
+  update: "On 24 December the 29 MPs of the governing majority voted to remove four of the five Constitutional Court judges while the opposition MLSTP's claim to govern was still before the court. Hours earlier, three of the judges facing removal had signed an interim order suspending the vote; MLSTP MPs walked out, calling the move unconstitutional. The dispute goes back to the 27 September election, in which the MLSTP came first with 24 of 55 seats but Prime Minister Américo Ramos kept office through a 29-seat alliance."
+  update_date: "2026-12-30"
   snapshot: >-
     Two cocoa islands in the Gulf of Guinea that voted twice in 2026: President Carlos Vila Nova won
     a second term in July, and the opposition MLSTP topped September's parliamentary election
@@ -1017,7 +1027,7 @@ STP:
     The uninhabited islands were settled by the Portuguese with enslaved Africans to grow sugar, and later cocoa on vast plantations called roças, many now crumbling or turned into hotels. Forro and other creoles are spoken alongside Portuguese. The Tchiloli, a 16th-century European drama performed in masks and costume, has become a uniquely São Toméan art form.
   society: >-
     Cocoa remains the main export, and tourism is growing slowly. The state relies heavily on foreign aid. Hopes of offshore oil have repeatedly faded. Political rivalry is intense: President Carlos Vila Nova sacked Prime Minister Patrice Trovoada in January 2025.
-  baseline: "After President Carlos Vila Nova dismissed Prime Minister Patrice Trovoada in January 2025, he appointed Américo Ramos. Vila Nova won re-election in July 2026. In the 27 September parliamentary election the MLSTP came first with 24 of 55 seats, short of a majority. Ramos's ADI (23 seats) then signed a pact with the MCI-PS/PUN coalition (6) for a 29-seat majority, and on 12 November Vila Nova reappointed Ramos as prime minister. A cabinet of 11 ministers was sworn in on 19 November. The MLSTP has asked the Constitutional Court to rule, arguing that the winning party should govern; the case is pending, and on 17 December the majority defeated its motion to reject the government's programme."
+  baseline: "After President Carlos Vila Nova dismissed Prime Minister Patrice Trovoada in January 2025, he appointed Américo Ramos. Vila Nova won re-election in July 2026. In the 27 September parliamentary election the MLSTP came first with 24 of 55 seats, short of a majority. Ramos's ADI (23 seats) then signed a pact with the MCI-PS/PUN coalition (6) for a 29-seat majority, and on 12 November Vila Nova reappointed Ramos as prime minister. A cabinet of 11 ministers was sworn in on 19 November. The MLSTP has asked the Constitutional Court to rule, arguing that the winning party should govern; on 17 December the majority defeated its motion to reject the government's programme."
   leaders: {state: "President Carlos Vila Nova, re-elected July 2026", gov: "Prime Minister Américo Ramos, reappointed 12 November 2026"}
   power: >-
     A semi-presidential republic. The president is directly elected for five years and appoints the
@@ -1034,6 +1044,9 @@ STP:
     - {label: "Jornal Económico: Américo Ramos nomeado primeiro-ministro, com contestação do MLSTP", url: "https://jornaleconomico.sapo.pt/noticias/americo-ramos-nomeado-primeiro-ministro-com-contestacao-do-mlstp/"}
     - {label: "Téla Nón: Tribunal Constitucional dentro do prazo", url: "https://www.telanon.info/politica/2026/12/16/55244/tribunal-constitucional-assegura-estar-dentro-do-prazo-para-decidir-pedido-do-mlstp/"}
     - {label: "Executive Digest: Parlamento chumba moção de rejeição", url: "https://executivedigest.sapo.pt/parlamento-sao-tomense-chumba-mocao-de-rejeicao-e-viabiliza-programa-do-governo/"}
+    - {"label": "RFI: Parliamentary majority removes four Constitutional Court judges (in Portuguese)", "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261225-s%C3%A3o-tom%C3%A9-e-pr%C3%ADncipe-maioria-parlamentar-destitu%C3%AD-quatro-ju%C3%ADzes-do-tribunal-constitucional"}
+    - {"label": "STP-Press: Parliament removes four judges (in Portuguese)", "url": "https://www.stp-press.st/2026/12/24/parlamento-aprova-resolucao-que-afasta-quatro-juizes-do-tribunal-constitucional"}
+    - {"label": "DNotícias: Parliamentary majority removes four judges (in Portuguese)", "url": "https://www.dnoticias.pt/2026/12/24/517400-maioria-parlamentar-sao-tomense-destitui-quatro-juizes-do-tribunal-constitucional"}
 
 SEN:
   pop: 18.9
