@@ -11,6 +11,22 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: "2026-12-31"
+    where: {type: country, id: BHR}
+    what: "Bahrain's Security Council term was described as still to come"
+    was: "Bahrain will sit on the Security Council in 2027"
+    now: "Bahrain has a seat on the Security Council until the end of 2027; its term began on 1 January 2026"
+    why: "The two-year term was misread."
+    sources:
+      - {label: "Reuters: Five countries elected to UN Security Council for 2026-27", url: "http://www.reuters.com/world/americas/five-countries-elected-un-security-council-202627-2025-06-03"}
+  - date: "2026-12-31"
+    where: {type: country, id: IND}
+    what: "India's delimitation amendment was said to still need state ratification"
+    was: "It still needs half the state legislatures"
+    now: "It was ratified by the states and received presidential assent on 12 December"
+    why: "The ratification and assent were missed."
+    sources:
+      - {label: "The Hindu: President gives assent to delimitation bills", url: "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece"}
   - date: "2026-12-29"
     where: {type: conflict, id: india-maoist-insurgency}
     what: "India's two last senior Maoist commanders were said to be still at large"
