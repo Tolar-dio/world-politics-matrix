@@ -249,6 +249,8 @@ conflicts:
   - &id004
     label: 'Wikipedia: 2026 in Mali'
     url: https://en.wikipedia.org/wiki/2026_in_Mali
+  - {label: "RFI: The air war goes on in the Kidal region (in French)", url: "https://www.rfi.fr/fr/afrique/20261230-mali-la-guerre-des-airs-se-poursuit-dans-la-r%C3%A9gion-de-kidal"}
+  - {label: "News.mr: JNIM accuses the army of killing civilians (in French)", url: "https://news.mr/article/mali-jnim-accuse-armee-avoir-tue-b60a"}
   - label: 'Wikipedia: 2026 in Burkina Faso'
     url: https://en.wikipedia.org/wiki/2026_in_Burkina_Faso
   - label: 'Wikipedia: 2025 in Burkina Faso'
@@ -280,7 +282,8 @@ conflicts:
   - {label: "Al Jazeera: Burkina Faso's rival armed groups turn on each other as state loses ground", url: "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"}
 
 - id: northern-mali-fla-rebellion
-  updated: "2026-12-24"
+  checked: "2026-12-31"
+  updated: "2026-12-31"
   name: Azawad Liberation Front (FLA) rebellion in northern Mali
   type: civil-war
   intensity: high
@@ -322,10 +325,10 @@ conflicts:
 
 
     On 4 July the FLA renewed its offensive, took most of Anefis in about two hours and besieged the base; a relief column was routed at Tabrichat on 5 July and a Mi-24 was shot down. A second FAMa-Africa Corps convoy retook Anefis on 9 July. The FLA ambushed a convoy returning from Anefis on 17 July, killing about 50 soldiers and capturing 20 (RFI). In August the FLA released 82 Malian prisoners and later about 60 more in exchange for one of its generals. After weeks of air strikes, about 120 vehicles of FAMa, Africa Corps, GATIA and MSA drove from Anefis to Kidal on 6 Oct and entered the town without major ground combat after the FLA announced a ''strategic and controlled withdrawal''.'
-  situation: |
-    Kidal town has been back in Malian and Russian hands since 6 October, but the desert around it is still contested. The army said on 24 December that it had struck a column of armed vehicles 45 km south of Tinzaouaten, near the Algerian border, destroying at least three. The claim comes from one side and names no group.
+  situation: |-
+    Kidal town has been back in Malian and Russian hands since 6 October, and the war around it is now fought largely from the air. The army says it struck vehicles near Tinzaouaten on 22 December and at In Tebezas on 26 December. Local sources say a 28 December air strike on Talhandak market, near the Algerian border, killed between one and five civilians; the al-Qaeda affiliate JNIM puts the dead at five, and none of this is independently verified.
 
-    The separatist FLA called its October pullback temporary and kept its forces intact. It and al-Qaeda's JNIM are both active in the Adrar des Ifoghas and along the road from Kidal toward Algeria. Little independent reporting has come out of the region in December.
+    The armed groups are still active. JNIM claimed rocket fire on the army and Russian camp at Anefis on 25 December, without giving a toll. The separatist FLA called its October pullback temporary and says a large response will come when it chooses.
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
   log:
     - text: "Kidal town is back under Malian and Russian control as of 6 Oct 2026, but the FLA says the pullback is temporary and it keeps its forces intact. Analysts call the recapture symbolic rather than decisive (Control Risks via Reuters). Government forces hold bases at Anefis and Kidal and Gao airport, while ACLED analysts note they did not control the terrain around Anefis or the supply corridor; FLA and JNIM remain active in the Adrar des Ifoghas, around Tessalit-Aguelhok and on the RN18 corridor."
@@ -391,6 +394,8 @@ conflicts:
   - date: '2026-10-06'
     event: FLA announces strategic withdrawal; FAMa and Africa Corps enter Kidal.
   - {date: "2026-12-22", event: "Mali says it struck an armed convoy 45 km south of Tinzaouaten in the Kidal region."}
+  - {date: "2026-12-26", event: "Mali says it destroyed a vehicle at In Tebezas, north-east of Kidal."}
+  - {date: "2026-12-28", event: "An air strike hits Talhandak market near the Algerian border; local sources report one to five civilians dead (RFI)."}
   outlook: Watch whether the FLA returns to convoy ambushes on the Anefis-Kidal and Gao-Kidal roads now that government lines are longer, whether Tessalit and Aguelhok are retaken, how JNIM reacts in the north, and whether Algeria resumes mediation. Possible friction between the FLA and JNIM over governance, and between JNIM and ISSP around Tessit and Menaka, are also key.
   sources:
   - {label: "African Initiative (Russian state-linked, citing the Malian army): Strike on convoy in Kidal", url: "https://afrinz.ru/en/2026/12/malian-armed-forces-and-russian-africa-corps-strike-convoy-of-militants-in-kidal"}
@@ -532,7 +537,8 @@ conflicts:
     url: https://beninwebtv.bj/togo-faure-gnassingbe-en-operation-de-charme-vers-les-militaires-de-loperation-koundjoare/
 
 - id: nigeria-northeast-jihadist-insurgency
-  updated: "2026-12-24"
+  checked: "2026-12-31"
+  updated: "2026-12-31"
   name: Northeast Nigeria jihadist insurgency (ISWAP and Boko Haram)
   type: insurgency
   intensity: high
@@ -584,12 +590,12 @@ conflicts:
 
 
     On 16 May a joint US-Nigerian operation killed Abu Bilal al-Minuki, head of IS''s Al Furqan regional office, and AFRICOM struck again on 17 May. The same day militants killed at least 17 police trainees at the Special Forces school in Buni Yadi (Yobe). The US withdrew most deployed troops on 3 July while keeping intelligence support. Raids continued through mid-2026 (Gajiganna, Biu, Magumeri). From 10-18 Oct 2026 the army claimed seven air strikes killed 103 ISWAP fighters around Monguno and Guzamala and hit the residence of ISWAP''s Wali of South Lake Chad.'
-  situation: |
-    Islamic State's West Africa Province (ISWAP) keeps probing army bases in Borno as the dry season sets in. On 22 December it attacked a forward base at Zangula and was driven off; security sources told the outlet Zagazola Makama that one soldier died and that an air strike killed 14 fighters, a claim from one side.
+  situation: |-
+    Islamic State's West Africa Province (ISWAP) keeps probing army positions in Borno as the dry season sets in. Security sources told the outlet Zagazola Makama that troops drove off two assaults at Wulgo on 28 and 29 December, and the army says it beat off an ambush on the Gubio to Magumeri road on 30 December, killing four fighters. Suspected Boko Haram fighters killed six people in two Adamawa villages on Christmas Eve.
 
     The army holds Maiduguri and the garrison towns, while ISWAP dominates the Lake Chad shoreline and parts of the Sambisa forest. Its rival JAS, the original Boko Haram, is active on the lake and in the Mandara hills.
 
-    A new strain is at the border. More than 20,000 Mahamid Arabs expelled by Niger have been registered in Yobe and Borno, and Nigeria closed some crossings on 21 December, saying militants were trying to exploit the influx.
+    A new strain is at the frontier with Niger, which gave Mahamid Arabs until 31 December to leave. AFP reports that about 27,000 have crossed into Nigeria. Nigeria closed some crossings, saying militants were trying to exploit the influx.
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
   log:
     - text: "As of late October 2026 the army holds Maiduguri, the state capitals and garrison towns, but ISWAP dominates the Lake Chad shoreline and islands, the Timbuktu Triangle and parts of Sambisa, and continues to raid bases in northern Borno and Yobe. JAS remains active in the Mandara/Gwoza area and on Lake Chad, and fights ISWAP. US involvement has scaled down to intelligence support after the July withdrawal. The army is pressing an air campaign in Monguno and Guzamala LGAs."
@@ -667,6 +673,8 @@ conflicts:
   - date: '2026-10-18'
     event: Army strike on residence of ISWAP's Wali of South Lake Chad, Abu Saleem (army claim).
   - {date: "2026-12-22", event: "ISWAP attacks a forward base at Zangula in Borno and is repelled."}
+  - {date: "2026-12-24", event: "Suspected Boko Haram fighters kill six people in two Adamawa villages (BusinessDay)."}
+  - {date: "2026-12-30", event: "The army says it repels an ambush on the Gubio to Magumeri road, killing four fighters."}
   outlook: Watch whether ISWAP's drone and base-raid campaign resumes in the dry season, whether JAS suicide bombings in Maiduguri continue, whether the US resumes strikes after the July drawdown, and the ISWAP-JAS rivalry on Lake Chad. Mass-casualty air-strike errors remain a risk to the government's legitimacy.
   sources:
   - {label: "NewsNG (Zagazola Makama): Troops repel attack on Zangula in Borno", url: "https://newsng.ng/troops-repel-terrorist-attack-on-zangula-in-borno-as-airstrikes-neutralized-14-iswap"}
@@ -701,6 +709,9 @@ conflicts:
   - &id015
     label: 'Wikipedia: 2025 in Nigeria'
     url: https://en.wikipedia.org/wiki/2025_in_Nigeria
+  - {label: "NewsNG: Troops repel two ISWAP attacks in Borno", url: "https://newsng.ng/troops-repel-two-iswap-attacks-in-borno-kill-several-iswap-terrorists-recover-drone-weapons-and-other-equipment"}
+  - {label: "PM News: Borno troops repel attacks", url: "https://pmnewsnigeria.com/2026/12/30/borno-troops-repel-terrorist-attacks-kill-six-recover-drone"}
+  - {label: "BusinessDay: Christmas Eve attacks leave six dead in Adamawa", url: "https://businessday.ng/news-2/article/suspected-boko-haram-christmas-eve-attacks-leave-six-dead-homes-burnt-in-adamawa"}
 
 - id: nigeria-northwest-banditry-and-jihadists
   updated: "2026-12-29"
@@ -1166,7 +1177,7 @@ conflicts:
   type: civil-war
   intensity: high
   status: active
-  updated: "2026-12-28"
+  updated: "2026-12-31"
   started: 2025-01-27 (M23 capture of Goma; M23 resurgence began in late 2021)
   countries:
   - COD
@@ -1222,7 +1233,7 @@ conflicts:
 
     The rebel coalition, now called the Front for the Refoundation of the Nation and including M23, already holds Goma, Bukavu and the Rubaya mines. Since November it has also pushed along the road toward Walikale. The army holds Uvira, Walikale and the Beni-Butembo area.
 
-    The US has asked for a one-month humanitarian pause; Kinshasa says it cannot oppose one but wants Rwanda bound by it. A vast Ebola outbreak, with more than 13,000 confirmed cases by 10 December, is harder to fight amid the war.
+    The US has asked for a one-month humanitarian pause; Kinshasa says it cannot oppose one but wants Rwanda bound by it. Burundi's president said on 28 December that the rebels are ready for talks if Kinshasa agrees. A vast Ebola outbreak, with 14,195 confirmed cases and 7,184 deaths by 28 December, is harder to fight amid the war.
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
   log:
     - text: "As of 23 December 2026 rebels are reported to have taken Sange, about 35 km north of Uvira, after fighting on 20 December. A local administrator told AP the army fled; the South Kivu governor's spokesman denies the town has fallen, and Congo's army accuses Rwanda of backing the advance."
@@ -1354,6 +1365,7 @@ conflicts:
   - {date: "2026-12-24", event: "Doctors Without Borders says Sange is under rebel control and, citing UN figures, that about 200,000 people are displaced (MSF)."}
   - {date: "2026-12-23", event: "Doctors Without Borders says about 2,500 people have crossed into Burundi to escape the South Kivu fighting (Actualite.cd)."}
   - {date: "2026-12-26", event: "The army strikes rebel positions in the Uvira highlands (RFI)."}
+  - {date: "2026-12-28", event: "Burundi's president says the rebels are ready for talks with Kinshasa (The Defense Post)."}
   outlook: "Watch whether Uvira holds, whether the proposed US humanitarian pause takes effect, what comes of Kinshasa's mission to mediator Qatar, whether Washington presses Rwanda harder, the Burundi border, and the effect of the fighting on the Ebola response."
   sources:
   - {label: "RFI: Fighting disrupts supplies to Uvira (in French)", url: "https://www.rfi.fr/fr/afrique/20261227-est-de-la-rdc-%C3%A0-uvira-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-et-font-flamber-les-prix"}
@@ -1412,6 +1424,8 @@ conflicts:
   - {label: "Military Affairs: rebels advance on Uvira, Kinshasa accuses Rwanda", url: "https://military-affairs.com/en/wire/afrika/2026/12/22/dr-congo-rebels-advance-uvira-kinshasa-accuses-rwanda"}
   - {label: "Africanews: Kinshasa accuses Rwanda of using mercenaries as rebels approach key city", url: "https://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/"}
   - {label: "Actualite.cd: Kinshasa says it cannot oppose a humanitarian truce", url: "https://actualite.cd/2026/12/22/treve-humanitaire-nous-ne-pouvons-pas-nous-opposer-une-telle-idee-repete-kinshasa-mais"}
+  - {label: "UN News: Ebola figures, 30 December", url: "https://news.un.org/en/story/2026/12/1169090"}
+  - {label: "The Defense Post: Burundi says Kabila's rebels ready for talks", url: "https://thedefensepost.com/2026/12/30/burundi-kabila-rebels-talks/"}
 - id: drc-adf-insurgency
   checked: "2026-12-27"
   name: ADF (Islamic State Central Africa) insurgency in Ituri and North Kivu

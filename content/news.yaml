@@ -2,39 +2,217 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2026-12-30 Russia bombards Kyiv"
-  - "2026-12-29 Kim Jong Un says new missile"
-  - "2026-12-29 Security Council meets on"
-  - "2026-12-30 Houthis claim strikes"
-  - "2026-12-29 The Arab League backs"
-  - "2026-12-28 Seven Tangkhul Nagas"
-  - "2026-12-29 A winter storm floods"
-  - "2026-12-30 Russia and Ukraine begin"
+  - "2026-12-31 Iran says it is ready"
+  - "2026-12-31 New Year truce takes"
+  - "2026-12-31 Drone strike on a"
+  - "2026-12-31 Xi urges people"
+  - "2026-12-31 Niger's deadline for"
+  - "2026-12-30 Cuba says it is"
+  - "2026-12-31 UN peacekeeping mandate"
+  - "2026-12-31 Russia and Ukraine swap"
 
 news:
+- date: "2026-12-31"
+  countries: ["RUS", "UKR", "USA"]
+  category: "military"
+  conflict: "russia-ukraine-war"
+  headline: "New Year truce takes hold in Ukraine as Russia alleges violations"
+  summary: "A 48-hour truce brokered by the US began on the night of 30 December, the second of three holiday pauses. AFP reported that it was largely holding, with no air raid alerts in Kyiv, while Russia's Defence Ministry accused Ukraine of 420 violations but said firing along the front had eased."
+  thread: "ukraine-talks"
+  sources:
+  - {label: "AFP via Yahoo: Russia-Ukraine New Year's truce appears to hold", url: "https://www.yahoo.com/news/world/articles/russia-ukraine-years-truce-appears-105358753.html"}
+  - {label: "The Moscow Times: Russian Army accuses Ukraine of violating New Year's ceasefire as prisoner swap concludes", url: "https://www.themoscowtimes.com/2026/12/31/russian-army-accuses-ukraine-of-violating-new-years-ceasefire-as-prisoner-swap-a812647"}
+  - {label: "Kyiv Independent: Russian attacks kill at least 2 as New Year's ceasefire begins", url: "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"}
+- date: "2026-12-31"
+  countries: ["IRN", "USA", "QAT", "OMN"]
+  category: "diplomatic"
+  conflict: "iran-war-2026"
+  headline: "Iran says it is ready for war as Trump weighs new strikes"
+  summary: "Foreign Minister Abbas Araghchi said Iran is more ready for war than ever, after Trump met security officials on 30 December to discuss next steps, including possible strikes. A US official told Axios no decision had been taken. Oil rose more than 5% and Qatar's and Oman's ministers spoke by phone about easing tensions."
+  sources:
+  - {label: "Reuters via Al-Monitor: Iran warns it is ready for return to war as Trump said to mull resuming strikes", url: "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"}
+  - {label: "Reuters: Oil prices up 6% after report that US is weighing new Iran strikes", url: "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31"}
+  - {label: "Gulf Times: Qatar's prime minister and Oman's foreign minister hold phone call", url: "https://www.gulf-times.com/article/741222/qatar/prime-minister-and-minister-of-foreign-affairs-omani-foreign-minister-hold-phone-call"}
+- date: "2026-12-31"
+  countries: ["YEM", "SAU"]
+  category: "military"
+  conflict: "yemen-civil-war"
+  headline: "Saudi-led coalition says it shot down a Houthi missile aimed at Riyadh"
+  summary: "The Houthis told people to leave the 54-storey Al Majdoul Tower in Riyadh, calling it a target. The coalition then said it had destroyed a ballistic missile fired toward the capital. No damage or casualties were immediately reported."
+  sources:
+  - {label: "Reuters: Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile", url: "https://www.reuters.com/world/middle-east/yemens-houthis-urge-evacuation-riyadh-commercial-tower-say-it-is-target-2026-12-30"}
+  - {label: "L'Orient Today (AFP): Explosion heard in Riyadh after aerial threat alert", url: "https://today.lorientlejour.com/article/1559318/explosion-heard-in-riyadh-after-aerial-threat-alert.html"}
+- date: "2026-12-31"
+  countries: ["SDN", "ETH"]
+  category: "military"
+  conflict: "sudan-saf-rsf"
+  headline: "Drone strike on a Sudanese hotel kills an Al Jazeera cameraman"
+  summary: "Drones hit a hotel in Gedaref, near the Ethiopian border, killing cameraman Al-Tayeb Hassan. Sudan's foreign ministry said the drone came from Ethiopia but gave no evidence, and Ethiopia had not replied. Ethiopia separately accused Sudan's army of killing scores of civilians by shelling the border town of Metema, which Sudan denied."
+  sources:
+  - {label: "Reuters: Sudan says drone launched from Ethiopia killed Al Jazeera cameraman", url: "https://www.reuters.com/world/middle-east/al-jazeera-says-its-cameraman-killed-drone-attack-hotel-eastern-sudan-2026-12-31"}
+  - {label: "Reuters: Ethiopia says Sudan shelling killed scores of civilians in border town", url: "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/"}
+- date: "2026-12-31"
+  countries: ["LBN", "ISR"]
+  category: "diplomatic"
+  conflict: "israel-hezbollah-lebanon"
+  headline: "UN peacekeeping mandate in southern Lebanon ends after 48 years"
+  summary: "The mandate of UNIFIL, deployed since 1978, ends on 31 December. The force will withdraw during 2027 while keeping limited tasks. The Security Council is due to decide by 31 March what UN support Lebanon gets next, leaving a gap on a border where Israeli troops remain."
+  sources:
+  - {label: "UN: Statement on the conclusion of UNIFIL's mandate", url: "https://www.un.org/sg/en/content/sg/statements/2026-12-30/statement-attributable-the-spokesperson-for-the-secretary-general-the-conclusion-of-unifils-mandate"}
+  - {label: "Anadolu: UNIFIL mandate ends after 48 years in Lebanon", url: "http://www.aa.com.tr/en/middle-east/factbox-unifil-mandate-ends-after-48-years-in-lebanon-as-yearlong-withdrawal-set-to-begin/4176683"}
+- date: "2026-12-31"
+  countries: ["CHN", "TWN"]
+  category: "political"
+  conflict: "taiwan-strait"
+  headline: "Xi urges people in Taiwan to join the cause of reunification"
+  summary: "In his New Year message, President Xi Jinping said he hoped more compatriots in Taiwan would help promote peaceful relations across the strait and reunification. He also looked ahead to the Communist Party congress in 2027. The speech came days after Trump called Taiwan part of China, which Taipei rejected."
+  sources:
+  - {label: "Chinese Foreign Ministry: President Xi Jinping's 2027 New Year message", url: "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261231_12089513.html"}
+  - {label: "Dot Dot News: Full text of Xi Jinping's New Year message", url: "https://english.dotdotnews.com/a/202612/31/AP6b363b22e4b0769bc1d21971.html"}
+- date: "2026-12-31"
+  countries: ["GUY", "PRT"]
+  category: "diplomatic"
+  headline: "Guterres leaves the UN with a caretaker due to take over"
+  summary: "António Guterres's second term ends on 31 December with no permanent successor chosen. Catherine Pollard of Guyana becomes caretaker secretary-general on 1 January, the first woman to lead the organisation, and serves until 28 February. She will not be a candidate for the permanent job."
+  sources:
+  - {label: "UN News: General Assembly appoints Catherine Pollard as caretaker Secretary-General", url: "https://news.un.org/en/story/2026/12/1169065"}
+- date: "2026-12-31"
+  countries: ["UKR", "RUS", "BLR"]
+  category: "humanitarian"
+  conflict: "russia-ukraine-war"
+  headline: "Russia and Ukraine swap 1,400 prisoners over two days, with more due"
+  summary: "Each side returned another 350 prisoners of war on 31 December, bringing the two-day total to 1,400, after 1,002 each went home earlier in the month. The US and United Arab Emirates brokered the exchange in Belarus. Ukrainian negotiator David Arakhamia said a further swap of 500 each is expected around 7 January."
+  good: true
+  thread: "ukraine-talks"
+  sources:
+  - {label: "AFP via Yahoo: Russia-Ukraine New Year's truce appears to hold", url: "https://www.yahoo.com/news/world/articles/russia-ukraine-years-truce-appears-105358753.html"}
+  - {label: "Kyiv Independent: Ukraine returns 350 POWs in second stage of New Year's exchange", url: "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"}
+  - {label: "The Moscow Times: Russian Army accuses Ukraine of violating New Year's ceasefire as prisoner swap concludes", url: "https://www.themoscowtimes.com/2026/12/31/russian-army-accuses-ukraine-of-violating-new-years-ceasefire-as-prisoner-swap-a812647"}
+- date: "2026-12-31"
+  countries: ["IRN", "SAU", "IND"]
+  category: "military"
+  conflict: "strait-of-hormuz-shipping-war"
+  headline: "More tankers are hit as Iran says mines struck ships in Hormuz"
+  summary: "The British maritime agency UKMTO reported a tanker hit by an unknown projectile in the Strait of Hormuz and another off Jazan on 30 December, with both crews safe. On 31 December Iran's army said 13 ships had struck mines east of the strait over two nights. No independent authority has confirmed the mine claim."
+  confidence: "reported"
+  sources:
+  - {label: "The Defense Post: Iran's navy says four tankers hit mines in Hormuz", url: "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"}
+  - {label: "Gulf News: Tanker attacks spread", url: "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"}
+  - {label: "Arab News (AFP): Iran says 13 ships hit mines near Hormuz over past two nights", url: "https://www.arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371"}
+- date: "2026-12-31"
+  countries: ["NER", "NGA", "TCD"]
+  category: "humanitarian"
+  headline: "Niger's deadline for Mahamid Arabs to leave arrives"
+  summary: "Niger's junta had given Mahamid Arabs until 31 December to leave, accusing some of supplying jihadists, which the community denies. AFP reports that about 27,000 have crossed into Nigeria and 10,000 into Chad. Rights groups warn that many could end up stateless."
+  sources:
+  - {label: "Africanews (AFP): Thousands of Arabs risk statelessness as they flee Niger", url: "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/"}
+  - {label: "The Guardian: Minority Arabs flee Niger ahead of expulsion order", url: "http://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"}
+- date: "2026-12-30"
+  countries: ["RUS", "UKR"]
+  category: "military"
+  conflict: "russia-ukraine-strike-war"
+  headline: "Russia says a Ukrainian strike on Lgov killed 21 before the truce"
+  summary: "Kursk region's governor, Alexander Khinshtein, said a drone attack on the town of Lgov on 30 December killed 21 people, and about 40 were wounded. He declared mourning for 2 January. Ukraine had not commented and the account has not been independently verified."
+  confidence: "reported"
+  sources:
+  - {label: "TASS: Death toll from Ukrainian attack on Lgov increased to 21, governor says", url: "https://tass.com/emergencies/2243899"}
+  - {label: "The Moscow Times: At least 21 dead after Ukraine strikes Kursk region", url: "https://www.themoscowtimes.com/2026/12/30/at-least-21-dead-after-ukraine-strikes-kursk-region-a812641"}
+- date: "2026-12-30"
+  countries: ["ISR", "LBN"]
+  category: "military"
+  conflict: "israel-hezbollah-lebanon"
+  headline: "Israel strikes a bus in Tripoli, saying it carried Hezbollah weapons"
+  summary: "An Israeli drone fired three missiles at a Syrian-registered bus in Tripoli, the first Israeli attack on northern Lebanon since the June ceasefire. No one was hurt. Lebanon's army said it found no weapons on board, and Hezbollah denied Israel's claim."
+  confidence: "reported"
+  sources:
+  - {label: "Al Jazeera: Israeli strike in Tripoli marks first attack in northern Lebanon since June", url: "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"}
+- date: "2026-12-30"
+  countries: ["TUR", "USA", "RUS"]
+  category: "diplomatic"
+  headline: "Turkey says its Russian S-400 missiles have left the country"
+  summary: "Turkey's Defence Ministry said the S-400 air defence systems have departed, without saying where they went. Their purchase from Russia cost Turkey its place in the F-35 fighter programme. The US secretary of state must certify to Congress that they are gone before that can change."
+  sources:
+  - {label: "Al Jazeera: Turkiye says Russian-made S-400 missile systems have left the country", url: "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"}
+  - {label: "United24: Russian S-400s leave Turkiye, destination unknown", url: "https://united24media.com/world/russian-s-400-air-defense-systems-have-left-turkiye-but-their-destination-remains-unknown-25697"}
+- date: "2026-12-30"
+  countries: ["CUB", "USA"]
+  category: "diplomatic"
+  conflict: "us-cuba-conflict"
+  headline: "Cuba says it is not negotiating with the US and will not kneel"
+  summary: "Deputy Foreign Minister Carlos Fernández de Cossío said there were no negotiations, only routine contact, contradicting Trump's claim of good talks. President Miguel Díaz-Canel said Cuba would not surrender. It leaves little sign of a diplomatic way out after the strike on Havana."
+  sources:
+  - {label: "Antigua News: Trump hails talks with Cuba, Havana says there are no negotiations", url: "https://antigua.news/2026/12/30/trump-rubio-cuba-talks-havana-denies-negotiations-caricom"}
+  - {label: "Malay Mail (AFP): Cuba will never kneel before US, Diaz-Canel vows", url: "https://www.malaymail.com/news/world/2026/12/31/cuba-will-never-kneel-before-us-diaz-canel-vows-after-airstrike/249022"}
+- date: "2026-12-30"
+  countries: ["CUB"]
+  category: "political"
+  conflict: "us-cuba-conflict"
+  headline: "Cuba detains dissidents after the US strike, rights groups say"
+  summary: "The rights group Justicia 11J documented at least seven activists and religious figures detained by 29 December. AP reported that opposition figure Manuel Cuesta Morúa was taken from his home and had not been seen since. Cuba's government denies holding political prisoners and did not answer AP's request for comment."
+  sources:
+  - {label: "PBS NewsHour (AP): Cuba detains and harasses dissenters after US strike", url: "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown"}
+- date: "2026-12-30"
+  countries: ["BGD", "IND"]
+  category: "political"
+  headline: "Bangladesh launches a security sweep after Hasina's attempted return"
+  summary: "The army, police and border guards began a nationwide operation after clashes over Sheikh Hasina's attempt to come back from India. The toll from Monday's violence has risen to at least 17 dead, Reuters and Al Jazeera report. The news agency ANI says 532 people were arrested on Wednesday, including Awami League activists."
+  sources:
+  - {label: "Reuters via KELO: Bangladesh launches security crackdown after Hasina's failed return", url: "https://kelo.com/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india/"}
+  - {label: "Al Jazeera: Bangladesh launches security crackdown", url: "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"}
+  - {label: "Free Press Journal (ANI): Army joins joint operation in Gopalganj", url: "https://www.freepressjournal.in/world/bangladesh-army-joins-joint-operation-in-sheikh-hasinas-home-district-gopalganj-amid-unrest-hundreds-arrested"}
+- date: "2026-12-30"
+  countries: ["MMR", "CHN"]
+  category: "diplomatic"
+  conflict: "myanmar-civil-war"
+  headline: "Myanmar's strongest rebel armies stay away from government peace talks"
+  summary: "The Kachin Independence Army, the Karen National Union and, according to two sources, the Arakan Army did not join regional talks run by the military-backed government. President Min Aung Hlaing says the talks lead to a national peace conference in February. Without those groups it is unlikely to end the war."
+  sources:
+  - {label: "Reuters via Kathmandu Post: Powerful rebel armies sit out Myanmar's preliminary peace talks", url: "https://kathmandupost.com/world/2026/12/30/powerful-rebel-armies-sit-out-myanmar-s-preliminary-peace-talks"}
+- date: "2026-12-30"
+  countries: ["BEN"]
+  category: "political"
+  headline: "Benin says 16 suspects in last year's coup attempt are under arrest"
+  summary: "The special prosecutor said 12 soldiers and four civilians suspected of taking part in the December 2025 coup attempt had been arrested after fleeing abroad. One soldier died during his arrest. The alleged leader, Lieutenant Colonel Pascal Tigri, is still wanted."
+  sources:
+  - {label: "Africa Radio: Benin says 16 suspects in the 2025 putsch attempt arrested abroad", url: "https://www.africaradio.com/actualite-118029-benin-16-personnes-soupconnees-d-avoir-participe-au-putsch-manque-de-2025-arretees-a-l-etranger"}
+  - {label: "Jeune Afrique: Wave of arrests over Benin coup attempt, Tigri still wanted", url: "https://www.jeuneafrique.com/1874642/politique/tentative-de-coup-detat-au-benin-vague-darrestations-pascal-tigri-toujours-recherche"}
+- date: "2026-12-30"
+  countries: ["GRC"]
+  category: "political"
+  headline: "Greece bars ministers from testifying in the spyware trial"
+  summary: "Kyriakos Mitsotakis's government cited national security in blocking all ministers from appearing in the appeal trial over the Predator spyware. The centre-left PASOK, whose leader was targeted, called it a departure from constitutional order. The affair hangs over an election due in 2027."
+  sources:
+  - {label: "The Guardian: Greek cabinet ministers barred from spyware trial", url: "http://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"}
+  - {label: "Kathimerini: Mitsotakis invokes law requiring his approval for ministers to testify", url: "https://www.ekathimerini.com/politics/1325861/mitsotakis-invokes-law-requiring-his-approval-for-ministers-to-testify-in-wiretapping-trial"}
+- date: "2026-12-30"
+  countries: ["IND"]
+  category: "political"
+  headline: "India appoints a commission to redraw its electoral map"
+  summary: "The government set up a Delimitation Commission to draw new constituencies under a constitutional change passed in early December, which raises each state's seats by half and clears the way for a one-third quota for women. Congress says the ruling BJP will use the exercise to its own advantage, which the government denies."
+  sources:
+  - {label: "Reuters via Arab News: India forms panel to redraw electoral boundaries", url: "https://www.arabnews.pk/world/india-forms-panel-to-redraw-electoral-boundaries-under-modis-overhaul-3011546"}
+  - {label: "The Hindu: President gives assent to delimitation bills", url: "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece"}
+- date: "2026-12-30"
+  countries: ["PAK"]
+  category: "military"
+  conflict: "pakistan-insurgencies"
+  headline: "Militants kill five police in Pakistan's Dera Ismail Khan"
+  summary: "Gunmen attacked a police patrol in the northwestern district, a day after five security personnel were killed at a post on the edge of neighbouring Tank district. The army says three days of operations killed 22 militants, a figure that has not been independently checked."
+  sources:
+  - {label: "Anadolu: 5 killed in attack on Pakistan police vehicle", url: "http://www.aa.com.tr/en/asia-pacific/5-killed-in-attack-on-pakistan-police-vehicle/4175914"}
+  - {label: "Al Arabiya (AFP): Pakistan says five soldiers, 22 militants killed in clashes", url: "https://english.alarabiya.net/News/world/2026/12/31/pakistan-says-five-soldiers-22-militants-killed-in-clashes"}
+  - {label: "Pakistan Times: DI Khan police patrol attack toll rises to five", url: "https://www.pakistantimes.com/di-khan-police-patrol-attack-death-toll-rises-to-five-as-wounded-officers-die-in-hospital-22598"}
 - date: "2026-12-30"
   countries: [RUS, UKR]
   category: military
   conflict: russia-ukraine-strike-war
   headline: "Russia bombards Kyiv hours before the New Year truce"
-  summary: "Ukraine's air force counted 15 ballistic missiles, 40 cruise missiles and 350 drones overnight. One person was killed near Kyiv and at least four were injured in the city, and Zelensky said about 420,000 families lost power. Russia's governor in Kursk region separately said a Ukrainian strike on Lgov killed at least 10, which has not been independently verified."
+  summary: "Ukraine's air force counted 15 ballistic missiles, 40 cruise missiles and 350 drones overnight. One person was killed near Kyiv and at least four were injured in the city, and Zelensky said about 420,000 families lost power."
   confidence: "confirmed"
   sources:
   - {label: "ABC News: Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire", url: "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932"}
   - {label: "Korea Times (AFP): Russia, Ukraine exchange deadly strikes hours before New Year truce", url: "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"}
   - {label: "The Moscow Times: At least 10 killed in Ukrainian strike on Kursk region", url: "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"}
-- date: "2026-12-30"
-  countries: [UKR, RUS, BLR]
-  category: humanitarian
-  conflict: russia-ukraine-war
-  headline: "Russia and Ukraine begin the last stage of their largest prisoner exchange"
-  summary: "The two sides are due to swap 700 prisoners each in Belarus on 30 and 31 December, completing an agreement reached in Abu Dhabi. Belarusian state media reported on 30 December that the first handover was under way. A 48-hour truce, the second of three, is due to start that night."
-  confidence: "reported"
-  good: true
-  thread: "ukraine-talks"
-  sources:
-  - {label: "Charter97 (citing BelTA): Ukraine and Russia have begun a new prisoner exchange in Belarus", url: "https://charter97.org/en/news/2026/12/30/710547"}
-  - {label: "Liga.net: Trump announces final stage of the largest prisoner exchange", url: "https://news.liga.net/en/war/news/trump-announces-final-stage-of-the-largest-prisoner-exchange-since-the-start-of-the-full-scale-war"}
 - date: "2026-12-29"
   countries: [CUB, USA, RUS, CHN, FRA, GBR]
   category: diplomatic
@@ -128,16 +306,6 @@ news:
   sources:
   - {label: "Al Jazeera: Yemeni army commander leading troops against Houthis killed in Taiz", url: "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"}
   - {label: "Yemen presidency: Presidency mourns Major General Hamdi Shukri", url: "https://presidentalalimi.net/en/news2179.html"}
-- date: "2026-12-30"
-  countries: [IRN, SAU, IND]
-  category: military
-  conflict: strait-of-hormuz-shipping-war
-  headline: "More tankers are hit as Iran says mines struck ships in Hormuz"
-  summary: "The British maritime agency UKMTO reported a tanker hit by an unknown projectile in the Strait of Hormuz and another off Jazan, with both crews safe. Iran's navy said tankers had struck mines and caught fire, which has not been independently verified."
-  confidence: "reported"
-  sources:
-  - {label: "The Defense Post: Iran's navy says four tankers hit mines in Hormuz", url: "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"}
-  - {label: "Gulf News: Tanker attacks spread", url: "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"}
 - date: "2026-12-29"
   countries: [SDN, ETH]
   category: diplomatic
@@ -304,14 +472,6 @@ news:
   sources:
   - {label: "Al Jazeera: Gunmen kill at least 21 in Nigeria's northwest ahead of election rally", url: "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"}
   - {label: "ABC News (AP): Gunmen kill at least 18 people in northwestern Nigeria", url: "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484"}
-- date: "2026-12-29"
-  countries: [NER, NGA, TCD]
-  category: humanitarian
-  headline: "Tens of thousands of Arabs flee Niger ahead of an expulsion deadline"
-  summary: "Niger's junta has given Mahamid Arabs until 31 December to leave, accusing some of supplying jihadists. AFP reports that tens of thousands have fled, including about 27,000 to Nigeria and 10,000 to Chad. Human Rights Watch gave a lower figure of up to 14,000 on 24 December and condemned the expulsions."
-  sources:
-  - {label: "Africanews (AFP): Thousands of Arabs risk statelessness as they flee Niger ahead of deadline", url: "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/"}
-  - {label: "Eurasia Review (HRW): Niger's Arab community faces mass expulsion", url: "https://www.eurasiareview.com/24122026-niger-arab-community-faces-mass-expulsion/"}
 - date: "2026-12-27"
   countries: [USA, SOM]
   category: economic
@@ -9130,9 +9290,6 @@ news:
 
 upcoming:
 - date: "2026-12-31"
-  countries: [UKR, RUS]
-  event: "Second day of the exchange of 700 prisoners on each side, due on 30 and 31 December"
-- date: "2026-12-31"
   countries: [MWI]
   event: "President Peter Mutharika due to address the nation after weeks out of public view"
 - date: "2026-12-31"
@@ -9141,9 +9298,6 @@ upcoming:
 - date: "2027-01-09"
   countries: [CYP]
   event: "Confidence vote for the new Turkish Cypriot coalition"
-- date: "2026-12-29"
-  countries: [CIV, HTI]
-  event: "First of 750 Ivorian soldiers due to deploy to Haiti"
 - date: "2027-01-18"
   countries: [THA]
   event: "Supreme Court case conference on the suspended senators"
@@ -9269,3 +9423,4 @@ upcoming:
   event: "COP32 UN climate conference opens in Addis Ababa, Ethiopia (8 to 19 November)"
 - {"date": "2027-01-05", "countries": ["USA", "CUB"], "event": "House Democrats aim to vote on a war powers resolution on Cuba"}
 - {"date": "2027-02-05", "countries": ["MMR"], "event": "Myanmar's government-run Union Peace Conference (5 to 9 February), without the main armed groups"}
+- {date: "2027-01-07", countries: ["UKR", "RUS"], event: "Further prisoner swap of 500 on each side expected around this date"}

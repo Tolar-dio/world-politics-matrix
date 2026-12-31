@@ -62,7 +62,7 @@ threads:
       are firing record numbers of drones: Russia at Ukraine's power stations as winter starts, Ukraine at Russian
       refineries and Baltic ports. Every strike is also a message to the negotiators, and the talks now reach into
       US-China-Russia summitry.
-    watch: "Whether the swap of 700 prisoners each is completed, whether the holiday truces from 31 December and from early January hold and can be extended, and whether Putin's demands over Kyiv's legitimacy ease after Zelensky's offer to step aside."
+    watch: "Whether the holiday truces, including the one in early January, hold and can be extended, whether another 500 prisoners each are swapped around 7 January, and whether Putin's demands over Kyiv's legitimacy ease after Zelensky's offer to step aside."
     links:
       - {from: USA, to: RUS, label: "Witkoff and Kushner carry US proposals to Putin"}
       - {from: USA, to: UKR, label: "US mediates and sells Patriot missiles to Kyiv"}
@@ -89,6 +89,7 @@ threads:
       - {date: "2026-12-15", text: "Zelensky says he would step aside if the war ends, as the war's largest prisoner swap begins and missiles kill seven in Kyiv.", news: "2026-12-15 Zelensky tells Reuters he is ready"}
       - {date: "2026-12-16", text: "The largest prisoner exchange of the war ends with 1,002 freed on each side.", news: "2026-12-16 Russia and Ukraine complete the largest prisoner exchange"}
       - {date: "2026-12-23", text: "The Christmas truce takes effect after a last day of heavy strikes.", news: "2026-12-23 Christmas truce takes effect in Ukraine"}
+      - {date: "2026-12-31", text: "A second holiday truce takes hold as another 700 prisoners each are swapped.", news: "2026-12-31 New Year truce takes"}
 
   - id: gulf-realignment
     title: "The Gulf rearms and realigns"

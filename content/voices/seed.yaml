@@ -77,6 +77,7 @@ IRN:
 
 CHN:
   leader:
+    - {date: "2026-12-31", who: "Xi Jinping, in his New Year message", text: "“We hope that more of our fellow compatriots in Taiwan will get involved in promoting the peaceful development of cross-Strait relations and the great cause of our motherland's reunification.”", source: "Chinese Foreign Ministry", url: "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261231_12089513.html"}
     - {date: "2026-12-21", who: "Guo Jiakun, Foreign Ministry spokesperson", text: "Said the US should ‘immediately stop threatening Cuba with force’.", source: "Newsweek via Yahoo", url: "https://www.yahoo.com/news/world/articles/china-warns-us-necessary-measures-173841120.html"}
     - {date: "2026-10-30", who: "Communist Party Central Committee, plenum communiqué", text: "“Stronger measures will be taken to improve the framework of Party regulations and institutions.”", source: "China Daily", url: "https://www.chinadailyhk.com/article/641958"}
   press:
@@ -319,3 +320,7 @@ BOL:
 PRY:
   abroad:
     - {date: "2026-12-25", who: "AFP", text: "Reported the Paraguay River at a record high in Asunción, beating its 1983 mark, with at least 28 people dead across the country in December.", source: "AFP", url: "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount"}
+
+BGR:
+  leader:
+    - {date: "2026-12-30", who: "Rumen Radev, prime minister, at the year's last cabinet meeting", text: "“We are seeing out a difficult but, I would say, pivotal year in which Bulgarians opened up new prospects for the country through their vote.”", source: "BTA", url: "https://www.bta.bg/en/news/bulgaria/1275429-pm-radev-reports-on-government-s-work-and-criticizes-opposition-political-leade"}

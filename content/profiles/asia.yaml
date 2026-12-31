@@ -39,9 +39,8 @@ BGD:
     Bangladesh was born from the Bengali language movement: on 21 February 1952 students died defending Bangla against Urdu, a day now marked worldwide as International Mother Language Day. Rabindranath Tagore wrote its national anthem. Pohela Boishakh, the Bengali new year, is a huge secular festival, and Dhaka's rickshaw art is a vivid folk tradition.
   society: >-
     Bangladesh is the world's second-largest garment exporter, and millions of women work in its factories. Microcredit and NGOs helped cut poverty sharply. It is one of the most densely populated countries on Earth and among the most exposed to floods, cyclones and sea-level rise. It hosts about a million Rohingya refugees from Myanmar.
-  update: >-
-    Sheikh Hasina, sentenced to death in absentia, tried to return from India on 28 December and was turned back at the Benapole crossing. At least seven people were killed and more than 60 injured near Gopalganj, a hospital official and police told Reuters. On 29 December Prime Minister Tarique Rahman's government summoned India's high commissioner to protest, and said it will take Hasina back only under the extradition treaty. India says the extradition request is under legal review. Her son said another attempt is unlikely until the government changes. Police shot dead party supporters during protests on 19 December, and one man was shot dead on 26 December.
-  update_date: "2026-12-29"
+  update: "Sheikh Hasina, sentenced to death in absentia, tried to return from India on 28 December and was turned back at the Benapole crossing. The toll from the clashes that followed has risen to at least 17, and on 30 December the army, police and border guards began a nationwide security sweep. On 29 December Prime Minister Tarique Rahman's government summoned India's high commissioner to protest, and said it will take Hasina back only under the extradition treaty. India says the extradition request is under legal review. Her son said another attempt is unlikely until the government changes. Police shot dead party supporters during protests on 19 December, and one man was shot dead on 26 December."
+  update_date: "2026-12-31"
   sources_extra:
     - {label: "The Hindu: Bangladesh summons Indian envoy over Hasina's attempt to return", url: "https://www.thehindu.com/news/national/bangladesh-summons-indian-envoy-over-hasinas-unsuccessful-attempt-to-return-home/article71867721.ece"}
     - {label: "Saudi Gazette: Bangladesh summons Indian high commissioner over Hasina's attempted return", url: "https://saudigazette.com.sa/article/667297/world/bangladesh-summons-indian-high-commissioner-over-sheikh-hasinas-attempted-return"}
@@ -54,6 +53,7 @@ BGD:
     - {label: "AP: Bangladesh's ousted leader Sheikh Hasina plans to return from exile", url: "https://apnews.com/article/bangladesh-sheikh-hasina-exile-india-1c668d190907b8ff9c041427fd25c8cb"}
     - {label: "Reuters: Bangladesh vows to arrest Hasina if she returns from India", url: "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/bangladesh-vows-arrest-hasina-if-she-returns-india-2026-11-23/"}
     - {label: "Gulf News (AFP): Ex-Bangladesh PM Hasina to return home despite threat of death", url: "https://gulfnews.com/world/asia/ex-bangladesh-pm-hasina-to-return-home-despite-threat-of-death-2-1.500748778"}
+    - {label: "Al Jazeera: Security crackdown after Hasina's failed return", url: "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"}
   sources:
   - {label: "Reuters: Hasina says Bangladesh barred her entry", url: "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/"}
   - {label: "India TV: Hasina plans comeback on December 26, says aide", url: "https://www.indiatvnews.com/news/world/sheikh-hasina-plans-comeback-in-bangladesh-on-december-26-after-two-years-in-exile-says-aide-2026-12-23-1062676"}
@@ -128,8 +128,8 @@ CHN:
     China's civilisation stretches back more than three millennia, and Confucian values of family, education and hierarchy still shape daily life. The Spring Festival triggers the world's largest annual migration. Mandarin is promoted nationwide, while Cantonese, Shanghainese and minority languages persist. Social media platforms like WeChat and Douyin are woven into everything from payment to dating.
   society: >-
     China lifted hundreds of millions out of poverty and became the world's manufacturing centre and leader in electric vehicles, solar panels and batteries. Its population is shrinking and ageing, youth unemployment is high, and a property crash has hit household wealth. Xinjiang's Uyghurs and Tibetans face mass surveillance and repression.
-  update: "On 23 December the US said the trade truce with China has been extended by six months to 10 July 2027, and China's Commerce Ministry confirmed it. Trump and Xi had met at the G20 summit in Florida in mid-December without agreeing one. On 24 November the anti-corruption watchdog put Shanghai party chief Chen Jining under investigation, carrying Xi's purge into the civilian leadership."
-  update_date: "2026-12-24"
+  update: "In his New Year message on 31 December Xi Jinping said the economy had kept growing despite headwinds, looked ahead to the Communist Party congress in 2027, and hoped more people in Taiwan would join the cause of reunification. From 23 to 26 December China ran a second maritime enforcement operation east of Taiwan and said it had inspected 205 passing ships, a claim not independently verified. Ties with Washington face a new test: President Trump said on 27 December he would let a bill curbing AI chip exports become law, and Beijing has promised countermeasures, though Trump also called Taiwan part of China, which Taipei rejected. China strongly condemned the US strikes on Cuba. On 23 December the two powers extended their trade truce by six months, to 10 July 2027. In November the anti-corruption watchdog put Shanghai party chief Chen Jining under investigation, carrying Xi's purge into the civilian leadership."
+  update_date: "2026-12-31"
   sources_extra:
     - {label: "Al Jazeera: US and China extend trade truce by 6 months", url: "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"}
     - {label: "Christian Science Monitor: After purges, China's Central Committee praises the party's 'rigorous self-governance'", url: "https://www.csmonitor.com/World/Asia-Pacific/2026/1029/china-communist-party-purges-plenum"}
@@ -138,6 +138,7 @@ CHN:
     - {label: "BBC: North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing", url: "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"}
     - {label: "RFA: China says Trump opposes Taiwan leader's actions (16 Dec 2026)", url: "https://www.rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/"}
     - {label: "SCMP: Why no US readout of the Trump-Xi Miami meeting", url: "https://www.scmp.com/news/china/diplomacy/article/3378912/why-no-us-readout-trump-xi-miami-meeting-even-after-6-days"}
+    - {label: "Chinese Foreign Ministry: Xi Jinping's 2027 New Year message", url: "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261231_12089513.html"}
 
 IND:
   pop: 1464
@@ -152,12 +153,14 @@ IND:
     - {label: "The Star (Reuters): Analysis, Modi charts path to 2029 vote with sweeping electoral overhaul in India", url: "https://www.thestar.com.my/news/world/2026/12/02/analysis-modi-charts-path-to-2029-vote-with-sweeping-electoral-overhaul-in-india"}
     - {label: "The Pioneer: Constitution Amendment Bill clears Lok Sabha with 363 votes in favour, 166 against", url: "https://dailypioneer.com/india/delimitation-bill-passes-with-23rd-majority"}
     - {label: "The Bar Bulletin: Constitution (132nd Amendment) Bill passes Lok Sabha", url: "https://thebarbulletin.com/constitution-132nd-amendment-bill-2026-passes-lok-sabha-womens-reservation/"}
+    - {label: "Reuters via Arab News: India forms boundary panel", url: "https://www.arabnews.pk/world/india-forms-panel-to-redraw-electoral-boundaries-under-modis-overhaul-3011546"}
+    - {label: "The Hindu: President gives assent to delimitation bills", url: "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece"}
   culture: >-
     India has 22 official languages and hundreds of others. Bollywood and the southern film industries in Tamil, Telugu and Malayalam reach billions, and cricket is close to a religion. Festivals like Diwali, Holi and Eid fill the calendar. Classical music and dance, yoga and a cuisine that changes every few hundred kilometres are global exports.
   society: >-
     India overtook China as the most populous country in 2023 and is the fastest-growing large economy, with a booming services and tech sector. Yet hundreds of millions still farm small plots, and female workforce participation is low. Caste still shapes marriage, politics and opportunity. Critics warn of pressure on Muslims, the press and the courts under the BJP.
-  update: "Narendra Modi is closing trade deals while redrawing the map of Indian democracy. On 16 December he was in Brussels for the signing of a free trade agreement with the EU after nearly two decades of talks, four days after concluding one with Canada, and India and the US have announced the outline of an interim deal. At home, parliament passed a constitutional change in early December that raises each state's seats by half, caps the lower house at 850 and brings in a one-third quota for women; it still needs half the state legislatures. Congress says the BJP is using the quota to redraw constituencies in its favour, which the government denies. With Pakistan the calm is thin: Indian guards shot dead a Pakistani man on the border on 17 December, and each side summoned the other's diplomats."
-  update_date: "2026-12-24"
+  update: "Narendra Modi's government is now redrawing India's electoral map. A constitutional change passed in early December, ratified by more than half the states and signed by the president on 12 December, raises each state's seats by half, allows up to 850 in the lower house and clears the way for a one-third quota for women. On 30 December the government appointed a commission to draw the new constituencies. Congress says the BJP is using the quota to redraw them in its favour, which the government denies. Abroad, Modi is closing trade deals: he was in Brussels on 16 December for the signing of a free trade agreement with the EU, after concluding one with Canada, and India and the US have agreed an interim deal that is not yet signed. With Pakistan the calm is thin: Indian guards shot dead a Pakistani man on the border on 17 December, and each side summoned the other's diplomats."
+  update_date: "2026-12-31"
 
 IDN:
   pop: 285.7
@@ -379,23 +382,15 @@ MMR:
     Myanmar is overwhelmingly Buddhist, and the golden Shwedagon Pagoda in Yangon and the temples of Bagan are national symbols. Thanaka, a pale bark paste worn on the face, is used by women and children for beauty and sun protection. More than 130 ethnic groups, including the Shan, Karen, Kachin and Rakhine, have their own languages and traditions.
   society: >-
     Since the 2021 coup, resistance forces and ethnic armies have taken large areas, and the military has responded with air strikes on villages. Millions are displaced, and a March 2025 earthquake killed thousands. In 2017 the army drove some 700,000 Rohingya Muslims into Bangladesh in what the UN called genocidal violence.
-  update: >-
-    On 19 November the International Court of Justice ruled by nine votes to six, in a case brought by
-    The Gambia, that Myanmar committed genocide against the Rohingya in northern Rakhine in 2017, the
-    first time it has found a state responsible for genocide. It ordered Myanmar to prosecute those
-    responsible, allow displaced Rohingya to return safely, restore their property and pay compensation,
-    and to report back within two years. Britain expelled Myanmar's defence attaché. A day earlier
-    President Min Aung Hlaing said his government would review its relations with ASEAN, which still
-    keeps him out of its main summits. On 14 December Reuters reported that the government is drafting a
-    peace plan offering armed groups several ways into talks and economic incentives, while the army
-    keeps up its offensives; Min Aung Hlaing wants a peace conference in February 2027.
-  update_date: "2026-12-17"
+  update: "Government-run regional peace talks on 28 to 30 December went ahead without the Kachin and Karen armies and, according to two sources, the Arakan Army. President Min Aung Hlaing wants a national peace conference in February 2027, while the army keeps up its offensives. On 19 November the International Court of Justice ruled by nine votes to six, in a case brought by The Gambia, that Myanmar committed genocide against the Rohingya in northern Rakhine in 2017, the first time it has found a state responsible for genocide. It ordered Myanmar to prosecute those responsible, allow displaced Rohingya to return safely, restore their property and pay compensation, and to report back within two years. Britain expelled Myanmar's defence attaché."
+  update_date: "2026-12-31"
   sources_extra:
     - {label: "The Star (Reuters): Myanmar's military-backed government prepares new peace plan to engage rebels", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/14/myanmar039s-military-backed-government-prepares-new-peace-plan-to-engage-rebels"}
     - {label: "The Manila Times (AP): Myanmar's leader accuses Asean of unfair treatment", url: "https://www.manilatimes.net/2026/11/18/news/myanmars-leader-accuses-asean-of-unfair-treatment/2472928"}
     - {label: "New Straits Times: Myanmar's army-backed leader says he is reconsidering Asean ties", url: "https://www.nst.com.my/world/region/2026/11/1581036/myanmars-army-backed-leader-says-he-reconsidering-asean-ties"}
     - {label: "UN News: World's top court finds Myanmar guilty of genocide against Rohingya", url: "https://news.un.org/en/story/2026/11/1168836"}
     - {label: "BBC: Myanmar committed genocide against Rohingya minority, top UN court rules", url: "https://www.bbc.com/news/articles/c804wzp20ddvo"}
+    - {label: "Reuters via Kathmandu Post: Rebel armies sit out peace talks", url: "https://kathmandupost.com/world/2026/12/30/powerful-rebel-armies-sit-out-myanmar-s-preliminary-peace-talks"}
 
 NPL:
   pop: 29.6

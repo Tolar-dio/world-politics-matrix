@@ -37,9 +37,9 @@ conflicts:
     summary: "Five years after the 2021 coup, Myanmar's war has swung back toward the military on several fronts. With China having pushed the strongest northern ethnic armies into ceasefires, the junta, now presented as an elected government under President Min Aung Hlaing, is using air power, drones and river and sea lift to relieve besieged garrisons and retake towns, while the Arakan Army still holds most of Rakhine State."
     background: "The military seized power on 1 February 2021 and crushed street protests, which pushed opponents into armed resistance alongside long-established ethnic armies. In late 2023 a northern alliance (MNDAA, TNLA, AA) launched Operation 1027 and over the following year resistance forces captured dozens of towns, including the Northeastern Command at Lashio, and the AA took most of Rakhine. By 1 December 2025 anti-junta forces had captured 96 towns, 15 of them district-level or higher.\n\nThe tide turned in 2025. China, worried about its border trade, pipelines and the Kyaukphyu port project, pressured the MNDAA to hand back Lashio and the TNLA to withdraw from Mogok and Mongmit. The junta dissolved its State Administration Council on 31 July 2025, ran a three-phase election from December 2025 to January 2026 that observers called neither free nor fair, and installed Min Aung Hlaing as president in April 2026. This matters because the 'civilian' label is meant to win back foreign engagement (the United States opened direct talks in October 2026) without changing who holds military power."
     year: "Late 2025: the junta followed up its recapture of Kyaukme in northern Shan with offensives elsewhere, while the AA, which had pressed to within about 7 miles of Kyaukphyu, fell back to about 13 miles from the town under combined army, navy and air attack (DMG/BNI). The KNLA captured the Thai border trade town of Mawtaung in Tanintharyi on 14 November 2025. A December 2025 air strike on a hospital in Rakhine killed at least 30 people (Reuters). Voting took place on 28 December, 11 January and 25 January, with KIA-held Kachin townships excluded.\n\nJanuary to April 2026: the KIA resumed attacks on Bhamo on 14 January after a two-week pause and reportedly took Transport Battalion 933 east of the town, while the junta prepared a counteroffensive in Khaunglanhpu and Tsawlaw. The AA attacked the Danyawaddy naval base near Kyaukphyu and on 28 January seized the Point 666 outpost in Pandaung, Bago Region, which guards four military weapons factories. Air strikes killed at least 21 at Hteelin near Bhamo (22 January), 17 at Yoengu in Ponnagyun (24 February), 25 at a trading post in Mindon (1 March) and about 116 AA-held prisoners of war at a prison in Ann Township (8 March). The junta retook Tagaung, the last NUG-held town in Mandalay Region, on 13 March. Parliament convened on 16 March, Ye Win Oo became commander-in-chief on 30 March and Min Aung Hlaing was elected president on 3 April. The same day opposition bodies formed the SCEF to coordinate a federal alternative.\n\nMay to October 2026: under Ye Win Oo the junta retook at least five towns by late May, including Mawtaung on 19 May after a 15-day, three-column counteroffensive that sent 4,000 people fleeing into the hills and toward Thailand. A blast at an explosives store in Namhkam killed more than 46 people on 31 May. Amnesties freed thousands, ex-president Win Myint was released and Aung San Suu Kyi's sentence was commuted to house arrest. On 28 September an air strike on Kyauktaw town in Rakhine killed 50 and wounded at least 58, the deadliest in the state since the December hospital bombing. On 8 October the United States began direct negotiations with the military government."
-    updated: "2026-12-25"
+    updated: "2026-12-31"
     situation: |-
-      The junta's leader, Min Aung Hlaing, ordered a 36-hour pause in offensive operations over Christmas, keeping the right to self-defence. The opposition National Unity Government does not trust it. The Irrawaddy reports that air strikes killed 24 people in the four days before he said so.
+      The junta's leader, Min Aung Hlaing, ordered a 36-hour pause in offensive operations over Christmas, keeping the right to self-defence. The opposition National Unity Government does not trust it. From 28 to 30 December the government held regional peace talks that the Kachin and Karen armies, and reportedly the Arakan Army, stayed away from. The Irrawaddy reports that air strikes killed 24 people in the four days before he said so.
 
       The military holds the centre and the main cities and is using the dry season to go after isolated resistance towns. The Arakan Army controls almost all of Rakhine except Sittwe, Kyaukphyu and Manaung. The Kachin siege of Bhamo is stuck after nearly two years, and the northern Shan front is quiet under Chinese-brokered ceasefires.
 
@@ -104,6 +104,7 @@ conflicts:
       - {date: "2026-11-28", event: "Air strikes on a wedding in Moe Bye township and a market in Mrauk-U kill about 50, by local aid and funeral group counts; opposition groups say more than 70 were killed in the week (AFP, AP)."}
       - {date: "2026-12-23", event: "Military-backed leader announces a two-day halt to offensive operations from 24 December (Reuters)."}
       - {date: "2026-12-24", event: "The army's announced 36-hour Christmas pause begins; armed groups had not said whether they would observe it (Al Jazeera)."}
+      - {date: "2026-12-30", event: "The strongest rebel armies stay away from government-run regional peace talks (Reuters)."}
     outlook: "The November to April dry season favours the military's ground and air operations; watch for junta pushes to break the Bhamo siege and clear AA forces from around Kyaukphyu and Sittwe, and whether the AA escalates in Bago, Magway and Ayeyarwady. Whether US engagement and Chinese pressure produce talks with the KIA or AA, or simply legitimise the new government, is the key diplomatic question. Air strikes on markets, schools and prisons are likely to keep civilian deaths high."
     sources:
       - {label: "AFP via Sharjah24: Death toll from Myanmar weekend airstrikes rises to 50 (29 Nov 2026)", url: "https://sharjah24.ae/en/Articles/2026/11/29/Death-toll-from-Myanmar-weekend-airstrikes-rises-to-50"}
@@ -128,6 +129,7 @@ conflicts:
       - {label: "MarketScreener (Reuters): Myanmar military to stop offensive for two days for Christmas", url: "https://www.marketscreener.com/news/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says-ce7959dadc8df327"}
       - {label: "The Irrawaddy: Myanmar regime bombs kill 24 as coup leader preaches Christmas peace", url: "https://www.irrawaddy.com/news/burma/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace.html"}
       - {label: "Al Jazeera: Myanmar to pause offensives over Christmas as air strikes continue", url: "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue"}
+      - {label: "Reuters via Kathmandu Post: Rebel armies sit out preliminary peace talks", url: "https://kathmandupost.com/world/2026/12/30/powerful-rebel-armies-sit-out-myanmar-s-preliminary-peace-talks"}
   - id: pakistan-afghanistan-war
     checked: "2026-12-26"
     name: "Pakistan-Afghanistan war (Pakistan vs Afghan Taliban)"
@@ -248,6 +250,7 @@ conflicts:
       - label: "Daily Pakistan: Khawaja Asif on talks with Kabul"
         url: "https://en.dailypakistan.com.pk/26-Dec-2026/pakistan-india-military-confrontation-risk-could-rise-amid-terrorism-khawaja-asif-warns"
   - id: pakistan-insurgencies
+    checked: "2026-12-31"
     name: "Pakistan's insurgencies (TTP and allies in Khyber Pakhtunkhwa, BLA in Balochistan)"
     type: insurgency
     intensity: high
@@ -275,14 +278,14 @@ conflicts:
         backers: []
         leaders: []
         strength: "No figure retrieved."
-    summary: "Pakistan is living through its worst militant violence in about five years: the Pakistani Taliban and allied factions wage a daily campaign of bombings and ambushes in Khyber Pakhtunkhwa, while the Balochistan Liberation Army mounts large coordinated assaults on cities, trains and security posts. The violence is the main driver of Pakistan's war with the Afghan Taliban, whom Islamabad blames for sheltering the TTP."
+    summary: "Pakistan is living through its worst militant violence in about a decade: the Pakistani Taliban and allied factions wage a daily campaign of bombings and ambushes in Khyber Pakhtunkhwa, while the Balochistan Liberation Army mounts large coordinated assaults on cities, trains and security posts. The violence is the main driver of Pakistan's war with the Afghan Taliban, whom Islamabad blames for sheltering the TTP."
     background: "The TTP regrouped after the Taliban returned to power in Kabul in 2021 and has since concentrated on police and army targets in the southern districts of Khyber Pakhtunkhwa (Bannu, Lakki Marwat, Dera Ismail Khan, Tank), the former tribal areas (Waziristan, Bajaur, Mohmand, Khyber) and increasingly Punjab and Sindh. New fronts such as Ittehad ul Mujahideen Pakistan, which includes the Hafiz Gul Bahadur Group, allow deniable mass-casualty attacks.\n\nIn Balochistan, Pakistan's largest and poorest province, ethnic Baloch separatists seek greater autonomy and a larger share of resource wealth. The BLA has escalated from roadside attacks to coordinated multi-city assaults, the hijacking and bombing of trains, and attacks on Chinese-linked projects. Pakistan frames both insurgencies as foreign-backed (India, Afghanistan), which both countries deny. This matters because each mass-casualty attack now carries a risk of Pakistani strikes inside Afghanistan."
     year: "Late 2025: a suicide bombing in Islamabad on 11 November prompted Pakistan to declare a 'state of war' on Kabul's sanctuaries.\n\nJanuary to March 2026: the BLA launched coordinated attacks from 31 January on at least 12 locations in Quetta, Gwadar, Mastung and Noshki, torching a police station and attacking a Frontier Corps headquarters; 31 civilians and 17 security personnel died, and officials claimed 133 to 145 militants killed. An ISKP suicide bomber killed at least 31 at a Shia mosque in Islamabad on 6 February. Bombings in Bajaur and Bannu in mid-February helped trigger the February war with Afghanistan, and the TTP leadership ordered attacks in support of the Afghan Taliban.\n\nApril to October 2026: violence spread across both provinces. The BLA ambushed a Coast Guard boat off Gwadar (12 April), a suicide bomber hit a train carrying soldiers in Quetta (24 May, at least 30 dead), and a 4 to 8 July wave of attacks in Balochistan killed 42, 38 of them security personnel. Jamaat-ul-Ahrar attacked the Sindh Rangers headquarters in Karachi on 27 June. A TTP suicide car bomb killed 27 in Tank on 24 July, and a suicide bomber killed at least 14 at an anti-militant rally in Kabal, Swat, on 2 August. Around 18 September a suicide bomber and eight gunmen stormed a police compound in Kohat, starting a 20-hour battle; the attack restarted Pakistan's air war in Afghanistan. CRSS counted 1,415 people killed in Pakistan in July to September alone."
-    updated: "2026-12-24"
-    situation: |
-      Pakistan faces two deadly insurgencies at once. In the northwest, a suicide bomber killed at least 27 people at a funeral in Qambar Khel near Peshawar on 24 December. Nobody has claimed it, and the Pakistani Taliban, who attack police and soldiers almost daily, deny involvement.
+    updated: "2026-12-31"
+    situation: |-
+      Pakistan faces two deadly insurgencies at once. In the northwest, a suicide bomber killed at least 27 people at a funeral in Qambar Khel near Peshawar on 24 December; nobody has claimed it and the Pakistani Taliban deny involvement. Militants stormed a post on the edge of Tank district on 29 December, killing five security personnel, and gunmen killed five police in Dera Ismail Khan on 30 December. The army says three days of operations killed 22 militants.
 
-      In Balochistan, separatists killed 10 civilians on the coastal highway near Pasni on 15 December and eight soldiers in an ambush in Lasbela on 12 December. The most damaging attack was at the Reko Diq copper and gold project, where gunmen took hostages on 4 December. Eight workers died, three of them foreigners, and the owner, Barrick, has suspended all operations. Pakistan accuses India of backing the separatists, which India denies.
+      In Balochistan, separatists killed 10 civilians near Pasni on 15 December and eight soldiers in Lasbela on 12 December. At the Reko Diq copper and gold project, gunmen took hostages on 4 December; eight workers died, three of them foreigners, and Barrick suspended operations. Pakistan accuses India of backing the militants, which India denies.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of 24 December 2026 a suicide bomber has killed at least 27 people at a funeral in Qambar Khel near Peshawar; no group has claimed it and the Pakistani Taliban deny involvement."
@@ -299,7 +302,7 @@ conflicts:
       - "Drone-borne attack on an FC outpost in Karak (23 Feb 2026) shows militant use of drones (Wikipedia)."
       - "Terminology: Pakistan's government calls the TTP 'Fitna al-Khwarij' and the BLA 'Fitna al-Hindustan' (Reuters; Al Jazeera)."
       - "Afghan Taliban link: Pakistan alleges a meeting of BLA, AQIS and Hafiz Gul Bahadur Group leaders hosted by Kandahar's governor; Kabul denies it (Long War Journal)."
-    casualties: "CRSS: 1,415 killed and 558 injured in Jul-Sep 2026 (via Long War Journal). Major 2026 attacks: BLA offensive 31 Jan (31 civilians, 17 security personnel; 133 to 216 militants claimed killed in different tallies), Islamabad mosque 6 Feb (31+), Quetta train 24 May (30+), Balochistan 4-8 Jul (42), Tank 24 Jul (27), Kohat Sep (21 to 31 depending on source). Militant death claims by the military are not independently verified."
+    casualties: "CRSS counts 3,801 violence-linked deaths, militants included, from January to 28 December 2026. CRSS: 1,415 killed and 558 injured in Jul-Sep 2026 (via Long War Journal). Major 2026 attacks: BLA offensive 31 Jan (31 civilians, 17 security personnel; 133 to 216 militants claimed killed in different tallies), Islamabad mosque 6 Feb (31+), Quetta train 24 May (30+), Balochistan 4-8 Jul (42), Tank 24 Jul (27), Kohat Sep (21 to 31 depending on source). Militant death claims by the military are not independently verified."
     displaced: "No sourced 2026 displacement figure retrieved for Pakistan's internal conflicts."
     zones:
       - {name: "Quetta", lat: 30.1798, lng: 66.975, radius_km: 30, note: "Provincial capital; BLA assaults (Jan 2026) and train bombing (May 2026)."}
@@ -330,6 +333,8 @@ conflicts:
       - {date: "2026-12-14", event: "Gunmen kill two polio vaccinators in Bajaur; police say two suspects and a counter-terrorism officer die in a later shootout (AP, AFP)."}
       - {date: "2026-12-15", event: "Gunmen kill 10 civilians on the coastal highway near Pasni, Gwadar district; a soldier and six attackers also die (ISPR, Al Jazeera)."}
       - {date: "2026-12-24", event: "A suicide bomber kills at least 27 mourners in Qambar Khel near Peshawar; the Pakistani Taliban deny responsibility (AP)."}
+      - {date: "2026-12-29", event: "Militants storm a post on the edge of Tank district, killing five security personnel (AFP)."}
+      - {date: "2026-12-30", event: "Gunmen kill five police on patrol in Dera Ismail Khan (Anadolu, Pakistan Times)."}
     outlook: "Expect continued high tempo through winter, with the TTP and IMP focused on police in southern Khyber Pakhtunkhwa and the BLA on spectacular attacks on transport and security hubs. Each mass-casualty attack risks another round of Pakistani strikes in Afghanistan. Watch also for attacks on Chinese nationals and projects, which carry diplomatic weight with Beijing."
     sources:
       - {label: "Express Tribune: Soldier and 10 civilians martyred, 6 terrorists killed in Pasni clearance operation, ISPR", url: "https://tribune.com.pk/story/2645739/soldier-and-10-civilians-martyred-6-terrorists-killed-in-pasni-clearance-operation-ispr"}
@@ -347,6 +352,9 @@ conflicts:
       - {label: "ABC News (AP): Gunmen kill 2 Pakistani health workers during polio vaccination campaign", url: "https://abcnews.com/International/wireStory/gunmen-kill-2-pakistani-health-workers-polio-vaccination-138900405"}
       - {label: "NDTV (AFP): Gunmen kill 2 polio workers in Pakistan", url: "https://www.ndtv.com/world-news/gunmen-kill-2-polio-workers-in-pakistan-12465123"}
       - {label: "AP via NPR member station: Suicide bomber kills 27 at a funeral in northwestern Pakistan", url: "https://www.ideastream.org/2026-12-24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan"}
+      - {label: "Anadolu: 5 killed in attack on Pakistan police vehicle", url: "http://www.aa.com.tr/en/asia-pacific/5-killed-in-attack-on-pakistan-police-vehicle/4175914"}
+      - {label: "Al Arabiya (AFP): Five soldiers, 22 militants killed", url: "https://english.alarabiya.net/News/world/2026/12/31/pakistan-says-five-soldiers-22-militants-killed-in-clashes"}
+      - {label: "CRSS: Pakistan records deadliest year since 2015", url: "https://crss.pk/pakistan-records-deadliest-year-since-2015-sixth-consecutive-year-of-rising-violence"}
 
   - id: thailand-cambodia-border-conflict
     name: "Thailand-Cambodia border conflict"
@@ -495,7 +503,8 @@ conflicts:
       - {"label": "WTAQ (Reuters): China holds patrols around Scarborough Shoal", "url": "https://wtaq.com/2026/12/29/china-holds-naval-air-patrols-around-disputed-scarborough-shoal/"}
 
   - id: philippines-insurgencies
-    updated: "2026-12-24"
+    checked: "2026-12-31"
+    updated: "2026-12-31"
     name: "Philippines insurgencies (NPA and Islamist militants in Mindanao)"
     type: insurgency
     intensity: low
@@ -521,10 +530,11 @@ conflicts:
     summary: "The Philippines' communist and Islamist insurgencies are much weaker than a decade ago but still produce deadly encounters, such as the killing of 19 suspected NPA fighters on Negros in April 2026. In Muslim Mindanao, the long-delayed first Bangsamoro parliament election was finally held on 14 September 2026."
     background: "The NPA has fought the state since 1969 and the Bangsamoro region was created under a peace deal with the Moro Islamic Liberation Front, but splinter Islamist groups such as the Dawlah Islamiyah-Maute Group, which helped lead the 2017 siege of Marawi, remain active in Lanao del Sur. The first election for the Bangsamoro Parliament was repeatedly postponed and was reset by Republic Act No. 12317 to the second Monday of September 2026. This matters because a credible regional government is the main bulwark against renewed Moro insurgency."
     year: "On 17 April 2026 a joint operation killed ten Dawlah Islamiyah-Maute members in Marantao, Lanao del Sur. On 19 April nineteen suspected NPA members were killed in encounters with the military in Toboso, Negros Occidental. On 21 August Marantao's vice mayor was arrested on murder charges. The Bangsamoro Parliament election took place on 14 September; the Bangsamoro Federalist Party won a plurality and the United Bangsamoro Justice Party won all six sectoral seats."
-    situation: |
+    situation: |-
       Both insurgencies are weak but not finished. In Maguindanao del Sur, clashes on 18 and 19 December left seven Bangsamoro Islamic Freedom Fighters and one soldier dead and drove more than a thousand villagers from their homes. A bomb near a chapel in Cotabato City killed a marine on 22 December.
 
-      The communist New People's Army has declared a unilateral truce for Christmas and New Year, but small clashes continued up to it, with two rebels killed in Abra on 20 December. The military says 1,735 members and supporters surrendered, were captured or were killed between January and 10 December, the great majority by surrender.
+      The communist New People's Army declared unilateral truces for Christmas and New Year, the second from 31 December to 1 January. The government declared none, and clashes continued, including in Batangas City on 26 December and in Quezon on 27 December. The military says 1,735 members and supporters surrendered, were captured or were killed between January and 10 December, the great majority by surrender.
+
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
       - text: "As of late October 2026 both insurgencies are at a low ebb, with sporadic military operations. Attention in Mindanao has shifted to forming the first elected Bangsamoro government."
@@ -532,7 +542,7 @@ conflicts:
       - "19 Apr 2026: 19 suspected NPA members killed in encounters with the military at Toboso, Negros Occidental (Wikipedia)."
       - "17 Apr 2026: 10 Dawlah Islamiyah-Maute members killed in a joint law enforcement operation in Marantao, Lanao del Sur (Wikipedia)."
       - "Bangsamoro Parliament election held 14 Sep 2026 under RA 12317; Bangsamoro Federalist Party plurality; UBJP won all six sectoral seats (Wikipedia)."
-      - "No sourced 2026 NPA surrenders or Abu Sayyaf activity were found (Wikipedia)."
+      - "No sourced 2026 Abu Sayyaf activity was found (Wikipedia)."
     casualties: "At least 29 militants killed in the two April 2026 operations (Wikipedia: 2026 in the Philippines). No comprehensive 2026 total retrieved."
     displaced: "No sourced figure retrieved."
     zones:
@@ -545,6 +555,7 @@ conflicts:
       - {date: "2026-09-14", event: "First Bangsamoro Parliament election held."}
       - {date: "2026-12-19", event: "Clashes in Maguindanao del Sur kill seven BIFF fighters and a soldier."}
       - {date: "2026-12-22", event: "A bomb near a chapel in Cotabato City kills a Philippine marine."}
+      - {date: "2026-12-26", event: "Troops and suspected NPA rebels clash in Batangas City on the communist party's anniversary."}
     outlook: "Watch the formation of the new Bangsamoro government and whether losing factions or splinter groups turn to violence, and whether the NPA's remaining fronts on Negros and elsewhere are dismantled."
     sources:
       - {label: "Philstar: Maguindanao del Sur evacuees receive relief aid after clashes", url: "https://www.philstar.com/nation/2026/12/20/2578074/maguindanao-del-sur-evacuees-receive-relief-aid-after-clashes"}
@@ -552,9 +563,11 @@ conflicts:
       - {label: "Inquirer: 2 NPA rebels killed in Abra clash", url: "http://newsinfo.inquirer.net/2360964/2-npa-rebels-killed-in-abra-clash"}
       - {label: "Philippine News Agency: 1.7K NPAs, allies 'neutralized' from Jan. 1 to Dec. 10", url: "https://www.pna.gov.ph/article/afp-17k-npas-allies-neutralized-from-jan-1-to-dec-10"}
       - {label: "Wikipedia: 2026 in the Philippines", url: "https://en.wikipedia.org/wiki/2026_in_the_Philippines"}
+      - {label: "Inquirer: Army, suspected NPA rebels clash in Batangas City", url: "https://newsinfo.inquirer.net/2365137/army-suspected-npa-rebels-clash-anew-in-batangas-city"}
+      - {label: "Philstar: Reds push through New Year truce", url: "https://www.philstar.com/nation/2026/12/31/2580071/reds-push-through-new-year-truce"}
 
   - id: taiwan-strait
-    updated: "2026-12-27"
+    updated: "2026-12-31"
     name: "Taiwan Strait military pressure"
     type: border-clash
     intensity: low
@@ -615,6 +628,7 @@ conflicts:
       - {date: "2026-06-06", event: "First PLA Navy and coast guard 'law enforcement patrols' east of Taiwan (to 10 Jun)."}
       - {date: "2026-12-23", event: "China begins its second maritime 'law enforcement operation' east of Taiwan."}
       - {date: "2026-12-26", event: "China says its operation east of Taiwan has ended after inspecting 205 vessels (Xinhua)."}
+      - {date: "2026-12-31", event: "Xi's New Year message urges people in Taiwan to help bring about reunification."}
     outlook: "Watch whether coast guard patrols east of Taiwan turn into inspections of merchant ships, which would mark a shift from rehearsal to quarantine, and for the next named PLA exercise."
     sources:
       - {label: "China Daily Asia (Xinhua): China concludes operation east of Taiwan", url: "https://www.chinadailyasia.com/hk/article/644836"}
@@ -625,6 +639,7 @@ conflicts:
       - {label: "Wikipedia: Fourth Taiwan Strait Crisis", url: "https://en.wikipedia.org/wiki/Fourth_Taiwan_Strait_Crisis"}
       - {label: "China Daily: PLA drills around Taiwan (28 Jan 2026)", url: "https://mobile.chinadaily.com.cn/html5/2026-01/28/content_006_6979269bed50ccabe15211c7.htm"}
       - {label: "Wikipedia: 2026 in Taiwan", url: "https://en.wikipedia.org/wiki/2026_in_Taiwan"}
+      - {label: "Chinese Foreign Ministry: Xi Jinping's 2027 New Year message", url: "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261231_12089513.html"}
 
   - id: korean-peninsula
     checked: "2026-12-30"
@@ -1556,3 +1571,4 @@ battles:
       - {label: "Dawn: Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack", url: "https://www.dawn.com/news/2049413"}
       - {label: "Punch (AFP): Eight killed in Pakistan mine attack", url: "https://punchng.com/eight-killed-in-pakistan-mine-attack"}
       - {label: "Wikipedia: Reko Diq Mine (coordinates)", url: "https://en.wikipedia.org/wiki/Reko_Diq_Mine"}
+  - {id: "qambar-khel-funeral-bombing-dec-2026", name: "Qambar Khel funeral bombing", conflict: "pakistan-insurgencies", tier: "mid", start: "2026-12-24", end: "2026-12-24", place: "Qambar Khel, Bara tehsil, Khyber district, Pakistan; mapped at the tehsil, approximate", lat: 33.917, lng: 71.467, sides: ["Suicide bomber, unclaimed (Pakistani Taliban deny involvement)", "Mourners at a funeral"], outcome: "Mass-casualty attack on civilians.", forces: "One suicide bomber.", losses: "At least 27 killed (AP).", significance: "One of Pakistan's deadliest attacks of the year.", sources: [{label: "AP: Suicide bomber kills 27 people in northwestern Pakistan", url: "https://apnews.com/article/85b9b651ac246fdf24edbb4fc076f188"}, {label: "Wikipedia: Bara Tehsil (coordinates)", url: "https://en.wikipedia.org/wiki/Bara_Tehsil"}]}

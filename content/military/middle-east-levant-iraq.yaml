@@ -282,6 +282,8 @@ conflicts:
     situation: |-
       The June ceasefire is under its heaviest strain in months. On 26 December an Israeli strike just outside Beirut killed Hezbollah's military chief, Mohammad Ali Sharaf. The next day Israel struck Nabi Chit in the Bekaa after its first evacuation warning in Lebanon since early September, and hit the Shaara Heights repeatedly. At the funeral a senior Hezbollah official said all options were on the table. President Aoun called the strikes a dangerous escalation.
 
+      On 30 December an Israeli drone struck a bus in Tripoli, the first attack in northern Lebanon since June. Israel said it carried Hezbollah weapons; Lebanon's army found none.
+
       Israel occupies a strip of southern Lebanon of about 570 to 600 square km, says it will stay for years, and bars residents from returning.
 
       Inside Lebanon, Hezbollah supporters have protested since 1 December against government decisions on the group's weapons. They suspended an 18-hour airport blockade for the commander's funeral. Aoun says the decisions will stand but he is open to talk.
@@ -297,7 +299,7 @@ conflicts:
       - text: "As of October 2026 Israel holds a security zone of roughly 570-600 sq km up to its Yellow Line, about 12 km deep in places and anchored on Beaufort, with winterised positions and plans for a fallback 'Gray Line' on ridges. The IDF says it will stay 'for years' and keeps striking Hezbollah; about 10 Hezbollah fighters were killed trying to cross the line during one brigade's rotation. The LAF is deploying in Nabatieh and pilot zones and seizing arms caches but does not confront Hezbollah directly. Hezbollah says it will cooperate on a state 'monopoly of arms' but will not give up its arsenal while Israel occupies Lebanese land. More than one million people were displaced and Israel bars return to the zone."
       - text: "On 4 November an Israeli drone strike near Qabrikha killed a man the health ministry and Israeli media identified as a motorcyclist and medical worker, the first such death the ministry has recorded since September; the IDF said it hit two 'suspects' observing its troops. Protests by Hezbollah supporters against the 1 December referral of the Dahr al-Baidar explosives case continued for a sixth day on 6 December, with the airport road blocked again; on 5 December protesters threw two grenades at a riot police unit in Beirut's Bechara El Khoury area, one of which exploded, injuring 29 Internal Security Forces members, and on 6 December Prime Minister Salam put the number of soldiers and police hurt over the week at more than 111. Army commander Rodolphe Haykal told a Hezbollah envoy that the airport highway and the offices of the president and prime minister were red lines, and Hezbollah asked supporters to stay off the airport road (Anadolu, AFP, Alhurra)."
       - text: "On 9 December, the ninth and largest day of protests, Hezbollah supporters blocked roads across Lebanon; organisers announced a halt at 11am but blockades resumed later, including on the airport road, and on 10 December Israeli and Lebanese military delegations were due to resume US-mediated talks by video on verifying that Hezbollah does not return to areas vacated by Israeli troops (Al Jazeera, Jerusalem Post)."
-    updated: "2026-12-28"
+    updated: "2026-12-31"
     technical:
       - "Israeli divisions engaged: 36th, 91st, 146th, 162nd and 98th (98th from 7 Apr 2026); five divisions at peak (Wikipedia: 2026 Lebanon war)."
       - "Israeli-declared Yellow Line (18 Apr 2026) encloses 55 towns and villages, including parts of Marjayoun District north of the Litani and the Shebaa area; occupied area about 570-600 sq km (Wikipedia)."
@@ -363,6 +365,8 @@ conflicts:
       - {date: "2026-12-26", event: "An Israeli strike at Dohat al-Hoss near Beirut kills Hezbollah military chief Mohammad Ali Sharaf (AFP)."}
       - {date: "2026-12-27", event: "Israel strikes the Bekaa after an evacuation warning; President Aoun calls it a dangerous escalation (AFP)."}
       - {date: "2026-12-27", event: "Israel strikes the Bekaa; Hezbollah says all options are on the table."}
+      - {date: "2026-12-30", event: "An Israeli drone strikes a bus in Tripoli; no one is hurt and Lebanon's army reports no weapons aboard."}
+      - {date: "2026-12-31", event: "UNIFIL's mandate ends; withdrawal runs through 2027."}
     outlook: "Watch whether Hezbollah answers the killing of its military chief with fire of its own, whether the LAF moves from seizing caches to dismantling Hezbollah infrastructure north of the Litani (the step Hezbollah warns could mean civil war), whether Israel formalises the fallback 'Gray Line', whether displaced residents return to the 55 villages, and whether the US-Iran track holds, since Hezbollah's restraint has tracked Tehran's."
     sources:
       - {label: "SBS (Reuters, AFP): Israeli strikes in Lebanon escalate, Hezbollah warns of retaliation", url: "https://www.sbs.com.au/news/article/israeli-strikes-in-lebanon-escalate-hezbollah-warns-of-retaliation/duue56m1h"}
@@ -404,6 +408,7 @@ conflicts:
         url: "https://www.jpost.com/middle-east/article-919393"
       - label: "Al Jazeera video: Clashes in Beirut after Christmas"
         url: "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas"
+      - {label: "Al Jazeera: Israeli strike in Tripoli", url: "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"}
   - id: syria-transition-conflict
     name: "Syrian internal conflicts (government vs SDF, Druze Sweida, Alawite coast, ISIS)"
     type: civil-war
@@ -541,11 +546,11 @@ conflicts:
     summary: "Since Assad's fall Israel has occupied the UN buffer zone on the Golan, the Syrian side of Mount Hermon and positions deeper in Quneitra and Daraa, raiding villages and striking Syrian forces. It also acts as protector of Sweida's Druze, flying equipment into the province."
     background: "On 8 December 2024 Israel declared the 1974 disengagement agreement void and moved troops into the demilitarised buffer zone and onto Mount Hermon. Over the following year the UN logged about 900 Israeli ground incursions in Quneitra and Enab Baladi counted about 830 air raids across Syria. Israel says it is preventing hostile forces and weapons from reaching its border; Damascus calls it an occupation. US-mediated security talks in 2025 did not produce an agreement."
     year: "On 28 November 2025 an Israeli arrest raid in Beit Jinn on the slopes of Mount Hermon turned into a firefight that killed 13 Syrians and wounded Israeli soldiers. Netanyahu visited Israeli-held Syrian territory on 19 November 2025 and pledged to protect the Druze. On 20 March 2026 Israeli jets struck government positions at Izraa in Daraa during fighting in Sweida. Incursions and detentions continued (e.g. two people detained in Quneitra on 20 May 2026), and in October 2026 Israel was reported to be building up in Sweida province and airlifting hardware to hills held by the Druze National Guard, while a Syrian was killed in a raid in mid-October, sparking protests."
-    updated: "2026-12-28"
+    updated: "2026-12-31"
     situation: |-
-      Israel holds a strip of southwestern Syria along the Golan Heights, including the summit of Mount Hermon, and raids villages beyond it. On 25 December Syrian state media said its troops bulldozed farmland in northern Quneitra. Syria has condemned such incursions as violations of its sovereignty.
+      Israel holds a strip of southwestern Syria along the Golan Heights, including the summit of Mount Hermon, and raids villages beyond it. Late on 30 December they entered the village of Abidin in Daraa, where Israel said its soldiers came under fire and Syrian state TV said two people were seized. Syria has condemned such incursions as violations of its sovereignty.
 
-      Withdrawal is now openly discussed. After meeting Prime Minister Eisenkot on 22 December, Trump said he believed Israel would give the territory back, without naming which or when. Syria welcomed that. Eisenkot agreed to return to talks but says there will be no withdrawal before security arrangements he is satisfied with, and former defence minister Israel Katz has warned against leaving Mount Hermon.
+      Withdrawal is now openly discussed. After meeting Prime Minister Eisenkot on 22 December, Trump said he believed Israel would give the territory back, without naming which or when. Syria welcomed that. Eisenkot agreed to return to talks but says there will be no withdrawal before security arrangements he is satisfied with, his office denied on 30 December that he had offered any pullback, and former defence minister Israel Katz has warned against leaving Mount Hermon.
 
       The talks follow a crisis. On 16 December an Israeli shell hit a UN observer post near Mount Hermon and killed four Nepalese peacekeepers. Israel apologised and opened an inquiry. On 4 December Israeli forces killed six gunmen they said were approaching their zone in Daraa province.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -586,6 +591,7 @@ conflicts:
       - date: "2026-12-25"
         event: "Israeli forces bulldoze farmland in northern Quneitra, Syrian state TV reports (Asharq Al-Awsat)."
       - {date: "2026-12-27", event: "Israeli shelling in Quneitra knocks out a water pumping station serving about 15,000 people, Syria's Energy Ministry says."}
+      - {date: "2026-12-30", event: "Israel says it is ready for preliminary talks with Syria but denies offering to withdraw; troops enter Abidin in Daraa."}
     outlook: "Watch for a formal Israel-Syria security arrangement (blocked partly by Sweida), any Israeli base inside Sweida province, and clashes if Syrian troops move against the Druze National Guard."
     sources:
       - {label: "Al Jazeera: Israeli forces bombard several areas of southern Syria", url: "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria"}
@@ -608,6 +614,8 @@ conflicts:
         url: "https://english.aawsat.com/arab-world/5357031-israeli-forces-bulldoze-farmland-fruit-trees-northern-quneitra-syria"
       - label: "Eastern Herald: Katz warns on Mount Hermon withdrawal"
         url: "https://easternherald.com/2026/12/24/katz-warns-eisenkot-mount-hermon-withdrawal/"
+      - {label: "Ynetnews: Eisenkot denies agreeing to withdraw from Syria", url: "https://www.ynetnews.com/article/b10qgpzzxx"}
+      - {label: "L'Orient Today (AFP): Syria says Israeli forces carry out incursion", url: "https://today.lorientlejour.com/article/1559310/syria-says-israeli-forces-carry-out-incursion-in-south.html"}
   - id: iraq-militias-us-isis
     name: "Iraq: Iran-aligned militias vs US and neighbours, plus ISIS remnants"
     type: air-missile-campaign

@@ -765,7 +765,12 @@ conflicts:
         strength: "The government says its forces are fully combat ready."
     summary: "On 28 December 2026 US aircraft bombed the port of Havana. Washington says it destroyed a military facility and naval shipyard that built attack drones; Cuba calls that pretext false and says it will answer further aggression by force."
     background: "Pressure built through 2026, after the US captured Venezuela's president in January and cut off the oil Cuba relied on. Trump said in November that he wanted to 'get Cuba done'. In December the New York Times reported that Washington had offered Cuban leaders exile and that planning for strikes had quickened, Marines were sent to Guantánamo, and US tankers moved to Florida."
-    situation: "US F-35s struck the port of Havana in the early hours of 28 December. Trump said a military facility and naval shipyard were destroyed to eliminate a Cuban offensive drone and missile programme. Cuba says a military enterprise site in Casablanca was hit and one person injured, denies building offensive weapons, and has broken off diplomatic relations. The US drone claim and the extent of the damage have not been independently checked.\n\nWashington is not ruling out more. At a Mar-a-Lago summit on 29 December Trump said he wants a free Cuba and that US patience is not unlimited. He said Marco Rubio was holding good talks with Cuba; Cuba's UN envoy said there had been none.\n\nAbroad the reaction is split. A Security Council meeting on 29 December ended without action, with Guterres saying the strike broke international law. Argentina and Colombia back it, while Brazil and Mexico condemn it. At home, House Democrats aim to vote on a war powers resolution on 5 January."
+    situation: |-
+      US F-35s struck the port of Havana in the early hours of 28 December. Trump said a military facility and naval shipyard were destroyed to eliminate a Cuban offensive drone and missile programme. Cuba says a military enterprise site in Casablanca was hit and one person injured, denies building offensive weapons, and has broken off diplomatic relations. The US drone claim and the extent of the damage have not been independently checked.
+
+      Washington is not ruling out more. At a Mar-a-Lago summit on 29 December Trump said he wants a free Cuba and that US patience is not unlimited. He said Marco Rubio was holding good talks with Cuba; Havana says there are no negotiations and it will not surrender. Rights groups report that Cuban authorities have detained dissidents since the strike.
+
+      Abroad the reaction is split. A Security Council meeting on 29 December ended without action, with Guterres saying the strike broke international law. The US and 13 allies signed a declaration voicing US concern about Cuban drones. Argentina and Colombia back the strike, while Brazil and Mexico condemn it. At home, House Democrats aim to vote on a war powers resolution on 5 January.
     casualties: "One person injured (Cuban government, 28 Dec 2026). No deaths reported so far."
     displaced: "No displacement reported."
     zones:
@@ -776,6 +781,7 @@ conflicts:
       - {date: "2026-12-28", event: "Cuba breaks off diplomatic relations with the United States; Mexico, Brazil and Canada offer to mediate."}
       - {"date": "2026-12-29", "event": "The UN Security Council meets on the strike and takes no action (Al Jazeera)."}
       - {"date": "2026-12-29", "event": "Trump tells a summit of Latin American allies he wants a free Cuba and does not rule out more strikes (Reuters)."}
+      - {date: "2026-12-30", event: "Cuba denies any negotiations with the US; rights groups report detentions of dissidents (AFP, AP)."}
     outlook: "Watch whether Cuba retaliates, whether the US strikes again or moves to a cordon or no-fly zone, and whether the war powers resolution due in the House on 5 January passes either chamber."
     sources:
       - {label: "Al Jazeera: Cuba cuts ties with US after attack, vows to respond forcefully", url: "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"}
@@ -789,7 +795,8 @@ conflicts:
       - {"label": "Reuters: Trump vows 'free Cuba' at summit of Latin American allies", "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"}
       - {"label": "MercoPress: Argentina and Colombia back strike, Brazil and Mexico condemn it", "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"}
       - {"label": "Forbes: Congress plans to vote against Cuba strike", "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/congress-plans-to-vote-against-trumps-cuba-strike-next-week/"}
-    updated: "2026-12-30"
+      - {label: "Malay Mail (AFP): Cuba will never kneel before US", url: "https://www.malaymail.com/news/world/2026/12/31/cuba-will-never-kneel-before-us-diaz-canel-vows-after-airstrike/249022"}
+    updated: "2026-12-31"
 battles:
   - id: havana-port-strike-dec-2026
     name: "US strike on the port of Havana"

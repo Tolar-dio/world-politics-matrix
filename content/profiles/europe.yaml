@@ -101,8 +101,9 @@ AUT:
     - {label: "Internazionale (Reuters): Austrian government's No. 2 figure says he will step down", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/10/04/austrian-government-s-no-2-figure-says-he-will-step-down"}
     - {label: "ORF: Babler to step back as SPÖ chair and vice-chancellor", url: "https://orf.at/stories/3444111/"}
     - {label: "Salzburg24: Stocker rules out new elections after Babler exit", url: "https://www.salzburg24.at/news/oesterreich/bundeskanzler-christian-stocker-erteilt-neuwahlen-absage-koalition-will-nach-babler-aus-weiterarbeiten-art-340283"}
-  update: "Austria's three-party coalition is changing a deputy and little else. Social Democrat leader Andreas Babler sat in his last cabinet meeting as vice-chancellor on 23 December and hands over to Finance Minister Markus Marterbauer in early January. Chancellor Christian Stocker says the government has proved the doubters wrong, but his foreign minister, Beate Meinl-Reisinger, conceded that people have yet to feel the results. The far-right FPÖ has led the polls all year."
-  update_date: "2026-12-24"
+    - {label: "ORF: Arson at SPÖ headquarters (in German)", url: "https://orf.at/stories/3452404"}
+  update: "Austria's three-party coalition is changing a deputy while the Social Democrats, its partner on the left, search for a leader. Finance Minister Markus Marterbauer is due to take over as vice-chancellor from Social Democrat Andreas Babler and to present the party's government team on 8 January; who will chair the SPÖ is still open. In the early hours of 30 December someone broke a window at the SPÖ's Vienna headquarters and threw in a burning canister. Police treat it as arson, state security is investigating and no suspect has been named. Chancellor Christian Stocker says the government has proved the doubters wrong, but his foreign minister, Beate Meinl-Reisinger, conceded that people have yet to feel the results. The far-right FPÖ has led the polls all year."
+  update_date: "2026-12-31"
 
 AZE:
   pop: 10.4
@@ -298,8 +299,10 @@ CZE:
     - {label: "AP: Czech Senate election", url: "https://apnews.com/article/czech-republic-senate-election-babis-d206f3edbc7ea0f73b0dbd07b339820b"}
     - {label: "Qatar Tribune (dpa): Czech PM Andrej Babis' party suffers defeat in upper house elections", url: "https://www.qatar-tribune.com/article/259605/world/czech-pm-andrej-babis-party-suffers-defeat-in-upper-house-elections/amp"}
     - {label: "TheJournal.ie (AFP): Hundreds of thousands protest in Czechia over public-media funding overhaul", url: "https://www.thejournal.ie/czechia-public-media-funding-protests-7227143-Nov2026/"}
-  update: "Andrej Babiš finished his first year back in power on 15 December less popular but not threatened. He holds 108 of 200 seats in the lower house and faces no national vote until the presidential election in January 2028. The Senate, where the opposition has the majority, keeps sending his bills back. In November organisers counted at least 350,000 people in Prague protesting against his plan to put public broadcasters on the state budget. On 22 December he asked the EU to postpone carbon charges on heating and road fuel that are due to start being auctioned in January."
-  update_date: "2026-12-24"
+    - {label: "Radio Prague: Public broadcasters to be funded from corporate tax", url: "https://english.radio.cz/czech-public-broadcasters-receive-funding-corporate-income-tax-revenue-8905890"}
+    - {label: "Radio Prague: Babiš pledges to reduce deficits", url: "https://english.radio.cz/pm-babis-pledges-reduce-budget-deficits-next-year-8906095"}
+  update: "Andrej Babiš is ending his first year back in power less popular but not threatened. On 21 December his coalition agreed a new way to pay for Czech Television and Czech Radio: a fixed yearly slice of corporate income tax instead of licence fees, by 1 July 2027 at the latest. Critics say editorial independence still has no safeguards. In November organisers counted at least 350,000 people in Prague protesting against an earlier plan. In his Christmas address Babiš promised to start cutting the deficit, with a savings package of about 100 billion crowns due in January. He holds 108 of 200 seats in the lower house and faces no national vote until the presidential election in January 2028. The Senate, where the opposition has the majority, keeps sending his bills back. On 22 December he asked the EU to postpone carbon charges on heating and road fuel."
+  update_date: "2026-12-31"
 
 DNK:
   pop: 6.0
@@ -461,13 +464,14 @@ GRC:
     Greece is the cradle of Western philosophy, democracy and theatre, and the Acropolis remains its emblem. The Orthodox Church shapes holidays, with Easter the biggest. Islands like Santorini and Mykonos draw millions of visitors. Rebetiko, the "Greek blues" born in refugee communities, and bouzouki music fill tavernas.
   society: >-
     The 2010s debt crisis cost Greece a quarter of its economy and sent hundreds of thousands of young people abroad. Growth has returned and debt is falling. Tourism is about a fifth of GDP. The 2023 Tempi rail crash, which killed 57, sparked the largest protests in years over corruption and state failure.
-  update: "Kyriakos Mitsotakis ruled out early elections on 15 December, pointing to spring 2027. The Predator spyware affair is back at the centre of politics: the firm's founder told an appeals court the state intelligence service had bought and run it, a claim that is unproven, and on 23 December a court ordered Mitsotakis's former aide Grigoris Dimitriadis detained for refusing to testify before releasing him the same day."
-  update_date: "2026-12-24"
+  update: "Greece's wiretapping scandal is dominating politics months before an election. On 30 December Kyriakos Mitsotakis's government barred all ministers from testifying in the appeal trial over the Predator spyware, citing national security. PASOK, the centre-left opposition party whose leader was targeted, called it a departure from constitutional order. Lawyers for the spyware firm's founder have presented documents they say show the state intelligence service bought and used it, a claim that is unproven. On 23 December the court ordered Mitsotakis's nephew and former chief of staff, Grigoris Dimitriadis, detained for refusing to answer questions; he was released the same day. Mitsotakis says elections are planned for spring 2027."
+  update_date: "2026-12-31"
   sources_extra:
     - {label: "To Vima: Budget debate ends under shadow of Predator wiretapping scandal", url: "https://www.tovima.com/politics/budget-debate-ends-under-shadow-of-predator-wiretapping-scandal"}
     - {label: "AP via ABC: Greek court orders prime minister's former aide detained", url: "https://abcnews.com/International/wireStory/greek-court-orders-prime-ministers-former-aide-detained-139146844"}
     - {label: "eKathimerini: Court summons former Greek intelligence chief to testify in Predator spyware trial", url: "https://www.ekathimerini.com/politics/1324211/court-summons-former-greek-intelligence-chief-to-testify-in-predator-spyware-trial"}
     - {label: "Daily Sabah (AFP): Greek PM Mitsotakis dismisses possibility of snap vote amid pressure", url: "https://www.dailysabah.com/world/europe/greek-pm-mitsotakis-dismisses-possibility-of-snap-vote-amid-pressure"}
+    - {label: "The Guardian: Ministers barred from spyware trial", url: "http://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"}
 
 VAT:
   pop: 0.0008
@@ -511,8 +515,10 @@ HUN:
     - {label: "DW: Hungary reverses anti-LGBTQ legislation", url: "https://www.dw.com/en/hungarys-parliament-votes-to-reverse-anti-lgbtq-legislation-from-orban-era/a-79647826"}
     - {label: "Reuters: Hungary and Ukraine agree to reset ties", url: "https://www.reuters.com/world/hungary-ukraine-agree-reset-ties-magyar-says-2026-10-16/"}
     - {label: "Internazionale (Reuters): Hungary detains Viktor Orban's brother in people-smuggling probe, PM says", url: "https://www.internazionale.it/ultime-notizie-reuters/2026/11/10/hungary-detains-viktor-orban-s-brother-in-people-smuggling-probe-pm-says"}
-  update: "Péter Magyar has brought Hungary back into Europe's mainstream in eight months. A deal in May opened the way to 16.4 billion euros of frozen EU money, and on 15 December the European Parliament said the sanctions procedure it began against Hungary in 2018 is no longer justified. The easy part may be over. Hungary is still paying a million euros a day for breaking EU asylum law, and Magyar, who takes a hard line on migration, wants to opt out of joint EU borrowing for Ukraine. Leaders meet on that in January. At home his anti-corruption drive has put two former Orbán ministers under arrest."
-  update_date: "2026-12-24"
+    - {label: "Hungarian government: EU funds have arrived (in Hungarian)", url: "https://kormany.hu/hirek/megerkeztek-az-euromilliardok-a-kormany-hazahozta-az-unios-forrasokat"}
+    - {label: "Europe Now: Magyar warns of unpopular decisions", url: "https://europenow.news/en/business/hungary-budget-magyar-unpopular-decisions-tax-rises"}
+  update: "Péter Magyar has brought Hungary back into Europe's mainstream in eight months. A deal in May opened the way to 16.4 billion euros of frozen EU money, and on 23 December the European Commission paid 9.08 billion euros from its recovery fund. On 15 December the European Parliament said the sanctions procedure it began against Hungary in 2018 is no longer justified. The easy part may be over. New taxes start in January and Magyar has warned of unpopular decisions. Hungary is still paying a million euros a day for breaking EU asylum law, and Magyar, who takes a hard line on migration, wants to opt out of joint EU borrowing for Ukraine, which leaders discuss in January. At home his anti-corruption drive has put two former Orbán ministers under arrest."
+  update_date: "2026-12-31"
 
 ISL:
   pop: 0.40
@@ -921,14 +927,15 @@ RUS:
     Russia's literature, from Pushkin, Tolstoy and Dostoevsky to Chekhov, and its music and ballet, from Tchaikovsky to the Bolshoi, are among the world's most influential. The Orthodox Church has regained a central role since communism fell. Victory Day on 9 May, marking the Soviet defeat of Nazi Germany, is the most important civic holiday.
   society: >-
     Russia's economy runs on oil, gas and, since 2022, a huge expansion of military spending, which has driven inflation and labour shortages. Hundreds of thousands of men have left the country. Opposition leader Alexei Navalny died in an Arctic prison in 2024. Independent media and protest are effectively banned.
-  update: "A Christmas truce with Ukraine took effect on the night of 23 December, the first of three agreed holiday pauses, and each side freed 1,002 prisoners a week earlier. Putin still demands the rest of Donbas before any lasting ceasefire. At home the war is showing up at the petrol pump. Ukrainian drones have hit so many refineries that major fuel companies are limiting sales, the government is importing petrol into January, and fuel prices are up about 18 percent this year. Inflation has climbed to nearly 8 percent, above every official forecast, and on 18 December the central bank held its rate at 14 percent and signalled it could rise. At his year-end press conference Putin put growth at about 1 percent and called the economy stable. The EU adopted its 22nd sanctions package on 17 December. On 23 December the Duma passed a bill letting Putin restrict the internet and phone networks on his own authority, the Moscow Times reported."
-  update_date: "2026-12-24"
+  update: "A second holiday truce with Ukraine took hold on 30 December, and on 31 December the two sides finished swapping 700 prisoners each. Kursk's governor says a Ukrainian strike on the town of Lgov on 30 December killed 21. Putin still demands the rest of Donbas before any lasting ceasefire. At home the war is showing up at the petrol pump. Ukrainian drones have hit so many refineries that major fuel companies are limiting sales, the government is importing petrol into January, and fuel prices are up about 18 percent this year. Inflation has climbed to nearly 8 percent, above every official forecast, and on 18 December the central bank held its rate at 14 percent and signalled it could rise. At his year-end press conference Putin put growth at about 1 percent and called the economy stable. The EU adopted its 22nd sanctions package on 17 December. On 23 December the Duma passed a bill letting Putin restrict the internet and phone networks on his own authority, the Moscow Times reported."
+  update_date: "2026-12-31"
   sources_extra:
     - {label: "Bank of Russia: Key rate kept at 14.00% (18 Dec 2026)", url: "https://cbr.ru/eng/press/pr?file=18122026_133000key_e.htm"}
     - {label: "Xinhua: Highlights from Putin's 2026 year-end press conference", url: "https://english.news.cn/20261211/dcc8368ed7f54510a5d51c84bd1dd69f/c.html"}
     - {label: "tks.ru (Interfax, Rosstat): Inflation beats forecasts (24 Dec 2026)", url: "https://www.tks.ru/politics/2026/12/24/0002/inflyatsiya-v-rossii-prevyisila-prognozyi-i-oslozhnila-perspektivyi-snizheniya-klyuchevoj-stavki"}
     - {label: "Delphi Global Research Center: The past month in Russia, December 2026", url: "https://delphigrc.org/research/glavnoe-the-past-month-in-russia-december-2026"}
     - {label: "PromPolit (Moscow Times): Duma expands Putin's powers to restrict the internet", url: "https://prompolit.info/en/2026/12/24/state-duma-of-the-rf-expands-vladimir-putin-s-powers-to-restrict-internet-and-telecommunications"}
+    - {label: "TASS: Death toll in Lgov rises to 21, governor says", url: "https://tass.com/emergencies/2243899"}
 
 SMR:
   pop: 0.034
@@ -1148,8 +1155,8 @@ UKR:
     Ukrainian identity has strengthened sharply since 2014, and especially since 2022, with many people switching from Russian to Ukrainian. Embroidered vyshyvanka shirts, borscht, which is UNESCO-listed, and Cossack history are symbols of pride. Ukraine won Eurovision in 2016 and 2022. Kyiv's Saint Sophia Cathedral dates to the 11th century.
   society: >-
     Russia's full-scale invasion has killed tens of thousands of civilians and soldiers, displaced millions and occupied about a fifth of the country. Ukraine has become a world leader in drone warfare. The economy depends on Western aid. Corruption scandals, including one in the energy sector in 2025, remain sensitive.
-  update: "Russia hit Kyiv with missiles and hundreds of drones overnight into 30 December, hours before the second holiday truce, and a swap of 700 prisoners each in Belarus was reported under way the same day. The first of three holiday ceasefires ran out late on 25 December; long-range strikes largely paused, but fire near the front did not, and Russia struck Kyiv soon after. Officials counted at least 10 dead across Ukraine in the day to 27 December.  The two sides freed 1,002 prisoners each on 15 and 16 December as the first part of the war's largest exchange. Zelensky told Reuters he would step aside if the war ends with security guarantees, and has said Ukraine is ready for a ceasefire on the current front line; Moscow still demands the rest of Donbas first. Russia keeps hitting the power grid, and in November Zelensky banned reporting on infrastructure damage."
-  update_date: "2026-12-30"
+  update: "A second holiday truce took hold on the night of 30 December, and on 31 December Ukraine and Russia finished swapping 700 prisoners each in Belarus. A further 500 each are expected around 7 January. Hours before the truce Russia hit Kyiv with missiles and hundreds of drones. The first of three holiday ceasefires ran out late on 25 December; long-range strikes largely paused, but fire near the front did not. Zelensky told Reuters he would step aside if the war ends with security guarantees, and has said Ukraine is ready for a ceasefire on the current front line; Moscow still demands the rest of Donbas first. Russia keeps hitting the power grid, and in November Zelensky banned reporting on infrastructure damage."
+  update_date: "2026-12-31"
   sources_extra:
     - {label: "AP (KSAT): Russian attacks kill 10 in Ukraine", url: "https://www.ksat.com/news/world/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/"}
     - {label: "Anadolu: Russia-Ukraine prisoner exchange enters 2nd day in Belarus", url: "https://mobile.aa.com.tr/en/russia-ukraine-war/russia-ukraine-prisoner-exchange-enters-2nd-day-in-belarus/4160954"}
@@ -1168,6 +1175,7 @@ UKR:
     - {label: "Kyiv Independent: Russia confirms ceasefire for Christmas, New Year holidays", url: "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays"}
     - {label: "President of Ukraine: We have managed to agree on a ceasefire for three periods", url: "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"}
     - {label: "Interfax-Ukraine: Ukrainian POWs arrive in Belarus's Gomel", url: "https://en.interfax.com.ua/news/general/1252362.html"}
+    - {label: "AFP via Yahoo: New Year's truce appears to hold", url: "https://www.yahoo.com/news/world/articles/russia-ukraine-years-truce-appears-105358753.html"}
   sources:
   - {label: "Kyiv Independent: Russian attacks kill 2, injure 10 despite ceasefire", url: "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/"}
   - {label: "Euronews: Russia and Ukraine accuse each other of breaching Christmas ceasefire", url: "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"}

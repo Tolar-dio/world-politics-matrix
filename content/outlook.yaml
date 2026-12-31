@@ -14,7 +14,7 @@
 #     forecasts: ids from content/forecasts.yaml
 #     sources:   {label, url}
 year: 2027
-as_of: "2026-12-29"
+as_of: "2026-12-31"
 title: "2027: what the year turns on"
 lead: |
   2026 broke things faster than anyone could mend them. A war in the Gulf shut the world's most important oil route. Voters threw out governments in Hungary, Serbia and Spain and handed Congress to Donald Trump's opponents. Wars in Sudan, Ethiopia, Yemen and Congo began to run into one another.
@@ -104,7 +104,7 @@ questions:
         loses: []
         signs:
           - {text: "The first holiday truce takes effect.", seen: "2026-12-23", open: "#c/russia-ukraine-war"}
-          - {text: "The exchange of about 700 prisoners a side goes ahead."}
+          - {text: "The exchange of about 700 prisoners a side goes ahead.", seen: "2026-12-31", open: "#c/russia-ukraine-war"}
           - {text: "Both sides stop hitting power stations and refineries for a month."}
       - name: "Another year of attrition"
         text: "The truces lapse and the war goes on much as it was: small gains, enormous losses, and a contest over whose economy cracks first."
