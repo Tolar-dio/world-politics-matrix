@@ -107,6 +107,24 @@ news:
   sources:
   - {label: "Africanews (AFP): Thousands of Arabs risk statelessness as they flee Niger", url: "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/"}
   - {label: "The Guardian: Minority Arabs flee Niger ahead of expulsion order", url: "http://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"}
+- date: "2026-12-31"
+  countries: ["KIR", "NZL", "AUS"]
+  category: "culture"
+  headline: "Kiribati is first into 2027 as the new year takes 26 hours to cross the world"
+  summary: "Kiritimati atoll was the first inhabited place to reach midnight. Auckland lit its Sky Tower an hour later, and about a million people watched Sydney's largest fireworks display in the rain. Tonga, in severe drought, allowed fireworks only until 10pm and only toward the sea."
+  good: true
+  sources:
+  - {label: "Al Jazeera: World welcomes 2027 with fireworks, music and traditional ceremonies", url: "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"}
+  - {label: "CBS News/AP: New Year's Eve celebrations ring in 2027", url: "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos"}
+  - {label: "RNZ: Tonga brings in rules for New Year's Eve fireworks", url: "https://www.rnz.co.nz/news/pacific/3381794/tonga-brings-in-rules-for-nye-fireworks-amid-el-nino"}
+- date: "2026-12-31"
+  countries: ["NZL", "WSM"]
+  category: "culture"
+  headline: "Opera tenor Pene Pati leads the Pacific names in New Zealand's New Year honours"
+  summary: "At least 17 people of Pacific heritage were recognised, about one in ten of the list. They include musicians, rugby players and health and social workers."
+  good: true
+  sources:
+  - {label: "RNZ: Pacific excellence and service recognised in New Year honours", url: "https://www.rnz.co.nz/news/pacific/3389123/pacific-excellence-and-service-recognised-in-ny-honours"}
 - date: "2026-12-30"
   countries: ["RUS", "UKR"]
   category: "military"
@@ -213,6 +231,22 @@ news:
   - {label: "ABC News: Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire", url: "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932"}
   - {label: "Korea Times (AFP): Russia, Ukraine exchange deadly strikes hours before New Year truce", url: "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"}
   - {label: "The Moscow Times: At least 10 killed in Ukrainian strike on Kursk region", url: "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641"}
+- date: "2026-12-30"
+  countries: ["CHL"]
+  category: "political"
+  headline: "Mapuche leaders say Chile's government has not consulted them on rewriting the Indigenous law"
+  summary: "The government says it has held more than 150 preparatory meetings before a consultation planned for 2027. Ana Llao, speaking for communities in seven districts of La Araucanía, said none took place there, and that Mapuche in the cities are being left out."
+  sources:
+  - {label: "BioBioChile: Dirigentes mapuches desmienten que exista diálogo", url: "https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/30/consulta-indigena-dirigentes-mapuches-desmienten-que-exista-dialogo-entre-gobierno-y-comunidades.shtml"}
+- date: "2026-12-30"
+  countries: ["BOL", "COD"]
+  category: "science"
+  headline: "Science ends 2026 with a new cat from Bolivia and a new monkey from Congo"
+  summary: "The spotted cat belongs to a group whose members look so alike that they may be as many as five species. People in Congo already had a name for the orange-lipped monkey, Likweli, long before scientists got a clear look at its face. NPR counts it among the first new cat and penguin species identified in more than a century."
+  good: true
+  sources:
+  - {label: "NPR: A tiny shrew, a spotted cat and 2026's other animal discoveries", url: "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries"}
+  - {label: "BBC: From Artemis II to the zeptoverse, 2026's scientific successes", url: "https://www.bbc.com/news/articles/cwlym70y08n7o"}
 - date: "2026-12-29"
   countries: [CUB, USA, RUS, CHN, FRA, GBR]
   category: diplomatic
@@ -941,6 +975,13 @@ news:
   - {label: "N1: Campaign silence begins at midnight ahead of Serbia's presidential election", url: "https://n1info.rs/english/news/campaign-silence-begins-at-midnight-ahead-of-serbias-presidential-election/"}
   - {label: "B92: Election campaign silence begins at midnight", url: "https://www.b92.net/english/politics/296308/election-campaign-silence-begins-at-midnight/vest"}
   confidence: confirmed
+- date: "2026-12-24"
+  countries: ["WSM"]
+  category: "political"
+  headline: "Samoa's opposition leader and former prime minister is charged again"
+  summary: "Police in Apia charged Tuilaepa Sailele Malielegaoi with defamation, insulting words and contempt of court over an online interview about Prime Minister Laaulialemalietoa Leuatea Schmidt. He has pleaded not guilty to earlier defamation charges, which are due back in court in March."
+  sources:
+  - {label: "The Pasifika: Oceania This Week, citing Talamua Online and PMN", url: "https://www.thepasifika.com/oceania-this-week-5"}
 - date: "2026-12-23"
   countries: [MOZ]
   category: political
@@ -951,6 +992,14 @@ news:
   - {label: "Southafrica Today: Nearly 3,000 prisoners benefit from Chapo's pardon", url: "https://southafricatoday.net/africa-news/southern-africa/mozambique/mozambique-nearly-3000-prisoners-benefit-from-chapos-pardon"}
   confidence: reported
   good: true
+- date: "2026-12-23"
+  countries: ["TON", "FJI", "WSM", "MHL", "PNG"]
+  category: "humanitarian"
+  headline: "El Niño drought puts four Pacific countries under emergency rule"
+  summary: "Tonga, Fiji, Samoa and the Marshall Islands have declared emergencies or disasters as water runs short. The World Bank says farming and fishing output could fall by about a tenth, and mines in Papua New Guinea are affected too. Australia and New Zealand are shipping in water, tanks and hygiene kits."
+  sources:
+  - {label: "The Straits Times (Reuters): El Niño drought hits Pacific islands and PNG mining", url: "https://www.straitstimes.com/asia/australianz/el-nino-drought-deepens-in-pacific-islands-prompting-australia-nz-to-send-aid"}
+  - {label: "AAP: Australia sends emergency water to drought-hit Tonga", url: "https://aapnews.aap.com.au/news/australia-sends-emergency-water-to-drought-hit-tonga"}
 - date: "2026-12-21"
   countries: [BHS, USA]
   category: political
@@ -1405,6 +1454,21 @@ news:
   sources:
   - {label: "AP: South Sudan faces threat of famine as peace deal falters (21 Dec 2026)", url: "https://apnews.com/article/south-sudan-famine-ipc-898dec56712d0e53019284ee2389dc8a"}
   - {label: "UN News: Famine projected in three areas of South Sudan by March", url: "https://news.un.org/en/story/2026/12/1169040"}
+- date: "2026-12-21"
+  countries: ["FJI"]
+  category: "political"
+  headline: "Fiji will vote on a new government and a new constitution on the same day, 3 February"
+  summary: "The president issued writs for a general election and the country's first national referendum. Voters will decide whether to replace the 2013 constitution with the bill parliament passed on 17 December."
+  sources:
+  - {label: "PACNEWS: Writ issued, Fijians face dual vote on 3 February", url: "https://pina.com.fj/2026/12/21/writ-issued-fijians-face-dual-vote-on-government-and-new-constitution-on-03-february/"}
+- date: "2026-12-21"
+  countries: ["VUT"]
+  category: "economic"
+  headline: "Vanuatu secures about $20 million from the world's new climate damage fund"
+  summary: "The four-year project would cover community grants, mental health care, household insurance and moving one vulnerable community, reaching about 8,800 people from March 2027. The agreement still has to be signed."
+  good: true
+  sources:
+  - {label: "PACNEWS (VBTC): Vanuatu secures VT2.4 billion in loss and damage funding", url: "https://pina.com.fj/2026/12/21/vanuatu-secures-vt2-4-billion-in-loss-and-damage-funding/"}
 - date: "2026-12-20"
   countries: [IND, PAK]
   category: diplomatic
@@ -1882,6 +1946,14 @@ news:
   sources:
   - {label: "Asharq Al-Awsat: Sudanese groups agree in Kigali on immediate humanitarian truce", url: "https://english.aawsat.com/arab-world/5354083-sudanese-groups-agree-kigali-immediate-humanitarian-truce"}
   confidence: reported
+- date: "2026-12-17"
+  countries: ["USA"]
+  category: "science"
+  headline: "The journal Science picks AI's effect on mathematics as its breakthrough of 2026"
+  summary: "The choice goes to machines that changed how mathematics is done, over a year that also sent astronauts farther from Earth than ever before."
+  sources:
+  - {label: "Science: 2026 Breakthrough of the Year", url: "https://www.science.org/content/article/breakthrough-2026"}
+  - {label: "Anadolu: Eight scientific milestones of 2026", url: "http://aa.com.tr/en/science-technology/year-ender-8-scientific-milestones-that-pushed-boundaries-in-2026/4174816"}
 - date: '2026-12-16'
   countries: [HRV]
   category: political
@@ -3046,6 +3118,14 @@ news:
   - {label: "The Moscow Times: Putin doubles down on Ukraine war demands in annual press conference", url: "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500"}
   - {label: "Kyiv Independent: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff", url: "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"}
   - {label: "Kyiv Post (ISW): Russian Offensive Campaign Assessment, December 10, 2026", url: "https://www.kyivpost.com/post/92654"}
+- date: "2026-12-10"
+  countries: ["AFG"]
+  category: "humanitarian"
+  headline: "Taliban charge Hazara families rent on homes they own in western Kabul"
+  summary: "The Taliban say the land under Omid-e-Sabz, home to about 80,000 people, belongs to the state, so every sale there was void. Residents told Rukhshana Media they must pay backdated rent or leave, and that Taliban families are moving into emptied homes."
+  sources:
+  - {label: "Rukhshana Media: Taliban evict Hazaras from homes in Kabul", url: "https://rukhshana.com/en/taliban-evict-hazaras-from-homes-in-upmarket-kabul-neighbourhood"}
+  - {label: "ICIP: Forced displacement of Hazaras", url: "https://www.icip.cat/en/opinion/forced-displacement-of-hazaras"}
 - date: '2026-12-09'
   countries: [IRL]
   category: political
@@ -3079,6 +3159,14 @@ news:
   sources:
   - {label: "OECD: Growth holds, but buffers are wearing thin", url: "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"}
   confidence: confirmed
+- date: "2026-12-04"
+  countries: ["BRA"]
+  category: "political"
+  headline: "Brazil recognises the boundaries of another Guarani-Kaiowá territory"
+  summary: "The Indigenous agency approved about 12,000 hectares at Laranjeira Nhanderu in Mato Grosso do Sul, a step toward legal protection. In the same week, families elsewhere in the state faced court orders to leave farms they say are their ancestral land."
+  sources:
+  - {label: "Funai: Terra Indígena Laranjeira Nhanderu", url: "https://www.gov.br/funai/pt-br/assuntos/noticias/2026/funai-aprova-identificacao-e-delimitacao-de-terra-indigena-laranjeira-nhanderu-no-mato-grosso-do-sul"}
+  - {label: "Cimi: Retomadas Guarani e Kaiowá podem ser despejadas", url: "https://cimi.org.br/2026/12/toco-preto-tapyi-kora-kaiowa-guarani-reintegracao-adc-87-stf"}
 - date: '2026-12-03'
   countries: [IND]
   category: political
@@ -3808,6 +3896,23 @@ news:
   - {label: "Xinhua: UN chief condemns attack on humanitarian house in Sudan", url: "https://english.news.cn/20261204/34ae0fb4c7e64f268392a6e3d2cbe607/c.html"}
   - {label: "Xinhua: 8 civilians killed in drone strikes in W. Sudan, humanitarian guesthouse hit, rights group says", url: "https://english.news.cn/20261204/e4ce218838434ebcb57550186bc5eb1e/c.html"}
   - {label: "Radio Dabanga: Drone strikes kill seven displaced civilians in Blue Nile and damage UN aid workers' guest house in South Darfur", url: "https://www.dabangasudan.org/en/all-news/article/drone-strikes-kill-seven-displaced-civilians-in-blue-nile-and-damage-un-aid-workers-guest-house-in-south-darfur"}
+- date: "2026-12-03"
+  countries: ["TZA", "SSD", "LSO", "SWZ", "PSE", "CHN", "BRB"]
+  category: "culture"
+  headline: "UNESCO adds 60 living traditions, from Tanzanian singeli to Jerusalem's sesame bread"
+  summary: "Countries including Tanzania, South Sudan, Lesotho and Eswatini got their first listing. Also in: Chinese cuisine, Barbadian road tennis, Japanese calligraphy, the oud, shared by 16 countries, and the lullabies of Turkmenistan, Tajikistan and Iran. Nearly a third of the entries were submitted by several countries together."
+  good: true
+  sources:
+  - {label: "UNESCO: 60 new cultural practices inscribed", url: "https://www.unesco.org/en/articles/unesco-inscribes-60-new-cultural-practices-intangible-cultural-heritage"}
+  - {label: "UN News (French): the full list of new entries", url: "https://news.un.org/fr/story/2026/12/1159949"}
+- date: "2026-12-03"
+  countries: ["KEN", "TZA"]
+  category: "science"
+  headline: "East Africa has given science 940 new species in a decade"
+  summary: "They include a fish named after Wakanda, a Kenyan mountain toad that needed a genus of its own, and a Tanzanian hibiscus spotted in a scan of a specimen collected 149 years ago."
+  good: true
+  sources:
+  - {label: "WWF: 900+ new species recorded in East Africa since 2015", url: "https://africa.panda.org/?59847/Fish-called-Wakanda-and-solitary-volcano-toad-among-900-new-species-recorded-in-East-Africa-since-2015"}
 - date: '2026-12-02'
   countries: [PNG]
   category: political

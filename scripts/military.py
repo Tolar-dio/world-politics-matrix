@@ -26,7 +26,7 @@ STATUS = {"active", "fragile-ceasefire", "frozen"}
 BASE_KINDS = {"air", "naval", "army", "joint", "missile", "nuclear", "space-intel",
               "logistics", "chokepoint", "contested-feature"}
 TIERS = {"critical", "important", "notable"}
-NEWS_CATS = {"military", "political", "diplomatic", "economic", "humanitarian"}
+NEWS_CATS = {"military", "political", "diplomatic", "economic", "humanitarian", "culture", "science"}
 
 
 class BuildError(Exception):

@@ -324,3 +324,23 @@ PRY:
 BGR:
   leader:
     - {date: "2026-12-30", who: "Rumen Radev, prime minister, at the year's last cabinet meeting", text: "“We are seeing out a difficult but, I would say, pivotal year in which Bulgarians opened up new prospects for the country through their vote.”", source: "BTA", url: "https://www.bta.bg/en/news/bulgaria/1275429-pm-radev-reports-on-government-s-work-and-criticizes-opposition-political-leade"}
+
+TON:
+  press:
+    - {date: "2026-12-29", who: "Matangi Tonga, via RNZ Pacific", text: "The fire commissioner tied a record number of bushfires to the drought, and explained why New Year fireworks may only be fired toward the sea or over open rugby fields.", source: "RNZ Pacific", url: "https://www.rnz.co.nz/news/pacific/3381794/tonga-brings-in-rules-for-nye-fireworks-amid-el-nino"}
+
+CHL:
+  press:
+    - {date: "2026-12-30", who: "BioBioChile", text: "Gave its Araucanía lead to Mapuche leaders who reject the government's claim that it has already consulted more than a hundred communities about changing the Indigenous law.", source: "BioBioChile", url: "https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/30/consulta-indigena-dirigentes-mapuches-desmienten-que-exista-dialogo-entre-gobierno-y-comunidades.shtml"}
+
+AFG:
+  press:
+    - {date: "2026-12-10", who: "Rukhshana Media, run by Afghan women journalists", text: "Reported from a Hazara district of Kabul where families are being charged rent on homes they bought.", source: "Rukhshana Media", url: "https://rukhshana.com/en/taliban-evict-hazaras-from-homes-in-upmarket-kabul-neighbourhood"}
+
+WSM:
+  press:
+    - {date: "2026-12-25", who: "Talamua Online, via The Pasifika", text: "Led on the new charges against opposition leader Tuilaepa Sailele Malielegaoi over what he said about the prime minister in an online interview.", source: "The Pasifika", url: "https://www.thepasifika.com/oceania-this-week-5"}
+
+VUT:
+  press:
+    - {date: "2026-12-21", who: "VBTC, the public broadcaster, via PACNEWS", text: "Explained what a $20 million climate damage grant would pay for, from mental health care to moving a whole community.", source: "PACNEWS", url: "https://pina.com.fj/2026/12/21/vanuatu-secures-vt2-4-billion-in-loss-and-damage-funding/"}

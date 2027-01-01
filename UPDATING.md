@@ -40,13 +40,21 @@ Headline searches return the same few wars every day. After the general sweep, s
 python3 scripts/rotation.py regions 7
 ```
 
+The world is more than its governments and wars. Every run, also look for and add:
+
+- at least one `culture` story (music, film, books, food, sport, religion, language, festivals) and, most days, one `science` story (medicine, space, nature, archaeology), from a different part of the world than the day before
+- at least one story about people who aren't a government: a strike, a court case, an Indigenous community, migrants, students
+- at least two stories a week from the Pacific and Australasia (RNZ Pacific, PACNEWS, Islands Business, ABC Pacific)
+
+`regions 7` also counts the categories. If `culture` and `science` together are under five for the week, look harder. If a country's own press covered a story, cite that outlet beside the wire service.
+
 Add between 5 and 20 items to the top of `news:` in `content/news.yaml`:
 
 ```yaml
 news:
   - date: "2026-10-28"            # the day it happened (local time where it happened)
     countries: [UKR, RUS]         # ISO3 codes from content/tenure.yaml
-    category: military            # military | political | diplomatic | economic | humanitarian
+    category: military            # military | political | diplomatic | economic | humanitarian | culture | science
     conflict: russia-ukraine-war  # optional: id of a conflict in content/military/*.yaml
     headline: "Short headline in sentence case"
     summary: "Two to four sentences: what happened and why it matters."
@@ -159,6 +167,20 @@ Nine open questions the year turns on, each with a chain of causes, two or three
 - On the first run of each quarter, reread the whole file, refresh the four `numbers:`, and check that no path's signs are all seen while the text still calls it a possibility.
 
 The calendar on the same page comes from `upcoming:` in `content/news.yaml`. Keep every national election and fixed deadline of the year in it, not only the next few weeks.
+
+### One event, many tellings (`content/tellings.yaml`)
+
+One event, told by four to seven people around it. It shows that sides differ about what an event was; it is not a debate page and never declares a winner.
+
+- Add one when a major event is truly contested, about one a week at most. Keep six to ten, and drop the oldest once its event has faded. Recheck the two newest on each run: `agreed:` must still be undisputed, and `unknown:` must still be unknown.
+- At least one telling must come from someone living through it, not from a government or an army.
+- Open the source and copy a `quote:` exactly, under 15 words. No quote is better than one from memory or from a search snippet that cuts off. `says:` is a fair summary that the speaker would accept.
+- `leaves:` is required for every telling, including the ones that are easy to sympathise with. It names a fact left out, with the same evidence standard as news. It is never a jibe.
+- `missing:` says whose voice you couldn't find. Look for them first.
+
+### Peoples the map leaves out (`content/peoples.yaml`)
+
+Nations and peoples that a map of states hides. Once a week, recheck two entries and add one new one, until there are about sixty. Keep continents balanced; candidates are Adivasi, Hmong, Karen, Baloch, Oromo, Assyrians, Catalans, Navajo, Maya, Inuit, Nahua, Ainu, Fulani, Batwa, Chagossians and Circassians. Use the people's own name for themselves in `own:`, a number with its source, and a dated `now:`. `at:` is one place in the homeland. Never draw or imply borders. Prefer sources by or close to the people themselves. When news touches one of them, update `now:`.
 
 ### Forecasts (`content/forecasts.yaml`)
 

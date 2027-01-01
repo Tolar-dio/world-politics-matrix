@@ -133,6 +133,13 @@ def regions(days):
                 count[r] += 1
     for r, k in sorted(count.items(), key=lambda kv: kv[1]):
         print(f"{k:4}  {r}")
+    cats = dict.fromkeys(("culture", "science"), 0)
+    for x in news():
+        if str(x["date"]) >= cut:
+            cats[x.get("category")] = cats.get(x.get("category"), 0) + 1
+    print("\nby category")
+    for c, k in sorted(cats.items(), key=lambda kv: kv[1]):
+        print(f"{k:4}  {c}")
 
 
 def main():

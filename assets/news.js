@@ -4,7 +4,7 @@
 
   const $ = (sel) => document.querySelector(sel);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const CAT_LABEL = { military: 'Military', political: 'Political', diplomatic: 'Diplomatic', economic: 'Economic', humanitarian: 'Humanitarian' };
+  const CAT_LABEL = { military: 'Military', political: 'Political', diplomatic: 'Diplomatic', economic: 'Economic', humanitarian: 'Humanitarian', culture: 'Culture', science: 'Science and nature' };
   const state = { cat: 'all', region: 'all', q: '' };
   let news, loaded = [], byId, conflicts, threads = new Map();
   const CONF = {

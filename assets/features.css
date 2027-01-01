@@ -475,3 +475,44 @@ body.tm-on .lens-box, body.tm-on .globe-tools { display: none; }
 .path-tabs small { display: block; margin-top: 1px; font-weight: 400; font-size: 12.5px; opacity: .78; }
 body.path-on #legend-wrap { display: none; }
 .news-mini.cal li { grid-template-columns: 26px 1fr; }
+
+/* See it another way: tellings, peoples, calendars, lives */
+.mpin { position: relative; display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; background: none; cursor: pointer; pointer-events: auto; }
+.mpin i { width: 11px; height: 11px; border-radius: 50%; background: #C79A3B; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .45); }
+.mpin.on i { width: 15px; height: 15px; background: #1B2A3A; }
+.mpin span { position: absolute; top: 27px; left: 50%; transform: translateX(-50%); padding: 2px 8px; border-radius: 5px; background: #1B2A3A; color: #fff; font: 600 12px/1.35 var(--sans); white-space: nowrap; }
+.tell-who { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 16px; }
+.tell-who button { min-height: 44px; padding: 8px 13px; border-radius: 9px; border: 1px solid var(--rule); background: transparent; color: var(--ink); font: 600 14px/1.25 var(--sans); text-align: left; cursor: pointer; }
+.tell-who button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper, #fff); }
+.tell-place { margin: 0; font: 400 14px/1.4 var(--sans); color: var(--ink-2); }
+.tell blockquote { margin: 6px 0 12px; padding: 0; border: 0; font: 400 24px/1.28 var(--serif); color: var(--ink); text-wrap: balance; }
+.tell-gap { margin: 14px 0; padding: 12px 14px; border-radius: 9px; background: color-mix(in srgb, var(--brass) 13%, transparent); }
+.tell-gap b { display: block; margin-bottom: 2px; font: 700 14px/1.4 var(--sans); }
+.ppl-facts { margin: 14px 0 4px; font-family: var(--sans); }
+.ppl-facts div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 9px 0; border-top: 1px solid var(--rule); }
+.ppl-facts dt { color: var(--ink-2); font-size: 14px; line-height: 1.45; }
+.ppl-facts dd { margin: 0; font-size: 15px; line-height: 1.4; }
+.day-parts, .cals, .life, .ten { list-style: none; margin: 12px 0; padding: 0; font-family: var(--sans); }
+.day-parts li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 10px 0; }
+.day-parts b, .day-parts span { font-size: 15px; line-height: 1.3; }
+.day-parts i { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--brass); }
+.day-parts small { grid-column: 1 / -1; font-size: 13px; line-height: 1.5; color: var(--ink-2); }
+.cals li { display: grid; grid-template-columns: 104px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--rule); }
+.cal-year { margin: 0; font: 400 28px/1.05 var(--serif); font-variant-numeric: lining-nums; overflow-wrap: anywhere; }
+.cals b { font-size: 15px; } .cals b span { font-weight: 400; }
+.cals div p { margin: 3px 0 5px; font-size: 14px; line-height: 1.45; color: var(--ink-2); }
+.cals a { font-size: 14px; }
+.life-go { display: flex; flex-wrap: wrap; gap: 8px; }
+.life li { padding: 11px 0; border-top: 1px solid var(--rule); }
+.life b { display: block; font-size: 17px; line-height: 1.3; }
+.life small { display: block; margin-top: 2px; font-size: 14px; line-height: 1.45; color: var(--ink-2); }
+.ten li { display: grid; grid-template-columns: 58px 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.ten span { font-size: 16px; font-variant-numeric: tabular-nums; }
+.ten a { font-size: 16px; font-weight: 600; } .ten small { display: block; font-size: 14px; color: var(--ink-2); }
+#home-many .more-link a + a { margin-left: 16px; }
+/* On a phone the tellers sit in one row you can swipe, so the telling itself stays in view. */
+@media (max-width: 720px) {
+  .tell-who { flex-wrap: nowrap; overflow-x: auto; margin-inline: -18px; padding-inline: 18px; scrollbar-width: none; scroll-padding-inline: 18px; }
+  .tell-who::-webkit-scrollbar { display: none; }
+  .tell-who button { flex: none; white-space: nowrap; }
+}

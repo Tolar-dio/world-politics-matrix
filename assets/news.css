@@ -32,6 +32,8 @@ body.news-page { overflow: auto; height: auto; }
 .cat-military { background: #7E231C; color: #FFE8C2; }
 .cat-political { background: color-mix(in srgb, var(--brass) 26%, transparent); }
 .cat-diplomatic { background: color-mix(in srgb, #4F8A8B 26%, transparent); }
+.cat-culture { background: color-mix(in srgb, #C2693F 26%, transparent); }
+.cat-science { background: color-mix(in srgb, #5E8C4A 28%, transparent); }
 .cat-humanitarian { background: color-mix(in srgb, #9C8DB8 28%, transparent); }
 .ctry { color: var(--ink-2); text-decoration: none; }
 .ctry:hover { color: var(--link); text-decoration: underline; }

@@ -1,0 +1,258 @@
+# One event, many tellings: the same event as told by the people on each side of it, and under it.
+# Built into data/tellings.json and shown at #tellings. See UPDATING.md ("One event, many tellings").
+#
+# - id, title, date, countries, open (an in-site link)
+#   agreed:   what nobody disputes, in two or three sentences
+#   tellings: 4 to 6, and at least one must be someone living through it, not a government:
+#     - {who, place, country (ISO3), at: [lat, lng],
+#        quote: exact words, under 15 of them, or leave it out,
+#        says: the telling in a sentence or two, as they would put it,
+#        leaves: what this telling leaves out (apply it to every side, including the ones you sympathise with),
+#        source: {label, url}}
+#   unknown:  what cannot be known yet
+#   missing:  whose voice is not here, and why
+as_of: "2027-01-01"
+tellings:
+  - id: havana
+    title: "The night the US bombed Havana"
+    date: "2026-12-28"
+    countries: [CUB, USA]
+    open: "#c/us-cuba-conflict"
+    agreed: "Before dawn on 28 December US aircraft hit a military-run site and a shipyard at Casablanca, across the harbour from Old Havana. One person was reported injured. Cuba broke off relations with the United States the same day."
+    tellings:
+      - who: "Donald Trump"
+        place: "Mar-a-Lago, Florida"
+        country: USA
+        at: [26.68, -80.04]
+        quote: "building, assembling, and testing various attack drones"
+        says: "This was a precise strike on a factory for weapons that could reach America. The danger has been removed, and a far heavier attack will follow if Cuba hits back."
+        leaves: "Evidence. The Associated Press noted that US military officials had not publicly raised a threat from Cuba, and that it was unclear whether such a programme exists."
+        source: {label: "Al Jazeera: Cuba cuts diplomatic ties with US after attack", url: "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"}
+      - who: "Miguel Díaz-Canel, president"
+        place: "Havana"
+        country: CUB
+        at: [23.13, -82.39]
+        quote: "a limited, yet entirely unjustified, attack"
+        says: "Cuba has no weapons meant for America and wants none. The excuse was invented, and a small country has every right to defend itself."
+        leaves: "What the site was for, beyond belonging to the military's business system. Rights groups counted at least seven activists and religious figures detained by the next day."
+        source: {label: "Cuban Foreign Ministry: Statement by the President", url: "http://misiones.cubaminrex.cu/en/articulo/statement-president-cuba-miguel-diaz-canel-bermudez"}
+      - who: "Yuliet Valdés Pérez, mother of three"
+        place: "Casablanca, beside the shipyard"
+        country: CUB
+        at: [23.145, -82.34]
+        quote: "You know how it begins, but you never know how it will end."
+        says: "The windows and the floor shook. Nobody on the street has slept, and every noise might be the next one."
+        leaves: "Nothing she could be expected to know. She is describing a night, not a policy."
+        source: {label: "AP: Fear grips Havana's Casablanca neighborhood", url: "http://apnews.com/article/havana-attack-us-cuba-trump-84ef564b61e35b9140d56e1e952a3358"}
+      - who: "Ramon Medina Arca, water seller"
+        place: "Old Havana"
+        country: CUB
+        at: [23.14, -82.35]
+        quote: "attacking doesn't mean help"
+        says: "He used to be a mechanic. Now the pipes are dry and he sells water from a trolley. His life was hard before the bombs, and bombs will not fix the pipes."
+        leaves: "Whom he blames most. The reporter who met him points to years of mismanagement as well as this year's US fuel blockade."
+        source: {label: "The Guardian: Cubans fear bombs will make their lives even harder", url: "http://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder"}
+      - who: "Cuban exiles"
+        place: "Miami"
+        country: USA
+        at: [25.77, -80.22]
+        says: "More than a hundred people gathered from early morning, chanting for a free Cuba and waving American flags. To them the strike is the beginning of the end of the dictatorship."
+        leaves: "The people under the bombs. They were celebrating from 370 km away, and some of them have family on the island."
+        source: {label: "Caracol Radio: Cubanos en Miami reaccionan", url: "https://caracol.com.co/2026/12/28/cubanos-en-miami-reaccionan-tras-ataque-de-eeuu-fin-del-castrismo-o-injerencia-de-trump"}
+      - who: "Claudia Sheinbaum, president of Mexico"
+        place: "Mexico City"
+        country: MEX
+        at: [19.43, -99.13]
+        quote: "Latin America and the Caribbean must be a region of peace."
+        says: "No neighbour gets to settle its quarrels here by force. Mexico will be a bridge for talks."
+        leaves: "That the region is split. Colombia's president applauded the strike."
+        source: {label: "NPR: World leaders react to US attack on Cuba", url: "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"}
+    unknown: "Whether drones were being built there. Cuba says no and the US says it destroyed the proof. No independent inspection has been reported."
+    missing: "Cuban dissidents on the island. Several were detained. One well-known figure, Manuel Cuesta Morúa, had not been seen since he was taken from his home, AP reported on 30 December."
+
+  - id: gedaref
+    title: "A war crosses a river"
+    date: "2026-12-25"
+    countries: [SDN, ETH, EGY]
+    open: "#c/sudan-saf-rsf"
+    agreed: "On 25 December fighting broke out where the Sudanese town of Gallabat faces the Ethiopian town of Metema. Sudan's army fought the paramilitary Rapid Support Forces. Thousands of people fled on both sides of the border."
+    tellings:
+      - who: "Sudan's government"
+        place: "Khartoum"
+        country: SDN
+        at: [15.6, 32.53]
+        quote: "field and technical evidence"
+        says: "The attackers came out of Ethiopia with Ethiopian help. That makes Ethiopia an aggressor, and Sudan has the right to answer."
+        leaves: "The accusation in return: Ethiopia says Sudan supports rebels inside its borders and shelled Metema, killing scores of civilians. Sudan denies the shelling."
+        source: {label: "Madar: Arab League condemns Ethiopian attacks on Sudan", url: "https://eng.madar.mr/news/arab-league-unanimously-condemns-ethiopian-attacks-sudan-extraordinary-ministerial-session-gedaref-gallabat-resolution-20261229"}
+      - who: "Ethiopia's foreign ministry"
+        place: "Addis Ababa"
+        country: ETH
+        at: [9.03, 38.74]
+        quote: "Ethiopia has not attacked Sudan"
+        says: "The Arab League has condemned something that did not happen. Ethiopia wants a ceasefire, and others are pushing Sudan's army toward a fight."
+        leaves: "That RSF fighters were there. Its own prime minister said he had told them to move away from the border, the day before the battle."
+        source: {label: "Anadolu: Ethiopia rejects Arab League resolution", url: "https://www.aa.com.tr/en/middle-east/ethiopia-rejects-arab-league-resolution-condemning-alleged-attacks-on-sudan/4175857"}
+      - who: "The RSF and its allies"
+        place: "Nyala, western Sudan"
+        country: SDN
+        at: [12.05, 24.88]
+        quote: "humiliating defeat"
+        says: "The army has been beaten in the east, where it thought it was safe, and the war has a new front."
+        leaves: "The people who live in the towns it is advancing through."
+        source: {label: "Reuters: Sudan's military and rival RSF battle near Ethiopian border", url: "https://reut.rs/4fXKfqi"}
+      - who: "Egypt's government"
+        place: "Cairo"
+        country: EGY
+        at: [30.04, 31.24]
+        quote: "direct assault"
+        says: "Sudan's security is Egypt's security. Anyone who attacks Sudan should expect Egypt to act."
+        leaves: "Its own long quarrel with Ethiopia over the dam on the Blue Nile, which gives Cairo a reason to see this war the way it does."
+        source: {label: "Addis Standard: Egypt says attack on Sudan would constitute direct assault", url: "https://addisstandard.com/egypt-says-attack-on-sudan-would-constitute-direct-assault-threatens-necessary-deterrent-measures"}
+      - who: "A resident, unnamed"
+        place: "Metema, Ethiopia"
+        country: ETH
+        at: [12.96, 36.17]
+        quote: "It's unknown who is dead and who has survived"
+        says: "RSF fighters broke through the border. People are leaving with what they can carry."
+        leaves: "A name, for safety. Nobody could independently confirm the details."
+        source: {label: "Addis Standard: Heavy fighting erupts along Metema-Gallabat frontier", url: "https://addisstandard.com/heavy-fighting-erupts-along-metema-gallabat-frontier-on-ethiopia-sudan-border"}
+      - who: "Fadl Eissa, displaced"
+        place: "On the road from Gallabat, Sudan"
+        country: SDN
+        at: [13.3, 35.9]
+        quote: "the war is not theirs to fight"
+        says: "Ordinary people are paying for this, and even the drivers taking them to safety are raising their prices."
+        leaves: "Which side he blames. He asks only for civilians to be protected."
+        source: {label: "Radio Tamazuj: Clashes along Sudan-Ethiopia border displace people from Gallabat", url: "https://www.radiotamazuj.org/en/news/article/saf-rsf-clashes-along-sudan-ethiopia-border-displace-people-from-gallabat"}
+    unknown: "Who gave the order, and how many died. Both armies claim victory and both governments accuse the other of killing civilians."
+    missing: "The dead. Nobody has published a list of names from either town."
+
+  - id: taiwan
+    title: "Taiwan, in brackets"
+    date: "2026-12-27"
+    countries: [TWN, CHN, USA]
+    open: "#c/taiwan-strait"
+    agreed: "In a message reported on 27 December, Donald Trump wrote that almost all chips are made in China, with Taiwan in brackets beside it. He had said much the same to reporters on 18 December. US policy for decades has been to take no position on Taiwan's sovereignty."
+    tellings:
+      - who: "Donald Trump"
+        place: "Mar-a-Lago, Florida"
+        country: USA
+        at: [26.68, -80.04]
+        quote: "almost all Chips are made in China (Taiwan!)"
+        says: "The point was the chip export bill, which he thinks is badly designed."
+        leaves: "That for 23 million people the word in brackets mattered far more than the bill."
+        source: {label: "ABC News (Australia): Taipei alarmed after Trump describes Taiwan as part of China", url: "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"}
+      - who: "Xi Jinping"
+        place: "Beijing"
+        country: CHN
+        at: [39.9, 116.4]
+        quote: "the great cause of our motherland's reunification"
+        says: "People on both sides of the strait are one family, and more of those in Taiwan should help bring it back together."
+        leaves: "That China has never ruled out force, and sent patrol ships into the waters east of the island the week before."
+        source: {label: "Al Jazeera: Xi urges Taiwanese to support reunification", url: "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address"}
+      - who: "Taiwan's government"
+        place: "Taipei"
+        country: TWN
+        at: [25.03, 121.56]
+        quote: "Taiwan is Taiwan"
+        says: "The remark was mistaken. Taiwan is a democracy that makes its own chips and its own decisions."
+        leaves: "How much it depends on him. It can correct Washington in public, but not do without it."
+        source: {label: "Global Taiwan Institute: 2026 closes with uncertainty", url: "https://globaltaiwan.org/2026/12/taiwan-is-taiwan-2026-closes-with-uncertainty-over-us-taiwan-policy"}
+      - who: "The Kuomintang, Taiwan's main opposition"
+        place: "Taipei"
+        country: TWN
+        at: [25.05, 121.53]
+        says: "Either the president did not see this coming, or he knew and did not tell the public. Both are failures."
+        leaves: "What it would have said to Washington instead."
+        source: {label: "Taipei Times: KMT urges Lai to clarify security risks", url: "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870322"}
+      - who: "People in Taiwan, in a survey"
+        place: "Across the island"
+        country: TWN
+        at: [23.9, 121.0]
+        says: "In November about 86 percent favoured keeping some form of the status quo, and 83 percent rejected Beijing's offer of one country, two systems."
+        leaves: "The survey came before the post, and a government body published it."
+        source: {label: "Mainland Affairs Council: public opinion survey, November 2026", url: "https://ws.mac.gov.tw/001/Upload/297/relfile/8012/84744/c282eedd-e49c-4041-bb55-de4ca74138f6.pdf"}
+    unknown: "Whether it was a slip, a message or a bargaining chip. The White House has not announced any change of policy."
+    missing: "People in mainland China who see it differently from their government. They cannot say so in public without risk."
+
+  - id: hasina
+    title: "The locked gate at Benapole"
+    date: "2026-12-28"
+    countries: [BGD, IND]
+    open: "#BGD"
+    agreed: "On 28 December Sheikh Hasina, prime minister of Bangladesh until a student uprising in 2024, came to the land border from India and was not let in. A Bangladeshi court has sentenced her to death in her absence. At least 17 people were killed in the unrest around her return."
+    tellings:
+      - who: "Sheikh Hasina"
+        place: "Petrapole crossing, India"
+        country: IND
+        at: [23.04, 88.87]
+        quote: "They locked the gate and I don't know why"
+        says: "This is her country, which her father led to independence. An illegal government is afraid to let her come home."
+        leaves: "The conviction: crimes against humanity, over the killing of protesters in 2024."
+        source: {label: "The Kathmandu Post (Reuters): Hasina says Bangladesh barred her entry", url: "https://kathmandupost.com/world/2026/12/28/hasina-says-bangladesh-barred-her-entry-as-clashes-kill-seven"}
+      - who: "Bangladesh's parties"
+        place: "Dhaka"
+        country: BGD
+        at: [23.81, 90.41]
+        says: "Leaders of 44 parties vow to stop her political comeback and condemn India for helping her try. The government says it will take her only under the extradition treaty."
+        leaves: "How strange it looks to demand someone's return and lock the gate when she arrives."
+        source: {label: "The Business Standard: 44 parties vow to resist political comeback by Hasina", url: "https://www.tbsnews.net/bangladesh/politics/44-parties-vow-resist-political-comeback-hasina-awami-league-1645466"}
+      - who: "India's foreign ministry"
+        place: "New Delhi"
+        country: IND
+        at: [28.61, 77.21]
+        quote: "of her own free will"
+        says: "She wants to return, which is normal. Extradition takes time and has to go through the courts."
+        leaves: "That India has sheltered her for two years and was her closest ally in power."
+        source: {label: "Al Jazeera: India says Hasina wants to return voluntarily", url: "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily"}
+      - who: "Mujibur Rahman, hospital director"
+        place: "Gopalganj, Hasina's home district"
+        country: BGD
+        at: [23.0, 89.83]
+        quote: "Several are in critical condition in the operating theatre"
+        says: "More than 40 people have come in with bullet wounds."
+        leaves: "Who shot them. A hospital counts the wounded from every side."
+        source: {label: "The Kathmandu Post (Reuters): Hasina says Bangladesh barred her entry", url: "https://kathmandupost.com/world/2026/12/28/hasina-says-bangladesh-barred-her-entry-as-clashes-kill-seven"}
+    unknown: "Who killed whom near Gopalganj. Her party says security forces fired live rounds at its marchers. That has not been independently confirmed."
+    missing: "The families of the protesters killed in 2024, up to 1,400 people by the UN's estimate. None of the reports read for this page quoted them, and it is their case."
+
+  - id: hormuz
+    title: "Who closed the strait?"
+    date: "2026-12-31"
+    countries: [IRN, USA, QAT, OMN]
+    open: "#c/strait-of-hormuz-shipping-war"
+    agreed: "Iran restricts ships in the Strait of Hormuz. The US stops ships going to and from Iran's ports. Ships are being hit more often than once a day, and oil rose more than 5 percent on 31 December."
+    tellings:
+      - who: "Mohammad Bagher Ghalibaf, speaker of parliament"
+        place: "Tehran"
+        country: IRN
+        at: [35.69, 51.39]
+        quote: "nobody else can export oil either"
+        says: "A blockade is an act of war. If Iran cannot sell its oil, its neighbours will not sell theirs."
+        leaves: "The sailors on those ships, most of them from countries with no part in the war."
+        source: {label: "Al Jazeera: Iran says it has begun to break the US naval blockade", url: "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"}
+      - who: "US Central Command"
+        place: "Tampa, Florida"
+        country: USA
+        at: [27.95, -82.46]
+        says: "The main lanes are clear of mines. More than 4,500 ships have crossed under American protection, and the blockade has cost Iran 35 billion dollars in oil revenue."
+        leaves: "How dangerous the route still is. By one count, ships were attacked about one and a half times a day in December."
+        source: {label: "The National: US officials brief shipping industry on Hormuz", url: "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz"}
+      - who: "A shipping market analyst"
+        place: "The oil trade"
+        country: GBR
+        at: [51.51, -0.13]
+        says: "Neither side is winning. Gulf exports climbed back to as much as 85 percent of the prewar level in October, and the attacks went on anyway."
+        leaves: "Who is right. It counts cargo, prices and the dead: 88 civilian seafarers this year in all the world's waters, 53 of them in the Black Sea."
+        source: {label: "Argus: No end in sight for Iran shipping attacks", url: "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2921867-viewpoint-no-end-in-sight-for-iran-shipping-attacks"}
+      - who: "The UN's shipping agency, for the crews"
+        place: "Ships at anchor in the Gulf"
+        country: OMN
+        at: [25.3, 56.6]
+        quote: "deeply concerned about the wellbeing and safety of seafarers"
+        says: "Thousands of sailors, dockers and offshore workers are caught in this, and their safety comes before trade."
+        leaves: "Who is responsible. The agency has to work with all of them."
+        source: {label: "International Maritime Organization: Strait of Hormuz", url: "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-strait-of-hormuz.aspx"}
+    unknown: "How many ships have really been hit. The UN agency had confirmed 150 attacks by 10 December; other counts are higher."
+    missing: "The seafarers in their own words. They come mostly from the Philippines, India and other countries far from the war, and the reports read for this page had officials speaking about them instead of them speaking."

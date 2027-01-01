@@ -93,6 +93,7 @@ def build(content: Path, data: Path, ids: set[str], md, paras, pretty_date) -> d
     # Storylines.
     build_tours(content, data, ids)
     build_outlook(content, data, ids, per_country, md, paras, pretty_date)
+    build_many(content, data, ids, pretty_date)
     build_threads(content, data, ids, per_country, md, pretty_date)
 
     # Forecasts.
@@ -438,6 +439,53 @@ def build_outlook(content: Path, data: Path, ids: set[str], per_country: dict, m
         "year": year, "as_of": str(doc["as_of"]), "pretty": pretty_date(str(doc["as_of"])), "title": str(doc["title"]), "lead": paras(doc["lead"]),
         "numbers": [{"value": str(n["value"]), "label": str(n["label"]), "note": str(n.get("note") or ""), "source": n["source"]} for n in doc.get("numbers") or []],
         "questions": out}, ensure_ascii=False, separators=(",", ":")))
+
+
+def build_many(content: Path, data: Path, ids: set[str], pretty_date) -> None:
+    """One event told by several people, the peoples a map of states hides, and the clock each country lives by."""
+    link_ok, _, _ = _links(content, data, ids)
+
+    def check(cond, msg):
+        if not cond:
+            raise BuildError(msg)
+
+    def at(v, where):
+        check(isinstance(v, list) and len(v) == 2 and -90 <= v[0] <= 90 and -180 <= v[1] <= 180, f"{where}: `at` must be [lat, lng]")
+        return v
+
+    tdoc, tout = _load_yaml(content / "tellings.yaml") or {}, []
+    for e in tdoc.get("tellings") or []:
+        where = f"tellings.yaml: {e.get('id')}"
+        check(e.get("id") and e.get("agreed") and e.get("unknown") and e.get("missing"), f"{where}: needs id, agreed, unknown and missing")
+        check(ISO_DATE.match(str(e.get("date") or "")), f"{where}: date must be YYYY-MM-DD")
+        check(link_ok(str(e.get("open") or "")), f"{where}: `open: {e.get('open')}` points nowhere")
+        check(not set(e["countries"]) - ids, f"{where}: unknown countries {set(e['countries']) - ids}")
+        check(4 <= len(e["tellings"]) <= 7, f"{where}: needs four to seven tellings")
+        voices = []
+        for t in e["tellings"]:
+            w = f"{where}: {t.get('who')}"
+            check(t.get("says") and t.get("leaves"), f"{w}: needs both `says` and `leaves`")
+            check(t.get("country") in ids, f"{w}: unknown country {t.get('country')}")
+            check(len(str(t.get("quote") or "").split()) < 15, f"{w}: keep the quote under 15 words")
+            voices.append({"who": str(t["who"]), "place": str(t["place"]), "country": t["country"], "at": at(t.get("at"), w),
+                           "quote": str(t.get("quote") or ""), "says": str(t["says"]), "leaves": str(t["leaves"]), "source": _sources([t.get("source")], w)[0]})
+        tout.append({"id": e["id"], "title": str(e["title"]), "date": str(e["date"]), "pretty": pretty_date(str(e["date"])), "countries": e["countries"],
+                     "open": str(e.get("open") or ""), "agreed": str(e["agreed"]), "tellings": voices, "unknown": str(e["unknown"]), "missing": str(e["missing"])})
+    tout.sort(key=lambda x: x["date"], reverse=True)
+
+    pdoc, pout = _load_yaml(content / "peoples.yaml") or {}, []
+    for p in pdoc.get("peoples") or []:
+        where = f"peoples.yaml: {p.get('id')}"
+        check(all(p.get(k) for k in ("id", "name", "number", "language", "text", "now", "countries", "sources")), f"{where}: a field is missing")
+        check(not set(p["countries"]) - ids, f"{where}: unknown countries {set(p['countries']) - ids}")
+        pout.append({**{k: str(p.get(k) or "") for k in ("id", "name", "own", "also", "number", "language", "text", "now")},
+                     "countries": p["countries"], "at": at(p.get("at"), where), "sources": _sources(p["sources"], where)})
+    for lst, name in ((tout, "tellings"), (pout, "peoples")):
+        check(len({x["id"] for x in lst}) == len(lst), f"{name}.yaml: an id is used twice")
+    zones = json.loads((content / "zones.json").read_text())
+    (data / "many.json").write_text(json.dumps({
+        "tellings": tout, "peoples": pout, "pretty": pretty_date(str(pdoc.get("as_of"))), "zones": zones,
+    }, ensure_ascii=False, separators=(",", ":")))
 
 
 def _days_ago(news: dict, n: int) -> str:

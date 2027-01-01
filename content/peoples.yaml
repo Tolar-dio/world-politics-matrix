@@ -1,0 +1,283 @@
+# Peoples the map leaves out: nations, languages and communities that a map of states hides.
+# Built into data/peoples.json and shown at #peoples. See UPDATING.md ("Peoples the map leaves out").
+#
+# - id, name, own (what they call themselves), or also: a note when there is no single name, countries, at: [lat, lng]
+#   number: how many, as a phrase, always an estimate; language
+#   text: who they are; now: what is happening to them, dated; sources (at least one)
+as_of: "2027-01-01"
+peoples:
+  - id: kurds
+    name: Kurds
+    own: "Kurd"
+    countries: [TUR, IRQ, IRN, SYR]
+    at: [37.3, 43.5]
+    number: "30 to 36 million across four states"
+    language: "Kurdish: Kurmanji, Sorani and southern dialects"
+    text: "A mountain people promised a path to a state in 1920 and dropped from the treaty three years later. Only in northern Iraq do they govern themselves."
+    now: "In January 2026 Syria formally recognised Kurdish identity and made Nowruz a holiday. By autumn, Kurdish students were protesting because schools may teach the language for only three hours a week."
+    sources:
+      - {label: "Middle East Minorities: The Kurds", url: "https://middleeastminorities.org/communities/kurdish"}
+      - {label: "Al-Monitor: Battle for language rights", url: "https://www.al-monitor.com/originals/2026/10/syrias-kurds-arabs-find-common-cause-battle-language-rights"}
+  - id: yazidis
+    name: Yazidis
+    own: "Êzîdî"
+    countries: [IRQ, SYR]
+    at: [36.32, 41.86]
+    number: "Several hundred thousand, most from Sinjar in Iraq"
+    language: "Kurmanji Kurdish"
+    text: "Followers of an old faith centred on the Peacock Angel, which their neighbours have often mistaken for devil worship. Islamic State set out to destroy them in 2014."
+    now: "Twelve years on, more than 325,000 are still displaced in Iraq and 2,822 are missing, a report found in December 2026."
+    sources:
+      - {label: "Shafaq News: Iraq minority report, December 2026", url: "http://shafaq.com/en/society/Iraq-minority-report-325K-Yazidis-displaced-58-Christian-villages-encroached"}
+  - id: druze
+    name: Druze
+    own: "al-Muwahhidun, the unitarians"
+    countries: [SYR, LBN, ISR]
+    at: [32.71, 36.57]
+    number: "About 700,000 in Syria, with more in Lebanon and Israel"
+    language: "Arabic"
+    text: "A closed faith that split from Shia Islam a thousand years ago and takes no converts. Its people serve in rival armies on different sides of the same borders."
+    now: "Sweida, the Druze province of Syria, is still outside Damascus's control. Most of the people displaced by the killings there in summer 2025 have been too afraid to return."
+    sources:
+      - {label: "EU Agency for Asylum: Druze in Syria", url: "https://www.euaa.europa.eu/country-guidance-syria-2026/4103-druze"}
+      - {label: "House of Commons Library: Syria's minorities in 2026", url: "https://commonslibrary.parliament.uk/research-briefings/cbp-10429"}
+  - id: rohingya
+    name: Rohingya
+    own: "Ruáingga"
+    countries: [MMR, BGD, MYS]
+    at: [20.8, 92.5]
+    number: "About 3 million worldwide"
+    language: "Rohingya"
+    text: "Muslims from the coast of western Myanmar whom the state stripped of citizenship in 1982 and calls foreigners. The army drove more than 700,000 out in 2017."
+    now: "1.2 million live in camps in Bangladesh, and the count is still rising. In November 2026 the world's top court found Myanmar guilty of genocide against them."
+    sources:
+      - {label: "The Straits Times: Rohingyas continue to flee Myanmar", url: "http://www.straitstimes.com/asia/se-asia/rohingyas-continue-to-flee-myanmar-but-even-abroad-safety-remains-elusive"}
+      - {label: "Devlens: Rohingya count hits 1,209,811", url: "https://devlensbd.org/2026/12/18/rohingya-population-1209811-november-uk-aid-halved-2026-27"}
+  - id: uyghurs
+    name: Uyghurs
+    own: "Uyghur"
+    countries: [CHN, KAZ]
+    at: [39.5, 76.0]
+    number: "More than 11 million in China"
+    language: "Uyghur, a Turkic language in Arabic script"
+    text: "A Turkic Muslim people of the oasis towns on the old Silk Road. China calls their home Xinjiang, the new frontier; many of them call it East Turkestan."
+    now: "Amnesty International reported in December 2026 that surveillance and the threat of punishment are erasing their language and faith. China says it is building a shared national identity."
+    sources:
+      - {label: "Amnesty International: They have achieved what they wanted", url: "https://www.amnesty.org/en/documents/ASA17/1694/2026/en"}
+  - id: tibetans
+    name: Tibetans
+    own: "Böpa"
+    countries: [CHN, IND, NPL]
+    at: [30.5, 90.5]
+    number: "About 7 million in China, and a shrinking exile community"
+    language: "Tibetan"
+    text: "A Buddhist people of the high plateau, ruled from Beijing since the 1950s. Their spiritual leader, the 14th Dalai Lama, has lived in India since 1959."
+    now: "Few can leave any more. Only 81 reached exile in the past five years. In the last five years of the 1990s it was more than 12,000. China claims the right to approve the next Dalai Lama."
+    sources:
+      - {label: "DW: Numbers of Tibetan exiles plummet", url: "http://www.dw.com/en/numbers-of-tibetan-exiles-plummet-as-china-tightens-grip/a-77229131"}
+  - id: hazara
+    name: Hazara
+    own: "Azra"
+    countries: [AFG, PAK, IRN]
+    at: [34.5, 67.3]
+    number: "Several million; Afghanistan has no reliable count"
+    language: "Hazaragi, a form of Persian"
+    text: "Mostly Shia people from Afghanistan's central highlands, persecuted for more than a century for their faith and their faces."
+    now: "In Kabul, the Taliban are charging Hazara families rent on homes they own in Omid-e-Sabz, a district of about 80,000, and evicting some who cannot pay."
+    sources:
+      - {label: "Rukhshana Media: Taliban evict Hazaras from homes in Kabul", url: "https://rukhshana.com/en/taliban-evict-hazaras-from-homes-in-upmarket-kabul-neighbourhood"}
+  - id: amazigh
+    name: Amazigh (Berbers)
+    own: "Imazighen, the free people"
+    countries: [MAR, DZA, LBY, TUN]
+    at: [31.8, -6.5]
+    number: "25 to 30 million speakers; many more by descent"
+    language: "Tamazight, in its own ancient script, Tifinagh"
+    text: "North Africa's people before the Arab conquest, and still most of its ancestry. Their language became official in Morocco only in 2011 and in Algeria in 2016."
+    now: "Morocco's last census counted a quarter of the population using an Amazigh language. Amazigh groups say the real share is far higher."
+    sources:
+      - {label: "Middle East Minorities: The Amazigh", url: "https://middleeastminorities.org/communities/amazigh"}
+      - {label: "Minority Rights Group: Amazigh in Morocco", url: "https://minorityrights.org/communities/amazigh-in-morocco"}
+  - id: tuareg
+    name: Tuareg
+    own: "Kel Tamasheq, the speakers of Tamasheq"
+    countries: [MLI, NER, DZA, LBY, BFA]
+    at: [20.0, 4.5]
+    number: "2 to 3 million"
+    language: "Tamasheq"
+    text: "Camel herders and traders of the central Sahara, divided among five countries when the French left. The men wear the veil, dyed with indigo."
+    now: "Tuareg-led separatists in Mali lost their stronghold, Kidal, to the army and its Russian allies in October 2026, and are fighting on in the desert around it."
+    sources:
+      - {label: "African Commission on Human and Peoples' Rights: draft study", url: "https://achpr.au.int/sites/default/files/files/2026-09/engdraft-study-mapping.pdf"}
+  - id: sahrawi
+    name: Sahrawi
+    own: "Sahrawi, people of the desert"
+    countries: [MAR, DZA, MRT]
+    at: [26.5, -12.5]
+    number: "About 500,000"
+    language: "Hassaniya Arabic"
+    text: "The people of Western Sahara, which Spain left and Morocco took in the 1970s. Tens of thousands fled to camps in Algeria and raised their grandchildren there."
+    now: "UN peacekeepers, there since 1991 and promised a referendum that never came, were leaving in November 2026."
+    sources:
+      - {label: "Reuters: As peacekeepers leave Western Sahara, refugees yearn to end wait", url: "https://www.reuters.com/world/africa/peacekeepers-leave-western-sahara-refugees-yearn-end-half-century-wait-2026-11-02"}
+  - id: maasai
+    name: Maasai
+    own: "Il-Maasai, the speakers of Maa"
+    countries: [KEN, TZA]
+    at: [-3.0, 35.6]
+    number: "About 1.2 million in Kenya and 430,000 to a million in Tanzania"
+    language: "Maa"
+    text: "Cattle herders of the Rift Valley whose grazing lands became the Serengeti, the Masai Mara and Ngorongoro. They share them with lions and are asked to make way for tourists."
+    now: "The African Commission and a UN expert raised the alarm in December 2026. More than 30 people, most of them herders, had reportedly been arrested in Tanzania since August over grazing and the deaths of ten lions."
+    sources:
+      - {label: "African Commission: The Maasai in Ngorongoro and Loliondo", url: "https://achpr.au.int/en/news/press-releases/2026-12-04/human-rights-situation-maasai-indigenous-peoples"}
+      - {label: "IWGIA: Tanzania", url: "https://www.iwgia.org/en/news/iw-2026-tanzania?lang=en"}
+  - id: san
+    name: San
+    also: "Many names, such as Ju/'hoansi; no single one"
+    countries: [BWA, NAM, ZAF, AGO]
+    at: [-21.5, 21.0]
+    number: "About 140,000 in Botswana, Namibia and South Africa"
+    language: "Several languages with click consonants"
+    text: "Hunter-gatherers whose ancestors split from the rest of humanity's family tree earlier than almost anyone's. They painted southern Africa's rocks for thousands of years."
+    now: "Most now live on other people's farms or in settlements, among the poorest citizens of Botswana and Namibia."
+    sources:
+      - {label: "OPAF, citing Minority Rights Group and national censuses", url: "https://opaf.app/comprendre"}
+  - id: sami
+    name: Sámi
+    own: "Sápmelaš"
+    countries: [NOR, SWE, FIN, RUS]
+    at: [68.8, 24.0]
+    number: "About 100,000"
+    language: "Ten living Sámi languages, all endangered"
+    text: "The Indigenous people of northern Scandinavia and the Kola Peninsula. Their homeland, Sápmi, runs across four countries, and they have elected parliaments in three of them."
+    now: "Reindeer herding competes with mines and wind farms. Inari Sámi, down to about 400 speakers, is growing again thanks to nurseries where it is the only language spoken."
+    sources:
+      - {label: "IWGIA: Sápmi", url: "https://www.iwgia.org/en/articles/iw-2026-sapmi"}
+      - {label: "Sámi Parliament of Finland", url: "https://samediggi.fi/en/about-us"}
+  - id: roma
+    name: Roma
+    own: "Rom; also Sinti, Kale and others"
+    countries: [ROU, BGR, HUN, SVK, SRB, ESP]
+    at: [46.5, 23.5]
+    number: "10 to 12 million, Europe's largest minority"
+    language: "Romani in many dialects, alongside national languages"
+    text: "A people who left northern India about a thousand years ago and have lived all over Europe since. The Nazis murdered hundreds of thousands of them."
+    now: "Nearly one in three told an EU survey they had faced discrimination."
+    sources:
+      - {label: "European Commission: 2026 Roma implementation report", url: "https://commission.europa.eu/document/download/589cc7e7-8086-4163-82e4-4e820432f4fc_en?filename=2026%20Roma%20Implementation%20report.pdf"}
+  - id: basques
+    name: Basques
+    own: "Euskaldunak, those who have Basque"
+    countries: [ESP, FRA]
+    at: [43.1, -2.2]
+    number: "3.2 million people live in the Basque Country; about a million speak Basque"
+    language: "Euskara, related to no other known language"
+    text: "They spoke their language before Latin, Celtic or any of its neighbours arrived. An armed campaign for independence killed more than 800 people and ended in 2011."
+    now: "Of 14 European minority languages with official figures, Basque is the one whose knowledge has grown most in two decades."
+    sources:
+      - {label: "Gaindegia: Basque Country socioeconomic indicators 2026", url: "http://www.gaindegia.eus/sites/default/files/EH-adierazle-galeria-2026-en.pdf"}
+  - id: crimean-tatars
+    name: Crimean Tatars
+    own: "Qırımtatarlar"
+    countries: [UKR, RUS]
+    at: [45.1, 34.2]
+    number: "About one in eight people in Crimea"
+    language: "Crimean Tatar"
+    text: "Crimea's Muslim people, who ruled it until Russia took it in 1783. Stalin deported all of them in 1944, and they came home only as the Soviet Union fell apart."
+    now: "Under Russian occupation again since 2014, they made up 169 of the 322 people Ukraine counted as held for politics or resistance at the end of November 2026."
+    sources:
+      - {label: "Interfax-Ukraine: 322 people remain imprisoned in occupied Crimea", url: "https://en.interfax.com.ua/news/general/1251329.html"}
+  - id: maori
+    name: Māori
+    own: "Tangata whenua, people of the land"
+    countries: [NZL]
+    at: [-38.3, 176.2]
+    number: "About 932,000, or 17.5 percent of New Zealand"
+    language: "Te reo Māori"
+    text: "Polynesian voyagers who reached Aotearoa about 700 years ago. Their treaty with the British Crown in 1840 is still argued over in parliament."
+    now: "More people speak te reo than ever recorded, over 213,000, though they are a shrinking share of a fast-growing Māori population."
+    sources:
+      - {label: "Te Puni Kōkiri: Annual report 2025-26", url: "http://www.tpk.govt.nz/blogs/download/posts-9921-A/FINAL%202025_26%20Annual%20Report%20for%20TPK.pdf"}
+      - {label: "State of Te Reo Māori report", url: "https://assets.nationbuilder.com/ttw/pages/7040/attachments/original/1768868375/State_of_Te_Reo_Ma%CC%84ori_%28English%29.pdf?1768868375"}
+  - id: first-australians
+    name: Aboriginal and Torres Strait Islander peoples
+    also: "Hundreds of nations, such as Yolŋu, Arrernte and Noongar"
+    countries: [AUS]
+    at: [-23.7, 133.9]
+    number: "About a million"
+    language: "177 languages still in use, 45 of them strong"
+    text: "The oldest continuous cultures on Earth, on the continent for some 60,000 years. There were more than 250 languages when the British arrived."
+    now: "About 77,000 people speak one of those languages, including one in twelve of the children."
+    sources:
+      - {label: "Australian Bureau of Statistics: Languages spoken", url: "https://www.abs.gov.au/statistics/measuring-what-matters/measuring-what-matters-themes-and-indicators/cohesive/aboriginal-and-torres-strait-islander-languages-spoken"}
+      - {label: "Productivity Commission: Closing the Gap", url: "https://www.pc.gov.au/closing-the-gap-data/dashboard/outcome-area/culture-and-languages"}
+  - id: papuans
+    name: Papuans of western New Guinea
+    also: "More than 250 peoples, such as Dani, Asmat and Mee"
+    countries: [IDN]
+    at: [-4.1, 138.5]
+    number: "About 2.3 million registered as Indigenous"
+    language: "Hundreds of languages"
+    text: "Melanesian peoples under Indonesian rule since the 1960s, after a vote by about a thousand hand-picked men. Migrants now outnumber them in their own land."
+    now: "At least 62 people were killed in riots in early December 2026, many of them migrants in the town of Wamena. Over 133,000 are displaced by the long guerrilla war."
+    sources:
+      - {label: "Al Jazeera: Papua trapped in spiral of violence", url: "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule"}
+      - {label: "Human Rights Monitor: Displacement update, November 2026", url: "https://humanrightsmonitor.org/reports/idp-update-november26-security-operations-and-new-troop-deployments-trigger-further-displacements-across-west-papua"}
+  - id: bougainville
+    name: Bougainvilleans
+    also: "People of more than 20 language groups"
+    countries: [PNG]
+    at: [-6.2, 155.3]
+    number: "About 300,000"
+    language: "More than 20, with Tok Pisin in common"
+    text: "Islanders who fought Papua New Guinea for a decade over a giant copper mine. In 2019, 97.7 percent of them voted for independence."
+    now: "On 2 December 2026 Papua New Guinea's parliament refused to ratify that vote, 81 to 25. Bougainville's president says it will not stop them."
+    sources:
+      - {label: "RNZ: PNG MPs reject ratification of Bougainville independence vote", url: "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote"}
+  - id: kanak
+    name: Kanak
+    own: "Kanak"
+    countries: [FRA]
+    at: [-21.3, 165.5]
+    number: "About 110,000, roughly two in five New Caledonians"
+    language: "28 Kanak languages"
+    text: "The Melanesian people of New Caledonia, a French territory 17,000 km from Paris. Riots over voting rights in 2024 killed 14 people."
+    now: "In December 2026 their main independence movement backed the hard left's Jean-Luc Mélenchon for the French presidency. His party's plan would allow independence in 2028."
+    sources:
+      - {label: "RFI: New Caledonia's independence movement backs Mélenchon", url: "https://www.rfi.fr/en/france/20261214-new-caledonia-s-independence-movement-backs-m%C3%A9lenchon-for-president-2027"}
+  - id: mapuche
+    name: Mapuche
+    own: "Mapuche, people of the land"
+    countries: [CHL, ARG]
+    at: [-38.7, -72.4]
+    number: "1.6 million in Chile, nearly 9 percent of the country"
+    language: "Mapuzugun, spoken or understood by about 380,000"
+    text: "The people Spain never conquered: it signed treaties with them instead. Chile took their land in the 1880s, and much of it is now pine plantation."
+    now: "President Kast's government wants to rewrite the Indigenous law and plans a consultation from March 2027. Mapuche leaders say nobody has talked to their communities."
+    sources:
+      - {label: "Reuters: Changing face of the Mapuche struggle", url: "https://www.reuters.com/investigates/special-report/chile-environment-mapuche"}
+      - {label: "BioBioChile: Dirigentes mapuches desmienten diálogo", url: "https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/30/consulta-indigena-dirigentes-mapuches-desmienten-que-exista-dialogo-entre-gobierno-y-comunidades.shtml"}
+  - id: guarani
+    name: Guarani
+    own: "Avá, the people"
+    countries: [PRY, BRA, ARG, BOL]
+    at: [-23.0, -55.3]
+    number: "Hundreds of thousands, though over 5 million people speak the language"
+    language: "Guarani"
+    text: "A rare case of an Indigenous language winning: most Paraguayans speak Guarani, whatever their ancestry. Across the border in Brazil, Guarani families live on roadsides beside land they say was theirs."
+    now: "On 4 December 2026 Brazil approved the boundaries of one more Guarani-Kaiowá territory, about 12,000 hectares, while courts ordered other families off farms they have occupied."
+    sources:
+      - {label: "Funai: Laranjeira Nhanderu", url: "https://www.gov.br/funai/pt-br/assuntos/noticias/2026/funai-aprova-identificacao-e-delimitacao-de-terra-indigena-laranjeira-nhanderu-no-mato-grosso-do-sul"}
+      - {label: "Congressional Research Service: Indigenous peoples in Latin America", url: "https://www.congress.gov/crs-product/R46225"}
+  - id: quechua
+    name: Quechua
+    own: "Runakuna, the people"
+    countries: [PER, BOL, ECU, CHL, ARG]
+    at: [-13.5, -72.0]
+    number: "More than 5 million speakers"
+    language: "Quechua, the language of the Inca state"
+    text: "Andean farmers and herders from Ecuador to Argentina, heirs of the largest empire in the old Americas. Words such as llama, puma and condor came to English from their language."
+    now: "Quechua is official in Peru, Bolivia and Ecuador, yet many parents still raise children in Spanish so that they will not be looked down on."
+    sources:
+      - {label: "Congressional Research Service: Indigenous peoples in Latin America", url: "https://www.congress.gov/crs-product/R46225"}

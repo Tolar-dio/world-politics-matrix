@@ -4,7 +4,7 @@
   const W = window.WPM;
   const { esc } = W;
   const $ = (s, r = document) => r.querySelector(s);
-  const CAT = { military: 'Military', political: 'Political', diplomatic: 'Diplomatic', economic: 'Economic', humanitarian: 'Humanitarian' };
+  const CAT = { military: 'Military', political: 'Political', diplomatic: 'Diplomatic', economic: 'Economic', humanitarian: 'Humanitarian', culture: 'Culture', science: 'Science and nature' };
   const CONF = {
     confirmed: ['ok', 'Confirmed', 'A wire service or two independent outlets reported this.'],
     reported: ['rep', 'Reported', 'One outlet, or a claim nobody has independently verified.'],

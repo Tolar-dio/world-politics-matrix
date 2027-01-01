@@ -65,7 +65,13 @@
     }
     ctx.globalAlpha = 1;
   }
-  const redraw = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+  // When the camera jumps instead of gliding, the first pass can still see the old view, so look again once it has settled.
+  let settle = null;
+  const redraw = () => {
+    if (!queued) { queued = true; requestAnimationFrame(draw); }
+    clearTimeout(settle);
+    settle = setTimeout(() => requestAnimationFrame(draw), 250);
+  };
 
   function setNames(next) {
     on = next;
@@ -98,7 +104,7 @@
   /* ---------- jump links in a profile ---------- */
   // Sections come from several scripts; this puts them in reading order, then groups them.
   const ORDER = ['Where things stand', 'In the news', 'The year ahead', 'Armed conflicts', 'Part of these storylines', 'What the markets expect', 'How power works',
-    'In its own voice', 'Everyday life', 'Culture', 'Society', 'How it got here', 'By the numbers', 'Connections', 'Sources'];
+    'In its own voice', 'One event, many tellings', 'Peoples the map leaves out', 'Everyday life', 'Culture', 'Society', 'How it got here', 'By the numbers', 'Connections', 'Sources'];
   const JUMPS = [['Now', 'Where things stand'], ['News', 'In the news'], ['Ahead', 'The year ahead'], ['Power', 'How power works'], ['Life', 'Everyday life'], ['Past', 'How it got here'], ['Numbers', 'By the numbers'], ['Ties', 'Connections'], ['Sources', 'Sources']];
   let spy = [];
 
