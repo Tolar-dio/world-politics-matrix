@@ -296,6 +296,7 @@ COD:
   society: >-
     Congo has vast reserves of cobalt, copper and coltan that power phones and electric cars, yet most people live on under $2 a day. Kinshasa has grown into a megacity of around 17 million. Fighting in the east has displaced several million people, and armed groups and soldiers alike have been accused of mass sexual violence. Artisanal miners, including children, dig much of the cobalt by hand.
   sources_extra:
+    - {label: "Al Jazeera: DR Congo, rebel alliance announce humanitarian pause", url: "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"}
     - {label: "Nile Post (Reuters): Rebels capture key town in eastern DR Congo in renewed push", url: "https://nilepost.co.ug/news/391972/rebels-capture-key-town-in-eastern-dr-congo-in-renewed-push"}
     - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}
     - {label: "RFI: En RDC, les combats entre l'armée et le FRN provoquent de nouveaux déplacements dans le Sud-Kivu", url: "https://www.rfi.fr/fr/afrique/20261121-en-rdc-les-combats-entre-l-arm%C3%A9e-et-le-frn-provoquent-de-nouveaux-d%C3%A9placements-de-population-dans-le-sud-kivu"}
@@ -308,8 +309,8 @@ COD:
     - {label: "UN News: Ebola in DR Congo, 30 December", url: "https://news.un.org/en/story/2026/12/1169090"}
     - {label: "Al Jazeera: Floods kill at least 115 in Kinshasa", url: "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"}
     - {label: "The Defense Post: Burundi says rebels ready for talks", url: "https://thedefensepost.com/2026/12/30/burundi-kabila-rebels-talks/"}
-  update: "Rebels led by former president Joseph Kabila are closing on Uvira, the last big city on the road to Burundi. Doctors Without Borders said on 24 December that they control Sange, to the north, and UN figures put the displaced at about 200,000. Burundi's president, who chairs the African Union, said on 28 December that the rebels are ready for talks if Kinshasa agrees. Their front includes the Rwanda-backed M23; Congo's army says Rwanda has sent about 3,000 troops, which Rwanda denies. The war is feeding the second-largest Ebola outbreak on record, with 14,195 confirmed cases and 7,184 deaths by 28 December, and the World Health Organization has asked for a six-month truce. Floods in Kinshasa killed at least 115 people in the week of Christmas. In Ituri and Haut-Uélé the Islamist ADF is killing villagers almost weekly. On 18 December the UN Security Council extended its peacekeeping mission for a year. The Doha peace talks are stalled."
-  update_date: "2026-12-31"
+  update: "A one-month humanitarian pause between Kinshasa and the rebel front led by former president Joseph Kabila, which includes the Rwanda-backed M23, began on the evening of 31 December. Before it, rebels were closing on Uvira, the last big city on the road to Burundi, and the UN says more than 665,000 people have fled fighting in South Kivu since November. Congo's army says Rwanda has sent about 3,000 troops, which Rwanda denies. The war is feeding the second-largest Ebola outbreak on record, with 14,195 confirmed cases and 7,184 deaths by 28 December. Floods in Kinshasa killed at least 115 people in the week of Christmas, and the Islamist ADF is killing villagers in Ituri and Haut-Uélé."
+  update_date: "2027-01-01"
   sources:
   - {label: "MSF: Au Sud-Kivu, les equipes medicales debordees", url: "http://www.msf.fr/actualites/rdc-au-sud-kivu-les-equipes-medicales-debordees-face-a-l-afflux-de-blesses-et-a-la-propagation-du-cholera"}
   - {label: "Actualite.cd: army statement on Rwandan troops in the Ruzizi Plain", url: "https://actualite.cd/2026/12/17/sud-kivu-des-mercenaires-de-type-caucasien-neutralises-et-plusieurs-equipements"}
@@ -758,6 +759,8 @@ MDG:
     Gen Z protests over water and power cuts brought down President Rajoelina in 2025, and an army colonel now runs a transition that promises elections.
   tags: [Gen Z protests, Military transition, Vanilla, Unique wildlife, Cyclones]
   sources_extra:
+    - {label: "RFI: Madagascar's president on corruption and the transition (in French)", url: "https://www.rfi.fr/fr/afrique/20270101-madagascar-le-chef-de-l-%C3%A9tat-promet-de-ne-pas-flancher-contre-la-corruption-et-%C3%A9voque-la-suite-de-la-transition"}
+    - {label: "Oeil d'Afrique: No referendum before November 2027 (in French)", url: "https://oeildafrique.com/2026/12/30/madagascar-referendum-novembre-2027-ceni/"}
     - {label: "Afreeque (Midi Madagasikara): Electoral roll exceeds 10 million voters", url: "https://afreeque.com/en/news/madagascar-s-electoral-roll-exceeds-10-million-registered-voters"}
     - {label: "Newsmada: Des partis politiques appellent au dialogue", url: "https://newsmada.com/2026/12/23/transition-politique-des-partis-politiques-appellent-au-dialogue-pour-batir-une-nouvelle-republique"}
     - {label: "GSM Global: Randrianirina vows to press ahead with reforms", url: "https://gsmglobalnews.com/article/d20261223-ecf-mg1.html"}
@@ -770,8 +773,8 @@ MDG:
     Madagascar's people descend from Austronesian sailors from Borneo and from East Africans, and Malagasy is related to languages of Indonesia. Famadihana, the "turning of the bones", sees families exhume ancestors, rewrap them in fresh cloth and dance with them. Hira gasy, all-day performances of song and oratory, are popular in the highlands.
   society: >-
     About 90 percent of the island's plants and animals are found nowhere else, including lemurs, but deforestation has destroyed much of their habitat. Madagascar supplies most of the world's vanilla. It is one of the world's poorest countries, frequently hit by cyclones and drought, with the south suffering repeated famines.
-  update: "Madagascar's military-led transition is registering voters for elections nobody has dated. The electoral commission had 10 million people on the roll by 23 December and expects about 12.5 million for votes in 2027. Several parties and civil groups say the year should go to rebuilding the state instead, and are asking for a political dialogue. President Michael Randrianirina, the colonel who took power after the Gen Z protests of 2025, said the same day he would push ahead with his reforms despite resistance. He has promised a constitutional referendum first."
-  update_date: "2026-12-24"
+  update: "Madagascar's military-led transition is registering voters for elections nobody has dated. The electoral commission had 10 million people on the roll by 23 December, and its head said a constitutional referendum cannot be held before November 2027. Former president Marc Ravalomanana wants a presidential vote before 14 October. President Michael Randrianirina, the colonel who took power after the Gen Z protests of 2025, used his New Year address to promise not to flinch in fighting corruption."
+  update_date: "2027-01-01"
 
 MWI:
   pop: 22.2
@@ -785,14 +788,14 @@ MWI:
     Malawi calls itself "the warm heart of Africa". Lake Malawi, which runs along much of the country, holds more fish species than any other lake. The Gule Wamkulu masked dances of the Chewa people are UNESCO-listed. Chichewa is the national language alongside English.
   society: >-
     Most Malawians farm small plots, and tobacco is the main export. Chronic shortages of fuel and foreign exchange, and cyclones like Freddy in 2023, have hit the economy. A 2020 court ruling that annulled a flawed election and ordered a rerun was hailed as a landmark for judicial independence in Africa.
-  baseline: >-
-    In September 2025 voters returned former president Peter Mutharika, 85, who had lost the 2020 rerun to Lazarus Chakwera, amid anger over inflation and shortages. Relief has been slow: fuel prices rose more than 40 percent in January 2026 and drivers have faced rationing. The Malawi Law Society says he spent 77 of his first 422 days in office on private visits to South Africa; officials insist he is not ill. After weeks out of public view, he is due to address the nation on 31 December.
+  baseline: "In September 2025 voters returned former president Peter Mutharika, now 86, who had lost the 2020 rerun to Lazarus Chakwera, amid anger over inflation and shortages. Relief has been slow: fuel prices rose more than 40 percent in January 2026 and drivers have faced rationing. He has not been seen in public since returning from a private visit to South Africa on 31 October, and on 31 December he postponed a promised address without giving a reason or a new date. Officials say he is in the country."
   leaders: {state: "President Peter Mutharika, since October 2025", gov: "The president heads the government"}
   power: >-
     A presidential republic. The president is directly elected for five years and, since a 2020
     court ruling, needs more than half the vote; parliament is unicameral.
   story: shock
   sources:
+    - {label: "The Nation: Mutharika defers New Year's Address", url: "https://mwnation.com/mutharika-defers-new-years-address-to-later-date"}
     - {label: "Malawi24: Mutharika finally to break silence", url: "https://malawi24.com/2026/12/28/mutharika-finally-to-break-silence/"}
     - {label: "AllAfrica: Malawi sets new fuel purchase limits (16 Dec 2026)", url: "https://allafrica.com/stories/202612160147.html"}
     - {label: "Mail & Guardian: Malawi's president under pressure to account for 77 days abroad (1 Dec 2026)", url: "https://mg.co.za/thought-leader/2026-12-01-malawi-s-president-under-pressure-to-account-for-77-days-abroad/"}

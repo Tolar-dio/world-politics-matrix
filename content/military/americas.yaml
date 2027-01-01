@@ -532,7 +532,7 @@ conflicts:
     summary: "Haiti's armed gangs, united since 2024 in the Viv Ansanm coalition, control most of Port-au-Prince and are expanding into the Artibonite and Centre departments. More than 5,915 people were killed in 2025 and over 3,000 in the first half of 2026, many of them in government operations using explosive drones with help from a US private military company. A UN-authorized Gang Suppression Force began deploying in April 2026, and nearly 1.5 million Haitians are displaced."
     background: "Haiti's state has been weakening for years. On 29 February 2024 rival gang federations G9 and G-Pèp joined forces as Viv Ansanm ('Living Together') and went on to take control of most of the capital. A Kenyan-led Multinational Security Support mission, authorized by the UN in 2023, arrived in 2024 but lacked troops, money and equipment.\n\nIn 2025 the government turned to explosive drones operated with the help of Vectus Global, a firm led by Blackwater founder Erik Prince, and the US designated Viv Ansanm a terrorist organization. In late 2025 the UN Security Council (Resolution 2793) replaced the Kenyan mission with a larger Gang Suppression Force of up to 5,500 personnel. These choices matter because they shape who is doing the killing: in some quarters most of the dead were killed in state operations rather than by gangs."
     year: "In the last quarter of 2025 the UN recorded 1,523 killings, bringing 2025 to more than 5,915. Drone use nearly doubled between November 2025 and January 2026; Human Rights Watch counted 1,243 people killed by drones between March 2025 and January 2026, including 17 children. On 14 January 2026 FPV drones destroyed three homes belonging to gang leader Jimmy Chérizier, who survived. In the first quarter of 2026, 1,642 people were killed, more than 69 percent of casualties occurring during security operations. Police retook the Carrefour Aéroport area in February, but gangs struck back in the countryside: on 29 to 31 March they attacked 16 localities around the capital and in Lower Artibonite, killing at least 83, and Gran Grif attacks in Artibonite killed at least 70 more.\n\nThe first 400 Chadian troops of the Gang Suppression Force arrived on 1 April 2026 as Kenyan police withdrew. In the second quarter, 1,408 people were killed; this time gangs caused 55 percent of casualties, with clashes between rival gangs in Cité Soleil and the Plaine du Cul-de-Sac killing 463 people and displacing more than 18,000. Gangs carried out their first raids in Séguin, in the South-East. In September the IOM counted nearly 1.5 million displaced. Sri Lankan and Bangladeshi contingents began arriving in October 2026, and on 18 October gangs destroyed a GSF armoured vehicle with explosives in Croix-des-Bouquets and took four Salvadoran air force technicians hostage."
-    updated: "2026-12-28"
+    updated: "2027-01-01"
     situation: |-
       The biggest offensive yet against Haiti's gangs has emptied a suburb. Since 2 December police, a government drone unit and Salvadoran troops have fought to retake Carrefour, south of Port-au-Prince, which gangs had held since 2024. The UN counted at least 297 killed by 10 December and said the true toll is probably higher. By 23 December more than 39,000 people had fled, and the UN says about 340,000 need urgent help.
 
@@ -588,8 +588,11 @@ conflicts:
       - {date: "2026-12-23", event: "The UN launches a 60 million dollar emergency plan as the number displaced from Carrefour passes 39,000."}
       - {date: "2026-12-23", event: "Police and Salvadoran troops move against the 5 Segond gang in Village de Dieu and Martissant (HaitiLibre, Antigua News)."}
       - {date: "2026-12-24", event: "Ivory Coast holds a send-off for 750 soldiers joining the Gang Suppression Force, due to start deploying on 29 December."}
+      - date: "2026-12-31"
+        event: "The first 300 of about 700 Ivorian soldiers arrive to join the Gang Suppression Force (RFI)."
     outlook: "Watch whether the state can hold Carrefour once the fighting stops, whether violence keeps spreading into Artibonite, the civilian toll of drone strikes, and whether July's elections are still possible."
     sources:
+      - {label: "RFI: Ivorian soldiers arrive in Haiti (in French)", url: "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s"}
       - {label: "3News: Côte d'Ivoire sends 750 soldiers to Haiti", url: "https://3news.com/news/world/cote-divoire-750-soldiers-haiti-gangs"}
       - {label: "Diario Libre (EFE): Haiti to receive 750 African soldiers (in Spanish)", url: "https://www.diariolibre.com/mundo/america-latina/2026/12/27/intervencion-militar-en-haiti-contra-pandillas/3759310"}
       - {label: "Outre-mer la 1ère (AFP): 340 000 personnes ont besoin d'une aide urgente en Haïti", url: "https://la1ere.franceinfo.fr/haiti-340-000-personnes-ont-besoin-d-une-aide-urgente-alerte-l-onu-1770323.html"}
@@ -782,8 +785,12 @@ conflicts:
       - {"date": "2026-12-29", "event": "The UN Security Council meets on the strike and takes no action (Al Jazeera)."}
       - {"date": "2026-12-29", "event": "Trump tells a summit of Latin American allies he wants a free Cuba and does not rule out more strikes (Reuters)."}
       - {date: "2026-12-30", event: "Cuba denies any negotiations with the US; rights groups report detentions of dissidents (AFP, AP)."}
+      - date: "2026-12-31"
+        event: "Trump says he expects the Castros to leave and that all options are open; Cuba frees the dissident Manuel Cuesta Morúa (USA Today, The Guardian)."
     outlook: "Watch whether Cuba retaliates, whether the US strikes again or moves to a cordon or no-fly zone, and whether the war powers resolution due in the House on 5 January passes either chamber."
     sources:
+      - {label: "France 24: Raul Castro says Cuba can overcome as Trump warns", url: "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave"}
+      - {label: "The Guardian: Cuban authorities release activist", url: "https://theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"}
       - {label: "Al Jazeera: Cuba cuts ties with US after attack, vows to respond forcefully", url: "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"}
       - {label: "Proceso: Sheinbaum, Lula and Carney call for respect for Cuba's sovereignty (in Spanish)", url: "https://proceso.com.mx/nacional/2026/12/28/sheinbaum-lula-y-carney-fijan-postura-comun-y-exigen-respetar-soberania-de-cuba-386286.html"}
       - {label: "Security Council Report: Emergency meeting on the US military strike in Cuba", url: "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"}
@@ -796,7 +803,7 @@ conflicts:
       - {"label": "MercoPress: Argentina and Colombia back strike, Brazil and Mexico condemn it", "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"}
       - {"label": "Forbes: Congress plans to vote against Cuba strike", "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/congress-plans-to-vote-against-trumps-cuba-strike-next-week/"}
       - {label: "Malay Mail (AFP): Cuba will never kneel before US", url: "https://www.malaymail.com/news/world/2026/12/31/cuba-will-never-kneel-before-us-diaz-canel-vows-after-airstrike/249022"}
-    updated: "2026-12-31"
+    updated: "2027-01-01"
 battles:
   - id: havana-port-strike-dec-2026
     name: "US strike on the port of Havana"

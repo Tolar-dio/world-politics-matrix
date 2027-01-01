@@ -578,9 +578,10 @@ ITA:
     Italy holds more UNESCO World Heritage sites than almost any other country, from Rome and Florence to Venice and Pompeii. Its food, opera, fashion and design are global benchmarks. Regional identity is strong, with dialects and cuisines changing from town to town. Football, especially Serie A, and the Catholic Church shape national life.
   society: >-
     Italy has one of the world's oldest populations and one of the lowest birth rates, and many young people emigrate. The north is industrial and rich, the south poorer. Public debt is around 135 percent of GDP. Migration across the Mediterranean is a political flashpoint, and Meloni's government has tried to process asylum seekers in Albania.
-  update: "On 21 December Giorgia Meloni's government won a confidence vote on the 2027 budget 216 to 134, and on 22 December the Chamber of Deputies passed it 210 to 139, sending it to the Senate. The same day the centre-left opposition agreed a common platform and plans a primary early next year to choose a challenger for the 2027 election."
-  update_date: "2026-12-24"
+  update: "Giorgia Meloni has her final budget before the 2027 election. The Senate gave it final approval on 29 December after a confidence vote of 112 to 66. The centre-left opposition has agreed a common platform and plans a primary early this year to choose her challenger."
+  update_date: "2027-01-01"
   sources_extra:
+    - {label: "ANSA: 2027 budget passed", url: "https://www.ansa.it/english/newswire/english_service/2026/12/29/ansa2027-budget-passed_6ae057fe-a462-4edd-a88b-80b21e938159.html"}
     - {label: "Xinhua: Italian lower house passes 2027 budget confidence vote", url: "https://english.news.cn/20261223/14e155177c3f429eb2f741897694b877/c.html"}
     - {label: "Reuters via The Star: Italy's opposition agrees common platform", url: "https://www.thestar.com.my/news/world/2026/12/22/italy039s-opposition-agrees-common-platform-to-challenge-meloni-in-2027-election"}
 
@@ -863,12 +864,16 @@ POL:
   society: >-
     Poland has been one of Europe's fastest-growing economies since 1989 and now spends more on defence, as a share of GDP, than any other NATO member. It took in millions of Ukrainian refugees in 2022. Society is divided between a liberal, urban west and a conservative, Catholic east, mirrored in the Tusk versus Law and Justice rivalry.
   sources_extra:
+    - {label: "TVN24: Nawrocki's New Year address (in Polish)", url: "https://tvn24.pl/polska/prezydent-karol-nawrocki-wyglosil-oredzie-noworoczne-st9412779"}
+    - {label: "Rzeczpospolita: Justice minister answers the Supreme Court president (in Polish)", url: "https://www.rp.pl/polityka/art45671481-zurek-odpowiada-na-slowa-kapinskiego-to-nie-jest-zaproszenie-na-nocowanie-kolegow-do-sn"}
+    - {label: "PAP: Tusk says the drone that fell in Poland was Russian (in Polish)", url: "https://www.pap.pl/aktualnosci/tusk-potwierdzilismy-ze-dron-ktore-spadl-w-polsce-byl-rosyjski-dowody-wysle-na-kreml"}
+    - {label: "Business Insider Polska: Supreme Court takeover fears (in Polish)", url: "http://businessinsider.com.pl/prawo/dwa-scenariusze-przejecia-sadu-najwyzszego-prezes-ostrzega/7c63c6p"}
     - {label: "AP via ABC News: Tusk defends suspension of tribunal president", url: "https://abcnews.com/Business/wireStory/tusk-defends-suspension-polands-constitutional-tribunal-president-protesters-137738900"}
     - {label: "Euronews: EU Commission on Sejm's right to appoint judges", url: "https://www.euronews.com/2026/11/01/eu-commission-polish-parliament-has-right-to-appoint-judges-to-the-constitutional-court"}
     - {label: "Al Jazeera: Polish police deployed to top court after head judge suspended", url: "https://www.aljazeera.com/news/2026/10/30/polish-police-deployed-to-top-court-after-head-judge-suspended"}
     - {label: "France 24 (AFP): Polish riot police deployed as deposed court chief sets off crisis", url: "https://www.france24.com/en/live-news/20261030-polish-riot-police-deployed-after-court-chief-suspended"}
-  update: "Donald Tusk's government and President Karol Nawrocki are fighting over who controls the courts. On 30 October the Constitutional Tribunal announced the suspension of its president, Bogdan Swieczkowski, whom the government accuses of blocking judges elected by parliament. Nawrocki helped him back into the building that night, and Tusk's camp boycotted the talks the president then called. On 7 November a gunman with far-right views killed six people in Krakow's main square. The border with Russia and Belarus stays tense: a Russian drone crossed into Poland on the night of 23 November, and Warsaw said it was deliberate. Poland says the Pentagon backs a permanent US base, with the final word left to Trump."
-  update_date: "2026-12-24"
+  update: "Donald Tusk's government and President Karol Nawrocki are fighting over who controls the courts. Supreme Court judges stayed on round-the-clock duty over the holidays, saying they feared a forcible takeover that the justice minister denied planning, and Tusk is due to decide in January whether to take the matter to the Constitutional Tribunal. Nawrocki attacked the government in his New Year address. The border with Russia and Belarus stays tense: a Russian drone exploded on Polish soil on 26 December, and Warsaw rejected Putin's denial. Poland says the Pentagon backs a permanent US base, with the final word left to Trump."
+  update_date: "2027-01-01"
 
 PRT:
   pop: 10.7
@@ -879,6 +884,8 @@ PRT:
     Socialist António José Seguro beat far-right André Ventura by about two to one in February 2026's presidential runoff, the first time the far right reached a final round.
   tags: [Far-right rise, Tourism and tech, Housing crisis, Fado]
   sources_extra:
+    - {label: "Presidency: Budget promulgated and sent for review (in Portuguese)", url: "https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-lei-do-orcamento-do-estado-para-2027-e-requer-a-fiscalizacao-sucessiva-de-normas-ao-tribunal-constitucional"}
+    - {label: "ECO News: Portugal president signs 2027 budget", url: "https://econews.pt/2026/12/24/portugal-president-signs-2027-budget-seeks-court-review"}
     - {label: "Observador: Montenegro aguarda ponderação do Presidente da República", url: "https://observador.pt/2026/12/22/oe2027-montenegro-aguarda-serenamente-ponderacao-do-presidente-da-republica-e-reitera-elogios-a-seguro"}
     - {label: "Reuters: Portugal aims for 2027 surplus, PM refuses to enact deficit-driving tax cuts", url: "https://www.reuters.com/markets/europe/portugal-aims-2027-surplus-pm-refuses-enact-deficit-driving-tax-cuts-2026-11-26/"}
     - {label: "Portugal Resident: Constitutional experts divided over Montenegro's refusal to implement budget measures", url: "https://www.portugalresident.com/constitutional-experts-divided-montenegro-budget-measures/"}
@@ -887,8 +894,8 @@ PRT:
     Fado, the mournful song of Lisbon and Coimbra, is UNESCO-listed and expresses saudade, a longing for something lost. Portugal's age of discovery left a language spoken by more than 250 million people. Pastel de nata, salt cod and port wine are national staples. Football, and Cristiano Ronaldo, are a passion.
   society: >-
     Portugal has recovered from its debt crisis and attracted tourists, digital nomads and foreign buyers, driving up rents in Lisbon and Porto. Ventura's Chega party became the main opposition in 2025. The country decriminalised personal drug use in 2001, a much-studied policy. Emigration of young graduates remains high.
-  update: "Portugal's 2027 budget is waiting on the president. Prime Minister Luís Montenegro said on 22 December that he would calmly await António José Seguro's decision. The dispute goes back to November, when the Socialists and the far-right Chega joined forces in parliament to add zero VAT on basic foods and undo a tax cut for landlords, and Montenegro said his minority government would not apply either. Lawyers are split on whether it can refuse."
-  update_date: "2026-12-24"
+  update: "Portugal starts 2027 with a budget and a court case over it. President António José Seguro signed the budget on 23 December and asked the Constitutional Court to review three provisions, including a zero VAT rate on basic foods that the Socialists and the far-right Chega added against the government's wishes. Prime Minister Luís Montenegro has said his minority government will not apply the zero rate. The court has no deadline."
+  update_date: "2027-01-01"
 
 ROU:
   pop: 19.0
@@ -906,13 +913,14 @@ ROU:
     President Nicușor Dan, since May 2025; Prime Minister Luca Niculescu, confirmed by parliament on
     20 October 2026 after months of deadlock.
   sources_extra:
+    - {label: "Agerpres: 2027 budget law published (in Romanian)", url: "https://agerpres.ro/politic/2026/12/29/legea-bugetului-pe-2027---publicata-in-monitorul-oficial--1626308"}
     - {label: "MrEast: Romania pushes 2027 budget through without a vote", url: "https://www.mreast.eu/2026/12/romania-pushes-2027-budget-through-without-a-vote"}
     - {label: "Agerpres: Government assumes responsibility for the 2027 budget", url: "https://agerpres.ro/english/2026/12/23/parliament---budget2027-government-assumes-responsibility-for-2027-state-budget-pm-niculescu-we-want--1625034"}
     - {label: "Adevărul: Cine e marele câștigător politic din 2026", url: "https://adevarul.ro/politica/cine-e-marele-castigator-politic-din-2026-2581646.html"}
     - {label: "Reuters: Romanian parliament confirms new prime minister", url: "https://www.reuters.com/world/europe/romanian-parliament-confirms-new-prime-minister-after-months-deadlock-2026-10-20/"}
     - {label: "Wikipedia: 2026 Romanian political crisis", url: "https://en.wikipedia.org/wiki/2026_Romanian_political_crisis"}
-  update: "Two months into the job, Prime Minister Luca Niculescu has staked his minority government on the budget. On 23 December he used a procedure that passes it without a vote unless parliament topples him. The far-right AUR wants to do that but lacks the signatures, and the other opposition parties are not joining in. The plan cuts the deficit to 5.3 percent of output in 2027. The Liberals promised support only until the budget was through, so the harder test comes next. AUR, led by George Simion, polls close to 40 percent, about double its 2024 result."
-  update_date: "2026-12-24"
+  update: "Prime Minister Luca Niculescu's minority government got its budget through. The Constitutional Court rejected the far-right AUR's challenge on 29 December, President Nicușor Dan signed it the same day, and it took effect on 1 January. The plan cuts the deficit to 5.3 percent of output in 2027. The Liberals promised support only until the budget was through, so the harder test starts now. AUR, led by George Simion, polls close to 40 percent, about double its 2024 result."
+  update_date: "2027-01-01"
 
 RUS:
   pop: 144

@@ -281,9 +281,9 @@ conflicts:
     summary: "Pakistan is living through its worst militant violence in about a decade: the Pakistani Taliban and allied factions wage a daily campaign of bombings and ambushes in Khyber Pakhtunkhwa, while the Balochistan Liberation Army mounts large coordinated assaults on cities, trains and security posts. The violence is the main driver of Pakistan's war with the Afghan Taliban, whom Islamabad blames for sheltering the TTP."
     background: "The TTP regrouped after the Taliban returned to power in Kabul in 2021 and has since concentrated on police and army targets in the southern districts of Khyber Pakhtunkhwa (Bannu, Lakki Marwat, Dera Ismail Khan, Tank), the former tribal areas (Waziristan, Bajaur, Mohmand, Khyber) and increasingly Punjab and Sindh. New fronts such as Ittehad ul Mujahideen Pakistan, which includes the Hafiz Gul Bahadur Group, allow deniable mass-casualty attacks.\n\nIn Balochistan, Pakistan's largest and poorest province, ethnic Baloch separatists seek greater autonomy and a larger share of resource wealth. The BLA has escalated from roadside attacks to coordinated multi-city assaults, the hijacking and bombing of trains, and attacks on Chinese-linked projects. Pakistan frames both insurgencies as foreign-backed (India, Afghanistan), which both countries deny. This matters because each mass-casualty attack now carries a risk of Pakistani strikes inside Afghanistan."
     year: "Late 2025: a suicide bombing in Islamabad on 11 November prompted Pakistan to declare a 'state of war' on Kabul's sanctuaries.\n\nJanuary to March 2026: the BLA launched coordinated attacks from 31 January on at least 12 locations in Quetta, Gwadar, Mastung and Noshki, torching a police station and attacking a Frontier Corps headquarters; 31 civilians and 17 security personnel died, and officials claimed 133 to 145 militants killed. An ISKP suicide bomber killed at least 31 at a Shia mosque in Islamabad on 6 February. Bombings in Bajaur and Bannu in mid-February helped trigger the February war with Afghanistan, and the TTP leadership ordered attacks in support of the Afghan Taliban.\n\nApril to October 2026: violence spread across both provinces. The BLA ambushed a Coast Guard boat off Gwadar (12 April), a suicide bomber hit a train carrying soldiers in Quetta (24 May, at least 30 dead), and a 4 to 8 July wave of attacks in Balochistan killed 42, 38 of them security personnel. Jamaat-ul-Ahrar attacked the Sindh Rangers headquarters in Karachi on 27 June. A TTP suicide car bomb killed 27 in Tank on 24 July, and a suicide bomber killed at least 14 at an anti-militant rally in Kabal, Swat, on 2 August. Around 18 September a suicide bomber and eight gunmen stormed a police compound in Kohat, starting a 20-hour battle; the attack restarted Pakistan's air war in Afghanistan. CRSS counted 1,415 people killed in Pakistan in July to September alone."
-    updated: "2026-12-31"
+    updated: "2027-01-01"
     situation: |-
-      Pakistan faces two deadly insurgencies at once. In the northwest, a suicide bomber killed at least 27 people at a funeral in Qambar Khel near Peshawar on 24 December; nobody has claimed it and the Pakistani Taliban deny involvement. Militants stormed a post on the edge of Tank district on 29 December, killing five security personnel, and gunmen killed five police in Dera Ismail Khan on 30 December. The army says three days of operations killed 22 militants.
+      Pakistan faces two deadly insurgencies at once. In the northwest, a suicide bomber killed at least 27 people at a funeral in Qambar Khel near Peshawar on 24 December; the Pakistani Taliban deny involvement. Militants stormed a post on the edge of Tank district on 29 December, and gunmen killed five police in Dera Ismail Khan on 30 December. On 31 December the army reported 23 soldiers and 45 militants killed in the two provinces, 18 of the soldiers at a post near Noshki and those in the northwest over three days.
 
       In Balochistan, separatists killed 10 civilians near Pasni on 15 December and eight soldiers in Lasbela on 12 December. At the Reko Diq copper and gold project, gunmen took hostages on 4 December; eight workers died, three of them foreigners, and Barrick suspended operations. Pakistan accuses India of backing the militants, which India denies.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -335,8 +335,11 @@ conflicts:
       - {date: "2026-12-24", event: "A suicide bomber kills at least 27 mourners in Qambar Khel near Peshawar; the Pakistani Taliban deny responsibility (AP)."}
       - {date: "2026-12-29", event: "Militants storm a post on the edge of Tank district, killing five security personnel (AFP)."}
       - {date: "2026-12-30", event: "Gunmen kill five police on patrol in Dera Ismail Khan (Anadolu, Pakistan Times)."}
+      - date: "2026-12-31"
+        event: "The army reports 23 soldiers and 45 militants killed in Balochistan and Khyber Pakhtunkhwa, including 18 soldiers at a post near Noshki (DW)."
     outlook: "Expect continued high tempo through winter, with the TTP and IMP focused on police in southern Khyber Pakhtunkhwa and the BLA on spectacular attacks on transport and security hubs. Each mass-casualty attack risks another round of Pakistani strikes in Afghanistan. Watch also for attacks on Chinese nationals and projects, which carry diplomatic weight with Beijing."
     sources:
+      - {label: "DW: Dozens killed as Baloch rebels target army post", url: "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"}
       - {label: "Express Tribune: Soldier and 10 civilians martyred, 6 terrorists killed in Pasni clearance operation, ISPR", url: "https://tribune.com.pk/story/2645739/soldier-and-10-civilians-martyred-6-terrorists-killed-in-pasni-clearance-operation-ispr"}
       - {label: "Al Jazeera: Separatists attack highway in Pakistan's Balochistan, killing 10 civilians", url: "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"}
       - {label: "Al Jazeera (AFP): Ten police officers, 18 fighters killed in northwest Pakistan attack", url: "https://www.aljazeera.com/news/2026/11/12/ten-police-officers-18-fighters-killed-in-northwest-pakistan-attack"}
@@ -898,7 +901,8 @@ conflicts:
       - {"label": "Arab News (AFP): Seven killed as ethnic violence flares in India's Manipur", "url": "https://www.arabnews.com/world/seven-killed-as-ethnic-violence-flares-in-indias-manipur-3018117"}
 
   - id: tajikistan-afghanistan-border
-    updated: "2026-12-24"
+    checked: "2027-01-01"
+    updated: "2027-01-01"
     name: "Tajikistan-Afghanistan border attacks"
     type: border-clash
     intensity: low
@@ -925,7 +929,7 @@ conflicts:
       Smuggling clashes continue. Tajikistan counted seven armed clashes with Afghan drug traffickers in the first half of 2026. The attacks that killed five Chinese workers in November 2025 still shape the mood, and Dushanbe wants more help from its Russian-led alliance to guard the frontier.
     # Superseded state-of-play text, newest first. Shown collapsed on the page.
     log:
-      - text: "As of the latest sourced information (January 2026), Tajik forces were engaging infiltrators every few weeks; no sourced incidents after January 2026 were found for this research."
+      - text: "Clashes with armed smugglers continued through 2026: Tajikistan counted seven from January to June in which 17 Afghans were killed, two more couriers were reported killed in August, and a clash in late October killed between 3 and 10, by differing local Afghan accounts."
     technical:
       - "26 Nov 2025: drone-delivered attack on the Tajik side killed 3 Chinese nationals and wounded 1 (Wikipedia)."
       - "30 Nov 2025: cross-border fire from Ruzvayak, Mohi Mai district, Badakhshan killed 2 Chinese nationals and wounded 2 (Wikipedia)."
@@ -933,7 +937,7 @@ conflicts:
       - "CSTO five-year border programme (approved 2024) entered equipment-delivery phase on 10 Dec 2025 (Wikipedia)."
       - "Tajikistan has built about 80 border outposts in two to three years; four new outposts and a tank training ground opened 24 Dec 2025 (Wikipedia)."
       - "Jamaat Ansarullah set up an 'Ansar' unit in Imam Sahib District, Kunduz, near the Tajik border (Feb 2025) (Wikipedia)."
-    casualties: "5 Chinese nationals killed (Nov 2025); 2 Tajik border guards killed (25 Dec 2025); at least 10 militants killed in Dec 2025 to Jan 2026 clashes (Wikipedia)."
+    casualties: "5 Chinese nationals killed (Nov 2025); 2 Tajik border guards killed (25 Dec 2025); at least 10 militants killed in Dec 2025 to Jan 2026 clashes (Wikipedia); 17 Afghan smugglers killed in seven clashes from January to June 2026 (Tajik drug control agency via Asia-Plus)."
     displaced: "No sourced figure."
     zones:
       - {name: "Shamsiddin Shohin district (Khatlon)", lat: 37.84, lng: 70.04, radius_km: 30, note: "Chinese gold-mining area; drone attack on Chinese workers and Jan 2026 clash (approximate)."}
@@ -949,6 +953,9 @@ conflicts:
       - {date: "2026-12-04", event: "Tajikistan's president speaks with the Taliban foreign minister at a summit in Tehran."}
     outlook: "Watch for further attacks on Chinese projects, Chinese security involvement in Tajikistan, and whether Taliban-Tajik talks over mining and river-course disputes hold."
     sources:
+      - {label: "Hasht-e Subh: Ten killed in clashes with Tajik border guards", url: "https://8am.media/eng/10-drug-smugglers-killed-in-clashes-with-tajik-border-guards-in-takhar"}
+      - {label: "Asia-Plus: 17 Afghan smugglers killed in six months", url: "https://asiaplus.news/en/2026/07/14/17-afghan-smugglers-killed-nearly-3-tons-of-drugs-seized-acd-reports-on-six-months-of-work"}
+      - {label: "Asia-Plus: Two drug couriers killed at the border", url: "https://asiaplus.news/en/2026/08/21/state-committee-for-national-security-reported-the-elimination-of-two-afghan-drug-couriers-at-the-border-with-tajikistan"}
       - {label: "Times of Central Asia: Central Asia's growing engagement with the Taliban goes largely unreported", url: "https://timesca.com/central-asias-growing-engagement-with-the-taliban-goes-largely-unreported"}
       - {label: "Afghanistan International: Taliban delegation visits Tajikistan for air corridor talks", url: "http://www.afintl.com/en/202612225513"}
       - {label: "AnewZ: Tajikistan presses CSTO allies for support on Afghanistan", url: "http://anewz.tv/world/world-news/26628/tajikistan-presses-csto-allies-for-support-on-afghanistan/news"}

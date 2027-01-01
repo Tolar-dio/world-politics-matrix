@@ -198,7 +198,7 @@ threads:
       coalition with it, aimed at toppling President Tshisekedi, turning a regional war into a fight for Kinshasa
       itself. US-brokered peace deals between Congo and Rwanda have not stopped the fighting, and an Ebola outbreak has passed 7,000 deaths in the same eastern provinces.
     watch: >-
-      Whether the rebels reach Uvira, whether a humanitarian truce is agreed so health workers can fight Ebola, and whether pressure on Rwanda to withdraw its troops comes to anything.
+      Whether the month-long humanitarian pause holds and is renewed so health workers can fight Ebola, and whether pressure on Rwanda to withdraw its troops comes to anything.
     links:
       - {from: RWA, to: COD, label: "UN experts say Rwanda backs and commands M23"}
       - {from: UGA, to: COD, label: "Ugandan troops fight the ADF in Ituri"}
@@ -215,6 +215,7 @@ threads:
       - {date: "2026-11-08", text: "The FRN takes Bunyakiri and more than 160,000 people flee.", news: "2026-11-08 Kabila's FRN rebels"}
       - {date: "2026-12-10", text: "Congo's Ebola outbreak passes 13,000 confirmed cases as the rebel offensive nears Uvira.", news: "2026-12-10 Congo's Ebola outbreak passes 13,000"}
       - {date: "2026-12-20", text: "Rebels are reported to have taken Sange, on the road to Uvira; provincial officials deny it.", news: "2026-12-20 Rebels are reported to have taken Sange"}
+      - {date: "2026-12-31", text: "Kinshasa and the rebel front agree a month-long humanitarian pause.", news: "2026-12-31 Congo and the"}
 
   - id: americas-campaign
     title: "Washington's war in its own hemisphere"

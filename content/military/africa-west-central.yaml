@@ -1,5 +1,6 @@
 conflicts:
 - id: sahel-jihadist-insurgency
+  checked: "2027-01-01"
   name: Sahel jihadist insurgency (Mali, Burkina Faso, Niger)
   type: insurgency
   intensity: high
@@ -67,11 +68,11 @@ conflicts:
 
 
     In August JNIM hit San, and Niger''s junta survived a coup attempt on 29-30 Aug 2026 only with Africa Corps help. On 10 Sept JNIM overran the Dioura camp in central Mali, killing around 100 soldiers and five Africa Corps personnel and taking dozens prisoner. On 6 Oct a Malian and Russian convoy reoccupied Kidal after the FLA withdrew.'
-  updated: "2026-12-24"
-  situation: |
-    The dry-season offensive is under way, and Burkina Faso is taking the worst of it. Al-Qaeda's affiliate JNIM hit army and militia posts across the north and centre in mid-December, besieging the town of Tougouri, where residents gave RFI tolls of 10 to 40 militiamen. On 21 December unidentified gunmen killed at least 30 civilians, women and children among them, in a village near Fada N'Gourma in the east (AFP).
+  updated: "2027-01-01"
+  situation: |-
+    The dry-season offensive is under way, and Burkina Faso is taking the worst of it. Al-Qaeda's affiliate JNIM hit army and militia posts across the north and centre in mid-December, besieging the town of Tougouri. On 21 December dozens of civilians were killed in two villages in the east; RFI's local sources put the toll near 50, and some survivors accuse soldiers while others blame jihadists in army dress.
 
-    In Mali, JNIM has blockaded Tonka near Timbuktu since 28 November with mines, shells and drones. Residents say about ten civilians have died on the roads; the army denies there is a blockade. Bamako still depends on fuel convoys under military escort.
+    In Mali, JNIM has blockaded Tonka near Timbuktu since 28 November; the army denies there is a blockade. Around Kidal the war is increasingly fought from the air, and local sources say army strikes on Talhandak killed civilians on 28 December (RFI); the army says it hit militants. Bamako still depends on fuel convoys under military escort.
 
     Islamic State's Sahel branch holds the borderlands of the three countries and fights JNIM as well as the armies. Meeting on 23 December, the three military rulers vowed to defend their alliance and opened a door to talks with ECOWAS.
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
@@ -197,8 +198,12 @@ conflicts:
   - {date: "2026-11-26", event: "Gunmen kill at least 13 National Guard members and wound 20 at Sanam, Tillaberi region, Niger's defence ministry says; no claim (AFP, AP)."}
   - {date: "2026-12-14", event: "JNIM besieges Tougouri in north-central Burkina Faso."}
   - {date: "2026-12-21", event: "Gunmen kill at least 30 civilians in a village near Fada N'Gourma, eastern Burkina Faso."}
+  - date: "2026-12-28"
+    event: "Army strikes at Talhandak in the Kidal region kill civilians, local sources say (RFI)."
   outlook: Watch the November-May dry season for large JNIM offensives, possible retaliation for the loss of Kidal, and whether the Bamako blockade tightens again. Watch for renewed JNIM-ISSP fighting in Niger and Menaka, further attacks on airbases and drone assets, and the political stability of the Niamey and Bamako juntas after the 2026 coup attempt and the Camara assassination. Critical Threats assesses JNIM aims to shape a new Bamako authority rather than seize the whole country.
   sources:
+  - {label: "RFI: Dozens of civilians killed in south-eastern Burkina villages (in French)", url: "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-des-dizaines-de-civils-tu%C3%A9s-dans-des-villages-du-sud-est-du-pays"}
+  - {label: "RFI: The air war goes on around Kidal (in French)", url: "https://www.rfi.fr/fr/afrique/20261230-mali-la-guerre-des-airs-se-poursuit-dans-la-r%C3%A9gion-de-kidal"}
   - {label: "RFI (AFP): Burkina Faso, au moins 30 civils tués par des hommes armés dans l'est (24 Dec 2026)", url: "https://www.rfi.fr/fr/en-bref/20261224-burkina-faso-au-moins-30-civils-tu%C3%A9s-par-des-hommes-arm%C3%A9s-dans-l-est"}
   - {label: "RFI: Mali, les jihadistes du Jnim maintiennent le blocus de Tonka (18 Dec 2026)", url: "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"}
   - {label: "Washington Post (AP): Sahel junta leaders vow to fight attempts to undermine their alliance", url: "https://www.washingtonpost.com/world/2026/12/23/burkina-faso-mali-niger-security-france-russia/0794269e-fef3-11f1-80de-af242cb53285_story.html"}
@@ -1177,7 +1182,7 @@ conflicts:
   type: civil-war
   intensity: high
   status: active
-  updated: "2026-12-31"
+  updated: "2027-01-01"
   started: 2025-01-27 (M23 capture of Goma; M23 resurgence began in late 2021)
   countries:
   - COD
@@ -1233,7 +1238,7 @@ conflicts:
 
     The rebel coalition, now called the Front for the Refoundation of the Nation and including M23, already holds Goma, Bukavu and the Rubaya mines. Since November it has also pushed along the road toward Walikale. The army holds Uvira, Walikale and the Beni-Butembo area.
 
-    The US has asked for a one-month humanitarian pause; Kinshasa says it cannot oppose one but wants Rwanda bound by it. Burundi's president said on 28 December that the rebels are ready for talks if Kinshasa agrees. A vast Ebola outbreak, with 14,195 confirmed cases and 7,184 deaths by 28 December, is harder to fight amid the war.
+    A one-month humanitarian pause, agreed in the Qatar-backed process, began on the evening of 31 December. Both sides and their allies are to stop fighting on all active fronts and let aid through, with priority for Minembwe, the highlands and the Ruzizi Plain. It can be renewed. A vast Ebola outbreak, with 14,195 confirmed cases and 7,184 deaths by 28 December, is harder to fight amid the war.
   # Superseded state-of-play text, newest first. Shown collapsed on the page.
   log:
     - text: "As of 23 December 2026 rebels are reported to have taken Sange, about 35 km north of Uvira, after fighting on 20 December. A local administrator told AP the army fled; the South Kivu governor's spokesman denies the town has fallen, and Congo's army accuses Rwanda of backing the advance."
@@ -1366,8 +1371,11 @@ conflicts:
   - {date: "2026-12-23", event: "Doctors Without Borders says about 2,500 people have crossed into Burundi to escape the South Kivu fighting (Actualite.cd)."}
   - {date: "2026-12-26", event: "The army strikes rebel positions in the Uvira highlands (RFI)."}
   - {date: "2026-12-28", event: "Burundi's president says the rebels are ready for talks with Kinshasa (The Defense Post)."}
-  outlook: "Watch whether Uvira holds, whether the proposed US humanitarian pause takes effect, what comes of Kinshasa's mission to mediator Qatar, whether Washington presses Rwanda harder, the Burundi border, and the effect of the fighting on the Ebola response."
+  - date: "2026-12-31"
+    event: "Kinshasa and the FRN announce a one-month humanitarian pause from 22:00 (Al Jazeera, RFI)."
+  outlook: "Watch whether the humanitarian pause holds and is renewed at the end of January, whether Uvira stays in government hands, whether Washington presses Rwanda harder, the Burundi border, and the effect of the fighting on the Ebola response."
   sources:
+  - {label: "Al Jazeera: Humanitarian pause announced", url: "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"}
   - {label: "RFI: Fighting disrupts supplies to Uvira (in French)", url: "https://www.rfi.fr/fr/afrique/20261227-est-de-la-rdc-%C3%A0-uvira-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-et-font-flamber-les-prix"}
   - {label: "Actualite.cd: About 2,500 people crossed into Burundi", url: "https://actualite.cd/2026/12/27/guerre-dans-lest-pres-de-2-500-personnes-ont-traverse-la-frontiere-pour-se-refugier-au"}
   - {label: "Washington Post (AP): Rebel leader Kabila accuses Congo of attacks on rebels following clashes", url: "https://www.washingtonpost.com/world/2026/12/01/congo-kabila-m23-uvira-frn-rwanda/bf470cae-edb7-11f1-9a60-dca748881cec_story.html"}

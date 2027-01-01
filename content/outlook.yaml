@@ -14,15 +14,15 @@
 #     forecasts: ids from content/forecasts.yaml
 #     sources:   {label, url}
 year: 2027
-as_of: "2026-12-31"
+as_of: "2027-01-01"
 title: "2027: what the year turns on"
 lead: |
   2026 broke things faster than anyone could mend them. A war in the Gulf shut the world's most important oil route. Voters threw out governments in Hungary, Serbia and Spain and handed Congress to Donald Trump's opponents. Wars in Sudan, Ethiopia, Yemen and Congo began to run into one another.
 
   Most of it is unresolved. These nine questions are where 2027 will be decided. Each one shows how the pieces push on each other, the ways it could go, and the signs that would tell you which way it is going.
 numbers:
-  - value: "$89.50"
-    label: "a barrel of Brent crude on 24 December, up 44 percent in a year"
+  - value: "$90.33"
+    label: "a barrel of Brent crude at the close of 2026, up about 48 percent in the year"
     note: "The US Energy Information Administration's December forecast, as cited by one analyst, averages $85 for 2027."
     source: {label: "Financial Times: Brent crude", url: "https://markets.ft.com/data/commodities/tearsheet/summary?c=Brent+Crude+Oil"}
   - value: "3.3%"
@@ -404,7 +404,7 @@ questions:
     short: "The rules"
     countries: [USA, RUS, CHN, GUY, CRI, ARG, MMR, PRK, SDN]
     read: |
-      On 1 January the United Nations gets a leader nobody chose for the job. The Security Council voted eleven times and could not agree, so Catherine Pollard of Guyana, who ran the budget, will mind the office until the end of February.
+      On 1 January the United Nations got a leader nobody chose for the job. The Security Council voted eleven times and could not agree, so Catherine Pollard of Guyana, who ran the budget, will mind the office until the end of February.
 
       It fits the times. The last treaty limiting American and Russian nuclear arsenals expired in February 2026 with nothing to replace it. The UN asks for more aid money each year and gets less than half. Yet the machinery is not dead: in November the International Court of Justice found Myanmar guilty of genocide, the first such ruling against a state.
     chain:

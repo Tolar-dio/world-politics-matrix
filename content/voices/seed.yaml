@@ -344,3 +344,15 @@ WSM:
 VUT:
   press:
     - {date: "2026-12-21", who: "VBTC, the public broadcaster, via PACNEWS", text: "Explained what a $20 million climate damage grant would pay for, from mental health care to moving a whole community.", source: "PACNEWS", url: "https://pina.com.fj/2026/12/21/vanuatu-secures-vt2-4-billion-in-loss-and-damage-funding/"}
+
+MLI:
+  leader:
+    - {date: "2026-12-31", who: "Assimi Goïta, president of the transition, New Year address", text: "“2027 promises to be a year of strengthening our sovereignty” (translated from French).", source: "L'Essor", url: "https://www.lessor.ml/posts/adresse-a-la-nation-de-son-excellence-le-general-darmee-assimi-goita-president-de-la-transition-chef-de-letat-a-loccasion-du-nouvel-an-2027-6b36bee9c81df"}
+
+MDG:
+  leader:
+    - {date: "2026-12-31", who: "Michael Randrianirina, president, New Year address", text: "Called the fight against corruption one source of the current acts of destabilisation, and said his government would not flinch.", source: "RFI", url: "https://www.rfi.fr/fr/afrique/20270101-madagascar-le-chef-de-l-%C3%A9tat-promet-de-ne-pas-flancher-contre-la-corruption-et-%C3%A9voque-la-suite-de-la-transition"}
+
+POL:
+  leader:
+    - {date: "2026-12-31", who: "Karol Nawrocki, president, New Year address", text: "“The Constitution must not be bent for temporary political gains.”", source: "300polityka", url: "https://300polityka.pl/en/live/2026-12-31/musimy-bronic-niezaleznosci-wymiaru-sprawiedliwosci-i-sadow"}

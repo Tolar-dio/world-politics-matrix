@@ -2,24 +2,176 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2026-12-31 Iran says it is ready"
+  - "2027-01-01 Iran to host"
   - "2026-12-31 New Year truce takes"
-  - "2026-12-31 Drone strike on a"
-  - "2026-12-31 Xi urges people"
-  - "2026-12-31 Niger's deadline for"
-  - "2026-12-30 Cuba says it is"
-  - "2026-12-31 UN peacekeeping mandate"
-  - "2026-12-31 Russia and Ukraine swap"
+  - "2027-01-01 Israeli strikes kill"
+  - "2026-12-31 Congo and the"
+  - "2027-01-01 An avalanche buried"
+  - "2027-01-01 Catherine Pollard takes"
+  - "2026-12-31 Pakistan says 23"
+  - "2027-01-01 Britain bans tobacco"
 
 news:
+- date: "2027-01-01"
+  countries: ["PSE", "ISR"]
+  category: "military"
+  conflict: "israel-hamas-gaza"
+  headline: "Israeli strikes kill at least 14 in Gaza on New Year's Day"
+  summary: "Health officials said the dead include seven members of one family in Gaza City, two of them children, and the son of Deir al-Balah's mayor. Israel said it hit Hamas militants in some places and was reviewing the other strikes. Gaza's Health Ministry counted 1,856 Palestinians killed since the October 2025 ceasefire as of 31 December."
+  sources:
+  - {label: "AP via WTOP: A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14", url: "https://wtop.com/national/2027/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"}
+  - {label: "Al Jazeera: Israeli attacks in Gaza kill 14, including two children", url: "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"}
+  - {label: "Anadolu: New Year's Day toll and ministry count", url: "https://www.aa.com.tr/en/middle-east/death-toll-from-israeli-attacks-in-gaza-rises-to-13-including-2-children-on-new-year-s-day/4177687"}
+- date: "2027-01-01"
+  countries: ["IRN", "PAK", "TUR", "EGY", "SAU", "QAT"]
+  category: "diplomatic"
+  conflict: "iran-war-2026"
+  headline: "Iran to host five regional foreign ministers as Trump weighs strikes"
+  summary: "Iran confirmed that the foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran to discuss regional security. Tehran gave no exact date. Trump said nothing was imminent but that Iran was misbehaving. A visit by Saudi Arabia's minister would be notable while the kingdom is at war with the Iran-backed Houthis."
+  sources:
+  - {label: "Al Jazeera: Iran to host foreign ministers of five nations", url: "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"}
+  - {label: "Rudaw: Iran confirms visit by five regional foreign ministers", url: "https://www.rudaw.net/english/categories/iran/1080865/iran-confirms-visit-by-five-regional-foreign-ministers-amid-push-to-revive-us-talks"}
+  - {label: "Reuters via Cyprus Mail: Trump says nothing imminent on Iran strikes", url: "https://cyprus-mail.com/2027/01/01/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks"}
+- date: "2026-12-31"
+  countries: ["COD", "RWA", "QAT"]
+  category: "diplomatic"
+  conflict: "eastern-drc-m23-war"
+  headline: "Congo and the rebel front agree a month-long humanitarian pause"
+  summary: "The government and the Front for the Refoundation of the Nation, a coalition that includes M23, agreed in the Qatar-backed process to stop fighting on all active fronts for one month from the evening of 31 December. The pause can be renewed and is meant to open routes for aid, including in the Ruzizi Plain near Uvira. Whether it is holding has not yet been reported."
+  good: true
+  thread: "congo-war"
+  sources:
+  - {label: "Joint statement, via The Peninsula", url: "http://thepeninsulaqatar.com/article/31/12/2026/joint-statement-by-the-representatives-of-the-government-of-the-dr-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause"}
+  - {label: "Al Jazeera: DR Congo, rebel alliance announce humanitarian pause", url: "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"}
+  - {label: "RFI: Est de la RDC, pause humanitaire d'un mois", url: "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois"}
+- date: "2027-01-01"
+  countries: ["IND"]
+  category: "humanitarian"
+  headline: "An avalanche buried a Kashmir village and the news took days to get out"
+  summary: "Snow hit GG Sheikh in the Gurez Valley on 27 December and cut it off. The army's first assessment was that of about 163 people there, 107 were rescued, 30 bodies recovered and 26 were still missing. Later reports on 1 January put the death toll higher, and a federal minister had feared at least 65 dead."
+  sources:
+  - {label: "Greater Kashmir: Gurez avalanche toll rises to 51", url: "https://www.greaterkashmir.com/kashmir/gurez-avalanche-toll-rises-to-51-teenager-pulled-out-alive-after-five-days-under-snow-12975969"}
+  - {label: "Economic Times (PTI): 107 rescued, 30 bodies recovered, 26 missing", url: "http://economictimes.indiatimes.com/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations/articleshow/137216461.cms"}
+  - {label: "AP via Weather.com: Avalanche in Himalayan village in Kashmir", url: "https://weather.com/2026/12/31/news/weather/kashmir-avalanche-himalayan-village-deaths"}
+  - {label: "AFP via France 24: Toll at 30, at least 26 still missing", url: "http://www.france24.com/en/live-news/20270101-indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing"}
+- date: "2026-12-31"
+  countries: ["PAK"]
+  category: "military"
+  conflict: "pakistan-insurgencies"
+  headline: "Pakistan says 23 soldiers and 45 militants were killed in two provinces"
+  summary: "The army said 18 soldiers died when militants attacked a post near Noshki in Balochistan, and five more in Khyber Pakhtunkhwa over three days. It said it killed 45 militants, a figure that has not been checked independently. The Baloch Liberation Army said it attacked two military positions."
+  sources:
+  - {label: "DW: Dozens killed as Baloch rebels target army post", url: "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"}
+  - {label: "Al Jazeera: Pakistan says 23 soldiers, 45 fighters killed in two provinces", url: "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"}
+- date: "2026-12-31"
+  countries: ["LBN"]
+  category: "political"
+  conflict: "israel-hezbollah-lebanon"
+  headline: "Hezbollah supporters clash with Lebanon's army in Beirut on New Year's Eve"
+  summary: "Supporters blocked roads across the capital after the government sent the case of a seized truck of Hezbollah explosives to a special court. A grenade thrown near the American University of Beirut wounded soldiers, at least 16 according to local media. It is a sharp turn in a month of protests against plans to disarm the group."
+  sources:
+  - {label: "The New Arab: Grenade injures 16 soldiers", url: "https://www.newarab.com/news/hezbollah-blocks-beirut-roads-grenade-injures-16-soldiers"}
+  - {label: "dpa via Yahoo: Lebanese army clashes with Hezbollah supporters", url: "https://www.yahoo.com/news/world/articles/lebanese-army-clashes-hezbollah-supporters-223337662.html"}
+  - {label: "Anadolu: Hezbollah supporters block roads", url: "https://f.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-s-southern-suburbs/4177549"}
+- date: "2027-01-01"
+  countries: ["TWN", "CHN"]
+  category: "political"
+  conflict: "taiwan-strait"
+  headline: "Lai says Taiwan must build up its defences to keep the peace"
+  summary: "In his New Year address President Lai Ching-te cited growing Chinese pressure and said Hong Kong showed that promises alone do not keep people safe. He also announced a one-off payment of NT$10,000 to everyone, starting before the Lunar New Year. It came a day after Xi Jinping called for reunification."
+  sources:
+  - {label: "Focus Taiwan: President's New Year address", url: "https://focustaiwan.tw/politics/202701010003"}
+  - {label: "Office of the President: New Year's Day Address", url: "https://english.president.gov.tw/News/7259"}
+- date: "2027-01-01"
+  countries: ["RUS", "HUN", "SVK"]
+  category: "economic"
+  headline: "The EU's ban on Russian liquefied gas takes full effect"
+  summary: "Imports of Russian LNG under long-term contracts are now banned, ending the last shipments allowed under older deals. Some pipeline gas can still flow until autumn 2027. Russia was the bloc's second-largest LNG supplier after the United States."
+  sources:
+  - {label: "Clash Report: EU ban on Russian LNG takes effect", url: "https://clashreport.com/world/articles/eu-ban-on-russian-lng-takes-effect-ending-long-term-contract-shipments-uckme1l9rjc"}
+  - {label: "LB.ua: EU ban on Russian LNG imports takes effect", url: "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html"}
+- date: "2026-12-31"
+  countries: ["NGA", "CUB", "USA"]
+  category: "diplomatic"
+  headline: "Nigeria recalls its UN ambassador for condemning the US strike on Cuba"
+  summary: "President Bola Tinubu ordered Jimoh Ibrahim home, saying remarks backing Cuba had not been authorised. The government stressed its partnership with the United States, whose military help Nigeria relies on against jihadists."
+  sources:
+  - {label: "Al Jazeera: Nigeria recalls UN ambassador over Cuba remarks", url: "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks"}
+  - {label: "Bloomberg: Nigeria recalls UN envoy", url: "http://www.bloomberg.com/news/articles/2027-01-01/nigeria-recalls-un-envoy-over-unauthorized-remarks-on-cuba"}
+- date: "2026-12-31"
+  countries: ["MWI"]
+  category: "political"
+  headline: "Malawi's president puts off the address meant to end two months out of sight"
+  summary: "Peter Mutharika, 86, postponed his New Year's Eve speech hours before it was due, giving no reason or new date. He has not been seen in public since returning from South Africa on 31 October. His press office says he is in the country."
+  sources:
+  - {label: "The Nation: Mutharika defers New Year's Address", url: "https://mwnation.com/mutharika-defers-new-years-address-to-later-date"}
+  - {label: "Malawi24: Mutharika postpones New Year's address", url: "https://malawi24.com/2026/12/31/mutharika-postpones-new-years-address"}
+- date: "2026-12-31"
+  countries: ["SOM"]
+  category: "political"
+  headline: "Somaliland police break up a journalists' election"
+  summary: "Police dispersed a meeting of the Somaliland Journalists Association in Hargeisa, and a journalist who filmed it said they fired shots. The association says 120 people were briefly detained. Police say the meeting was unauthorised and deny making arrests."
+  confidence: "reported"
+  sources:
+  - {label: "AP: Somaliland journalists detained, police gunfire", url: "https://apnews.com/article/somaliland-journalists-detained-police-gunfire-hargeisa-press-freedom-solja-ef40923f1fade0d0539097c644f2e55c"}
+- date: "2026-12-31"
+  countries: ["HTI", "CIV"]
+  category: "military"
+  conflict: "haiti-gang-war"
+  headline: "The first 300 Ivorian soldiers land in Haiti to fight gangs"
+  summary: "They are the first of about 700 that Ivory Coast is sending to the UN-authorised Gang Suppression Force, its first such mission outside Africa. They are due to deploy after training."
+  sources:
+  - {label: "RFI: Haiti, les 300 premiers militaires ivoiriens sont arrivés", url: "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s"}
+  - {label: "The Sudan Times: Ivorian soldiers arrive in Haiti", url: "https://thesudantimes.com/international/ivorian-soldiers-haiti-arrive"}
+- date: "2027-01-01"
+  countries: ["GBR"]
+  category: "political"
+  headline: "Britain bans tobacco sales to anyone born from 2009 on"
+  summary: "Shops may no longer sell tobacco to people born on or after 1 January 2009, even after they turn 18, and buying it for them is also an offence. The aim is a generation that never starts smoking."
+  good: true
+  sources:
+  - {label: "NHS: Tobacco and Vapes Act", url: "https://www.nhs.uk/better-health/quit-smoking/tobacco-vapes-act"}
+- date: "2027-01-01"
+  countries: ["NLD"]
+  category: "political"
+  headline: "The Netherlands makes conversion practices a crime"
+  summary: "Intrusive practices meant to change or suppress a person's sexual orientation or gender identity, and offering them, can now bring up to a year in prison, and victims gain the right to speak in court."
+  good: true
+  sources:
+  - {label: "Government of the Netherlands: New justice laws from 1 January (in Dutch)", url: "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/nieuwe-wetten-justitie-en-veiligheid-per-1-januari-2027"}
+- date: "2027-01-01"
+  countries: ["FJI"]
+  category: "political"
+  headline: "Fiji's president asks for a peaceful vote as parties file candidates"
+  summary: "In his New Year address President Lalabalavu urged voters to seek reliable information and take part peacefully. Prime Minister Sitiveni Rabuka's People's Alliance filed 55 candidates on 31 December, the third party to file. Fiji votes on 3 February, alongside a constitutional referendum."
+  sources:
+  - {label: "FBC News: President calls for inclusive prosperity and unity", url: "https://www.fbcnews.com.fj/news/president-calls-for-inclusive-prosperity-and-national-unity"}
+  - {label: "Fijivillage: PAP submits 55 candidates", url: "https://www.fijivillage.com/news/pap-submits-55-candidates-to-feo-for-2027-general-election-dce176/"}
+- date: "2027-01-01"
+  countries: ["USA"]
+  category: "culture"
+  headline: "Frankenstein, Dracula and As Time Goes By enter the US public domain"
+  summary: "American copyright has run out on works from 1931 and sound recordings from 1926, so anyone may now reuse them there. Terms differ in other countries."
+  sources:
+  - {label: "Smithsonian Magazine: Public Domain Day 2027", url: "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117"}
+- date: "2026-12-31"
+  countries: ["ARM"]
+  category: "science"
+  headline: "Archaeologists open an underground complex with pivoting stone doors in Armenia"
+  summary: "Excavation at Aghdzk on the slopes of Mount Aragats found 16 pits, pottery, glass and metal objects behind stone doors that swing on carved pivots. The team thinks it may have stored grain. Its age is not yet known."
+  confidence: "reported"
+  sources:
+  - {label: "Arkeonews: Storage pits in a mysterious underground complex", url: "https://arkeonews.net/storage-pits-discovered-in-a-mysterious-underground-complex-guarded-by-massive-stone-doors-in-armenia/"}
 - date: "2026-12-31"
   countries: ["RUS", "UKR", "USA"]
   category: "military"
   conflict: "russia-ukraine-war"
-  headline: "New Year truce takes hold in Ukraine as Russia alleges violations"
-  summary: "A 48-hour truce brokered by the US began on the night of 30 December, the second of three holiday pauses. AFP reported that it was largely holding, with no air raid alerts in Kyiv, while Russia's Defence Ministry accused Ukraine of 420 violations but said firing along the front had eased."
+  headline: "New Year truce takes hold in Ukraine, halting long-range strikes but not front-line fighting"
+  summary: "The 48-hour US-brokered pause, the second of three, stopped long-range strikes, but fighting went on along the front and each side alleged thousands or hundreds of breaches. Ukraine's General Staff counted thousands of Russian violations with civilians killed; Russia's Defence Ministry reported 420 by Ukraine on the first day. It was due to end late on 1 January, with a third pause from late on 5 January."
   thread: "ukraine-talks"
   sources:
+  - {label: "AFP via RTE: Ukraine and Russia New Year truce", url: "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"}
+  - {label: "Dawn (AFP): Russia, Ukraine trade accusations of truce violations", url: "https://www.dawn.com/news/2055154/russia-ukraine-trade-accusations-of-new-year-truce-violations"}
   - {label: "AFP via Yahoo: Russia-Ukraine New Year's truce appears to hold", url: "https://www.yahoo.com/news/world/articles/russia-ukraine-years-truce-appears-105358753.html"}
   - {label: "The Moscow Times: Russian Army accuses Ukraine of violating New Year's ceasefire as prisoner swap concludes", url: "https://www.themoscowtimes.com/2026/12/31/russian-army-accuses-ukraine-of-violating-new-years-ceasefire-as-prisoner-swap-a812647"}
   - {label: "Kyiv Independent: Russian attacks kill at least 2 as New Year's ceasefire begins", url: "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"}
@@ -69,12 +221,13 @@ news:
   sources:
   - {label: "Chinese Foreign Ministry: President Xi Jinping's 2027 New Year message", url: "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261231_12089513.html"}
   - {label: "Dot Dot News: Full text of Xi Jinping's New Year message", url: "https://english.dotdotnews.com/a/202612/31/AP6b363b22e4b0769bc1d21971.html"}
-- date: "2026-12-31"
+- date: "2027-01-01"
   countries: ["GUY", "PRT"]
   category: "diplomatic"
-  headline: "Guterres leaves the UN with a caretaker due to take over"
-  summary: "António Guterres's second term ends on 31 December with no permanent successor chosen. Catherine Pollard of Guyana becomes caretaker secretary-general on 1 January, the first woman to lead the organisation, and serves until 28 February. She will not be a candidate for the permanent job."
+  headline: "Catherine Pollard takes charge of the UN as Guterres leaves"
+  summary: "Pollard of Guyana became the first woman to lead the United Nations on 1 January, as caretaker until 28 February. The Security Council failed to agree on António Guterres's successor in 11 straw polls, and she cannot be considered for the full post."
   sources:
+  - {label: "UN: General Assembly appoints acting secretary-general", url: "https://press.un.org/en/2026/ga12821.doc.htm"}
   - {label: "UN News: General Assembly appoints Catherine Pollard as caretaker Secretary-General", url: "https://news.un.org/en/story/2026/12/1169065"}
 - date: "2026-12-31"
   countries: ["UKR", "RUS", "BLR"]
@@ -129,10 +282,11 @@ news:
   countries: ["RUS", "UKR"]
   category: "military"
   conflict: "russia-ukraine-strike-war"
-  headline: "Russia says a Ukrainian strike on Lgov killed 21 before the truce"
-  summary: "Kursk region's governor, Alexander Khinshtein, said a drone attack on the town of Lgov on 30 December killed 21 people, and about 40 were wounded. He declared mourning for 2 January. Ukraine had not commented and the account has not been independently verified."
+  headline: "Russia says a Ukrainian strike on Lgov killed 23 before the truce"
+  summary: "Kursk region's governor, Alexander Khinshtein, said a drone attack on the town of Lgov on 30 December killed at least 21 people, a toll later reported as 23 including a four-year-old, with about 40 wounded. He declared mourning for 2 January. Ukraine had not commented and the account has not been independently verified."
   confidence: "reported"
   sources:
+  - {label: "AFP: Russia-Ukraine New Year truce appears to hold", url: "https://www.afp.com/en/russia-ukraine-new-year-truce-appears-hold"}
   - {label: "TASS: Death toll from Ukrainian attack on Lgov increased to 21, governor says", url: "https://tass.com/emergencies/2243899"}
   - {label: "The Moscow Times: At least 21 dead after Ukraine strikes Kursk region", url: "https://www.themoscowtimes.com/2026/12/30/at-least-21-dead-after-ukraine-strikes-kursk-region-a812641"}
 - date: "2026-12-30"
@@ -9394,12 +9548,6 @@ news:
     url: https://estonianworld.com/life/ulle-madise-takes-office-as-estonias-president-with-call-to-rebuild-trust/
 
 upcoming:
-- date: "2026-12-31"
-  countries: [MWI]
-  event: "President Peter Mutharika due to address the nation after weeks out of public view"
-- date: "2026-12-31"
-  countries: [NER]
-  event: "Deadline set by Niger's junta for Mahamid Arabs to leave"
 - date: "2027-01-09"
   countries: [CYP]
   event: "Confidence vote for the new Turkish Cypriot coalition"
@@ -9409,12 +9557,9 @@ upcoming:
 - date: "2027-01-16"
   countries: [DEU]
   event: "Germany's Social Democrats vote (16 to 17 January) on Manuela Schwesig and Hubertus Heil as co-leaders"
-- date: '2026-12-31'
+- date: '2027-01-06'
   countries: [UKR, RUS]
-  event: "Second agreed holiday truce, from 31 December to 2 January, with a third from 6 to 8 January"
-- date: "2027-01-01"
-  countries: [GUY]
-  event: "Catherine Pollard becomes caretaker secretary-general of the United Nations, until 28 February"
+  event: "Third agreed holiday truce, for Orthodox Christmas, 6 to 8 January (from late on 5 January Kyiv time)"
 - date: "2027-01-03"
   countries: [USA]
   event: "The new US Congress convenes, with Democrats in control of both houses"
@@ -9529,3 +9674,9 @@ upcoming:
 - {"date": "2027-01-05", "countries": ["USA", "CUB"], "event": "House Democrats aim to vote on a war powers resolution on Cuba"}
 - {"date": "2027-02-05", "countries": ["MMR"], "event": "Myanmar's government-run Union Peace Conference (5 to 9 February), without the main armed groups"}
 - {date: "2027-01-07", countries: ["UKR", "RUS"], event: "Further prisoner swap of 500 on each side expected around this date"}
+- date: "2027-01-03"
+  countries: [IRN, PAK, TUR, EGY, SAU, QAT]
+  event: "Five regional foreign ministers expected in Tehran (the day is reported, not officially confirmed)"
+- date: "2027-01-31"
+  countries: [COD]
+  event: "The one-month humanitarian pause in eastern Congo runs out unless both sides renew it"

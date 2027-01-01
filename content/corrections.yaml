@@ -338,3 +338,30 @@ corrections:
     why: "The 22 December decision was missed."
     sources:
       - {label: "SONNA: Supreme Court dismisses petition and annuls November decision", url: "https://sonna.so/en/article/supreme-court-dismisses-sharif-sheikh-ahmeds-constitutional-petition-and-annuls-november-decision"}
+
+  - date: "2027-01-01"
+    where: {type: country, id: PRT}
+    what: "Portugal profile said the 2027 budget was still waiting on the president"
+    was: "The 24 December profile said the budget awaited President Seguro's decision"
+    now: "Seguro signed it on 23 December and asked the Constitutional Court to review three provisions"
+    why: "The 23 December signature was missed"
+    sources:
+      - {label: "ECO News: Portugal president signs 2027 budget", url: "https://econews.pt/2026/12/24/portugal-president-signs-2027-budget-seeks-court-review"}
+
+  - date: "2027-01-01"
+    where: {type: conflict, id: somalia-al-shabaab}
+    what: "Somalia war page still warned of a US funding cliff at the end of 2026"
+    was: "US support for the UN Support Office in Somalia would end by 31 December 2026"
+    now: "The Security Council renewed the mission and its UN support to the end of 2027"
+    why: "The reversal and the 23 December resolution were missed"
+    sources:
+      - {label: "AP: Security Council renews Somalia mission", url: "https://apnews.com/article/somalia-unsc-au-peacekeeping-mission-213804d14b1802d7a07b27e317953207"}
+
+  - date: "2027-01-01"
+    where: {type: conflict, id: tajikistan-afghanistan-border}
+    what: "Tajik border page said no incidents were recorded after January 2026"
+    was: "No sourced incidents after January 2026"
+    now: "Clashes with armed smugglers continued through 2026"
+    why: "The earlier research missed Tajik and regional reporting"
+    sources:
+      - {label: "Asia-Plus: 17 Afghan smugglers killed in six months", url: "https://asiaplus.news/en/2026/07/14/17-afghan-smugglers-killed-nearly-3-tons-of-drugs-seized-acd-reports-on-six-months-of-work"}

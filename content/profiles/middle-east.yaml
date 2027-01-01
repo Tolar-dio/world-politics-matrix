@@ -38,6 +38,7 @@ IRN:
   society: >-
     Iran has a young, highly educated population, with more women than men in universities, yet faces mandatory hijab laws that sparked the 2022 "Woman, Life, Freedom" protests. Sanctions and mismanagement have driven high inflation and a collapsing currency. The Revolutionary Guard controls large parts of the economy. Ethnic Kurds, Baluch, Azeris and Arabs have their own grievances.
   sources_extra:
+    - {label: "Al Jazeera: Iran to host five foreign ministers", url: "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"}
     - {label: "Euronews: Iran orders Hormuz closed 'further day by day' as Qatar seeks to revive peace talks", url: "https://www.euronews.com/2026/11/24/iran-orders-hormuz-closed-further-day-by-day-as-qatar-seeks-to-revive-peace-talks"}
     - {label: "AFP: Bahrain says Iran struck industrial site as tankers hit in Hormuz", url: "https://www.afp.com/en/bahrain-says-iran-struck-industrial-site-tankers-hit-hormuz"}
     - {label: "Arab News PK: Iran says Pakistan, Qatar still relaying proposals to US", url: "https://www.arabnews.pk/pakistan/iran-says-pakistan-qatar-still-relaying-proposals-to-us-as-hormuz-dispute-persists-3008212"}
@@ -52,8 +53,8 @@ IRN:
     - {label: "Economic Times (Reuters): Iran issues orders aimed at breaking the US naval blockade, top security official says", url: "https://cssm.etimg.com/news/defence/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/articleshow/136745400.cms"}
     - {label: "Scripps News (AP): Iran claims a drone attack on a Kuwaiti air base used by the US military", url: "https://www.scrippsnews.com/us-news/iran-war/iran-claims-a-drone-attack-on-a-kuwaiti-air-base-used-by-the-us-military"}
     - {label: "Reuters via Al-Monitor: Iran warns it is ready for war", url: "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"}
-  update: "Iran is trying to break the US naval blockade by making the Gulf too dangerous for everyone's tankers. Sources told Reuters that at least eight were hit in the 24 hours to 17 December, the most of any day in the war. On 28 December Iran confirmed receiving a US message about three weeks earlier but said there would be no talks unless sanctions are lifted and the blockade ends. The Revolutionary Guards say they fired missiles at a US site in Kuwait on 22 December, and security chief Mohsen Rezaei says forces have orders to strike US warships that come too close. Iraq is the newest front: a strike in Dhi Qar killed people Tehran calls pilgrims, while regional officials say three were Quds Force commanders. On 31 December the foreign minister said Iran is ready for war, as Trump weighed new strikes. Qatar and Pakistan still relay proposals to Iran's leadership under Supreme Leader Mojtaba Khamenei."
-  update_date: "2026-12-31"
+  update: "Iran is trying to break the US naval blockade by making the Gulf too dangerous for everyone's tankers. It has confirmed it will host the foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar to discuss regional security, as Trump weighs new strikes and says nothing is imminent. Tehran says there will be no talks with Washington unless sanctions are lifted and the blockade ends, and that it is ready for war. Iraq is another front after a strike in Dhi Qar on 21 December. Qatar and Pakistan still relay proposals to the leadership under Supreme Leader Mojtaba Khamenei."
+  update_date: "2027-01-01"
   sources:
   - {label: "Reuters via Business Recorder: Iran says it got message from US officials", url: "https://www.brecorder.com/news/40455636/iran-says-it-got-message-from-us-officials-3-weeks-ago-but-no-talks-unless-demands-met"}
 IRQ:
@@ -106,11 +107,13 @@ ISR:
     Israel's culture mixes Jewish traditions from Europe, the Middle East and North Africa, Hebrew revived as a spoken language, and a large Arab minority. Shabbat shapes the week. Tel Aviv is a secular tech and nightlife hub, while Jerusalem holds sites sacred to Jews, Christians and Muslims. Israeli TV dramas like "Fauda" and "Shtisel" have found global audiences.
   society: >-
     Israel is a high-tech economy with mandatory military service for most Jewish citizens. Ultra-Orthodox exemption from the draft, judicial reform and the role of religion divide society. The 7 October 2023 Hamas attack, which killed about 1,200 people, and the war in Gaza that followed, which killed tens of thousands of Palestinians, transformed politics and Israel's standing in the world.
-  update: "On 22 December Prime Minister Gadi Eisenkot met Trump at Mar-a-Lago; Trump said he had no immediate plan to act against Iran, and Israel agreed to talk with Syria. Eisenkot's minority government, sworn in on 10 December after a 58 to 50 confidence vote, has set up a state commission of inquiry into the 7 October 2023 attack. Netanyahu, now opposition leader, has vowed to bring it down."
-  update_date: "2026-12-24"
+  update: "Prime Minister Gadi Eisenkot's minority government is fighting on several fronts. On 26 December Israel killed Hezbollah's military chief near Beirut, then struck the Bekaa and, on 30 December, a bus in Tripoli. Strikes in Gaza killed at least 14 people on 1 January despite the ceasefire. At Mar-a-Lago on 22 December Israel agreed to talk with Syria, but Eisenkot's office denies it is willing to withdraw from southern Syria. The government has set up a state commission of inquiry into the 7 October 2023 attack; Netanyahu, now opposition leader, has vowed to bring it down."
+  update_date: "2027-01-01"
   holders: >-
     Prime Minister Gadi Eisenkot (Yashar), sworn in on 10 December 2026; President Isaac Herzog, since 2021.
   sources_extra:
+    - {label: "The National: Eisenkot denies willingness to withdraw from Syria", url: "https://www.thenationalnews.com/news/mena/2026/12/31/israeli-troops-under-fire-in-syria-as-eisenkot-denies-willingness-to-withdraw"}
+    - {label: "AP via WTOP: Strikes kill at least 14 in Gaza", url: "https://wtop.com/national/2027/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"}
     - {label: "JTA: Eisenkot wins Trump's public backing", url: "https://www.jta.org/2026/12/23/israel/eisenkot-wins-trumps-public-backing-but-faces-a-tougher-test-back-home"}
     - {label: "PBS NewsHour (AP): Eisenkot sworn in as Israel's next prime minister after winning vote in parliament", url: "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"}
     - {label: "Al Jazeera: Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu", url: "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"}
@@ -190,8 +193,11 @@ KWT:
     Kuwait's diwaniyas, evening gatherings in men's reception rooms, have long been the heart of social and political debate. Its TV dramas and theatre were once the most influential in the Gulf. The Kuwait Towers and Liberation Tower recall the oil boom and the 1990 Iraqi invasion, which remains a defining national memory.
   society: >-
     Citizens, about a third of the population, enjoy generous state jobs, housing and subsidies funded by oil, while most residents are foreign workers. Tens of thousands of stateless Bidoon have long been denied citizenship. Kuwait's elected parliament was the most powerful in the Gulf until the emir suspended it in 2024.
-  update: "Kuwait has become a target in a war it did not join. Iran's Revolutionary Guards say they have fired at US positions at Ali Al Salem air base several times, most recently on 22 December, when sirens sounded across the country and Kuwait's army said it was meeting missiles and drones. On 14 December the foreign ministry condemned a 'dangerous escalation'. On 26 November a drone attack on an air defence site killed two Italian technicians; Kuwait said the drones came from Iran, and Tehran denied it."
-  update_date: "2026-12-24"
+  update: "Kuwait is under fire from two directions in a war it did not join. Drones launched from Iraq attacked it on 24 December; Kataib Hezbollah claimed them and Kuwait blamed armed groups in Iraq. Iran's Revolutionary Guards say they have fired at US positions at Ali Al Salem air base several times, most recently on 22 December. On 26 November a drone attack on an air defence site killed two Italian technicians; Kuwait said the drones came from Iran, and Tehran denied it."
+  update_date: "2027-01-01"
+  sources_extra:
+    - {label: "The National: Kuwait accuses armed groups in Iraq of drone attack", url: "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday"}
+    - {label: "AFP via Al Arabiya: Kataib Hezbollah claims attack on Kuwait", url: "http://english.alarabiya.net/News/gulf/2026/12/26/iraq-s-kataib-hezbollah-claims-attack-on-kuwait"}
 
 LBN:
   pop: 5.8
@@ -206,9 +212,10 @@ LBN:
     Beirut has long been the Arab world's publishing, nightlife and fashion capital, and Lebanese cuisine, from mezze to manakish, is loved worldwide. Fairuz's songs play every morning across the region. The country's 18 recognised religious sects shape marriage, schooling and politics. The Lebanese diaspora, larger than the population at home, is a lifeline.
   society: >-
     A 2019 financial collapse wiped out savings and pushed most people into poverty, and the 2020 Beirut port explosion killed over 200 people. The state shares power by sect: the president is Maronite Christian, the prime minister Sunni and the speaker Shia. Lebanon hosts more than a million Syrian refugees.
-  update: "On 26 December an Israeli strike just outside Beirut killed Hezbollah's military chief, Mohammad Ali Sharaf, and two others, and Israel hit the Bekaa the next day; President Aoun called it a dangerous escalation. Hezbollah supporters had blocked the airport road for 18 hours before pausing for the funeral. Their protests began on 1 December, after the cabinet sent the seizure of hundreds of kilograms of the group's explosives to a special court, and Prime Minister Nawaf Salam refuses to back down. UNIFIL's mandate ends on 31 December and it withdraws through 2027. On 30 December an Israeli drone hit a bus in Tripoli, the first strike in the north since June. Israeli troops remain in the south."
-  update_date: "2026-12-31"
+  update: "Lebanon began 2027 with roads blocked in Beirut. On New Year's Eve Hezbollah supporters clashed with the army and a grenade wounded soldiers, after the government sent the case of the group's seized explosives to a special court; Prime Minister Nawaf Salam has refused to back down. On 26 December Israel killed Hezbollah's military chief near Beirut, and on 30 December it hit a bus in Tripoli. UNIFIL's mandate has ended and the force withdraws through 2027. Israeli troops remain in the south."
+  update_date: "2027-01-01"
   sources_extra:
+    - {label: "The New Arab: Grenade injures soldiers in Beirut", url: "https://www.newarab.com/news/hezbollah-blocks-beirut-roads-grenade-injures-16-soldiers"}
     - {label: "Al-Monitor (AFP): Lebanon slams Israeli strike that killed Hezbollah commander", url: "https://www.al-monitor.com/originals/2026/12/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander"}
     - {label: "Channels TV (AFP): Hezbollah suspends anti-government protests for Christmas", url: "https://www.channelstv.com/2026/12/24/hezbollah-suspends-anti-government-protests-for-christmas/"}
     - {label: "Times of Israel: UN Security Council adopts resolution to proceed with withdrawal of Lebanon observer force", url: "https://www.timesofisrael.com/un-security-council-adopts-resolution-to-proceed-with-withdrawal-of-lebanon-observer-force/"}
@@ -272,14 +279,14 @@ PSE:
   society: >-
     Palestinians have a young, highly educated population but live under Israeli occupation in the West Bank, where settlements and settler violence have expanded, and in a Gaza largely destroyed by war, where most people are displaced and dependent on aid. Millions of refugees and their descendants live in Jordan, Lebanon and Syria. Most countries now recognise Palestine as a state.
   sources_extra:
+    - {label: "AP via WTOP: Strikes kill at least 14 in Gaza", url: "https://wtop.com/national/2027/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"}
     - {label: "AP via Ideastream: Palestinian death toll from the Israel-Hamas war has reached 75,000", url: "https://www.ideastream.org/2026-12-29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000"}
     - {label: "The National: Gazans fear new bloodshed as Israel sets deadline for Hamas to disarm", url: "https://www.thenationalnews.com/news/mena/2026/12/29/gazans-fear-new-bloodshed-as-israel-increases-pressure-on-hamas/"}
     - {label: "Philstar (AFP): Israeli forces kill 11 in Gaza", url: "https://www.philstar.com/world/2026/12/27/2579403/israeli-forces-kill-11-gaza-including-top-hamas-official"}
     - {label: "ECFR: The power struggles remaking Hamas", url: "https://ecfr.eu/publication/the-gun-or-the-olive-branch-the-power-struggles-remaking-hamas"}
     - {label: "TRT World: Gaza committee representatives, Israeli army officials meet in UAE", url: "https://www.trtworld.com/article/f6b0f39f0f1d"}
-  update: >-
-    Gaza's ceasefire is a ceasefire mostly in name. The Health Ministry, part of the Hamas-led government, says 1,850 Palestinians have been killed since it began in October 2025, and on 28 December its count for the whole war reached 75,000. Israeli media report that Hamas has been given until 15 April to disarm, with a return to fighting possible. Israeli tanks pushed into eastern Deir el-Balah on 20 December, and Eisenkot has ruled out leaving the 'Yellow Line' that divides the strip any time soon. Some planning continues: Israeli officers have met Gaza's planned civilian administration, Egypt agreed to train a new police force, and an international force says about 500 troops could deploy near Rafah early in 2027. Winter storms have killed at least 15 people and flooded more than 100,000 tents. In the West Bank, settler violence is at its highest level in 20 years of UN records.
-  update_date: "2026-12-29"
+  update: "Gaza's ceasefire is a ceasefire mostly in name. Israeli strikes killed at least 14 people on New Year's Day, and the Health Ministry, part of the Hamas-led government, counts 1,856 Palestinians killed since the truce began in October 2025 and more than 75,000 in the whole war. Israeli media report that Hamas has until 15 April to disarm, with a return to fighting possible. Some planning continues: Israeli officers have met Gaza's planned civilian administration, Egypt agreed to train a new police force, and about 500 foreign troops could deploy near Rafah early in 2027. Winter storms have flooded tent camps. In the West Bank, settler violence is at its highest level in 20 years of UN records."
+  update_date: "2027-01-01"
 QAT:
   pop: 3.1
   religion: Muslim about 65%, Christian and Hindu expatriate communities
@@ -293,10 +300,12 @@ QAT:
   society: >-
     About nine in ten residents are foreign workers, and labour conditions for migrant workers drew global scrutiny before the World Cup. Citizens enjoy one of the world's highest incomes. Qatar hosts the largest US military base in the region and has mediated between Israel and Hamas, the US and the Taliban, and others.
   sources_extra:
+    - {label: "Anadolu: Qatari emir and Trump discuss efforts to prevent wider conflict", url: "https://aa.com.tr/en/middle-east/qatari-emir-trump-discuss-efforts-to-prevent-wider-regional-conflict/4177502"}
+    - {label: "Al Jazeera: Qatari gas carrier struck in Hormuz", url: "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"}
     - {label: "Anadolu via A News: Qatari prime minister welcomes 'positive discussions' with Trump and Vance", url: "https://www.anews.com.tr/world/2026/11/10/qatari-prime-minister-welcomes-positive-discussions-with-trump-and-vance-on-us-iran-deal"}
     - {label: "Al Arabiya (AFP): Qatari PM joins Saudi, European ministers for Iran talks after meeting Trump", url: "http://english.alarabiya.net/News/middle-east/2026/11/10/qatari-pm-joins-saudi-european-ministers-for-iran-talks-after-meeting-trump"}
-  update: "Qatar is being hit by the country it is negotiating with. Three of its gas carriers were struck in December. On 7 December Doha called the attack on the Umm Slal 'a hostile act' and told Iran to stop. It still carries messages between Tehran and Washington, a role that has kept it valuable to both. Iranian strikes earlier in the war knocked out about a sixth of its capacity to export liquefied gas, and most of the rest has to pass through the Strait of Hormuz."
-  update_date: "2026-12-24"
+  update: "Qatar is being hit by the country it is negotiating with. At least four of its liquefied gas carriers were struck in December, the latest on 28 December, and the cabinet condemned Iran's attack on one of them. Emir Tamim spoke to Trump on 31 December about preventing a wider conflict, and Qatar's foreign minister is among five expected in Tehran. Iranian strikes earlier in the war knocked out about a sixth of the country's capacity to export liquefied gas, and most of the rest has to pass through the Strait of Hormuz."
+  update_date: "2027-01-01"
 
 SAU:
   pop: 34.6

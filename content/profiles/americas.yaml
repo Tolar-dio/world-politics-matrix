@@ -558,6 +558,9 @@ MEX:
   society: >-
     Mexico is the United States' largest trading partner, and its factories are deeply woven into North American supply chains. Cartels control territory, extort businesses and drive a homicide rate that has topped 30,000 a year. More than 100,000 people are officially missing. Morena's dominance and a judicial overhaul have raised concerns about checks and balances.
   sources_extra:
+    - {label: "AP: Mexico offers Cuba dialogue and fuel (in Spanish)", url: "http://apnews.com/article/mexico-cuba-eeuu-dialogo-combustive-onu-6ddb3a10f814511dfec4170098f234a9"}
+    - {label: "Newsweek: Trump on Mexico and the cartels", url: "https://www.newsweek.com/trump-mexico-cartels-what-we-know-12887275"}
+    - {label: "UPI: Security deployment to Sinaloa", url: "https://www.upi.com/Top_News/World-News/2026/12/30/latam-mexico-sinaloa-security-deployment/7041798658963"}
     - {label: "AP: Mexico will continue pushing for trade deal with US", url: "https://apnews.com/article/068a3213cbbf67e131cac4195c55a33e"}
     - {label: "JETRO: Sheinbaum on the state of US tariff talks (in Japanese)", url: "https://www.jetro.go.jp/biznews/2026/12/023b680cfbb87868.html"}
     - {label: "Atlantic Council: Ten questions shaping 2027 in Latin America", url: "https://www.atlanticcouncil.org/commentary/spotlight/ten-questions-shaping-2027-in-latin-america-and-the-caribbean"}
@@ -567,8 +570,8 @@ MEX:
     - {label: "Mexico News Daily: INE president resigns", url: "https://mexiconewsdaily.com/politics/ine-president-resigns/"}
     - {label: "La Jornada: Recibe Camara de Diputados oficio de renuncia de Guadalupe Taddei al INE", url: "https://www.jornada.com.mx/noticia/2026/10/26/politica/recibe-camara-de-diputados-oficio-de-guadalupe-taddei-de-renuncia-al-ine"}
     - {label: "Mexico News Daily: Sheinbaum pays tribute to Cuauhtemoc Cardenas", url: "https://mexiconewsdaily.com/politics/sheinbaum-tribute-cuauhtemoc-cardenas-october-29-mananera/"}
-  update: "Mexico enters 2027 without the trade security it had for a generation. Washington declined in July to extend the North American trade pact to 2042, so it is now reviewed every year, and Claudia Sheinbaum came home from the G20 without an interim deal. Steel and aluminium face tariffs of 50 percent and cars 25 percent. She has hedged by signing a partnership with Canada and Brazil. On security, her forces have taken down two of the most wanted cartel leaders this year, yet Sinaloa's gang war is flaring again. Federal midterm elections come on 6 June."
-  update_date: "2026-12-24"
+  update: "Mexico enters 2027 under pressure from Washington on two counts. Trade: the North American pact is now reviewed every year, with US tariffs of 50 percent on steel and aluminium and 25 percent on cars. Security: Trump says the cartels control the country and that the US will start working on land, which Claudia Sheinbaum rejects. She condemned the 28 December US strike on Cuba and offered mediation and fuel. At home Sinaloa's gang war is flaring and troops have been sent to Mazatlán. Midterm elections come on 6 June."
+  update_date: "2027-01-01"
 
 NIC:
   pop: 7.0
@@ -601,11 +604,12 @@ PAN:
   society: >-
     The canal, banking, logistics and a large free trade zone make Panama one of Latin America's richest countries per head, but inequality is high. In 2023 mass protests forced the closure of a giant copper mine. Droughts have cut canal traffic, prompting plans for a new reservoir.
   sources_extra:
+    - {label: "Foreign Ministry: Mulino answers Trump on the canal (in Spanish)", url: "https://mire.gob.pa/presidente-mulino-responde-a-trump-y-le-reitera-que-el-canal-es-panameno"}
     - {label: "Horwath HTL: Panama market report, December 2026", url: "https://horwathhtl.com/wp-content/uploads/2026/12/Panama-Market-Report-22-Dec-2026-Horwath-HTL.pdf"}
     - {label: "Reuters: Strong Panama quake shakes nation, but avoids major destruction", url: "https://www.reuters.com/business/environment/strong-80-magnitude-earthquake-felt-panama-usgs-2026-10-09"}
     - {label: "CBC (AP): Panama declares state of emergency as powerful quake aftershocks rattle communities", url: "https://www.cbc.ca/news/world/panama-earthquake-state-of-emergency-9.7377430"}
-  update: "Panama is running its two biggest canal ports on a temporary licence. The Supreme Court voided the contracts of Hong Kong's CK Hutchison in January, under pressure from Donald Trump, and a Maersk company operates Balboa for up to 18 months while a new tender is prepared. Trade has held up: the country's ports moved 9.34 million containers from January to November, 3 percent more than in 2025. The country is also repairing homes, schools and clinics after a magnitude 7.7 earthquake struck the Azuero peninsula in October."
-  update_date: "2026-12-24"
+  update: "Panama is fending off new talk from Trump about its canal: after he joked on 29 December that it had been bought for a dollar, President José Raúl Mulino answered that it is Panamanian and will stay so. The country is running its two biggest canal ports on a temporary licence, after the Supreme Court voided the contracts of Hong Kong's CK Hutchison in January under US pressure and a Maersk company took over Balboa. It is also repairing homes, schools and clinics after October's magnitude 7.7 earthquake on the Azuero peninsula."
+  update_date: "2027-01-01"
 
 PRY:
   pop: 7.0
@@ -661,9 +665,11 @@ PER:
     Peru was the heart of the Inca empire, and Quechua and Aymara are still widely spoken. Machu Picchu and Cusco draw visitors from around the world. Lima is a world food capital, with ceviche and a Japanese-Peruvian fusion called Nikkei. Mario Vargas Llosa, who died in 2025, won the Nobel Prize in Literature.
   society: >-
     Peru has had seven presidents since 2016, several of them jailed. Mining of copper, gold and silver drives the economy, and the central bank has kept inflation low despite the chaos. Informal work dominates. Deadly protests after the ouster of Pedro Castillo in 2022 exposed deep divides between Lima and the southern Andes.
-  update: "A landslide on 21 December in Puno region killed at least 64 people and cut the highway to Brazil, during a strong El Ni\u00f1o that has brought floods elsewhere. President Keiko Fujimori's approval has fallen from 57 percent in August to 33 percent in December, according to Ipsos, mainly over crime, and the state of emergency in Lima and Callao has been extended for 60 days from 27 December. She has a cooperative Congress, which gave her 90 days of power to legislate by decree on security and El Ni\u00f1o, and growth reached 3.3 percent in the third quarter. Opposition lawmakers want an inquiry into an Argentine consultant's role in her campaign; OAS observers found no irregularities that changed the result."
-  update_date: "2026-12-25"
+  update: "The death toll from the 21 December landslide in Puno region has passed 80, and on 31 December the government widened its El Niño emergency to 196 districts for 60 days. President Keiko Fujimori's approval has fallen from 57 percent in August to 33 percent in December, according to Ipsos, mainly over crime, and the state of emergency in Lima and Callao runs for 60 days from 27 December. She has a cooperative Congress, which gave her 90 days of power to legislate by decree on security and El Niño, and growth reached 3.3 percent in the third quarter."
+  update_date: "2027-01-01"
   sources_extra:
+    - {label: "AP: Peru's emergency and landslide victims (in Spanish)", url: "http://apnews.com/article/peru-emergencia-nino-victimas-5c467da9466738b8701d728e59c5d217"}
+    - {label: "EFE via Swissinfo: 80 dead and 13 missing (in Spanish)", url: "https://www.swissinfo.ch/spa/el-alud-registrado-hace-nueve-d%c3%adas-en-el-sur-de-per%c3%ba-deja-80-fallecidos-y-13-desaparecidos/92615942"}
     - {label: "RPP: Alonso Cárdenas, Poder sin resultados (23 Dec 2026)", url: "https://rpp.pe/columnistas/alonso_cardenas/alonso-cardenas-poder-sin-resultados-noticia-1724103"}
     - {label: "Radio Nacional: Estado de emergencia en Lima y Callao, 60 días más", url: "https://www.radionacional.gob.pe/noticias/politica/gobierno-prorroga-estado-de-emergencia-en-lima-y-callao-por-60-dias-para-luchar-contra-el-crimen"}
     - {label: "Americas Quarterly: Fujimori's early victories mask growing challenges", url: "https://www.americasquarterly.org/article/fujimoris-early-victories-mask-growing-challenges"}
