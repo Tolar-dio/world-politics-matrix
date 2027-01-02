@@ -360,6 +360,7 @@ conflicts:
       - {label: "CRSS: Pakistan records deadliest year since 2015", url: "https://crss.pk/pakistan-records-deadliest-year-since-2015-sixth-consecutive-year-of-rising-violence"}
 
   - id: thailand-cambodia-border-conflict
+    checked: "2027-01-02"
     name: "Thailand-Cambodia border conflict"
     type: border-clash
     intensity: medium
@@ -380,14 +381,8 @@ conflicts:
     summary: "A century-old dispute over temples and a colonial-era border turned into two short wars in 2025, in July and again in December, when Thailand used F-16 air strikes and a ground offensive to take hills and temple sites claimed by Cambodia. A ceasefire signed on 27 December 2025 has held as a cold peace, with border crossings closed and occasional shooting incidents."
     background: "Both countries claim several temples and ridgelines along a border mapped by French colonial surveyors; the International Court of Justice awarded Preah Vihear temple to Cambodia in 1962 and clarified the ruling in 2013. Clashes in the Emerald Triangle in May 2025 escalated into five days of war in July 2025 that killed 43 people and displaced about 300,000 before a truce brokered with help from the United States, China and Malaysia.\n\nOn 26 October 2025 the two prime ministers signed the Kuala Lumpur Peace Accord, witnessed by Malaysia's Anwar Ibrahim and US President Donald Trump, covering heavy-weapons withdrawal, ASEAN observers, joint demining, temporary border markers, the release of 18 Cambodian prisoners and a joint task force against scam centres. It matters because the deal tied border peace to US trade arrangements, and its collapse showed how a single landmine can unravel high-level diplomacy."
     year: "On 10 November 2025 a landmine in Sisaket wounded two Thai soldiers (one lost a foot) and Thailand suspended the accord, saying the mine was newly laid; Cambodia said it was old. On 12 November Cambodia said Thai fire killed one civilian and wounded five at Prey Chan village. After a skirmish on 7 December, Thailand resumed ground operations and F-16 strikes on 8 December; Cambodia fired BM-21 rockets toward Buri Ram, and fighting spread around the Ta Muen Thom, Ta Krabey and Preah Vihear areas. On 10 December the Royal Thai Army launched Operation Sattawat and seized several areas inside Cambodia. Cambodia closed all border crossings on 13 December. Despite a ceasefire announcement by President Trump, fighting continued until a new ceasefire on 27 December with a 72-hour monitoring period; Thailand later released the 18 Cambodian soldiers captured in July. Thailand accused Cambodia of flying more than 250 drones into its territory on 29 December.\n\nIn 2026 the truce held, though Thailand accused Cambodia of firing a 40 mm grenade near a Thai patrol in Sisaket on 24 February. The ceasefire was still in effect as of May 2026, amid mistrust and sporadic incidents."
-    updated: "2026-12-24"
-    situation: |
-      The ceasefire is a year old on 27 December and has frozen the dispute rather than settled it. Thai prime minister Anutin Charnvirakul said on 24 December that reopening the border crossings would be the last thing his government considers, and denied that diplomatic relations are about to be restored.
-
-      Cambodia wants surveyors back on the land border and says it has sent 14 diplomatic notes asking for a meeting of the joint boundary commission. Thailand has tied everything together: Anutin warned on 12 December that he would stop all talks if Cambodia takes the maritime dispute to compulsory conciliation at the UN.
-
-      The front is quiet but militarised, with ASEAN observers visiting disputed boundary pillars. When last mapped in October, Thai forces still held temples and hills they took in December 2025.
-    # Superseded state-of-play text, newest first. Shown collapsed on the page.
+    updated: "2027-01-02"
+    situation: "The ceasefire has lasted a year and has frozen the dispute rather than settled it. Anutin, Cambodia's Hun Manet and China's premier Li Qiang met in Guilin on 28 December, where the two neighbours recommitted to the truce and spoke of preparing border committee meetings. Thai prime minister Anutin Charnvirakul said on 24 December that reopening the border crossings would be the last thing his government considers, and denied that diplomatic relations are about to be restored.\n\nCambodia wants surveyors back on the land border and says it has sent 14 diplomatic notes asking for a meeting of the joint boundary commission. Thailand has tied everything together: A compulsory conciliation that Cambodia started under the UN sea convention is under way, and Thailand says it will keep taking part.\n\nThe front is quiet but militarised, with ASEAN observers visiting disputed boundary pillars. When last mapped in October, Thai forces still held temples and hills they took in December 2025.\n"
     log:
       - text: "The ceasefire holds and diplomacy has resumed. Thailand said on 12 December that the two sides will hold direct talks on their maritime dispute without compulsory arbitration. Border crossings remain largely closed and neither side has sent its ambassador back. The front is quiet but militarised. When last mapped in late October, Thai forces held the temples and hills they took in December 2025, including Ta Krabey, Khana and Ta Muen Thom, while Cambodia held parts of the Emerald Triangle, Hill 745 and the Preah Vihear promontory."
       - text: "As of 16 December 2026 the ceasefire holds and diplomacy has resumed: Thailand said on 12 December that the two sides will hold direct talks on their maritime dispute without compulsory arbitration. Border crossings remain largely closed and neither side has sent its ambassador back."
@@ -424,6 +419,7 @@ conflicts:
       - {date: "2026-02-24", event: "Thai army reports Cambodian 40 mm grenade fire near a Sisaket patrol."}
       - {date: "2026-12-12", event: "Thai prime minister Anutin says the two countries will resume direct maritime talks without compulsory arbitration after he met Hun Manet in Hanoi (Thai PBS)."}
       - {date: "2026-12-24", event: "Thailand rules out an early reopening of the border crossings."}
+      - {date: "2026-12-28", event: "Thai and Cambodian leaders meet China's premier in Guilin and recommit to the ceasefire (Thai MFA)."}
     outlook: "Watch whether the two sides resume joint boundary commission work and demining, whether crossings reopen to trade, and whether Thailand hands back any positions taken in December. A landmine casualty or a shooting at a temple site could again unravel the truce."
     sources:
       - {label: "The Star: Anutin rules out early reopening of Thai-Cambodian border checkpoints", url: "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/24/anutin-rules-out-early-reopening-of-thai-cambodian-border-checkpoints"}
@@ -435,7 +431,8 @@ conflicts:
       - {label: "Wikipedia: Cambodian-Thai border dispute", url: "https://en.wikipedia.org/wiki/Cambodian%E2%80%93Thai_border_dispute"}
       - {label: "Daily Ittefaq/AFP: Thailand launches air strikes against Cambodia (8 Dec 2025)", url: "https://en.ittefaq.com.bd/14514/thailand-launches-air-strikes-against-cambodia-in"}
       - {label: "Adnkronos: Thailand-Cambodia, Bangkok reports border clashes (24 Feb 2026)", url: "https://english.adnkronos.com/2026/02/24/thailand-cambodia-bangkok-reports-border-clashes"}
-
+      - {label: "Thai Ministry of Foreign Affairs: Thai-Cambodian-China trilateral meeting", url: "https://www.mfa.go.th/en/content/thai-cambodia-china-trilateral-meeting-mlc-2026"}
+      - {label: "Cambodianess: Ceasefire reaffirmed but border work stalled", url: "https://cambodianess.com/article/cambodia-and-thailand-reaffirm-ceasefire-but-border-dispute-work-remains-stalled"}
   - id: south-china-sea-philippines-china
     updated: "2026-12-30"
     name: "South China Sea confrontation (Philippines vs China)"

@@ -1071,6 +1071,7 @@ SEN:
     Senegal has never had a coup and has seen three peaceful transfers of power. Oil and gas production began in 2024. Fishing communities have been hit by foreign trawlers, and many young people attempt the dangerous Atlantic crossing to the Canary Islands. Wolof is the everyday language, French the official one.
 
   sources_extra:
+    - {label: "3News: Senegal MPs vote for Faye to withdraw budget decree", url: "https://3news.com/news/world/senegal-mps-vote-faye-withdraw-2027-budget-decree"}
     - {label: "IMF: Executive Board approves US$2 billion arrangement for Senegal", url: "https://www.imf.org/en/news/articles/2026/12/22/pr26426-imf-executive-board-approves-us-2-billion-ecf-arrangement-for-senegal"}
     - {label: "RFI: Senegal secures $2bn IMF loan, exposing political divisions", url: "https://www.rfi.fr/en/africa/20261224-senegal-secures-2bn-imf-loan-offering-relief-but-exposing-political-divisions"}
     - {label: "CNBC Africa (Reuters): Senegal needs $6.55 billion in creditor relief", url: "https://www.cnbcafrica.com/2026/imf-says-senegal-needs-6-55-billion-in-creditor-relief"}
@@ -1080,9 +1081,8 @@ SEN:
     - {label: "Swissinfo (EFE): El presidente de Senegal aprueba por decreto presupuestos", url: "https://www.swissinfo.ch/spa/el-presidente-de-senegal-aprueba-por-decreto-presupuestos-entre-tensiones-con-su-exaliados/92411524"}
     - {label: "Africanews: Senegal's finance committee to review revised budget key to IMF deal", url: "https://www.africanews.com/amp/2026/10/28/senegals-finance-committee-to-review-revised-budget-key-to-imf-deal"}
     - {label: "Al Jazeera: Senegal's President Faye sacks PM Sonko and dissolves government", url: "https://www.aljazeera.com/news/2026/5/23/senegals-president-faye-sacks-pm-sonko-and-dissolves-government"}
-  update: "Senegal has its IMF loan, at the price of a deeper rift. The Fund approved about 2 billion dollars over three years on 21 December, two years after hidden debts froze its last programme. President Bassirou Diomaye Faye cleared the way a week earlier by putting the 2027 budget into force by decree, over the heads of a parliament led by his former mentor, Ousmane Sonko. The harder part follows: public debt stands at 112 percent of output, and the IMF says creditors must give up about 6.55 billion dollars. Faye can dissolve the assembly, which would mean early elections."
-  update_date: "2026-12-24"
-
+  update: "The fight between President Bassirou Diomaye Faye and the parliament led by his former mentor, Ousmane Sonko, is deepening. Faye put the 2027 budget into force by decree, and on 31 December the National Assembly voted 130 to 0 to call that a usurpation of its power and ask him to withdraw it. Faye says he will use all his powers to keep the state running. The IMF approved about 2 billion dollars on 21 December, but public debt stands at 112 percent of output and creditors are being asked to give up about 6.55 billion dollars."
+  update_date: "2027-01-02"
 SYC:
   pop: 0.13
   religion: Catholic about 76%, Anglican and other Christian
@@ -1166,10 +1166,10 @@ ZAF:
   system: parliamentary
   system_note: Parliament elects the president, who leads the government.
   story: election
-  snapshot: >-
-    The ANC fell to 30.8 percent in the November 2026 municipal elections, its worst result ever, as the DA became the largest party in Johannesburg, Tshwane and Ekurhuleni and coalition talks began across most big cities.
+  snapshot: "The ANC fell to 30.8 percent in the November 2026 municipal elections, its worst result ever, and coalition deals then left the Democratic Alliance out of power in all three big Gauteng cities."
   tags: [Coalition government, Rainbow nation, Deep inequality, Mining economy, Rugby world champions]
   sources_extra:
+    - {label: "Daily Maverick: ANC and ActionSA claim Gauteng, leaving DA in the cold", url: "https://www.dailymaverick.co.za/article/2026-11-27-mashabas-manoeuvres-win-the-day-as-anc-actionsa-claim-gauteng-leaving-da-in-the-cold"}
     - {label: "Inside Politics: Five political battles set to shape South Africa in 2027", url: "https://insidepolitic.co.za/analysis-five-political-battles-set-to-shape-south-africa-in-2027"}
     - {label: "News24: End of ANC's eThekwini reign as MK Party takes mayorship", url: "https://www.news24.com/politics/end-of-ancs-ethekwini-reign-as-mk-party-takes-mayorship-20261127-0851"}
     - {label: "BBC: South Africa's Ramaphosa wins court battle over impeachment threat", url: "https://www.bbc.co.uk/news/articles/cq4gn6gj3z37o"}
@@ -1184,9 +1184,8 @@ ZAF:
     South Africa has 12 official languages, including Zulu, Xhosa, Afrikaans and sign language. Amapiano, the log-drum house music from the townships, has become a global genre, and kwaito, gqom and choral traditions thrive. The Springboks, back-to-back rugby world champions in 2019 and 2023, unite fans across racial lines in a way few institutions do.
   society: >-
     Three decades after apartheid, South Africa remains one of the world's most unequal countries, with unemployment above 30 percent. Eskom's rolling blackouts eased in 2024 but water failures are growing. Violent crime is high. It is Africa's most industrialised economy, with world-class banks and mines and deep townships.
-  update: "The ANC's collapse to 30.8 percent in November's municipal elections has put the national coalition in doubt. Its executive reportedly regards local deals with its government partner, the DA, as a last resort, while a left-wing bloc including the EFF, the Communists and Jacob Zuma's MK party wants the DA thrown out of government altogether. More than half of the country's councils have no majority. In 2027 the ANC also has to choose a successor to Cyril Ramaphosa as party leader. He won a court ruling in November that overturned the report behind impeachment proceedings against him."
-  update_date: "2026-12-24"
-
+  update: "The ANC fell to 30.8 percent in November's municipal elections and lost control of much of the big-city map. ActionSA took the mayoralties of Johannesburg and Tshwane, the ANC took Ekurhuleni and Jacob Zuma's MK party took eThekwini, leaving the Democratic Alliance, the largest party in the three Gauteng metros, in opposition there. That strains the national coalition. In 2027 the ANC also has to choose a successor to Cyril Ramaphosa as party leader. On 1 January the US removed South Africa from its Africa trade programme."
+  update_date: "2027-01-02"
 SSD:
   pop: 12.2
   religion: Christian about 60%, traditional faiths, Muslim minority

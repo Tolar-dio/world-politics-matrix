@@ -356,3 +356,15 @@ MDG:
 POL:
   leader:
     - {date: "2026-12-31", who: "Karol Nawrocki, president, New Year address", text: "“The Constitution must not be bent for temporary political gains.”", source: "300polityka", url: "https://300polityka.pl/en/live/2026-12-31/musimy-bronic-niezaleznosci-wymiaru-sprawiedliwosci-i-sadow"}
+
+TWN:
+  leader:
+    - {date: "2027-01-01", who: "Lai Ching-te, president, in his New Year address", text: "“The people of Taiwan have the right to pursue a way of life based on freedom, democracy, and human rights; this should not be viewed as a provocation.”", source: "AP", url: "https://apnews.com/article/taiwan-president-new-year-speech-china-fa20009cd3acf4046fdb10996effae67"}
+
+SVK:
+  leader:
+    - {date: "2026-12-28", who: "Robert Fico, prime minister, after meeting Putin in Moscow", text: "“In our discussion about the war in Ukraine, I repeatedly proposed to the Russian president more frequent ceasefires and exchanges of prisoners of war, as we have seen in recent days and weeks.”", source: "Miami Herald (Reuters)", url: "https://www.miamiherald.com/news/nation-world/world/article318755812.html"}
+
+SEN:
+  leader:
+    - {date: "2026-12-31", who: "Bassirou Diomaye Faye, president, in his New Year address", text: "On young people leaving by sea, translated from French: as long as a single one of our young people believes they have to leave to have a life, he will consider the work unfinished.", source: "Presidency of Senegal", url: "https://www.presidence.sn/fr/actualites/adresse-a-la-nation-le-president-de-la-republique-appelle-a-lunite-et-place-2027-sous-le-signe-de-lespoir"}

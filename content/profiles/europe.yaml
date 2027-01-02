@@ -1024,6 +1024,8 @@ SVK:
   society: >-
     Slovakia makes more cars per head than any other country, with plants for Volkswagen, Kia, Stellantis and Jaguar Land Rover. Fico survived an assassination attempt in 2024. His government has cut military aid to Ukraine and moved closer to Moscow, while large protests in Bratislava have opposed his course.
   sources_extra:
+    - {label: "Teraz (TASR): PS says Fico betrayed by meeting Putin", url: "https://www.teraz.sk/slovensko/ps-fico-stretnutim-s-putinom-zradil-sl/1018400-clanok.html"}
+    - {label: "Miami Herald (Reuters): Fico meets Putin", url: "https://www.miamiherald.com/news/nation-world/world/article318755812.html"}
     - {label: "MrEast: Slovakia secures final EU recovery fund payments", url: "https://www.mreast.eu/2026/12/slovakia-secures-final-eu-recovery-fund-payments"}
     - {label: "Politico Europe: EU's summit-lite leaves all the tough stuff for next year", url: "https://www.politico.eu/article/eu-summit-tough-stuff-next-year"}
     - {label: "Euronews: Thousands rally in Slovakia against PM Robert Fico perceived as too pro-Russia", url: "https://www.euronews.com/2026/11/18/thousands-rally-in-slovakia-against-pm-robert-fico-perceived-as-too-pro-russia"}
@@ -1031,9 +1033,8 @@ SVK:
     - {label: "Týždeň (TASR): Parliament rejects amendment on benefits for cooperating defendants", url: "https://www.tyzden.sk/politika/140918/udalost-dna-parlament-neschvalil-novelu-ktora-mala-menit-system-benefitov-pre-kajucnikov/"}
     - {label: "Novinky.cz (ČTK): Fico's coalition has lost its majority in parliament, vote confirms", url: "https://www.novinky.cz/clanek/zahranicni-evropa-ficova-koalice-ztratila-v-parlamentu-vetsinu-potvrdilo-hlasovani-40607812"}
     - {label: "Pravda.sk: Smer returns to disputed law on cooperating defendants", url: "https://www.pravda.sk/spravy/domace/clanok/2075665-smer-sa-vracia-k-spornemu-zakonu-o-kajucnikoch-tentoraz-moze-narazit-na-problem-vo-vlastnych-radoch"}
-  update: "Robert Fico is short of a safe majority at home and winning small victories in Brussels. His coalition can count on only 75 of 150 lawmakers since a defection in November. In December the European Commission agreed to release Slovakia's last payments from the recovery fund, though about 180 million euros stays frozen, and he dropped his opposition to opening Ukraine's EU accession chapters. He still refuses, with Hungary and the Czech Republic, to share in joint borrowing for Kyiv. The election is due in September 2027."
-  update_date: "2026-12-24"
-
+  update: "Robert Fico visited Vladimir Putin in the Kremlin on 28 December, his fifth meeting with him since the 2022 invasion, and urged talks between the EU and Russia. Opponents called it a betrayal. At home he is short of a safe majority, with 75 of 150 lawmakers. In December the European Commission agreed to release Slovakia's last recovery fund payments, though about 180 million euros stays frozen. He still refuses to share in joint borrowing for Kyiv. The election is due in September 2027."
+  update_date: "2027-01-02"
 SVN:
   pop: 2.1
   religion: Catholic about 55%, many unaffiliated

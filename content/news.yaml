@@ -2,24 +2,207 @@
 # The front page: today's top stories in order, most important first. Each line is a date and the
 # first words of a headline below. Replace the whole list on every run (six to eight stories).
 leads:
-  - "2027-01-01 Iran to host"
-  - "2026-12-31 New Year truce takes"
-  - "2027-01-01 Israeli strikes kill"
-  - "2026-12-31 Congo and the"
-  - "2027-01-01 An avalanche buried"
-  - "2027-01-01 Catherine Pollard takes"
-  - "2026-12-31 Pakistan says 23"
-  - "2027-01-01 Britain bans tobacco"
+  - "2027-01-02 US and Israel resume the air"
+  - "2027-01-02 Iran answers across the Gulf and"
+  - "2027-01-01 Ukraine counts 16 civilians killed during"
+  - "2027-01-01 Israeli strikes kill at least 18"
+  - "2027-01-01 Colombia reports dozens of fighters"
+  - "2026-12-31 Congo and the rebel front"
+  - "2027-01-01 West African citizens can now"
 
 news:
+- date: '2027-01-02'
+  countries:
+  - IRN
+  - USA
+  - ISR
+  category: military
+  conflict: iran-war-2026
+  headline: US and Israel resume the air war on Iran
+  summary: The United States and Israel began large new strikes on Iran overnight, ending months without a full air campaign. Iran's Health Ministry said at least 97 people were killed and 389 wounded. Israel said it targeted Supreme Leader Mojtaba Khamenei, whose fate had not been confirmed, and Iranian media said his adviser Saeed Jalili was killed. Trump said his reasons included attacks on shipping and an Iranian chemical weapons programme, for which he offered no evidence.
+  thread: hormuz-shock
+  sources:
+  - &id001
+    label: 'AP via WTOP: US and Israel relaunch campaign against Iran'
+    url: https://wtop.com/world/2027/01/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew
+  - label: 'Al Jazeera: US and Israel attack Iran again, what we know so far'
+    url: https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far
+  - label: 'Al Jazeera: Strikes target Iran''s supreme leader and other officials'
+    url: https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports
+- date: '2027-01-02'
+  countries:
+  - IRN
+  - ISR
+  - ARE
+  - SAU
+  - QAT
+  - KWT
+  - BHR
+  - JOR
+  - OMN
+  category: military
+  conflict: strait-of-hormuz-shipping-war
+  headline: Iran answers across the Gulf and bans tankers from oil terminals
+  summary: Iran fired missiles and drones at Israel and at Gulf states that host US forces. In Dubai, falling debris from an interception killed an Indian national and wounded 12 people. The Revolutionary Guards said tankers may no longer berth at oil terminals in the Gulf or the Sea of Oman, and that terminals allowing it would be targets. QatarEnergy suspended operations at its two main export ports.
+  thread: hormuz-shock
+  sources:
+  - label: 'Al Jazeera: Alerts issued as Iran attacks Gulf nations'
+    url: https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes
+  - *id001
+- date: '2027-01-02'
+  countries:
+  - IRQ
+  - USA
+  - IRN
+  category: military
+  conflict: iraq-militias-us-isis
+  headline: At least 28 killed as strikes hit 25 sites across Iraq
+  summary: Iraq's government said 28 people were killed and 120 wounded in attacks in 10 provinces, among them soldiers, paramilitaries and civilians. It did not name who was responsible. The ruling Shia alliance blamed the United States and Israel. The US embassy in Baghdad and Erbil airport also came under attack.
+  thread: hormuz-shock
+  sources:
+  - *id001
+  - label: 'The National: Iraq hit by wave of deadly attacks'
+    url: https://www.thenationalnews.com/news/mena/2027/01/02/iraq-hit-by-wave-of-deadly-attacks-as-iran-war-resumes
+- date: '2027-01-01'
+  countries:
+  - UKR
+  - RUS
+  category: military
+  conflict: russia-ukraine-war
+  headline: Ukraine counts 16 civilians killed during a truce that has now ended
+  summary: The 48-hour New Year truce ended late on 1 January. Ukraine's General Staff counted 9,775 Russian violations and said 16 civilians were killed, while Russia alleged more than 4,000 Ukrainian ones. US European Command said there were no major long-range strikes during the pause. Drone attacks resumed that night.
+  thread: ukraine-talks
+  sources:
+  - label: 'Euronews: Ukraine says Russian attacks killed 16 during New Year ceasefire'
+    url: http://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire
+- date: '2027-01-01'
+  countries:
+  - COL
+  category: military
+  conflict: colombia-armed-conflict
+  headline: Colombia reports dozens of fighters killed in an air strike as explosives hit an army base
+  summary: President Abelardo de la Espriella said an air strike in La Guajira hit the Conquistadores de la Sierra Nevada armed group, saying at least 31 of its members were killed and two captured. The same day a vehicle bomb at an army base in Pamplona, blamed on the ELN guerrillas, killed two civilians.
+  sources:
+  - label: 'CNN: Colombia strikes armed group, president says'
+    url: http://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl
+  - label: 'Reuters: Colombia president says airstrike kills members of armed group'
+    url: https://www.reuters.com/world/americas/least-29-members-colombia-armed-group-killed-bombing-president-says-2027-01-01
+- date: '2026-12-31'
+  countries:
+  - USA
+  - CAN
+  category: economic
+  headline: Trump raises the tariff on Canadian cars to 35 percent, short of his threatened 50
+  summary: The duty on passenger vehicles and core parts goes up from 25 percent. For goods that qualify under the North American trade pact it applies only to content not made in the US. It takes effect a week after the Commerce Department publishes a notice. Car production on both sides of the border depends on parts crossing it.
+  sources:
+  - label: 'AP: Trump boosts tariff on autos from Canada to 35%'
+    url: https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b
+- date: '2027-01-01'
+  countries:
+  - USA
+  - ZAF
+  - RWA
+  category: economic
+  headline: The US removes South Africa and Rwanda from its Africa trade programme
+  summary: A White House proclamation ends both countries' benefits under the African Growth and Opportunity Act from 1 January, so goods that entered duty-free under it lose that treatment.
+  sources:
+  - label: 'White House: Proclamation on the African Growth and Opportunity Act'
+    url: https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes
+- date: '2027-01-01'
+  countries:
+  - MOZ
+  - SWZ
+  category: military
+  conflict: mozambique-cabo-delgado-insurgency
+  headline: Southern African bloc says attacks in northern Mozambique killed at least 34
+  summary: The head of the Southern African Development Community's security body, Eswatini's King Mswati III, condemned attacks in Niassa and Cabo Delgado and said the bloc is ready to help if Mozambique asks. Its own military mission there left in 2024.
+  sources:
+  - label: 'SADC: Statement by the chair of the Organ on Politics, Defence and Security'
+    url: https://sadc.int/latest-news/statement-his-majesty-king-mswati-iii-kingdom-eswatini-chairperson-sadc-organ-politics
+- date: '2027-01-01'
+  countries:
+  - ETH
+  - SDN
+  - EGY
+  category: diplomatic
+  conflict: sudan-saf-rsf
+  headline: Abiy denies Ethiopia is interfering in Sudan and points at Egypt
+  summary: Prime Minister Abiy Ahmed said unnamed outside parties, and Egypt, were exploiting Sudan's war, and that a war between the neighbours would have no winner. Sudan declared Ethiopia an aggressor state on 27 December.
+  thread: horn-of-africa
+  sources:
+  - label: 'Al Jazeera: Ethiopia''s PM accuses external parties of exploiting Sudan war'
+    url: https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war
+- date: '2026-12-31'
+  countries:
+  - KEN
+  category: political
+  headline: Kenya's High Court stops the signing of an election technology contract
+  summary: The court barred the electoral commission from signing a 14.3 billion shilling deal with Miru Systems while it hears a challenge from a rival bidder, Smartmatic. The case returns on 12 January. The system is meant for the general election on 10 August.
+  sources:
+  - label: 'Daily Nation: High Court stops IEBC from signing election technology tender'
+    url: https://nation.africa/kenya/news/politics/high-court-stops-iebc-from-signing-election-technology-tender-11265674
+- date: '2027-01-02'
+  countries:
+  - UGA
+  category: humanitarian
+  headline: Families on Mount Elgon resist a move away from landslide slopes
+  summary: Residents told to leave by 31 December say the 18 million shillings offered to each household is too little and fear losing their farmland to the wildlife authority. The government says the aim is to save lives in an area where landslides have killed many.
+  sources:
+  - label: 'Al Jazeera: Uganda''s Mount Elgon families fight to keep their land'
+    url: https://aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land
+- date: '2027-01-01'
+  countries:
+  - NGA
+  - GHA
+  - SEN
+  - CIV
+  category: diplomatic
+  headline: West African citizens can now cross borders on a biometric identity card
+  summary: Leaders of the regional bloc ECOWAS agreed that from 1 January the card is to be accepted at air, land and sea borders between member states, so travellers need not carry a passport. How it is working at crossings has not yet been reported.
+  good: true
+  sources:
+  - label: 'ECOWAS: Final communique of the December summit'
+    url: https://www.ecowas.int/wp-content/uploads/2026/12/EN_Corr-Final-Communique_-ABUJA_VS.01.14.12.26@00H50-1.pdf
+- date: '2027-01-01'
+  countries:
+  - KGZ
+  category: political
+  headline: Kyrgyzstan bans polythene bags
+  summary: A national ban on making, selling and handing out the bags took effect on 1 January, with some exemptions. The aim is to cut litter that chokes land and rivers.
+  good: true
+  confidence: reported
+  sources:
+  - label: 'AnewZ: Kyrgyzstan''s plastic bag ban takes effect'
+    url: https://anewz.tv/green/green-news/28716/kyrgyzstans-plastic-bag-ban-takes-effect/news
+- date: '2026-12-31'
+  countries:
+  - FRA
+  - AUS
+  category: culture
+  headline: A crew of friends from New Caledonia wins the Sydney to Hobart race
+  summary: BCI Origami became the first boat from the French Pacific territory to win the overall handicap prize in one of sailing's hardest ocean races, beating last year's winner by minutes on corrected time.
+  good: true
+  sources:
+  - label: 'ABC: BCI Origami wins Sydney Hobart overall'
+    url: https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930
+- date: '2026-12-31'
+  countries:
+  - BRA
+  category: science
+  headline: Amazon 'fungus' lumps turn out to be centuries-old Indigenous bread
+  summary: Hard lumps long classed as a fungus are buried loaves made from manioc and other roots, the oldest from the 13th to 15th centuries, a study in Science reports. The work, with an Indigenous co-author, shows a food technology that had gone unrecognised.
+  sources:
+  - label: 'Ars Technica: Amazon''s ''Indigenous breads'', thought to be a fungus, were actually bread'
+    url: https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread
 - date: "2027-01-01"
   countries: ["PSE", "ISR"]
   category: "military"
   conflict: "israel-hamas-gaza"
-  headline: "Israeli strikes kill at least 14 in Gaza on New Year's Day"
-  summary: "Health officials said the dead include seven members of one family in Gaza City, two of them children, and the son of Deir al-Balah's mayor. Israel said it hit Hamas militants in some places and was reviewing the other strikes. Gaza's Health Ministry counted 1,856 Palestinians killed since the October 2025 ceasefire as of 31 December."
+  headline: "Israeli strikes kill at least 18 in Gaza on New Year's Day"
+  summary: "Later reports put the day's dead at 18 or more. Health officials said they include seven members of one family in Gaza City, two of them children, and the son of Deir al-Balah's mayor. Israel said it hit Hamas militants in some places and was reviewing the other strikes. Gaza's Health Ministry counted 1,856 Palestinians killed since the October 2025 ceasefire as of 31 December."
   sources:
-  - {label: "AP via WTOP: A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14", url: "https://wtop.com/national/2027/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"}
+  - {label: "The Business Standard: Israeli strikes kill 18 in Gaza", url: "https://www.tbsnews.net/worldbiz/middle-east/israeli-strikes-kill-18-gaza-marking-deadly-start-new-year-1649216"}
+  - {label: "AP via WTOP: A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 18", url: "https://wtop.com/national/2027/01/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14"}
   - {label: "Al Jazeera: Israeli attacks in Gaza kill 14, including two children", url: "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"}
   - {label: "Anadolu: New Year's Day toll and ministry count", url: "https://www.aa.com.tr/en/middle-east/death-toll-from-israeli-attacks-in-gaza-rises-to-13-including-2-children-on-new-year-s-day/4177687"}
 - date: "2027-01-01"
@@ -27,8 +210,9 @@ news:
   category: "diplomatic"
   conflict: "iran-war-2026"
   headline: "Iran to host five regional foreign ministers as Trump weighs strikes"
-  summary: "Iran confirmed that the foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran to discuss regional security. Tehran gave no exact date. Trump said nothing was imminent but that Iran was misbehaving. A visit by Saudi Arabia's minister would be notable while the kingdom is at war with the Iran-backed Houthis."
+  summary: "Iran confirmed that the foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran to discuss regional security. Trump said nothing was imminent, but US and Israeli strikes resumed overnight into 2 January, before the ministers were due. A visit by Saudi Arabia's minister would be notable while the kingdom is at war with the Iran-backed Houthis."
   sources:
+  - {label: "Al Jazeera: US and Israel attack Iran again, what we know so far", url: "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"}
   - {label: "Al Jazeera: Iran to host foreign ministers of five nations", url: "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"}
   - {label: "Rudaw: Iran confirms visit by five regional foreign ministers", url: "https://www.rudaw.net/english/categories/iran/1080865/iran-confirms-visit-by-five-regional-foreign-ministers-amid-push-to-revive-us-talks"}
   - {label: "Reuters via Cyprus Mail: Trump says nothing imminent on Iran strikes", url: "https://cyprus-mail.com/2027/01/01/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks"}
@@ -37,10 +221,11 @@ news:
   category: "diplomatic"
   conflict: "eastern-drc-m23-war"
   headline: "Congo and the rebel front agree a month-long humanitarian pause"
-  summary: "The government and the Front for the Refoundation of the Nation, a coalition that includes M23, agreed in the Qatar-backed process to stop fighting on all active fronts for one month from the evening of 31 December. The pause can be renewed and is meant to open routes for aid, including in the Ruzizi Plain near Uvira. Whether it is holding has not yet been reported."
+  summary: "The government and the Front for the Refoundation of the Nation, a coalition that includes M23, agreed in the Qatar-backed process to stop fighting on all active fronts for one month from the evening of 31 December. The pause can be renewed and is meant to open routes for aid, including in the Ruzizi Plain near Uvira. On 1 January the rebels accused government forces of breaking it, which could not be verified, while local sources reported calm around Uvira."
   good: true
   thread: "congo-war"
   sources:
+  - {label: "Africanews: New humanitarian pause already undermined by accusations", url: "https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations"}
   - {label: "Joint statement, via The Peninsula", url: "http://thepeninsulaqatar.com/article/31/12/2026/joint-statement-by-the-representatives-of-the-government-of-the-dr-congo-and-of-the-front-for-the-refoundation-of-the-nation-on-a-humanitarian-pause"}
   - {label: "Al Jazeera: DR Congo, rebel alliance announce humanitarian pause", url: "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting"}
   - {label: "RFI: Est de la RDC, pause humanitaire d'un mois", url: "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois"}
@@ -68,8 +253,9 @@ news:
   category: "political"
   conflict: "israel-hezbollah-lebanon"
   headline: "Hezbollah supporters clash with Lebanon's army in Beirut on New Year's Eve"
-  summary: "Supporters blocked roads across the capital after the government sent the case of a seized truck of Hezbollah explosives to a special court. A grenade thrown near the American University of Beirut wounded soldiers, at least 16 according to local media. It is a sharp turn in a month of protests against plans to disarm the group."
+  summary: "Supporters blocked roads across the capital after the government sent the case of a seized truck of Hezbollah explosives to a special court. A grenade thrown near the American University of Beirut wounded soldiers. The army later said 24 soldiers and security personnel were hurt, two seriously. It is a sharp turn in a month of protests against plans to disarm the group."
   sources:
+  - {label: "Al Jazeera: Lebanon says 24 soldiers, security personnel wounded", url: "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters"}
   - {label: "The New Arab: Grenade injures 16 soldiers", url: "https://www.newarab.com/news/hezbollah-blocks-beirut-roads-grenade-injures-16-soldiers"}
   - {label: "dpa via Yahoo: Lebanese army clashes with Hezbollah supporters", url: "https://www.yahoo.com/news/world/articles/lebanese-army-clashes-hezbollah-supporters-223337662.html"}
   - {label: "Anadolu: Hezbollah supporters block roads", url: "https://f.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-s-southern-suburbs/4177549"}

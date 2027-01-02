@@ -14,7 +14,7 @@
 #     forecasts: ids from content/forecasts.yaml
 #     sources:   {label, url}
 year: 2027
-as_of: "2027-01-01"
+as_of: "2027-01-02"
 title: "2027: what the year turns on"
 lead: |
   2026 broke things faster than anyone could mend them. A war in the Gulf shut the world's most important oil route. Voters threw out governments in Hungary, Serbia and Spain and handed Congress to Donald Trump's opponents. Wars in Sudan, Ethiopia, Yemen and Congo began to run into one another.
@@ -45,9 +45,9 @@ questions:
     thread: hormuz-shock
     conflicts: [iran-war-2026, strait-of-hormuz-shipping-war, iraq-militias-us-isis]
     read: |
-      Each side has the other by the throat. The US blockades Iran's ports; Iran keeps most ships out of the Strait of Hormuz. Iran wants the blockade lifted before it talks. Washington wants Iran's enriched uranium moved abroad first. Neither can go first without looking beaten.
+      The war is hot again. On 2 January the US and Israel resumed large strikes on Iran, and Iran fired back across the Gulf. The US still blockades Iran's ports; Iran keeps most ships out of the Strait of Hormuz and now says no tanker may load in the Gulf. Iran wants the blockade lifted before it talks. Washington wants Iran's enriched uranium moved abroad first. Neither can go first without looking beaten.
 
-      That would be a stalemate if it stayed still. It doesn't. In December Iran hit more tankers in a day than at any time in the war, and the attacks reached Basra, at the head of the Gulf, and Fujairah, the port built to get round the strait. Every month without a deal widens the war's map.
+      The months before showed why a stalemate could not hold. In December more tankers were hit in a day than at any time in the war, and the attacks reached Basra, at the head of the Gulf, and Fujairah, the port built to get round the strait. Each round without a deal widens the war's map.
     chain:
       - {text: "The US blockade cuts Iran's oil income.", open: "#c/iran-war-2026"}
       - {text: "Iran answers where it still has power: tankers, and the Gulf states that host US bases.", open: "#c/strait-of-hormuz-shipping-war"}
@@ -56,30 +56,30 @@ questions:
       - {text: "Oil stays dear, and the war that cost Trump Congress becomes harder for him to end on his own terms.", open: "#t/trump-after-midterms"}
     paths:
       - name: "A trade, in small steps"
-        text: "Nobody signs a grand bargain. A narrow deal lets food, fertiliser or gas through, the blockade is eased in return, and each step buys time for the next."
+        text: "Nobody signs a grand bargain. After the shooting stops, a narrow deal lets food, fertiliser or gas through, the blockade is eased in return, and each step buys time for the next."
         gains: [QAT, IRN, IND, JPN, KEN, PAK]
         loses: []
         signs:
           - {text: "The UN's proposed mechanism to let fertiliser through Hormuz gets political approval."}
           - {text: "Washington lets a named category of cargo through its blockade."}
           - {text: "Two weeks pass without a tanker being hit."}
-      - name: "A long siege"
-        text: "The present carries on: strikes in bursts, tankers burning, no declared war. Shipping adapts, buyers find other oil, and the Gulf states pay for a war they did not choose."
+      - name: "Back to a siege"
+        text: "The strikes stop after days or weeks without a deal. The blockade and the closed strait remain, attacks come in bursts, and the Gulf states pay for a war they did not choose."
         gains: [KAZ, RUS]
         loses: [IRN, IRQ, KWT, BHR, QAT]
         signs:
-          - {text: "Tanker attacks spread beyond the strait to Fujairah and Basra.", seen: "2026-12-16", open: "#c/strait-of-hormuz-shipping-war"}
-          - {text: "Trump puts off a decision on new strikes.", seen: "2026-12-22", open: "#c/iran-war-2026"}
+          - {text: "Washington announces a halt to major operations."}
+          - {text: "Gulf oil terminals go on loading despite Iran's ban."}
           - {text: "The new Congress fails to limit money for the war."}
-      - name: "A second round"
-        text: "One hit too many, on a US warship or a crowded city, and the air war of February starts again, this time with Iraq and the Gulf states inside it."
+      - name: "A long, widening war"
+        text: "The campaign runs for weeks or longer. Iran goes after oil terminals and US bases, the US answers against Iran's energy system, and Iraq and the Gulf states are inside the fight."
         gains: []
         loses: [IRN, IRQ, KWT, ARE, SAU, IND, JPN]
         signs:
-          - {text: "Iran says its forces have orders to strike US warships that come too close.", seen: "2026-12-14", open: "#IRN"}
+          - {text: "The US and Israel resume large strikes on Iran.", seen: "2027-01-02", open: "#c/iran-war-2026"}
+          - {text: "Iran attacks a Gulf oil terminal under its ban."}
           - {text: "A US warship is hit."}
-          - {text: "Embassies in Gulf capitals tell families to leave."}
-    dispute: "Whether time is on Washington's side. The case for waiting is that Iran is losing money faster than anyone else. The case against is that a cornered government with a new leader has more reason to raise the cost for others than to give in."
+    dispute: "Whether time is on Washington's side. The case for pressure is that Iran is losing money and leaders faster than anyone else. The case against is that a cornered government with a new leader has more reason to raise the cost for others than to give in."
     forecasts: [us-iran-ceasefire-jan, blockade-end-mar, hormuz-normal-june, iran-leader-2027]
   - id: ukraine
     title: "Does the truce in Ukraine become something?"

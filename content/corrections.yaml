@@ -11,6 +11,28 @@
 #     - {label: "Outlet: headline", url: "https://..."}
 
 corrections:
+  - date: '2027-01-02'
+    where:
+      type: country
+      id: KHM
+    what: The sea boundary procedure was misdescribed
+    was: Cambodia and Thailand would resume direct talks without the compulsory arbitration Phnom Penh had sought
+    now: Cambodia started a compulsory conciliation, not arbitration, and it is still going on
+    why: A report of the 12 December meeting was misread.
+    sources:
+    - label: 'The Nation: Thai foreign minister on the conciliation'
+      url: https://www.nationthailand.com/news/asean/40075149
+  - date: '2027-01-02'
+    where:
+      type: country
+      id: SEN
+    what: Ousmane Sonko was called prime minister
+    was: What President Faye and Prime Minister Sonko owe their young voters
+    now: Faye dismissed Sonko as prime minister in May 2026; he is now speaker of the National Assembly
+    why: A background line was not updated.
+    sources:
+    - label: 'RFI: Senegal, the president on 2027'
+      url: https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va
   - date: "2026-12-31"
     where: {type: country, id: BHR}
     what: "Bahrain's Security Council term was described as still to come"

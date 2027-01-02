@@ -53,9 +53,10 @@ IRN:
     - {label: "Economic Times (Reuters): Iran issues orders aimed at breaking the US naval blockade, top security official says", url: "https://cssm.etimg.com/news/defence/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/articleshow/136745400.cms"}
     - {label: "Scripps News (AP): Iran claims a drone attack on a Kuwaiti air base used by the US military", url: "https://www.scrippsnews.com/us-news/iran-war/iran-claims-a-drone-attack-on-a-kuwaiti-air-base-used-by-the-us-military"}
     - {label: "Reuters via Al-Monitor: Iran warns it is ready for war", url: "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes"}
-  update: "Iran is trying to break the US naval blockade by making the Gulf too dangerous for everyone's tankers. It has confirmed it will host the foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar to discuss regional security, as Trump weighs new strikes and says nothing is imminent. Tehran says there will be no talks with Washington unless sanctions are lifted and the blockade ends, and that it is ready for war. Iraq is another front after a strike in Dhi Qar on 21 December. Qatar and Pakistan still relay proposals to the leadership under Supreme Leader Mojtaba Khamenei."
-  update_date: "2027-01-01"
+  update: "The air war is back. Overnight into 2 January the United States and Israel launched large strikes on military, nuclear and leadership targets. The Health Ministry reported at least 97 dead and 389 wounded. Israel said it targeted Supreme Leader Mojtaba Khamenei, whose fate had not been confirmed, and Iranian media said his adviser Saeed Jalili was killed. Iran fired on Israel and on Gulf states hosting US forces, and banned tankers from oil terminals in the Gulf and Sea of Oman. Trump warned he would destroy Iran's energy sector if it attacked energy sites in the region."
+  update_date: "2027-01-02"
   sources:
+  - {label: "AP via WTOP: US and Israel relaunch campaign against Iran", url: "https://wtop.com/world/2027/01/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew"}
   - {label: "Reuters via Business Recorder: Iran says it got message from US officials", url: "https://www.brecorder.com/news/40455636/iran-says-it-got-message-from-us-officials-3-weeks-ago-but-no-talks-unless-demands-met"}
 IRQ:
   pop: 47.0
@@ -346,13 +347,13 @@ SYR:
   society: >-
     The 2011 to 2024 civil war killed about half a million people and displaced half the population, and millions of refugees are weighing whether to return. Sanctions relief has opened the door to reconstruction. Massacres of Alawites on the coast in 2025 and fighting with Druze in Sweida exposed sectarian dangers in the new order.
   sources_extra:
+    - {label: "Xinhua: Israeli raids in Daraa and Quneitra", url: "https://english.news.cn/20261231/47a51857f215428e8ddf311cce544e28/c.html"}
     - {label: "Rudaw: Druze leader renews call for Suwayda's independence", url: "https://www.rudaw.net/english/categories/syria/1080724/druze-leader-renews-call-for-suwayda-s-independence"}
     - {label: "Levant24: Integration advances as former SDF networks restructure", url: "https://levant24.com/en/article/integration-advances-as-former-sdf-networks-restructure"}
     - {label: "Yemen Press Agency (Syrian Observatory): ISIS attacks in Syria kill 71 in 2026", url: "https://en.ypagency.net/414632"}
     - {label: "Enab Baladi: Damascus-SDF integration due by year-end, what remains", url: "https://english.enabbaladi.net/archives/2026/11/damascus-sdf-integration-due-by-year-end-what-remains"}
-  update: "Syria is being welcomed abroad faster than it is coming together at home. In December the US made it eligible for military aid, its embassy in Ankara reopened after 14 years, and Israel's new prime minister said he wants talks, though not a withdrawal from the zone Israel has held in the south since 2024. An Israeli shell that strayed into a UN position there killed four Nepalese peacekeepers on 16 December. In the northeast, the former Kurdish-led administration is being folded into the state, and President Ahmed al-Sharaa met its old commander Mazloum Abdi on 19 December. Sweida, the Druze province, is not: its spiritual leader Hikmat al-Hijri again demanded independence on 21 December. Islamic State cells have killed 71 people in 84 attacks this year, the Syrian Observatory for Human Rights says."
-  update_date: "2026-12-24"
-
+  update: "Syria is being welcomed abroad faster than it is coming together at home. In December the US made it eligible for military aid, its embassy in Ankara reopened after 14 years, and Israel's new prime minister said he wants talks, though not a withdrawal from the zone Israel has held in the south since 2024. On 30 December Israeli forces raided and shelled villages in Daraa and Quneitra. An Israeli shell that strayed into a UN position there killed four Nepalese peacekeepers on 16 December. In the northeast, the former Kurdish-led administration is being folded into the state, and President Ahmed al-Sharaa met its old commander Mazloum Abdi on 19 December. Sweida, the Druze province, is not: its spiritual leader Hikmat al-Hijri again demanded independence on 21 December. Islamic State cells have killed 71 people in 84 attacks in 2026, the Syrian Observatory for Human Rights says."
+  update_date: "2027-01-02"
 TUR:
   pop: 87.7
   name: Turkey

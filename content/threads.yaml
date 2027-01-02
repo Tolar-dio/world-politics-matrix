@@ -25,11 +25,7 @@ threads:
       blockade chokes Iran's own exports, so the strait is shut to most traffic. That one choke point now links
       tanker crews off Oman, fuel prices in Pakistan and Kenya, gas supplies in Japan and Korea, Qatar's role as
       mediator and Trump's political fortunes at home.
-    watch: >-
-      Whether attacks keep spreading across the northern Gulf and push up the oil price, whether
-      Iran acts on its order to strike US warships enforcing the blockade, and whether Qatar's
-      mediation produces a reopening deal. Iran says the strait stays shut until its seven conditions
-      are met.
+    watch: "How long the renewed strikes last, whether Khamenei survived them, whether Iran hits oil terminals under its new tanker ban, and whether Qatar or Pakistan can restart mediation."
     links:
       - {from: IRN, to: USA, label: "At war since February 2026; US blockade of Iranian ports"}
       - {from: IRN, to: OMN, label: "Mines and attacks on tankers off Oman"}
@@ -51,6 +47,7 @@ threads:
       - {date: "2026-11-11", text: "Iran says Hormuz stays shut until its conditions are met.", news: "2026-11-11 Iran rejects moving"}
       - {date: "2026-12-14", text: "Iran says its forces have a first order to strike US warships that come too close, to break the blockade.", news: "2026-12-14 Iran says its forces have orders"}
       - {date: "2026-12-16", text: "Tankers are attacked near Basra and in the northern Gulf as Iran declares a new phase of control over the strait.", news: "2026-12-16 Attacks on tankers spread from Hormuz"}
+      - {date: "2027-01-02", text: "The US and Israel resume large strikes on Iran, which fires back across the Gulf.", news: "2027-01-02 US and Israel resume the air war"}
 
   - id: ukraine-talks
     title: "Talking while fighting in Ukraine"
@@ -285,10 +282,7 @@ threads:
     why: >-
       Israel's 27 October election left Netanyahu's bloc short of a majority, and former army chief Gadi Eisenkot took office on 10 December at the head of a minority government. He inherits a Gaza ceasefire under which more than 1,800 people have been killed, record settler violence in the West Bank, Israeli troops deep in south Lebanon, a possible new strike on Iran, and Trump's statement that
       US military aid will end this year.
-    watch: >-
-      Whether Eisenkot's minority government holds together on Ra'am's support and United Torah Judaism's draft
-      deal, how it handles the Gaza ceasefire, Lebanon and a possible new strike on Iran, and how fast Netanyahu's
-      opposition moves to bring it down.
+    watch: "Whether Eisenkot's minority government holds together on Ra'am's support and United Torah Judaism's draft deal, how it handles the Gaza ceasefire, Lebanon and the renewed war with Iran, and how fast Netanyahu's opposition moves to bring it down."
     links:
       - {from: ISR, to: PSE, label: "Gaza ceasefire under strain; West Bank raids"}
       - {from: ISR, to: LBN, label: "Israeli forces hold a zone in south Lebanon"}
@@ -320,8 +314,7 @@ threads:
       The 3 November midterms gave Democrats the House and the Senate, and Vice President Vance blamed the Iran war.
       From January, Congress can block funding and investigate. Trump, now questioning results he first accepted, is
       leaning on foreign policy where he acts alone: Iran, Ukraine talks, summits with Xi and Putin, strikes on Cuba and a permanent base in Poland.
-    watch: >-
-      The new Democratic Congress, which sits from January; a decision on new Iran strikes; how far Washington goes on Cuba; and whether the holiday truces in Ukraine become something longer.
+    watch: "The new Democratic Congress, which sits from January, and its war powers votes on Iran and Cuba; how long the Iran strikes last; how far Washington goes on Cuba; and whether the holiday truces in Ukraine become something longer."
     links:
       - {from: USA, to: IRN, label: "The war that cost Republicans at the polls"}
       - {from: USA, to: CHN, label: "Tariff pause extended; Shenzhen summit"}

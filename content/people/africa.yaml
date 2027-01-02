@@ -251,7 +251,7 @@ STP:
 SEN:
   eat: ["Thieboudienne, fish and rice, the national dish", "Yassa, chicken or fish in lemon and onion", "Café Touba, coffee spiced with grains of selim"]
   listen: ["Mbalax, Youssou N'Dour's sabar-drum pop", "Baaba Maal and the Fula songs of the north", "Senegalese rap, which helped topple Wade"]
-  argue: ["Hidden debt uncovered in 2024", "What President Faye and Prime Minister Sonko owe their young voters", "Boats to the Canaries"]
+  argue: ["Hidden debt uncovered in 2024", "What President Faye and Sonko, now the parliament speaker, owe their young voters", "Boats to the Canaries"]
   say: {lang: wo, name: Wolof, phrases: [["Nanga def?", "How are you?", "NAN-ga def"], ["Jërëjëf", "Thank you", "JEH-reh-jef"]]}
 
 SYC:
